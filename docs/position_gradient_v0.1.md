@@ -74,3 +74,15 @@ Fixtures F6 (USD vs percent of own baseline) and F7 (two Q1→Q5 figures from di
 - **\(T_{i\to j}\) bearers:** for one documented externality (for example a permitted emission source), trace who receives it, using the DCEA chain method, so that the UNLOCATED share falls by measurement and not by assumption.
 - **\(a_i\) by position:** extend the road-driver worker-side ledger (`docs/worker_side_ledger_road_driver.md`) to paired positions doing the same job.
 - **Loss given event on one declared denominator:** re-express the F6 sources as energy (hours of earning capacity lost × \(a_i\)) before comparing them.
+
+## 7. Purpose and how to contest a step (user direction, 2026-11-29)
+
+This ledger takes no position on whether any term is right or wrong, and it assigns no blame. Its job is to stop treating these terms as if they were absent, because leaving out something that has an effect makes the accounting less honest. It records what is being looked at so that more information can be gathered on the gaps.
+
+Any term can be contested. To contest one:
+
+1. Find the step in the chain: the coefficient, its grade, its measurement root and scope (§4), or the denominator fixture.
+2. Change only that step. Add a dated note beside the original, never an overwrite, stating what changed, how (new source, new scope, new denominator), and why.
+3. Rerun `python core/position_gradient.py`. Anything downstream of the changed step updates or goes back to PENDING.
+
+Each value should keep a chain from where it came from to where it is used, so that later work can find the weak step and improve accuracy there.
