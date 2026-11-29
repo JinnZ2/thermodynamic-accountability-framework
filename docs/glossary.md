@@ -106,6 +106,8 @@ Alphabetized. Every term is given as **symbol -> role or equation -> file of def
 | `LHRI` | Longitudinal Human Resilience Index | `docs/theory/lhri.md` |
 | `Logic-Ferret` | Rhetorical camouflage detector (external repo bridge) | `core/integrations/ferret_fieldlink.py` |
 | `TAF` | Thermodynamic Accountability Framework (this repo) | `README.md` |
+| `PGL` | Position-Gradient money/energy Ledger: kappa private vs full, externalization ratio X, loss hazards, half-life of effort | `core/position_gradient.py` |
+| `DRT` | Denominator Root Trace: ENERGY / MEASUREMENT roots, weakest-link tier, MIXED and COMMENSURABLE checks | `core/denominator_trace.py` |
 
 ## Inverted variables (low = good)
 
