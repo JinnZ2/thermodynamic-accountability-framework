@@ -253,15 +253,25 @@ ROOTS = {
         {"coverage": "state + federal jurisdiction"}, "BJS", "https://bjs.ojp.gov/document/p23st.pdf"),
     "pager_milwaukee": MeasurementRoot(
         "callback penalty for a criminal record", "paired-tester audit",
-        {"place": "Milwaukee", "step": "hiring callback"},
-        {"design": "matched pairs, race varied, record held fixed"}, "Pager et al.",
+        # 2026-11-29 correction (dated note, docs/position_gradient_v0.1.md 4b): was
+        # place "Milwaukee" and design "race varied, record held fixed". The linked
+        # study is Pager, Western & Sugie, New York City 2004: race differs between
+        # teams; the record is rotated within each matched pair.
+        {"place": "New York City", "window": "2004", "step": "hiring callback or offer",
+         "population": "men 22-26, 250 entry-level jobs from formal listings"},
+        {"design": "two-person teams, same race within team; record rotated within pair"},
+        "Pager, Western & Sugie",
         "https://pmc.ncbi.nlm.nih.gov/articles/PMC3583356/"),
     "chetty_q1_q5": MeasurementRoot(
         "P(child top income quintile | parents bottom quintile)", "administrative tax records",
         {"place": "US", "cohort": "1980-82", "age": "~30", "income": "family"},
-        {"n": ">40 million children"}, "Chetty et al. 2014", "https://www.nber.org/system/files/working_papers/w19843/w19843.pdf"),
+        # 2026-11-29 correction: was {"n": ">40 million children"}. The 1980-82 core
+        # sample is 9,867,736 children; about 44 million is the 1980-91 extended sample.
+        {"n": "9,867,736 children (core sample)"}, "Chetty et al. 2014", "https://www.nber.org/system/files/working_papers/w19843/w19843.pdf"),
     "ajca_lobbying": MeasurementRoot(
-        "tax savings per lobbying dollar", "audited corporate tax disclosures",
+        # 2026-11-29 correction: instrument was "audited corporate tax disclosures".
+        # It is 10-K text search plus Senate lobbying disclosures (spend estimated as a maximum).
+        "tax savings per lobbying dollar", "10-K disclosures + Senate lobbying filings",
         {"place": "US", "provision": "AJCA 2004 repatriation holiday", "population": "93 lobbying firms"},
         {"lobbying_usd": 282.7e6, "savings_usd": 62.5e9}, "Alexander, Mazza & Scholz",
         "http://www.kropfpolisci.com/rates.of.return.for.corps.from.lobbying.pdf"),

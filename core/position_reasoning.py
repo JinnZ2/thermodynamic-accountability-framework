@@ -242,6 +242,8 @@ def trace_lineage(l: Lineage) -> dict:
 SRC = {
     "chetty_qje": "https://www.nber.org/system/files/working_papers/w19843/w19843.pdf",
     "census_pes": "https://www.census.gov/newsroom/press-releases/2022/2020-census-estimates-of-undercount-and-overcount.html",
+    "richmond": "https://fraser.stlouisfed.org/title/working-papers-federal-reserve-bank-richmond-3942/incarceration-earnings-race-604466",
+    "pager": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3583356/",
     "pes_scope": "https://demographics.texas.gov/Resources/TDC/Conference/873b9156-f680-4fdf-bd5a-828252d98dde/20220525_2020CensusCoverageResultsFrom.pdf",
 }
 
@@ -269,7 +271,17 @@ def coverage_fixtures() -> Dict[str, Coverage]:
                    0.0564, DERIVED, SRC["census_pes"]),
          Exclusion("people in group quarters including prisons", "outside the PES coverage measurement",
                    None, PENDING, SRC["pes_scope"])])
-    return {"chetty": chetty, "pes": pes}
+    richmond = Coverage(
+        "Richmond Fed WP 21-11 incarceration earnings losses", "NLSY79 born 1957-64, 1980-2014, ~9,600 people",
+        SRC["richmond"],
+        [Exclusion("Hispanic and Latino respondents", "dropped from the sample", None, PENDING, SRC["richmond"]),
+         Exclusion("military sample", "dropped", None, PENDING, SRC["richmond"])])
+    pager = Coverage(
+        "Pager, Western & Sugie 2004 NYC hiring audit", "250 entry-level jobs from formal listings; men 22-26",
+        SRC["pager"],
+        [Exclusion("jobs found through informal networks", "formal listings only", None, PENDING, SRC["pager"]),
+         Exclusion("women", "all testers men", None, PENDING, SRC["pager"])])
+    return {"chetty": chetty, "pes": pes, "richmond": richmond, "pager": pager}
 
 
 def reservation_candidates() -> List[HistoricalTransfer]:
@@ -371,6 +383,8 @@ def selftest() -> bool:
     k = coverage_check(cov["pes"], ["reservation"])
     t(k["status"] == "GAPS" and k["gaps"][0]["share"] == 0.0564, "PES reservation undercount gap")
     t("NOT_OBSERVED" in k["gaps"][0]["reading"], "gap reads not-observed, not zero")
+    t(coverage_check(cov["richmond"], ["Latino"])["status"] == "GAPS", "Richmond drops Latino respondents")
+    t(coverage_check(cov["pager"], ["women"])["status"] == "GAPS", "Pager covers men only")
     t(coverage_check(cov["pes"], ["Asian"])["status"] == "NO_DECLARED_GAP_FOR_TARGET", "no gap when none declared")
     t("non-citizens in 2013" in coverage_check(cov["chetty"], ["x"])["share_pending"], "pending shares listed")
 

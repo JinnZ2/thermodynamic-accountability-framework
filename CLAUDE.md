@@ -3178,6 +3178,9 @@ session's notes only.
   birth-class lineage with sourced or UNLOCATED transfers; lexical text checker.
   Coverage rows sourced (Chetty QJE data section; Census 2020 PES). Dated correction
   in the doc: Chetty uses information returns for non-filers. Selftests 30/30, 8/8.
+  Same PR, later: coverage table for every PGL source (position_gradient doc 4b) and
+  three dated corrections to PGL roots (Pager is NYC 2004, not Milwaukee, design string
+  fixed; Chetty core n 9,867,736; AJCA instrument). PRT selftest now 32/32.
 - Added `docs/denominator_trace_v0.1.md` + `core/denominator_trace.py` (2026-11-29),
   Denominator Root Trace (DRT), PROPOSED for the DCEA section 7 open item (R4 common
   denominator). Direction from the user: denominators trace to energy, and counts trace

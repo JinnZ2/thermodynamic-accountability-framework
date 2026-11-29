@@ -2,7 +2,7 @@
 
 Co-authored. CC0. Status: PROPOSED.
 
-- Code: `core/position_reasoning.py` (checks 1–5, selftest 30/30) and `tools/reasoning_trace_check.py` (check 6, selftest 8/8).
+- Code: `core/position_reasoning.py` (checks 1–5, selftest 32/32) and `tools/reasoning_trace_check.py` (check 6, selftest 8/8).
 - Builds on DRT (`core/denominator_trace.py`) and PGL (`core/position_gradient.py`), and changes neither.
 
 ## Purpose (user direction, 2026-11-29)
@@ -71,6 +71,7 @@ Each one needs a measurement root before it carries a number.
 ## Open items
 
 - A coverage table for each dataset PGL uses (BJS, Brennan, Richmond Fed, RSF, and the PMC judge-assignment study).
+  - Dated note, 2026-11-29: done in `docs/position_gradient_v0.1.md` §4b. Richmond Fed and Pager are also added as coverage fixtures in code. Building the table found three errors in the PGL roots, corrected as dated notes there.
 - A measured \(a\) and \(b\) for at least one reservation position, replacing the PENDING demo rate.
 - Lineage fixtures with sourced historical transfers.
 - Testing check 6 against a set of real model answers to measure its miss and false-flag rates.
