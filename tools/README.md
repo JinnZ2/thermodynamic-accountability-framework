@@ -4,6 +4,7 @@ Repo-hygiene scripts. stdlib only.
 
 - `chat_paste_check.py`   detect chat-paste contamination
 - `chat_paste_fix.py`     auto-fix the mechanical subset
+- `reasoning_trace_check.py` PRT check 6: flag money->energy, cross-position, average and generalizing sentences missing position/scope/hops/coverage/spread (lexical; flags are prompts, not verdicts)
 - `expiry_check.py`       check `docs/expiry_register.json` against the tree; `--write` renders the `.md`
 
 Run on staged files before commit:
