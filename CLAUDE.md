@@ -3119,6 +3119,7 @@ python core/heat_leak_case.py
 python core/thermodynamic_price_guard.py
 python core/regulation_cascade_mapper.py
 python core/denominator_trace.py
+python core/position_gradient.py
 
 # Integrations / field-link bridges (no deps)
 python core/integrations/biological_extraction_model.py
@@ -3174,6 +3175,14 @@ session's notes only.
   from metabolic-accounting e1f00f7, DCEA section 4, study-aperture 7ba3290,
   menelly/llm-emotion 5ab9e2a, plus a metered-kWh control; selftest 19/19.
   DCEA_v0.1.md and dcea.py unchanged.
+  Follow-up (same PR): `docs/position_gradient_v0.1.md` + `core/position_gradient.py`
+  (PGL v0.1, PROPOSED). User direction: money->energy rate is position-dependent;
+  loss hazards (incarceration) shorten the half-life of effort; higher positions buy
+  protection and externalize energy cost. Terms declared with grades; PENDING -> None;
+  externalized cost conserved to a named bearer or UNLOCATED; single national rate is
+  the claim grad kappa = 0 and is flagged unless measured. Demo agents CONSTRUCTED.
+  Sources (BJS 2023, Pager, Brennan, Richmond Fed, RSF, Chetty, AJCA lobbying) read at
+  snippet/abstract depth; F6/F7 show their denominators differ. Selftest 20/20.
 - Added `calibration/expiry_reconcile.py` + `docs/EXPIRY_RECONCILED.md` (2026-11-11),
   branch claude/expiry-register-reconciled (merges #77 and #78 unchanged). Classifies
   the 97 post-base lines (post_base_97: SLOT 32, EMITTER 2, DEFAULT 1, VOCAB 41,
