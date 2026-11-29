@@ -3118,6 +3118,7 @@ python core/data_logger.py
 python core/heat_leak_case.py
 python core/thermodynamic_price_guard.py
 python core/regulation_cascade_mapper.py
+python core/denominator_trace.py
 
 # Integrations / field-link bridges (no deps)
 python core/integrations/biological_extraction_model.py
@@ -3165,6 +3166,14 @@ text is preserved there; this section now holds the active
 session's notes only.
 
 ### Audit Notes (2026-05-02 onward)
+- Added `docs/denominator_trace_v0.1.md` + `core/denominator_trace.py` (2026-11-29),
+  Denominator Root Trace (DRT), PROPOSED for the DCEA section 7 open item (R4 common
+  denominator). Direction from the user: denominators trace to energy, and counts trace
+  to the measurement actually made within its studied scope. Weakest-link tier,
+  MIXED / UNTRACED / SINGLE_ROOT, compare() for shared labels. Five fixtures carried
+  from metabolic-accounting e1f00f7, DCEA section 4, study-aperture 7ba3290,
+  menelly/llm-emotion 5ab9e2a, plus a metered-kWh control; selftest 19/19.
+  DCEA_v0.1.md and dcea.py unchanged.
 - Added `calibration/expiry_reconcile.py` + `docs/EXPIRY_RECONCILED.md` (2026-11-11),
   branch claude/expiry-register-reconciled (merges #77 and #78 unchanged). Classifies
   the 97 post-base lines (post_base_97: SLOT 32, EMITTER 2, DEFAULT 1, VOCAB 41,

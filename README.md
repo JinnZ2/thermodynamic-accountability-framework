@@ -25,6 +25,7 @@ buy · homeostasis scored by minimum need · transfers charged back.
 | docs/worker_side_ledger_road_driver.md | cost of access to work, road driver |
 | docs/DCEA_checks.md | recomputed figures, open items |
 | core/dcea.py | calculator |
+| docs/denominator_trace_v0.1.md, core/denominator_trace.py | Denominator Root Trace: every denominator traced to an energy or measurement root; mixed denominators flagged (PROPOSED, for DCEA §7 open R4 item) |
 
 ## Directories
 | Path | Holds |
