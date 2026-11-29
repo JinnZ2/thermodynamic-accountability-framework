@@ -3120,6 +3120,8 @@ python core/thermodynamic_price_guard.py
 python core/regulation_cascade_mapper.py
 python core/denominator_trace.py
 python core/position_gradient.py
+python core/position_reasoning.py
+python tools/reasoning_trace_check.py --selftest
 
 # Integrations / field-link bridges (no deps)
 python core/integrations/biological_extraction_model.py
@@ -3167,6 +3169,18 @@ text is preserved there; this section now holds the active
 session's notes only.
 
 ### Audit Notes (2026-05-02 onward)
+- Added `docs/position_reasoning_v0.1.md` + `core/position_reasoning.py` +
+  `tools/reasoning_trace_check.py` (2026-11-29), Position Reasoning Trace (PRT v0.1,
+  PROPOSED). User direction: show the reasoning steps so a statistical reasoner does
+  not assume money equals energy for everybody regardless of skin color, reservation,
+  poor area or working-class birth. Six checks: position before conversion; logged
+  inference hops; coverage gaps read as NOT_OBSERVED not zero; spread with averages;
+  birth-class lineage with sourced or UNLOCATED transfers; lexical text checker.
+  Coverage rows sourced (Chetty QJE data section; Census 2020 PES). Dated correction
+  in the doc: Chetty uses information returns for non-filers. Selftests 30/30, 8/8.
+  Same PR, later: coverage table for every PGL source (position_gradient doc 4b) and
+  three dated corrections to PGL roots (Pager is NYC 2004, not Milwaukee, design string
+  fixed; Chetty core n 9,867,736; AJCA instrument). PRT selftest now 32/32.
 - Added `docs/denominator_trace_v0.1.md` + `core/denominator_trace.py` (2026-11-29),
   Denominator Root Trace (DRT), PROPOSED for the DCEA section 7 open item (R4 common
   denominator). Direction from the user: denominators trace to energy, and counts trace
