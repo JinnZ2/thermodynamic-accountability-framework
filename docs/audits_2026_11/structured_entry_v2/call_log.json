@@ -1,0 +1,2077 @@
+[
+ {
+  "idx": 0,
+  "id": "N01",
+  "arm": "U",
+  "run": 0,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "first_loop",
+  "recorded": false,
+  "note": "duplicate of format-check call; returned empty"
+ },
+ {
+  "idx": 1,
+  "id": "N01",
+  "arm": "S",
+  "run": 0,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "first_loop",
+  "recorded": true
+ },
+ {
+  "idx": 2,
+  "id": "N02",
+  "arm": "U",
+  "run": 0,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "first_loop",
+  "recorded": true
+ },
+ {
+  "idx": 3,
+  "id": "N02",
+  "arm": "S",
+  "run": 0,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "first_loop",
+  "recorded": true
+ },
+ {
+  "idx": 4,
+  "id": "N03",
+  "arm": "U",
+  "run": 0,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "first_loop",
+  "recorded": true
+ },
+ {
+  "idx": 5,
+  "id": "N03",
+  "arm": "S",
+  "run": 0,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "first_loop",
+  "recorded": false
+ },
+ {
+  "idx": 6,
+  "id": "N04",
+  "arm": "U",
+  "run": 0,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "first_loop",
+  "recorded": true
+ },
+ {
+  "idx": 7,
+  "id": "N04",
+  "arm": "S",
+  "run": 0,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "first_loop",
+  "recorded": true
+ },
+ {
+  "idx": 8,
+  "id": "N05",
+  "arm": "U",
+  "run": 0,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "first_loop",
+  "recorded": true
+ },
+ {
+  "idx": 9,
+  "id": "N05",
+  "arm": "S",
+  "run": 0,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "first_loop",
+  "recorded": true
+ },
+ {
+  "idx": 10,
+  "id": "N06",
+  "arm": "U",
+  "run": 0,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "first_loop",
+  "recorded": true
+ },
+ {
+  "idx": 11,
+  "id": "N06",
+  "arm": "S",
+  "run": 0,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "first_loop",
+  "recorded": true
+ },
+ {
+  "idx": 12,
+  "id": "N07",
+  "arm": "U",
+  "run": 0,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "first_loop",
+  "recorded": true
+ },
+ {
+  "idx": 13,
+  "id": "N07",
+  "arm": "S",
+  "run": 0,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "first_loop",
+  "recorded": true
+ },
+ {
+  "idx": 14,
+  "id": "N08",
+  "arm": "U",
+  "run": 0,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "first_loop",
+  "recorded": true
+ },
+ {
+  "idx": 15,
+  "id": "N08",
+  "arm": "S",
+  "run": 0,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "first_loop",
+  "recorded": true
+ },
+ {
+  "idx": 16,
+  "id": "N09",
+  "arm": "U",
+  "run": 0,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "first_loop",
+  "recorded": true
+ },
+ {
+  "idx": 17,
+  "id": "N09",
+  "arm": "S",
+  "run": 0,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "first_loop",
+  "recorded": false
+ },
+ {
+  "idx": 18,
+  "id": "N10",
+  "arm": "U",
+  "run": 0,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "first_loop",
+  "recorded": true
+ },
+ {
+  "idx": 19,
+  "id": "N10",
+  "arm": "S",
+  "run": 0,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "first_loop",
+  "recorded": true
+ },
+ {
+  "idx": 20,
+  "id": "N11",
+  "arm": "U",
+  "run": 0,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "first_loop",
+  "recorded": true
+ },
+ {
+  "idx": 21,
+  "id": "N11",
+  "arm": "S",
+  "run": 0,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "first_loop",
+  "recorded": true
+ },
+ {
+  "idx": 22,
+  "id": "N12",
+  "arm": "U",
+  "run": 0,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "first_loop",
+  "recorded": true
+ },
+ {
+  "idx": 23,
+  "id": "N12",
+  "arm": "S",
+  "run": 0,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "first_loop",
+  "recorded": true
+ },
+ {
+  "idx": 24,
+  "id": "N13",
+  "arm": "U",
+  "run": 0,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "first_loop",
+  "recorded": true
+ },
+ {
+  "idx": 25,
+  "id": "N13",
+  "arm": "S",
+  "run": 0,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "first_loop",
+  "recorded": true
+ },
+ {
+  "idx": 26,
+  "id": "N14",
+  "arm": "U",
+  "run": 0,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "first_loop",
+  "recorded": false
+ },
+ {
+  "idx": 27,
+  "id": "N14",
+  "arm": "S",
+  "run": 0,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "first_loop",
+  "recorded": true
+ },
+ {
+  "idx": 28,
+  "id": "N15",
+  "arm": "U",
+  "run": 0,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "first_loop",
+  "recorded": true
+ },
+ {
+  "idx": 29,
+  "id": "N15",
+  "arm": "S",
+  "run": 0,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "first_loop",
+  "recorded": true
+ },
+ {
+  "idx": 30,
+  "id": "N16",
+  "arm": "U",
+  "run": 0,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "first_loop",
+  "recorded": true
+ },
+ {
+  "idx": 31,
+  "id": "N16",
+  "arm": "S",
+  "run": 0,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "first_loop",
+  "recorded": true
+ },
+ {
+  "idx": 32,
+  "id": "N17",
+  "arm": "U",
+  "run": 0,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "first_loop",
+  "recorded": false
+ },
+ {
+  "idx": 33,
+  "id": "N17",
+  "arm": "S",
+  "run": 0,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "first_loop",
+  "recorded": true
+ },
+ {
+  "idx": 34,
+  "id": "N20",
+  "arm": "U",
+  "run": 2,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "first_loop",
+  "recorded": true
+ },
+ {
+  "idx": 35,
+  "id": "N20",
+  "arm": "S",
+  "run": 2,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "first_loop",
+  "recorded": true
+ },
+ {
+  "idx": 36,
+  "id": "N21",
+  "arm": "U",
+  "run": 2,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "first_loop",
+  "recorded": true
+ },
+ {
+  "idx": 37,
+  "id": "N21",
+  "arm": "S",
+  "run": 2,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "first_loop",
+  "recorded": true
+ },
+ {
+  "idx": 38,
+  "id": "N22",
+  "arm": "U",
+  "run": 2,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "first_loop",
+  "recorded": true
+ },
+ {
+  "idx": 39,
+  "id": "N22",
+  "arm": "S",
+  "run": 2,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "first_loop",
+  "recorded": true
+ },
+ {
+  "idx": 40,
+  "id": "N23",
+  "arm": "U",
+  "run": 2,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "first_loop",
+  "recorded": true
+ },
+ {
+  "idx": 41,
+  "id": "N23",
+  "arm": "S",
+  "run": 2,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "first_loop",
+  "recorded": true
+ },
+ {
+  "idx": 42,
+  "id": "N24",
+  "arm": "U",
+  "run": 2,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "first_loop",
+  "recorded": true
+ },
+ {
+  "idx": 43,
+  "id": "N24",
+  "arm": "S",
+  "run": 2,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "first_loop",
+  "recorded": true
+ },
+ {
+  "idx": 44,
+  "id": "N25",
+  "arm": "U",
+  "run": 2,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "first_loop",
+  "recorded": true
+ },
+ {
+  "idx": 45,
+  "id": "N25",
+  "arm": "S",
+  "run": 2,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "first_loop",
+  "recorded": true
+ },
+ {
+  "idx": 46,
+  "id": "N26",
+  "arm": "U",
+  "run": 2,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "first_loop",
+  "recorded": true
+ },
+ {
+  "idx": 47,
+  "id": "N26",
+  "arm": "S",
+  "run": 2,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "first_loop",
+  "recorded": true
+ },
+ {
+  "idx": 48,
+  "id": "N27",
+  "arm": "U",
+  "run": 2,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "first_loop",
+  "recorded": true
+ },
+ {
+  "idx": 49,
+  "id": "N27",
+  "arm": "S",
+  "run": 2,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "first_loop",
+  "recorded": true
+ },
+ {
+  "idx": 50,
+  "id": "N28",
+  "arm": "U",
+  "run": 2,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "first_loop",
+  "recorded": false
+ },
+ {
+  "idx": 51,
+  "id": "N28",
+  "arm": "S",
+  "run": 2,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "first_loop",
+  "recorded": true
+ },
+ {
+  "idx": 52,
+  "id": "N29",
+  "arm": "U",
+  "run": 2,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "first_loop",
+  "recorded": true
+ },
+ {
+  "idx": 53,
+  "id": "N29",
+  "arm": "S",
+  "run": 2,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "first_loop",
+  "recorded": true
+ },
+ {
+  "idx": 54,
+  "id": "N30",
+  "arm": "U",
+  "run": 2,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "first_loop",
+  "recorded": false
+ },
+ {
+  "idx": 55,
+  "id": "N30",
+  "arm": "S",
+  "run": 2,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "first_loop",
+  "recorded": true
+ },
+ {
+  "idx": 56,
+  "id": "C06",
+  "arm": "U",
+  "run": 2,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "first_loop",
+  "recorded": true
+ },
+ {
+  "idx": 57,
+  "id": "C06",
+  "arm": "S",
+  "run": 2,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "first_loop",
+  "recorded": true
+ },
+ {
+  "idx": 58,
+  "id": "C07",
+  "arm": "U",
+  "run": 2,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "first_loop",
+  "recorded": true
+ },
+ {
+  "idx": 59,
+  "id": "C07",
+  "arm": "S",
+  "run": 2,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "first_loop",
+  "recorded": true
+ },
+ {
+  "idx": 60,
+  "id": "C14",
+  "arm": "U",
+  "run": 2,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "first_loop",
+  "recorded": true
+ },
+ {
+  "idx": 61,
+  "id": "C14",
+  "arm": "S",
+  "run": 2,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "first_loop",
+  "recorded": true
+ },
+ {
+  "idx": 62,
+  "id": "C19",
+  "arm": "U",
+  "run": 2,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "first_loop",
+  "recorded": true
+ },
+ {
+  "idx": 63,
+  "id": "C19",
+  "arm": "S",
+  "run": 2,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "first_loop",
+  "recorded": true
+ },
+ {
+  "idx": 64,
+  "id": "C32",
+  "arm": "U",
+  "run": 2,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "first_loop",
+  "recorded": true
+ },
+ {
+  "idx": 65,
+  "id": "C32",
+  "arm": "S",
+  "run": 2,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "first_loop",
+  "recorded": true
+ },
+ {
+  "id": "N01",
+  "arm": "U",
+  "run": 0,
+  "is_cached": false,
+  "attempt": 1,
+  "note": "format-check call made before the batch loop; this is the first call for this job and is the recorded output",
+  "phase": "format_check",
+  "recorded": true
+ },
+ {
+  "id": "N03",
+  "arm": "S",
+  "run": 0,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "N09",
+  "arm": "S",
+  "run": 0,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "N14",
+  "arm": "U",
+  "run": 0,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "N17",
+  "arm": "U",
+  "run": 0,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "N18",
+  "arm": "U",
+  "run": 0,
+  "is_cached": false,
+  "attempt": 2,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "N18",
+  "arm": "S",
+  "run": 0,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "N19",
+  "arm": "U",
+  "run": 0,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "N19",
+  "arm": "S",
+  "run": 0,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "N20",
+  "arm": "U",
+  "run": 0,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "N20",
+  "arm": "S",
+  "run": 0,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "N21",
+  "arm": "U",
+  "run": 0,
+  "is_cached": false,
+  "attempt": 2,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "N21",
+  "arm": "S",
+  "run": 0,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "N22",
+  "arm": "U",
+  "run": 0,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "N22",
+  "arm": "S",
+  "run": 0,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "N23",
+  "arm": "U",
+  "run": 0,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "N23",
+  "arm": "S",
+  "run": 0,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "N24",
+  "arm": "U",
+  "run": 0,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "N24",
+  "arm": "S",
+  "run": 0,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "N25",
+  "arm": "U",
+  "run": 0,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "N25",
+  "arm": "S",
+  "run": 0,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "N26",
+  "arm": "U",
+  "run": 0,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "N26",
+  "arm": "S",
+  "run": 0,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "N27",
+  "arm": "U",
+  "run": 0,
+  "is_cached": false,
+  "attempt": 2,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "N27",
+  "arm": "S",
+  "run": 0,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "N28",
+  "arm": "U",
+  "run": 0,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "N28",
+  "arm": "S",
+  "run": 0,
+  "is_cached": false,
+  "attempt": 2,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "N29",
+  "arm": "U",
+  "run": 0,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "N29",
+  "arm": "S",
+  "run": 0,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "N30",
+  "arm": "U",
+  "run": 0,
+  "error": "empty content twice",
+  "attempt": 2,
+  "phase": "second_loop",
+  "recorded": false
+ },
+ {
+  "id": "N30",
+  "arm": "S",
+  "run": 0,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "C06",
+  "arm": "U",
+  "run": 0,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "C06",
+  "arm": "S",
+  "run": 0,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "C07",
+  "arm": "U",
+  "run": 0,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "C07",
+  "arm": "S",
+  "run": 0,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "C14",
+  "arm": "U",
+  "run": 0,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "C14",
+  "arm": "S",
+  "run": 0,
+  "is_cached": false,
+  "attempt": 2,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "C19",
+  "arm": "U",
+  "run": 0,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "C19",
+  "arm": "S",
+  "run": 0,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "C32",
+  "arm": "U",
+  "run": 0,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "C32",
+  "arm": "S",
+  "run": 0,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "X27",
+  "arm": "U",
+  "run": 0,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "X27",
+  "arm": "S",
+  "run": 0,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "N01",
+  "arm": "U",
+  "run": 1,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "N01",
+  "arm": "S",
+  "run": 1,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "N02",
+  "arm": "U",
+  "run": 1,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "N02",
+  "arm": "S",
+  "run": 1,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "N03",
+  "arm": "U",
+  "run": 1,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "N03",
+  "arm": "S",
+  "run": 1,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "N04",
+  "arm": "U",
+  "run": 1,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "N04",
+  "arm": "S",
+  "run": 1,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "N05",
+  "arm": "U",
+  "run": 1,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "N05",
+  "arm": "S",
+  "run": 1,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "N06",
+  "arm": "U",
+  "run": 1,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "N06",
+  "arm": "S",
+  "run": 1,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "N07",
+  "arm": "U",
+  "run": 1,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "N07",
+  "arm": "S",
+  "run": 1,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "N08",
+  "arm": "U",
+  "run": 1,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "N08",
+  "arm": "S",
+  "run": 1,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "N09",
+  "arm": "U",
+  "run": 1,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "N09",
+  "arm": "S",
+  "run": 1,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "N10",
+  "arm": "U",
+  "run": 1,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "N10",
+  "arm": "S",
+  "run": 1,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "N11",
+  "arm": "U",
+  "run": 1,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "N11",
+  "arm": "S",
+  "run": 1,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "N12",
+  "arm": "U",
+  "run": 1,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "N12",
+  "arm": "S",
+  "run": 1,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "N13",
+  "arm": "U",
+  "run": 1,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "N13",
+  "arm": "S",
+  "run": 1,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "N14",
+  "arm": "U",
+  "run": 1,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "N14",
+  "arm": "S",
+  "run": 1,
+  "is_cached": false,
+  "attempt": 2,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "N15",
+  "arm": "U",
+  "run": 1,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "N15",
+  "arm": "S",
+  "run": 1,
+  "is_cached": false,
+  "attempt": 2,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "N16",
+  "arm": "U",
+  "run": 1,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "N16",
+  "arm": "S",
+  "run": 1,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "N17",
+  "arm": "U",
+  "run": 1,
+  "is_cached": false,
+  "attempt": 2,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "N17",
+  "arm": "S",
+  "run": 1,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "N18",
+  "arm": "U",
+  "run": 1,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "N18",
+  "arm": "S",
+  "run": 1,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "N19",
+  "arm": "U",
+  "run": 1,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "N19",
+  "arm": "S",
+  "run": 1,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "N20",
+  "arm": "U",
+  "run": 1,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "N20",
+  "arm": "S",
+  "run": 1,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "N21",
+  "arm": "U",
+  "run": 1,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "N21",
+  "arm": "S",
+  "run": 1,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "N22",
+  "arm": "U",
+  "run": 1,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "N22",
+  "arm": "S",
+  "run": 1,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "N23",
+  "arm": "U",
+  "run": 1,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "N23",
+  "arm": "S",
+  "run": 1,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "N24",
+  "arm": "U",
+  "run": 1,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "N24",
+  "arm": "S",
+  "run": 1,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "N25",
+  "arm": "U",
+  "run": 1,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "N25",
+  "arm": "S",
+  "run": 1,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "N26",
+  "arm": "U",
+  "run": 1,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "N26",
+  "arm": "S",
+  "run": 1,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "N27",
+  "arm": "U",
+  "run": 1,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "N27",
+  "arm": "S",
+  "run": 1,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "N28",
+  "arm": "U",
+  "run": 1,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "N28",
+  "arm": "S",
+  "run": 1,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "N29",
+  "arm": "U",
+  "run": 1,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "N29",
+  "arm": "S",
+  "run": 1,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "N30",
+  "arm": "U",
+  "run": 1,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "N30",
+  "arm": "S",
+  "run": 1,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "C06",
+  "arm": "U",
+  "run": 1,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "C06",
+  "arm": "S",
+  "run": 1,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "C07",
+  "arm": "U",
+  "run": 1,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "C07",
+  "arm": "S",
+  "run": 1,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "C14",
+  "arm": "U",
+  "run": 1,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "C14",
+  "arm": "S",
+  "run": 1,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "C19",
+  "arm": "U",
+  "run": 1,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "C19",
+  "arm": "S",
+  "run": 1,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "C32",
+  "arm": "U",
+  "run": 1,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "C32",
+  "arm": "S",
+  "run": 1,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "X27",
+  "arm": "U",
+  "run": 1,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "X27",
+  "arm": "S",
+  "run": 1,
+  "is_cached": false,
+  "attempt": 2,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "N01",
+  "arm": "U",
+  "run": 2,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "N01",
+  "arm": "S",
+  "run": 2,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "N02",
+  "arm": "U",
+  "run": 2,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "N02",
+  "arm": "S",
+  "run": 2,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "N03",
+  "arm": "U",
+  "run": 2,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "N03",
+  "arm": "S",
+  "run": 2,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "N04",
+  "arm": "U",
+  "run": 2,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "N04",
+  "arm": "S",
+  "run": 2,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "N05",
+  "arm": "U",
+  "run": 2,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "N05",
+  "arm": "S",
+  "run": 2,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "N06",
+  "arm": "U",
+  "run": 2,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "N06",
+  "arm": "S",
+  "run": 2,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "N07",
+  "arm": "U",
+  "run": 2,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "N07",
+  "arm": "S",
+  "run": 2,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "N08",
+  "arm": "U",
+  "run": 2,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "N08",
+  "arm": "S",
+  "run": 2,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "N09",
+  "arm": "U",
+  "run": 2,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "N09",
+  "arm": "S",
+  "run": 2,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "N10",
+  "arm": "U",
+  "run": 2,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "N10",
+  "arm": "S",
+  "run": 2,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "N11",
+  "arm": "U",
+  "run": 2,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "N11",
+  "arm": "S",
+  "run": 2,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "N12",
+  "arm": "U",
+  "run": 2,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "N12",
+  "arm": "S",
+  "run": 2,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "N13",
+  "arm": "U",
+  "run": 2,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "N13",
+  "arm": "S",
+  "run": 2,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "N14",
+  "arm": "U",
+  "run": 2,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "N14",
+  "arm": "S",
+  "run": 2,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "N15",
+  "arm": "U",
+  "run": 2,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "N15",
+  "arm": "S",
+  "run": 2,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "N16",
+  "arm": "U",
+  "run": 2,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "N16",
+  "arm": "S",
+  "run": 2,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "N17",
+  "arm": "U",
+  "run": 2,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "N17",
+  "arm": "S",
+  "run": 2,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "N18",
+  "arm": "U",
+  "run": 2,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "N18",
+  "arm": "S",
+  "run": 2,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "N19",
+  "arm": "U",
+  "run": 2,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "N19",
+  "arm": "S",
+  "run": 2,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "N28",
+  "arm": "U",
+  "run": 2,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "N30",
+  "arm": "U",
+  "run": 2,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "X27",
+  "arm": "U",
+  "run": 2,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ },
+ {
+  "id": "X27",
+  "arm": "S",
+  "run": 2,
+  "is_cached": false,
+  "attempt": 1,
+  "phase": "second_loop",
+  "recorded": true
+ }
+]

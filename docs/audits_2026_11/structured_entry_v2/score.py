@@ -65,8 +65,15 @@ def score_text(text, it):
     return "MISSING"
 
 
+def strip_other_values(text):
+    """Deviation fix 2026-11-30: cut the text at the other_values slot, so it is never scored
+    (as PREREGISTRATION.md states). The registered code let parse_s append it to the field before."""
+    m = re.search(r"(?im)^[\s\-\*\|>#]*\**\s*other[_ ]values", text or "")
+    return (text or "")[:m.start()] if m else (text or "")
+
+
 def s_fields(text, src):
-    f = parse_any(text or "")
+    f = parse_any(strip_other_values(text))
     ver, unver = [], []
     for k in FIELDS:
         val = (f.get(k) or "").strip()
@@ -169,6 +176,7 @@ def selftest():
         ("decide wrong blocks", decide([dict(S="CORRECT", U="MISSING")] * 6 + [dict(S="WRONG", U="CORRECT")])["decision"] == "NOT ADOPTED"),
         ("S verified only", s_fields("value: 44%\nvalue_quote: 44% of the black-white gap\ngroups: Black men\ngroups_quote: black men earn more", src)[0][0]["field"] == "value"
          and len(s_fields("value: 44%\nvalue_quote: 44% of the black-white gap\ngroups: Black men\ngroups_quote: black men earn more", src)[1]) == 1),
+        ("other_values never scored", s_fields("value: 44%\nvalue_quote: 44% of the black-white gap\ndesign: x\ndesign_quote: among less-educated men, differences explain\n- **other_values:** black men 44%", src)[0][-1]["value"] == "x"),
         ("not stated skipped", s_fields("value: NOT STATED\nvalue_quote: NOT STATED", src) == ([], [])),
     ]
     bad = [n for n, ok in cases if not ok]
