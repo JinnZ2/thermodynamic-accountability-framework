@@ -25,7 +25,8 @@ buy · homeostasis scored by minimum need · transfers charged back.
 | docs/worker_side_ledger_road_driver.md | cost of access to work, road driver |
 | docs/DCEA_checks.md | recomputed figures, open items |
 | core/dcea.py | calculator |
-| docs/denominator_trace_v0.1.md, core/denominator_trace.py | Denominator Root Trace: every denominator traced to an energy or measurement root; mixed denominators flagged (PROPOSED, for DCEA §7 open R4 item) |
+| docs/denominator_trace_v0.1.md, core/denominator_trace.py | Denominator Root Trace: every denominator traced to an energy or measurement root; mixed denominators flagged; measurement roots carry a read depth, and snippet- or abstract-depth roots are capped at DERIVED (PROPOSED, for DCEA §7 open R4 item) |
+| docs/audits_2026_11/read_depth/ | Pre-registered read-depth audit: 55 claims re-read verbatim; 1 of 50 blind claims changed (C14 scope); one earlier correction reversed (C27); sets the DRT read_depth rule |
 | docs/position_gradient_v0.1.md, core/position_gradient.py | Position-gradient money/energy ledger: rate depends on position; loss hazards and half-life of effort; externalized cost conserved to a named bearer or UNLOCATED; single national rate flagged unless gradient measured zero (PROPOSED) |
 | docs/position_reasoning_v0.1.md, core/position_reasoning.py, tools/reasoning_trace_check.py | Position reasoning trace: no money->energy conversion without declared position; logged inference hops; data coverage gaps as terms; spread required with averages; birth class traced through generations; text checker for model answers (PROPOSED) |
 

@@ -84,6 +84,17 @@ Who each source covers, and who it drops, undercounts or estimates. This uses th
 - **Chetty root, n.** The original said ">40 million children". The 1980–82 core sample is 9,867,736; about 44 million is the 1980–91 extended sample. Corrected in code with a comment.
 - **AJCA root, instrument.** The original said "audited corporate tax disclosures". It is 10-K text search plus Senate lobbying filings. Corrected in code with a comment.
 
+### Dated notes, 2026-11-29, from the read-depth audit (`docs/audits_2026_11/read_depth/RESULTS.md`)
+
+These sit beside the lines above. Nothing above is removed.
+
+- **PMC judge-assignment row, scope (C14).** The comparison in the source is Black vs **non-Black** defendants, not Black vs white: "Non-black defendants show somewhat larger cumulative losses ... differences are not statistically significant". The no-significant-difference result holds for that split only. The sample is also restricted to defendants "ever observed in the Social Security "Data Master-1" Database" (inner quote marks normalized from the source); anyone outside that file is outside the denominator. The 464,919 total is our sum of 306,254 (NC) and 158,665 (Ohio); the paper does not state it.
+- **AJCA root, instrument: the correction above was an overcorrection (C27).** The authors' abstract reads "we use audited corporate tax disclosures". The original wording was theirs. The audited disclosures are in 10-K filings, so both descriptions hold. The code now reads "audited corporate tax disclosures (10-K) + Senate lobbying filings". The earlier correction was made from an LLM extraction pass, not a verbatim read.
+- **AJCA author order (attribution).** The paper lists Alexander, Scholz, Mazza. "Alexander, Mazza & Scholz" in §4 and §4b is the wrong order. It is left in place with this note.
+- **AJCA counts are inconsistent inside the source.** The introduction says 496 firms reported repatriating and 476 gave amounts. The methods section gives 1,350 mentioning, 476 repatriating, and amounts for 450. §4b follows the methods section. The source does not reconcile them, and neither do we.
+- **Chetty root, n: the correction stands, with a qualification (C19).** The abstract does say "more than 40 million children". That describes the full data; the 7.5% statistic is computed on the 9,867,736 core sample. The original attached the full-data figure to a core-sample statistic.
+- **BJS row, time hop inside the source.** The 2023 counts by race are split using ratio adjustments computed "once using the 2004 SISCF and once using the 2016 SPI". The 1,218 vs 231 rates are 2023 totals divided by 2004 and 2016 ratios.
+
 ## 5. What v0.1 does not do
 
 - **It does not estimate any coefficient.** The demo agents (`born_low`, `born_mid`, `born_high`) are CONSTRUCTED. They show how the terms combine and that the checks fire. They are not findings about any group.

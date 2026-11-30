@@ -35,6 +35,20 @@ Each link carries a grade and a stamp. A link without a stamp is flagged.
 - **Inside NOT_MEASURED the grades are reported as a set and not ranked.** v0.1 does not claim that ASSUMED is stronger than PROJECTED. That order is left open.
 - **A conversion factor that is PENDING keeps the chain's value at `None`, never 0.**
 
+### 3b. Read depth (added 2026-11-29, PROPOSED)
+
+A `MeasurementRoot` records how deeply its source was read (`read_depth`, default UNRECORDED) and, for VERBATIM, the `quote` with its locator. The rule comes from a pre-registered audit that re-read 55 claims verbatim (`docs/audits_2026_11/read_depth/`).
+
+| read_depth | effect in `trace()` | evidence |
+|---|---|---|
+| SNIPPET, ABSTRACT | MEASURED is lowered to DERIVED; flag `READ_DEPTH_CAP:<depth>` | 1 of 23 blind claims changed at the mixed snippet-or-abstract depth (Wilson 95%: 0.8–21%). SNIPPET is capped by judgment call J1 in RESULTS.md. |
+| EXTRACTED | flag `READ_DEPTH_BELOW_VERBATIM:EXTRACTED`, no cap | 0 of 20 changed (upper bound 16.1%). One EXTRACTED-depth correction in the pilot was itself wrong (C27). |
+| UNRECORDED | flag `READ_DEPTH_BELOW_VERBATIM:UNRECORDED`, no cap | 0 of 3 |
+| VERBATIM | no flag, if `quote` is set; otherwise `VERBATIM_WITHOUT_QUOTE` and treated as UNRECORDED | — |
+| CONSTRUCTED | exempt | nothing was read |
+
+A cap lowers the grade. It does not say the claim is wrong. It says the claim has not been checked against the passage.
+
 ## 4. Mixed and commensurable (PROPOSED)
 
 - **`audit(denominator)`** traces each component and returns one of:
@@ -54,7 +68,7 @@ Structures are carried from the cited files. The numbers are carried or construc
 | F1 | productivity, $ / paid hour | `metabolic-accounting/term_audit/audits/productivity.py` @ `e1f00f7` (the hours denominator excludes commute, setup and sleep recovery) | MIXED; paid hours MEASURED, 3 components PENDING; reading paid hours as "all labor" is flagged UNDECLARED_TRANSFER |
 | F2 | site vs full-chain EROI | DCEA §4 | NOT_COMMENSURABLE: same MJ, different basis; full chain carries a PENDING trucking node |
 | F3 | per enrolled vs per survivor | `study-aperture/experimental/playground/audits/denominator-README.md` @ `7ba3290` (constructed 2/4 vs 2/2) | NOT_COMMENSURABLE: scope.population differs |
-| F4 | No Disassemble 0.557 vs 0.551 | `menelly/llm-emotion` @ `5ab9e2a`, `papers/No Disassemble … v1.md` line 280 | NOT_COMMENSURABLE: single prompt vs category mean |
+| F4 | No Disassemble 0.557 vs 0.551 | `menelly/llm-emotion` @ `5ab9e2a`, `papers/No Disassemble_ Self-Threat Recognition in Large Language Models v1.md` line 280 | NOT_COMMENSURABLE: single prompt vs category mean |
 | F5 | control: metered kWh → MJ | 1 kWh = 3.6 MJ by definition | SINGLE_ROOT, DERIVED, no flags, commensurable with itself |
 | X | money to energy; a self-defining dollar | DCEA R13 | factor PENDING (no R13 rate is set yet); CIRCULAR → UNTRACED |
 

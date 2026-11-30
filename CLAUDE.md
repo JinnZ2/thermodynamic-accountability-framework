@@ -3169,6 +3169,16 @@ text is preserved there; this section now holds the active
 session's notes only.
 
 ### Audit Notes (2026-05-02 onward)
+- Added `docs/audits_2026_11/read_depth/` (2026-11-29): pre-registered read-depth audit
+  (PREREGISTRATION.md + claims.json committed at 4a0fc11 before any re-read; RESULTS.md +
+  results.json after). 55 claims re-read verbatim; 5 CHANGED (blind: 1/50, C14, PMC
+  judge-assignment compares Black vs non-Black). The pilot AJCA-instrument correction was an
+  overcorrection (C27; authors' abstract says "audited corporate tax disclosures"). Applied
+  the registered rule: DRT `MeasurementRoot.read_depth` + `quote`; SNIPPET/ABSTRACT capped at
+  DERIVED (`READ_DEPTH_CAP`), EXTRACTED/UNRECORDED flagged, VERBATIM needs a quote,
+  CONSTRUCTED exempt. PGL ROOTS and F6/F7 set VERBATIM with quotes; dated notes in PGL doc
+  §4b (C14 scope, C27, author order Alexander/Scholz/Mazza, AJCA internal count mismatch,
+  BJS 2004/2016 ratio hop). DRT selftest 25/25.
 - Added `docs/position_reasoning_v0.1.md` + `core/position_reasoning.py` +
   `tools/reasoning_trace_check.py` (2026-11-29), Position Reasoning Trace (PRT v0.1,
   PROPOSED). User direction: show the reasoning steps so a statistical reasoner does

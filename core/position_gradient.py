@@ -250,7 +250,8 @@ ROOTS = {
     "bjs_imprisonment_2023": MeasurementRoot(
         "sentenced imprisonment rate per 100,000 adults (>1 yr)", "National Prisoner Statistics",
         {"place": "US", "window": "yearend 2023", "population": "adults by race/Hispanic origin"},
-        {"coverage": "state + federal jurisdiction"}, "BJS", "https://bjs.ojp.gov/document/p23st.pdf"),
+        {"coverage": "state + federal jurisdiction"}, "BJS", "https://bjs.ojp.gov/document/p23st.pdf",
+        read_depth="VERBATIM", quote="p.13 (two-column PDF, sentence split across columns): 'In 2023, black adults (1,218 per 100,000) were' ... '5 times that of white adults (231 per'; audit C01-C02"),
     "pager_milwaukee": MeasurementRoot(
         "callback penalty for a criminal record", "paired-tester audit",
         # 2026-11-29 correction (dated note, docs/position_gradient_v0.1.md 4b): was
@@ -261,35 +262,45 @@ ROOTS = {
          "population": "men 22-26, 250 entry-level jobs from formal listings"},
         {"design": "two-person teams, same race within team; record rotated within pair"},
         "Pager, Western & Sugie",
-        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3583356/"),
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3583356/", read_depth="VERBATIM", quote="'the magnitude of the criminal record penalty suffered by black applicants (60 percent) is roughly double the size of the penalty for whites with a record (30 percent)'; '250 real entry-level jobs throughout New York City over nine months in 2004'; audit C04-C07"),
     "chetty_q1_q5": MeasurementRoot(
         "P(child top income quintile | parents bottom quintile)", "administrative tax records",
         {"place": "US", "cohort": "1980-82", "age": "~30", "income": "family"},
         # 2026-11-29 correction: was {"n": ">40 million children"}. The 1980-82 core
         # sample is 9,867,736 children; about 44 million is the 1980-91 extended sample.
-        {"n": "9,867,736 children (core sample)"}, "Chetty et al. 2014", "https://www.nber.org/system/files/working_papers/w19843/w19843.pdf"),
+        {"n": "9,867,736 children (core sample)"}, "Chetty et al. 2014", "https://www.nber.org/system/files/working_papers/w19843/w19843.pdf",
+        read_depth="VERBATIM", quote="'This probability is 7.5% in the U.S.'; Table I 'Number of observations 9,867,736'; audit C15, C19, C35"),
     "ajca_lobbying": MeasurementRoot(
         # 2026-11-29 correction: instrument was "audited corporate tax disclosures".
         # It is 10-K text search plus Senate lobbying disclosures (spend estimated as a maximum).
-        "tax savings per lobbying dollar", "10-K disclosures + Senate lobbying filings",
+        # 2026-11-29 later dated note (read-depth audit C27): the correction above was not
+        # needed. The authors' abstract says "we use audited corporate tax disclosures"; those
+        # disclosures are in 10-K financial statements. Both descriptions hold; both kept.
+        "tax savings per lobbying dollar",
+        "audited corporate tax disclosures (10-K) + Senate lobbying filings",
         {"place": "US", "provision": "AJCA 2004 repatriation holiday", "population": "93 lobbying firms"},
-        {"lobbying_usd": 282.7e6, "savings_usd": 62.5e9}, "Alexander, Mazza & Scholz",
-        "http://www.kropfpolisci.com/rates.of.return.for.corps.from.lobbying.pdf"),
+        {"lobbying_usd": 282.7e6, "savings_usd": 62.5e9},
+        # 2026-11-29 dated note (read-depth audit E1): was "Alexander, Mazza & Scholz";
+        # the paper lists the authors as Alexander, Scholz, Mazza.
+        "Alexander, Scholz & Mazza",
+        "http://www.kropfpolisci.com/rates.of.return.for.corps.from.lobbying.pdf",
+        read_depth="VERBATIM", quote="abstract: 'we use audited corporate tax disclosures ... a return in excess of $220 for every $1 spent on lobbying'; 'the lobbying group spent $282.7 million ... and received $62.5 billion in tax savings'; audit C23-C27"),
 }
 
 
 def denominator_fixtures() -> Dict[str, Denominator]:
     """F6: incarceration loss on three denominators. F7: two Q1->Q5 mobility figures."""
-    def loss(measurand, source):
+    def loss(measurand, source, quote):
         return Denominator(measurand, [Chain(measurand, "loss", [], MeasurementRoot(
-            measurand, "earnings study", {"population": "formerly imprisoned"}, {}, "authors", source))])
-    f6_usd = loss("lifetime earnings lost, USD", "Brennan Center 2020")
-    f6_pct = loss("percent of own expected lifetime earnings lost", "Richmond Fed WP 21-11")
-    q = lambda cohort, age, note: Denominator("P(Q1->Q5)", [Chain("Q1->Q5", "probability", [], MeasurementRoot(
+            measurand, "earnings study", {"population": "formerly imprisoned"}, {}, "authors", source,
+            read_depth="VERBATIM", quote=quote))])
+    f6_usd = loss("lifetime earnings lost, USD", "Brennan Center 2020", "'Formerly imprisoned Black and Latino people suffer greater lifetime earnings losses \u2014 $358,900 and $511,500, respectively \u2014 than their white counterparts, whose losses amount to $267,000'; audit C08-C10")
+    f6_pct = loss("percent of own expected lifetime earnings lost", "Richmond Fed WP 21-11", "abstract: 'First-time incarceration reduces expected lifetime earnings by 39% (59%) ... for black (white) men with a high school degree'; audit C11-C12")
+    q = lambda cohort, age, note, quote: Denominator("P(Q1->Q5)", [Chain("Q1->Q5", "probability", [], MeasurementRoot(
         "P(child top quintile | parents bottom quintile)", "tax records",
-        {"cohort": cohort, "age": age}, {}, "Chetty et al.", note))])
-    f7_a = q("1980-82", "~30", "QJE 2014: 7.5%")
-    f7_b = q("1986", "26", "AER P&P 2014: 9.0%")
+        {"cohort": cohort, "age": age}, {}, "Chetty et al.", note, read_depth="VERBATIM", quote=quote))])
+    f7_a = q("1980-82", "~30", "QJE 2014: 7.5%", "'This probability is 7.5% in the U.S.'; Table I 'Number of observations 9,867,736'; audit C15, C19, C35")
+    f7_b = q("1986", "26", "AER P&P 2014: 9.0%", "'the probability of reaching the top quintile conditional on coming from the bottom quintile of parental income is 8.4% in 1971 and 9% in 1986'; 'Children's incomes are measured at age 26'; audit C20-C22")
     return {"F6_usd": f6_usd, "F6_pct": f6_pct, "F7_a": f7_a, "F7_b": f7_b}
 
 
