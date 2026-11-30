@@ -126,6 +126,7 @@ These register backwards from the usual "higher is better" direction. Watch the 
 
 | Term | Role | Defined in |
 |---|---|---|
+| `read_depth` | How deeply the source behind a DRT `MeasurementRoot` was read: SNIPPET, ABSTRACT, EXTRACTED, VERBATIM, UNRECORDED (default), CONSTRUCTED. SNIPPET and ABSTRACT roots are capped at DERIVED (`READ_DEPTH_CAP`). EXTRACTED and UNRECORDED are flagged (`READ_DEPTH_BELOW_VERBATIM`). VERBATIM needs a quote. Rule from `docs/audits_2026_11/read_depth/RESULTS.md`. | `core/denominator_trace.py` |
 | `PENDING` / `UNKNOWN` | A slot whose value is not yet known. Never read as zero or as absent. | per module; listed in `docs/expiry_register.json` |
 | `expiry_condition` | Instrument class, sensitivity or protocol whose null result would downgrade a PENDING / UNKNOWN slot. Filled only from the slot's own text; otherwise `VOID -- no exit defined`. | `docs/expiry_register.json` |
 | `expiry_source` | `file:line` or citation where that exit is already stated; `VOID` when none is. | `docs/expiry_register.json` |

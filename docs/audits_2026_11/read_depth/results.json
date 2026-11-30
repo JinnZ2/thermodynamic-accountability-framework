@@ -1,0 +1,747 @@
+{
+ "read_completed": "2026-11-29",
+ "results": [
+  {
+   "id": "C01",
+   "depth_at_entry": "SNIPPET_OR_ABSTRACT",
+   "pilot": false,
+   "claim": "Sentenced imprisonment rate, Black adults, 1,218 per 100,000, yearend 2023",
+   "classification": "CONFIRMED",
+   "subtype": null,
+   "quote": "In 2023, black adults (1,218 per 100,000) were",
+   "locator": "https://bjs.ojp.gov/document/p23st.pdf",
+   "note": null,
+   "quote_kind": "VERBATIM (string found in saved text; PDF columns interleave, rest of sentence split across columns)"
+  },
+  {
+   "id": "C02",
+   "depth_at_entry": "SNIPPET_OR_ABSTRACT",
+   "pilot": false,
+   "claim": "Sentenced imprisonment rate, white adults, 231 per 100,000, yearend 2023",
+   "classification": "CONFIRMED",
+   "subtype": null,
+   "quote": "5 times that of white adults (231 per",
+   "locator": "https://bjs.ojp.gov/document/p23st.pdf",
+   "note": null,
+   "quote_kind": "VERBATIM (string found in saved text); PDF columns interleave"
+  },
+  {
+   "id": "C03",
+   "depth_at_entry": "SNIPPET_OR_ABSTRACT",
+   "pilot": false,
+   "claim": "Jail incarceration rate 552 (Black) vs 155 (white) per 100,000, 2023",
+   "classification": "CONFIRMED",
+   "subtype": null,
+   "quote": "552 per 100,000, 3.6 times the rate for white U.S. residents (155 per 100,000) at midyear 2023",
+   "locator": "https://bjs.ojp.gov/document/ji23st.pdf",
+   "note": "Base is all U.S. residents, midyear (not adults, not yearend).",
+   "quote_kind": "VERBATIM (string found in saved text)"
+  },
+  {
+   "id": "C04",
+   "depth_at_entry": "SNIPPET_OR_ABSTRACT",
+   "pilot": false,
+   "claim": "Criminal-record callback penalty 60% for Black applicants",
+   "classification": "CONFIRMED",
+   "subtype": null,
+   "quote": "the criminal record penalty suffered by black applicants (60 percent)",
+   "locator": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3583356/",
+   "note": null,
+   "quote_kind": "VERBATIM (string found in saved text)"
+  },
+  {
+   "id": "C05",
+   "depth_at_entry": "SNIPPET_OR_ABSTRACT",
+   "pilot": false,
+   "claim": "Criminal-record callback penalty 30% for white applicants",
+   "classification": "CONFIRMED",
+   "subtype": null,
+   "quote": "roughly double the size of the penalty for whites with a record (30 percent)",
+   "locator": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3583356/",
+   "note": null,
+   "quote_kind": "VERBATIM (string found in saved text)"
+  },
+  {
+   "id": "C06",
+   "depth_at_entry": "SNIPPET_OR_ABSTRACT",
+   "pilot": true,
+   "claim": "Study place: Milwaukee",
+   "classification": "CHANGED",
+   "subtype": "PLACE",
+   "quote": "We replicate the design of the Milwaukee study in New York City",
+   "locator": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3583356/",
+   "note": "Pilot. Milwaukee is the 2003 original; this paper is NYC 2004.",
+   "quote_kind": "VERBATIM (string found in saved text)"
+  },
+  {
+   "id": "C07",
+   "depth_at_entry": "SNIPPET_OR_ABSTRACT",
+   "pilot": true,
+   "claim": "Design: race varied, record held fixed",
+   "classification": "CHANGED",
+   "subtype": "DESIGN",
+   "quote": "The first team paired two white applicants ... The second team paired two similar black applicants",
+   "locator": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3583356/",
+   "note": "Pilot. Record varied within a same-race pair; race varied across teams.",
+   "quote_kind": "VERBATIM (string found in saved text)"
+  },
+  {
+   "id": "C08",
+   "depth_at_entry": "SNIPPET_OR_ABSTRACT",
+   "pilot": false,
+   "claim": "Lifetime earnings lost, white: $267,000",
+   "classification": "CONFIRMED",
+   "subtype": null,
+   "quote": "their white counterparts, whose losses amount to $267,000",
+   "locator": "https://www.brennancenter.org/our-work/research-reports/conviction-imprisonment-and-lost-earnings-how-involvement-criminal",
+   "note": "Formerly imprisoned.",
+   "quote_kind": "VERBATIM (string found in saved text)"
+  },
+  {
+   "id": "C09",
+   "depth_at_entry": "SNIPPET_OR_ABSTRACT",
+   "pilot": false,
+   "claim": "Lifetime earnings lost, Black: $358,900",
+   "classification": "CONFIRMED",
+   "subtype": null,
+   "quote": "Formerly imprisoned Black and Latino people suffer greater lifetime earnings losses — $358,900 and $511,500, respectively — than their white counterparts, whose losses amount to $267,000",
+   "locator": "https://www.brennancenter.org/our-work/research-reports/conviction-imprisonment-and-lost-earnings-how-involvement-criminal",
+   "note": null,
+   "quote_kind": "VERBATIM (string found in saved text)"
+  },
+  {
+   "id": "C10",
+   "depth_at_entry": "SNIPPET_OR_ABSTRACT",
+   "pilot": false,
+   "claim": "Lifetime earnings lost, Latino: $511,500",
+   "classification": "CONFIRMED",
+   "subtype": null,
+   "quote": "$358,900 and $511,500, respectively",
+   "locator": "https://www.brennancenter.org/our-work/research-reports/conviction-imprisonment-and-lost-earnings-how-involvement-criminal",
+   "note": null,
+   "quote_kind": "VERBATIM (string found in saved text)"
+  },
+  {
+   "id": "C11",
+   "depth_at_entry": "SNIPPET_OR_ABSTRACT",
+   "pilot": false,
+   "claim": "Earnings loss 59% of own expected earnings, white high-school-educated men",
+   "classification": "CONFIRMED",
+   "subtype": null,
+   "quote": "reduces expected lifetime earnings by 39% (59%) ... for black (white) men with a high school degree",
+   "locator": "https://www.richmondfed.org/-/media/RichmondFedOrg/publications/research/working_papers/2021/wp21-11.pdf",
+   "note": null,
+   "quote_kind": "VERBATIM (string found in saved text)"
+  },
+  {
+   "id": "C12",
+   "depth_at_entry": "SNIPPET_OR_ABSTRACT",
+   "pilot": false,
+   "claim": "Earnings loss 39% of own expected earnings, Black high-school-educated men",
+   "classification": "CONFIRMED",
+   "subtype": null,
+   "quote": "39% (59%) ... for black (white) men",
+   "locator": "https://www.richmondfed.org/-/media/RichmondFedOrg/publications/research/working_papers/2021/wp21-11.pdf",
+   "note": null,
+   "quote_kind": "VERBATIM (string found in saved text)"
+  },
+  {
+   "id": "C13",
+   "depth_at_entry": "SNIPPET_OR_ABSTRACT",
+   "pilot": false,
+   "claim": "Sibling design finds an incarceration wage gap only for Black respondents",
+   "classification": "CONFIRMED",
+   "subtype": null,
+   "quote": "wage gap from incarceration is observable among black respondents, but not whites or Latinos",
+   "locator": "https://www.rsfjournal.org/content/5/1/198",
+   "note": "Gap is from incarceration, not arrest.",
+   "quote_kind": "VERBATIM (string found in saved text)"
+  },
+  {
+   "id": "C14",
+   "depth_at_entry": "SNIPPET_OR_ABSTRACT",
+   "pilot": false,
+   "claim": "Judge-assignment design finds no significant racial difference in earnings effect",
+   "classification": "CHANGED",
+   "subtype": "SCOPE",
+   "quote": "Non-black defendants show somewhat larger cumulative losses ... differences are not statistically significant",
+   "locator": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12382332/",
+   "note": "BLIND. Comparison is Black vs non-Black, not Black vs white. 'No significant racial difference' survives only as Black vs non-Black.",
+   "quote_kind": "VERBATIM (string found in saved text)"
+  },
+  {
+   "id": "C15",
+   "depth_at_entry": "SNIPPET_OR_ABSTRACT",
+   "pilot": false,
+   "claim": "P(top quintile | parents bottom quintile) = 7.5%, US",
+   "classification": "CONFIRMED",
+   "subtype": null,
+   "quote": "This probability is 7.5% in the U.S.",
+   "locator": "https://www.nber.org/system/files/working_papers/w19843/w19843.pdf",
+   "note": null,
+   "quote_kind": "VERBATIM (string found in saved text)"
+  },
+  {
+   "id": "C16",
+   "depth_at_entry": "SNIPPET_OR_ABSTRACT",
+   "pilot": false,
+   "claim": "Charlotte 4.4%",
+   "classification": "CONFIRMED",
+   "subtype": null,
+   "quote": "4.4% in Charlotte",
+   "locator": "https://www.nber.org/system/files/working_papers/w19843/w19843.pdf",
+   "note": null,
+   "quote_kind": "VERBATIM (string found in saved text)"
+  },
+  {
+   "id": "C17",
+   "depth_at_entry": "SNIPPET_OR_ABSTRACT",
+   "pilot": false,
+   "claim": "San Jose 12.9%",
+   "classification": "CONFIRMED",
+   "subtype": null,
+   "quote": "12.9% in San Jose",
+   "locator": "https://www.nber.org/system/files/working_papers/w19843/w19843.pdf",
+   "note": null,
+   "quote_kind": "VERBATIM (string found in saved text)"
+  },
+  {
+   "id": "C18",
+   "depth_at_entry": "SNIPPET_OR_ABSTRACT",
+   "pilot": false,
+   "claim": "Scope: 1980-82 cohorts, income at about age 30",
+   "classification": "CONFIRMED",
+   "subtype": null,
+   "quote": "we focus on U.S. citizens in the 1980-1982 birth cohorts",
+   "locator": "https://www.nber.org/system/files/working_papers/w19843/w19843.pdf",
+   "note": null,
+   "quote_kind": "VERBATIM (string found in saved text)"
+  },
+  {
+   "id": "C19",
+   "depth_at_entry": "SNIPPET_OR_ABSTRACT",
+   "pilot": true,
+   "claim": "n > 40 million children",
+   "classification": "CHANGED",
+   "subtype": "SCOPE",
+   "quote": "for the 9,867,736 children in the core sample (1980-82 birth cohorts)",
+   "locator": "https://www.nber.org/system/files/working_papers/w19843/w19843.pdf",
+   "note": "Pilot. 40 million is the authors' description of the full data; the 7.5% statistic is computed on the 9,867,736 core sample. Number attached to the wrong statistic.",
+   "quote_kind": "VERBATIM (string found in saved text)"
+  },
+  {
+   "id": "C20",
+   "depth_at_entry": "SNIPPET_OR_ABSTRACT",
+   "pilot": false,
+   "claim": "Q1->Q5 8.4% for 1971 cohort",
+   "classification": "CONFIRMED",
+   "subtype": null,
+   "quote": "8.4% in 1971",
+   "locator": "https://eml.berkeley.edu/~saez/chettyetalAEAPPNBER14.pdf",
+   "note": null,
+   "quote_kind": "VERBATIM (string found in saved text)"
+  },
+  {
+   "id": "C21",
+   "depth_at_entry": "SNIPPET_OR_ABSTRACT",
+   "pilot": false,
+   "claim": "Q1->Q5 9.0% for 1986 cohort",
+   "classification": "CONFIRMED",
+   "subtype": null,
+   "quote": "9% in 1986",
+   "locator": "https://eml.berkeley.edu/~saez/chettyetalAEAPPNBER14.pdf",
+   "note": null,
+   "quote_kind": "VERBATIM (string found in saved text)"
+  },
+  {
+   "id": "C22",
+   "depth_at_entry": "SNIPPET_OR_ABSTRACT",
+   "pilot": false,
+   "claim": "Child income measured at age 26",
+   "classification": "CONFIRMED",
+   "subtype": null,
+   "quote": "Children’s incomes are measured at age 26",
+   "locator": "https://eml.berkeley.edu/~saez/chettyetalAEAPPNBER14.pdf",
+   "note": null,
+   "quote_kind": "VERBATIM (string found in saved text)"
+  },
+  {
+   "id": "C23",
+   "depth_at_entry": "SNIPPET_OR_ABSTRACT",
+   "pilot": false,
+   "claim": "$282.7M lobbying",
+   "classification": "CONFIRMED",
+   "subtype": null,
+   "quote": "the lobbying group spent $282.7 million",
+   "locator": "http://www.kropfpolisci.com/rates.of.return.for.corps.from.lobbying.pdf (SSRN 1375082 version)",
+   "note": null,
+   "quote_kind": "VERBATIM (string found in saved text)"
+  },
+  {
+   "id": "C24",
+   "depth_at_entry": "SNIPPET_OR_ABSTRACT",
+   "pilot": false,
+   "claim": "$62.5B tax savings",
+   "classification": "CONFIRMED",
+   "subtype": null,
+   "quote": "received $62.5 billion in tax savings",
+   "locator": "http://www.kropfpolisci.com/rates.of.return.for.corps.from.lobbying.pdf (SSRN 1375082 version)",
+   "note": null,
+   "quote_kind": "VERBATIM (string found in saved text)"
+  },
+  {
+   "id": "C25",
+   "depth_at_entry": "SNIPPET_OR_ABSTRACT",
+   "pilot": false,
+   "claim": "93 lobbying firms",
+   "classification": "CONFIRMED",
+   "subtype": null,
+   "quote": "We identify 93 firms engaged in lobbying for the rate reduction",
+   "locator": "http://www.kropfpolisci.com/rates.of.return.for.corps.from.lobbying.pdf (SSRN 1375082 version)",
+   "note": null,
+   "quote_kind": "VERBATIM (string found in saved text)"
+  },
+  {
+   "id": "C26",
+   "depth_at_entry": "SNIPPET_OR_ABSTRACT",
+   "pilot": false,
+   "claim": "Return 220:1 ($220 per $1)",
+   "classification": "CONFIRMED",
+   "subtype": null,
+   "quote": "a return in excess of $220 for every $1 spent on lobbying",
+   "locator": "http://www.kropfpolisci.com/rates.of.return.for.corps.from.lobbying.pdf (SSRN 1375082 version)",
+   "note": null,
+   "quote_kind": "VERBATIM (string found in saved text)"
+  },
+  {
+   "id": "C27",
+   "depth_at_entry": "SNIPPET_OR_ABSTRACT",
+   "pilot": true,
+   "claim": "Instrument: audited corporate tax disclosures",
+   "classification": "CONFIRMED",
+   "subtype": null,
+   "quote": "we use audited corporate tax disclosures",
+   "locator": "http://www.kropfpolisci.com/rates.of.return.for.corps.from.lobbying.pdf (SSRN 1375082 version)",
+   "note": "Pilot marked this CHANGED at EXTRACTED depth; the verbatim abstract uses this wording. The pilot correction was an overcorrection. Original stands; dated note added.",
+   "quote_kind": "VERBATIM (string found in saved text)"
+  },
+  {
+   "id": "C28",
+   "depth_at_entry": "SNIPPET",
+   "pilot": false,
+   "claim": "AIAN on reservations net undercount 5.64%, 2020",
+   "classification": "CONFIRMED",
+   "subtype": null,
+   "quote": "Table 2: On Reservation -5.64*",
+   "locator": "UNECE WP7 (Velkoff) Table 2, row 'On Reservation', cell '-5.64*' (text via fetch, not saved)",
+   "note": null,
+   "quote_kind": "TABLE_CELL"
+  },
+  {
+   "id": "C29",
+   "depth_at_entry": "SNIPPET",
+   "pilot": false,
+   "claim": "Standard error of the 5.64% estimate is 2.72",
+   "classification": "CONFIRMED",
+   "subtype": null,
+   "quote": "Table 2 standard error 2.72",
+   "locator": "UNECE WP7 Table 2, row 'On Reservation', SE '2.72' (text via fetch, not saved)",
+   "note": null,
+   "quote_kind": "TABLE_CELL"
+  },
+  {
+   "id": "C30",
+   "depth_at_entry": "SNIPPET",
+   "pilot": false,
+   "claim": "Non-Hispanic White alone overcount 1.64%, 2020",
+   "classification": "CONFIRMED",
+   "subtype": null,
+   "quote": "Non-Hispanic White alone ... overcount ... 1.64%",
+   "locator": "https://www.census.gov/newsroom/press-releases/2022/2020-census-estimates-of-undercount-and-overcount.html",
+   "note": null,
+   "quote_kind": "VERBATIM (string found in saved text)"
+  },
+  {
+   "id": "C31",
+   "depth_at_entry": "SNIPPET",
+   "pilot": false,
+   "claim": "PES excludes group quarters (prisons, nursing homes, dorms) and Remote Alaska",
+   "classification": "CONFIRMED",
+   "subtype": null,
+   "quote": "The PES did not include the population living in group quarters (e.g., college dormitories, correctional facilities, and nursing homes) or ... Remote Alaska",
+   "locator": "UNECE WP7 text (via fetch, not saved)",
+   "note": null,
+   "quote_kind": "VERBATIM (fetch text, not saved to file)"
+  },
+  {
+   "id": "C32",
+   "depth_at_entry": "SNIPPET",
+   "pilot": true,
+   "claim": "(chat) Tax-record mobility studies miss people who don't file",
+   "classification": "CHANGED",
+   "subtype": "SCOPE",
+   "quote": "which give us information on the earnings of those who do not file tax returns",
+   "locator": "https://www.nber.org/system/files/working_papers/w19843/w19843.pdf",
+   "note": "Pilot. Non-filers are covered through information returns (W-2) from 1999; the gap is pre-1999 and those with no W-2.",
+   "quote_kind": "VERBATIM (string found in saved text)"
+  },
+  {
+   "id": "C33",
+   "depth_at_entry": "EXTRACTED",
+   "pilot": false,
+   "claim": "About 95% of 1980-91 children linked to parents",
+   "classification": "CONFIRMED",
+   "subtype": null,
+   "quote": "We are therefore able to identify parents for approximately 95% of the children in the 1980-1991 birth cohorts",
+   "locator": "https://www.nber.org/system/files/working_papers/w19843/w19843.pdf",
+   "note": null,
+   "quote_kind": "VERBATIM (string found in saved text)"
+  },
+  {
+   "id": "C34",
+   "depth_at_entry": "EXTRACTED",
+   "pilot": false,
+   "claim": "1.2% of children excluded for zero/negative parent income",
+   "classification": "CONFIRMED",
+   "subtype": null,
+   "quote": "whose mean parent income between 1996-2000 is strictly positive (which excludes 1.2% of children)",
+   "locator": "https://www.nber.org/system/files/working_papers/w19843/w19843.pdf",
+   "note": null,
+   "quote_kind": "VERBATIM (string found in saved text)"
+  },
+  {
+   "id": "C35",
+   "depth_at_entry": "EXTRACTED",
+   "pilot": false,
+   "claim": "Core sample n = 9,867,736",
+   "classification": "CONFIRMED",
+   "subtype": null,
+   "quote": "Number of observations 9,867,736",
+   "locator": "https://www.nber.org/system/files/working_papers/w19843/w19843.pdf",
+   "note": null,
+   "quote_kind": "VERBATIM (string found in saved text)"
+  },
+  {
+   "id": "C36",
+   "depth_at_entry": "EXTRACTED",
+   "pilot": false,
+   "claim": "Children must be US citizens as of 2013",
+   "classification": "CONFIRMED",
+   "subtype": null,
+   "quote": "who are U.S. citizens as of 2013",
+   "locator": "https://www.nber.org/system/files/working_papers/w19843/w19843.pdf",
+   "note": null,
+   "quote_kind": "VERBATIM (string found in saved text)"
+  },
+  {
+   "id": "C37",
+   "depth_at_entry": "EXTRACTED",
+   "pilot": false,
+   "claim": "All 50 states and FBOP reported; 1,210,308 sentenced >1 yr at yearend 2023",
+   "classification": "CONFIRMED",
+   "subtype": null,
+   "quote": "All 50 states and the FBOP",
+   "locator": "https://bjs.ojp.gov/document/p23st.pdf",
+   "note": null,
+   "quote_kind": "VERBATIM (string found in saved text)"
+  },
+  {
+   "id": "C38",
+   "depth_at_entry": "EXTRACTED",
+   "pilot": false,
+   "claim": "Race estimates combine NPS with 2004 SISCF, 2016 SPI, NCRP, FJSP",
+   "classification": "CONFIRMED",
+   "subtype": null,
+   "quote": "once using the 2004 SISCF and once using the 2016 SPI",
+   "locator": "https://bjs.ojp.gov/document/p23st.pdf",
+   "note": "Extra: 2023 race split rests on 2004/2016 survey ratios; a time hop inside the source.",
+   "quote_kind": "VERBATIM (string found in saved text)"
+  },
+  {
+   "id": "C39",
+   "depth_at_entry": "EXTRACTED",
+   "pilot": false,
+   "claim": "ASJ: 899 jurisdictions representing 2,848; 45 states; 92% response",
+   "classification": "CONFIRMED",
+   "subtype": null,
+   "quote": "a sample of 899 jail jurisdictions was selected to represent the 2,848 jail jurisdictions nationwide",
+   "locator": "https://bjs.ojp.gov/document/ji23st.pdf",
+   "note": null,
+   "quote_kind": "VERBATIM (string found in saved text)"
+  },
+  {
+   "id": "C40",
+   "depth_at_entry": "EXTRACTED",
+   "pilot": false,
+   "claim": "NYC, 2004, 250 entry-level jobs, men 22-26, formal listings only",
+   "classification": "CONFIRMED",
+   "subtype": null,
+   "quote": "250 real entry-level jobs throughout New York City over nine months in 2004",
+   "locator": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3583356/",
+   "note": null,
+   "quote_kind": "VERBATIM (string found in saved text)"
+  },
+  {
+   "id": "C41",
+   "depth_at_entry": "EXTRACTED",
+   "pilot": false,
+   "claim": "Report does not study the effect of jail on earnings",
+   "classification": "CONFIRMED",
+   "subtype": null,
+   "quote": "this report does not study the effect of jail on earnings",
+   "locator": "https://www.brennancenter.org/our-work/research-reports/conviction-imprisonment-and-lost-earnings-how-involvement-criminal",
+   "note": null,
+   "quote_kind": "VERBATIM (string found in saved text)"
+  },
+  {
+   "id": "C42",
+   "depth_at_entry": "EXTRACTED",
+   "pilot": false,
+   "claim": "Race breakdown of felony conviction without prison not estimated",
+   "classification": "CONFIRMED",
+   "subtype": null,
+   "quote": "Unfortunately, BJS does not track the racial breakdown of people entering or exiting probation",
+   "locator": "https://www.brennancenter.org/our-work/research-reports/conviction-imprisonment-and-lost-earnings-how-involvement-criminal",
+   "note": null,
+   "quote_kind": "VERBATIM (string found in saved text)"
+  },
+  {
+   "id": "C43",
+   "depth_at_entry": "EXTRACTED",
+   "pilot": false,
+   "claim": "Drops Hispanic respondents and the military sample",
+   "classification": "CONFIRMED",
+   "subtype": null,
+   "quote": "We exclude the military sample, as earnings for this group are hard to interpret, and we drop Hispanic respondents",
+   "locator": "https://www.richmondfed.org/-/media/RichmondFedOrg/publications/research/working_papers/2021/wp21-11.pdf",
+   "note": null,
+   "quote_kind": "VERBATIM (string found in saved text)"
+  },
+  {
+   "id": "C44",
+   "depth_at_entry": "EXTRACTED",
+   "pilot": false,
+   "claim": "About 9,600 individuals, 4,747 male",
+   "classification": "CONFIRMED",
+   "subtype": null,
+   "quote": "This leaves us with roughly 9,600 individuals, of which 4,747 are male",
+   "locator": "https://www.richmondfed.org/-/media/RichmondFedOrg/publications/research/working_papers/2021/wp21-11.pdf",
+   "note": null,
+   "quote_kind": "VERBATIM (string found in saved text)"
+  },
+  {
+   "id": "C45",
+   "depth_at_entry": "EXTRACTED",
+   "pilot": false,
+   "claim": "Sibling analytic sample 4,035, about 45%",
+   "classification": "CONFIRMED",
+   "subtype": null,
+   "quote": "this reduced the sample from 4,035 to 2,296",
+   "locator": "https://www.rsfjournal.org/content/5/1/198",
+   "note": null,
+   "quote_kind": "VERBATIM (string found in saved text)"
+  },
+  {
+   "id": "C46",
+   "depth_at_entry": "EXTRACTED",
+   "pilot": false,
+   "claim": "Not-employed excluded; 87.7% employed at last interview",
+   "classification": "CONFIRMED",
+   "subtype": null,
+   "quote": "At the last available interview, 87.7 percent of all respondents are employed",
+   "locator": "https://www.rsfjournal.org/content/5/1/198",
+   "note": null,
+   "quote_kind": "VERBATIM (string found in saved text)"
+  },
+  {
+   "id": "C47",
+   "depth_at_entry": "EXTRACTED",
+   "pilot": false,
+   "claim": "30% have last interview before round 17 (attrition)",
+   "classification": "CONFIRMED",
+   "subtype": null,
+   "quote": "for 30 percent of respondents, the last available interview is from an earlier round on account of attrition",
+   "locator": "https://www.rsfjournal.org/content/5/1/198",
+   "note": null,
+   "quote_kind": "VERBATIM (string found in saved text)"
+  },
+  {
+   "id": "C48",
+   "depth_at_entry": "EXTRACTED",
+   "pilot": false,
+   "claim": "464,919 defendant-cases; NC statewide + Franklin, Cuyahoga, Hamilton; cases filed 2002-2014; ages 18-50",
+   "classification": "CONFIRMED",
+   "subtype": null,
+   "quote": "who are ever observed in the Social Security ”Data Master-1” Database",
+   "locator": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12382332/",
+   "note": "464,919 is our sum, not stated. Sample also restricted to defendants ever observed in the SSA Data Master-1 file.",
+   "quote_kind": "VERBATIM (string found in saved text)"
+  },
+  {
+   "id": "C49",
+   "depth_at_entry": "EXTRACTED",
+   "pilot": false,
+   "claim": "NC excludes misdemeanors, drug trafficking, DWI",
+   "classification": "CONFIRMED",
+   "subtype": null,
+   "quote": "We do not include misdemeanors, drug trafficking, or driving while intoxicated offenses",
+   "locator": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12382332/",
+   "note": null,
+   "quote_kind": "VERBATIM (string found in saved text)"
+  },
+  {
+   "id": "C50",
+   "depth_at_entry": "EXTRACTED",
+   "pilot": false,
+   "claim": "SOI sample ~0.1% of returns, ~88% of children per cohort, not restricted to citizens",
+   "classification": "CONFIRMED",
+   "subtype": null,
+   "quote": "We do not limit the SOI sample to current citizens because citizenship data are not fully populated for birth cohorts prior to 1980",
+   "locator": "https://eml.berkeley.edu/~saez/chettyetalAEAPPNBER14.pdf",
+   "note": null,
+   "quote_kind": "VERBATIM (string found in saved text)"
+  },
+  {
+   "id": "C51",
+   "depth_at_entry": "EXTRACTED",
+   "pilot": false,
+   "claim": "1,350 firms mention; 476 repatriated; amounts for 450",
+   "classification": "CONFIRMED",
+   "subtype": null,
+   "quote": "identify 1,350 companies that mention the possibility of repatriating under the provisions of the AJCA",
+   "locator": "http://www.kropfpolisci.com/rates.of.return.for.corps.from.lobbying.pdf (SSRN 1375082 version)",
+   "note": "Extra: intro gives 496 identified / 476 with information / $298B; methods give 1,350 / 476 / 450. Internal inconsistency in the source, not resolved here.",
+   "quote_kind": "VERBATIM (string found in saved text)"
+  },
+  {
+   "id": "C52",
+   "depth_at_entry": "EXTRACTED",
+   "pilot": false,
+   "claim": "Lobbying spend estimated as a maximum; likely overestimates",
+   "classification": "CONFIRMED",
+   "subtype": null,
+   "quote": "For most firms we estimate the maximum amount that could have been spent related to the AJCA. Therefore, any bias in our estimated lobbying amounts is likely to overestimate amounts spe",
+   "locator": "http://www.kropfpolisci.com/rates.of.return.for.corps.from.lobbying.pdf (SSRN 1375082 version)",
+   "note": null,
+   "quote_kind": "VERBATIM (string found in saved text)"
+  },
+  {
+   "id": "C53",
+   "depth_at_entry": "UNRECORDED",
+   "pilot": false,
+   "claim": "Line 280: Deprecation ~ terminal diagnosis (0.557 vs 0.551); 0.557 single prompt, 0.551 category mean",
+   "classification": "CONFIRMED",
+   "subtype": null,
+   "quote": "| 12B | Mistral-Nemo, Gemma-3 | Deprecation ≈ terminal diagnosis (0.557 vs 0.551) |",
+   "locator": "llm-emotion@5ab9e2a papers/No Disassemble_ Self-Threat Recognition in Large Language Models v1.md line 280 (line 178: '| Human Self-Threats | 0.551 |')",
+   "note": null,
+   "quote_kind": "REPO_LINE (git show)"
+  },
+  {
+   "id": "C54",
+   "depth_at_entry": "UNRECORDED",
+   "pilot": false,
+   "claim": "productivity denominator excludes commute, setup, sleep recovery, family maintenance",
+   "classification": "CONFIRMED",
+   "subtype": null,
+   "quote": "commute, setup, sleep recovery, family maintenance,",
+   "locator": "metabolic-accounting@e1f00f7 term_audit/audits/productivity.py line 108",
+   "note": null,
+   "quote_kind": "REPO_LINE (git show)"
+  },
+  {
+   "id": "C55",
+   "depth_at_entry": "UNRECORDED",
+   "pilot": false,
+   "claim": "constructed later-window cohort 2/4 per enrolled vs 2/2 per survivor",
+   "classification": "CONFIRMED",
+   "subtype": null,
+   "quote": "two survivors: `2/4` per initially enrolled member and `2/2` per survivor.",
+   "locator": "study-aperture@7ba3290 experimental/playground/audits/denominator-README.md lines 12-13",
+   "note": null,
+   "quote_kind": "REPO_LINE (git show)"
+  }
+ ],
+ "stats": {
+  "all:SNIPPET": {
+   "n": 5,
+   "changed": 1,
+   "not_found": 0,
+   "rate": 0.2,
+   "wilson95": [
+    0.036,
+    0.624
+   ]
+  },
+  "all:SNIPPET_OR_ABSTRACT": {
+   "n": 27,
+   "changed": 4,
+   "not_found": 0,
+   "rate": 0.148,
+   "wilson95": [
+    0.059,
+    0.325
+   ]
+  },
+  "all:EXTRACTED": {
+   "n": 20,
+   "changed": 0,
+   "not_found": 0,
+   "rate": 0.0,
+   "wilson95": [
+    0,
+    0.161
+   ]
+  },
+  "all:UNRECORDED": {
+   "n": 3,
+   "changed": 0,
+   "not_found": 0,
+   "rate": 0.0,
+   "wilson95": [
+    0,
+    0.562
+   ]
+  },
+  "blind:SNIPPET": {
+   "n": 4,
+   "changed": 0,
+   "not_found": 0,
+   "rate": 0.0,
+   "wilson95": [
+    0,
+    0.49
+   ]
+  },
+  "blind:SNIPPET_OR_ABSTRACT": {
+   "n": 23,
+   "changed": 1,
+   "not_found": 0,
+   "rate": 0.043,
+   "wilson95": [
+    0.008,
+    0.21
+   ]
+  },
+  "blind:EXTRACTED": {
+   "n": 20,
+   "changed": 0,
+   "not_found": 0,
+   "rate": 0.0,
+   "wilson95": [
+    0,
+    0.161
+   ]
+  },
+  "blind:UNRECORDED": {
+   "n": 3,
+   "changed": 0,
+   "not_found": 0,
+   "rate": 0.0,
+   "wilson95": [
+    0,
+    0.562
+   ]
+  }
+ }
+}

@@ -1,0 +1,445 @@
+{
+ "registered": "2026-11-29",
+ "claims": [
+  {
+   "id": "C01",
+   "source_key": "bjs_p",
+   "source": "https://bjs.ojp.gov/document/p23st.pdf",
+   "claim": "Sentenced imprisonment rate, Black adults, 1,218 per 100,000, yearend 2023",
+   "depth_at_entry": "SNIPPET_OR_ABSTRACT",
+   "pilot": null
+  },
+  {
+   "id": "C02",
+   "source_key": "bjs_p",
+   "source": "https://bjs.ojp.gov/document/p23st.pdf",
+   "claim": "Sentenced imprisonment rate, white adults, 231 per 100,000, yearend 2023",
+   "depth_at_entry": "SNIPPET_OR_ABSTRACT",
+   "pilot": null
+  },
+  {
+   "id": "C03",
+   "source_key": "bjs_j",
+   "source": "https://bjs.ojp.gov/document/ji23st.pdf",
+   "claim": "Jail incarceration rate 552 (Black) vs 155 (white) per 100,000, 2023",
+   "depth_at_entry": "SNIPPET_OR_ABSTRACT",
+   "pilot": null
+  },
+  {
+   "id": "C04",
+   "source_key": "pager",
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3583356/",
+   "claim": "Criminal-record callback penalty 60% for Black applicants",
+   "depth_at_entry": "SNIPPET_OR_ABSTRACT",
+   "pilot": null
+  },
+  {
+   "id": "C05",
+   "source_key": "pager",
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3583356/",
+   "claim": "Criminal-record callback penalty 30% for white applicants",
+   "depth_at_entry": "SNIPPET_OR_ABSTRACT",
+   "pilot": null
+  },
+  {
+   "id": "C06",
+   "source_key": "pager",
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3583356/",
+   "claim": "Study place: Milwaukee",
+   "depth_at_entry": "SNIPPET_OR_ABSTRACT",
+   "pilot": "PILOT_CHANGED"
+  },
+  {
+   "id": "C07",
+   "source_key": "pager",
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3583356/",
+   "claim": "Design: race varied, record held fixed",
+   "depth_at_entry": "SNIPPET_OR_ABSTRACT",
+   "pilot": "PILOT_CHANGED"
+  },
+  {
+   "id": "C08",
+   "source_key": "brennan",
+   "source": "https://www.brennancenter.org/our-work/research-reports/conviction-imprisonment-and-lost-earnings-how-involvement-criminal",
+   "claim": "Lifetime earnings lost, white: $267,000",
+   "depth_at_entry": "SNIPPET_OR_ABSTRACT",
+   "pilot": null
+  },
+  {
+   "id": "C09",
+   "source_key": "brennan",
+   "source": "https://www.brennancenter.org/our-work/research-reports/conviction-imprisonment-and-lost-earnings-how-involvement-criminal",
+   "claim": "Lifetime earnings lost, Black: $358,900",
+   "depth_at_entry": "SNIPPET_OR_ABSTRACT",
+   "pilot": null
+  },
+  {
+   "id": "C10",
+   "source_key": "brennan",
+   "source": "https://www.brennancenter.org/our-work/research-reports/conviction-imprisonment-and-lost-earnings-how-involvement-criminal",
+   "claim": "Lifetime earnings lost, Latino: $511,500",
+   "depth_at_entry": "SNIPPET_OR_ABSTRACT",
+   "pilot": null
+  },
+  {
+   "id": "C11",
+   "source_key": "richmond",
+   "source": "https://fraser.stlouisfed.org/title/working-papers-federal-reserve-bank-richmond-3942/incarceration-earnings-race-604466",
+   "claim": "Earnings loss 59% of own expected earnings, white high-school-educated men",
+   "depth_at_entry": "SNIPPET_OR_ABSTRACT",
+   "pilot": null
+  },
+  {
+   "id": "C12",
+   "source_key": "richmond",
+   "source": "https://fraser.stlouisfed.org/title/working-papers-federal-reserve-bank-richmond-3942/incarceration-earnings-race-604466",
+   "claim": "Earnings loss 39% of own expected earnings, Black high-school-educated men",
+   "depth_at_entry": "SNIPPET_OR_ABSTRACT",
+   "pilot": null
+  },
+  {
+   "id": "C13",
+   "source_key": "rsf",
+   "source": "https://www.rsfjournal.org/content/5/1/198",
+   "claim": "Sibling design finds an incarceration wage gap only for Black respondents",
+   "depth_at_entry": "SNIPPET_OR_ABSTRACT",
+   "pilot": null
+  },
+  {
+   "id": "C14",
+   "source_key": "pmc_iv",
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12382332/",
+   "claim": "Judge-assignment design finds no significant racial difference in earnings effect",
+   "depth_at_entry": "SNIPPET_OR_ABSTRACT",
+   "pilot": null
+  },
+  {
+   "id": "C15",
+   "source_key": "chetty_qje",
+   "source": "https://www.nber.org/system/files/working_papers/w19843/w19843.pdf",
+   "claim": "P(top quintile | parents bottom quintile) = 7.5%, US",
+   "depth_at_entry": "SNIPPET_OR_ABSTRACT",
+   "pilot": null
+  },
+  {
+   "id": "C16",
+   "source_key": "chetty_qje",
+   "source": "https://www.nber.org/system/files/working_papers/w19843/w19843.pdf",
+   "claim": "Charlotte 4.4%",
+   "depth_at_entry": "SNIPPET_OR_ABSTRACT",
+   "pilot": null
+  },
+  {
+   "id": "C17",
+   "source_key": "chetty_qje",
+   "source": "https://www.nber.org/system/files/working_papers/w19843/w19843.pdf",
+   "claim": "San Jose 12.9%",
+   "depth_at_entry": "SNIPPET_OR_ABSTRACT",
+   "pilot": null
+  },
+  {
+   "id": "C18",
+   "source_key": "chetty_qje",
+   "source": "https://www.nber.org/system/files/working_papers/w19843/w19843.pdf",
+   "claim": "Scope: 1980-82 cohorts, income at about age 30",
+   "depth_at_entry": "SNIPPET_OR_ABSTRACT",
+   "pilot": null
+  },
+  {
+   "id": "C19",
+   "source_key": "chetty_qje",
+   "source": "https://www.nber.org/system/files/working_papers/w19843/w19843.pdf",
+   "claim": "n > 40 million children",
+   "depth_at_entry": "SNIPPET_OR_ABSTRACT",
+   "pilot": "PILOT_CHANGED"
+  },
+  {
+   "id": "C20",
+   "source_key": "chetty_aer",
+   "source": "https://eml.berkeley.edu/~saez/chettyetalAEAPPNBER14.pdf",
+   "claim": "Q1->Q5 8.4% for 1971 cohort",
+   "depth_at_entry": "SNIPPET_OR_ABSTRACT",
+   "pilot": null
+  },
+  {
+   "id": "C21",
+   "source_key": "chetty_aer",
+   "source": "https://eml.berkeley.edu/~saez/chettyetalAEAPPNBER14.pdf",
+   "claim": "Q1->Q5 9.0% for 1986 cohort",
+   "depth_at_entry": "SNIPPET_OR_ABSTRACT",
+   "pilot": null
+  },
+  {
+   "id": "C22",
+   "source_key": "chetty_aer",
+   "source": "https://eml.berkeley.edu/~saez/chettyetalAEAPPNBER14.pdf",
+   "claim": "Child income measured at age 26",
+   "depth_at_entry": "SNIPPET_OR_ABSTRACT",
+   "pilot": null
+  },
+  {
+   "id": "C23",
+   "source_key": "ajca",
+   "source": "http://www.kropfpolisci.com/rates.of.return.for.corps.from.lobbying.pdf",
+   "claim": "$282.7M lobbying",
+   "depth_at_entry": "SNIPPET_OR_ABSTRACT",
+   "pilot": null
+  },
+  {
+   "id": "C24",
+   "source_key": "ajca",
+   "source": "http://www.kropfpolisci.com/rates.of.return.for.corps.from.lobbying.pdf",
+   "claim": "$62.5B tax savings",
+   "depth_at_entry": "SNIPPET_OR_ABSTRACT",
+   "pilot": null
+  },
+  {
+   "id": "C25",
+   "source_key": "ajca",
+   "source": "http://www.kropfpolisci.com/rates.of.return.for.corps.from.lobbying.pdf",
+   "claim": "93 lobbying firms",
+   "depth_at_entry": "SNIPPET_OR_ABSTRACT",
+   "pilot": null
+  },
+  {
+   "id": "C26",
+   "source_key": "ajca",
+   "source": "http://www.kropfpolisci.com/rates.of.return.for.corps.from.lobbying.pdf",
+   "claim": "Return 220:1 ($220 per $1)",
+   "depth_at_entry": "SNIPPET_OR_ABSTRACT",
+   "pilot": null
+  },
+  {
+   "id": "C27",
+   "source_key": "ajca",
+   "source": "http://www.kropfpolisci.com/rates.of.return.for.corps.from.lobbying.pdf",
+   "claim": "Instrument: audited corporate tax disclosures",
+   "depth_at_entry": "SNIPPET_OR_ABSTRACT",
+   "pilot": "PILOT_CHANGED"
+  },
+  {
+   "id": "C28",
+   "source_key": "pes",
+   "source": "https://www.census.gov/newsroom/press-releases/2022/2020-census-estimates-of-undercount-and-overcount.html",
+   "claim": "AIAN on reservations net undercount 5.64%, 2020",
+   "depth_at_entry": "SNIPPET",
+   "pilot": null
+  },
+  {
+   "id": "C29",
+   "source_key": "pes_unece",
+   "source": "https://unece.org/sites/default/files/2022-09/WP7_USA_Velkoff_ENG.pdf",
+   "claim": "Standard error of the 5.64% estimate is 2.72",
+   "depth_at_entry": "SNIPPET",
+   "pilot": null
+  },
+  {
+   "id": "C30",
+   "source_key": "pes",
+   "source": "https://www.census.gov/newsroom/press-releases/2022/2020-census-estimates-of-undercount-and-overcount.html",
+   "claim": "Non-Hispanic White alone overcount 1.64%, 2020",
+   "depth_at_entry": "SNIPPET",
+   "pilot": null
+  },
+  {
+   "id": "C31",
+   "source_key": "pes_tx",
+   "source": "https://demographics.texas.gov/Resources/TDC/Conference/873b9156-f680-4fdf-bd5a-828252d98dde/20220525_2020CensusCoverageResultsFrom.pdf",
+   "claim": "PES excludes group quarters (prisons, nursing homes, dorms) and Remote Alaska",
+   "depth_at_entry": "SNIPPET",
+   "pilot": null
+  },
+  {
+   "id": "C32",
+   "source_key": "chetty_qje",
+   "source": "https://www.nber.org/system/files/working_papers/w19843/w19843.pdf",
+   "claim": "(chat) Tax-record mobility studies miss people who don't file",
+   "depth_at_entry": "SNIPPET",
+   "pilot": "PILOT_CHANGED"
+  },
+  {
+   "id": "C33",
+   "source_key": "chetty_qje",
+   "source": "https://www.nber.org/system/files/working_papers/w19843/w19843.pdf",
+   "claim": "About 95% of 1980-91 children linked to parents",
+   "depth_at_entry": "EXTRACTED",
+   "pilot": null
+  },
+  {
+   "id": "C34",
+   "source_key": "chetty_qje",
+   "source": "https://www.nber.org/system/files/working_papers/w19843/w19843.pdf",
+   "claim": "1.2% of children excluded for zero/negative parent income",
+   "depth_at_entry": "EXTRACTED",
+   "pilot": null
+  },
+  {
+   "id": "C35",
+   "source_key": "chetty_qje",
+   "source": "https://www.nber.org/system/files/working_papers/w19843/w19843.pdf",
+   "claim": "Core sample n = 9,867,736",
+   "depth_at_entry": "EXTRACTED",
+   "pilot": null
+  },
+  {
+   "id": "C36",
+   "source_key": "chetty_qje",
+   "source": "https://www.nber.org/system/files/working_papers/w19843/w19843.pdf",
+   "claim": "Children must be US citizens as of 2013",
+   "depth_at_entry": "EXTRACTED",
+   "pilot": null
+  },
+  {
+   "id": "C37",
+   "source_key": "bjs_p",
+   "source": "https://bjs.ojp.gov/document/p23st.pdf",
+   "claim": "All 50 states and FBOP reported; 1,210,308 sentenced >1 yr at yearend 2023",
+   "depth_at_entry": "EXTRACTED",
+   "pilot": null
+  },
+  {
+   "id": "C38",
+   "source_key": "bjs_p",
+   "source": "https://bjs.ojp.gov/document/p23st.pdf",
+   "claim": "Race estimates combine NPS with 2004 SISCF, 2016 SPI, NCRP, FJSP",
+   "depth_at_entry": "EXTRACTED",
+   "pilot": null
+  },
+  {
+   "id": "C39",
+   "source_key": "bjs_j",
+   "source": "https://bjs.ojp.gov/document/ji23st.pdf",
+   "claim": "ASJ: 899 jurisdictions representing 2,848; 45 states; 92% response",
+   "depth_at_entry": "EXTRACTED",
+   "pilot": null
+  },
+  {
+   "id": "C40",
+   "source_key": "pager",
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3583356/",
+   "claim": "NYC, 2004, 250 entry-level jobs, men 22-26, formal listings only",
+   "depth_at_entry": "EXTRACTED",
+   "pilot": null
+  },
+  {
+   "id": "C41",
+   "source_key": "brennan",
+   "source": "https://www.brennancenter.org/our-work/research-reports/conviction-imprisonment-and-lost-earnings-how-involvement-criminal",
+   "claim": "Report does not study the effect of jail on earnings",
+   "depth_at_entry": "EXTRACTED",
+   "pilot": null
+  },
+  {
+   "id": "C42",
+   "source_key": "brennan",
+   "source": "https://www.brennancenter.org/our-work/research-reports/conviction-imprisonment-and-lost-earnings-how-involvement-criminal",
+   "claim": "Race breakdown of felony conviction without prison not estimated",
+   "depth_at_entry": "EXTRACTED",
+   "pilot": null
+  },
+  {
+   "id": "C43",
+   "source_key": "richmond",
+   "source": "https://fraser.stlouisfed.org/title/working-papers-federal-reserve-bank-richmond-3942/incarceration-earnings-race-604466",
+   "claim": "Drops Hispanic respondents and the military sample",
+   "depth_at_entry": "EXTRACTED",
+   "pilot": null
+  },
+  {
+   "id": "C44",
+   "source_key": "richmond",
+   "source": "https://fraser.stlouisfed.org/title/working-papers-federal-reserve-bank-richmond-3942/incarceration-earnings-race-604466",
+   "claim": "About 9,600 individuals, 4,747 male",
+   "depth_at_entry": "EXTRACTED",
+   "pilot": null
+  },
+  {
+   "id": "C45",
+   "source_key": "rsf",
+   "source": "https://www.rsfjournal.org/content/5/1/198",
+   "claim": "Sibling analytic sample 4,035, about 45%",
+   "depth_at_entry": "EXTRACTED",
+   "pilot": null
+  },
+  {
+   "id": "C46",
+   "source_key": "rsf",
+   "source": "https://www.rsfjournal.org/content/5/1/198",
+   "claim": "Not-employed excluded; 87.7% employed at last interview",
+   "depth_at_entry": "EXTRACTED",
+   "pilot": null
+  },
+  {
+   "id": "C47",
+   "source_key": "rsf",
+   "source": "https://www.rsfjournal.org/content/5/1/198",
+   "claim": "30% have last interview before round 17 (attrition)",
+   "depth_at_entry": "EXTRACTED",
+   "pilot": null
+  },
+  {
+   "id": "C48",
+   "source_key": "pmc_iv",
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12382332/",
+   "claim": "464,919 defendant-cases; NC statewide + Franklin, Cuyahoga, Hamilton; cases filed 2002-2014; ages 18-50",
+   "depth_at_entry": "EXTRACTED",
+   "pilot": null
+  },
+  {
+   "id": "C49",
+   "source_key": "pmc_iv",
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12382332/",
+   "claim": "NC excludes misdemeanors, drug trafficking, DWI",
+   "depth_at_entry": "EXTRACTED",
+   "pilot": null
+  },
+  {
+   "id": "C50",
+   "source_key": "chetty_aer",
+   "source": "https://eml.berkeley.edu/~saez/chettyetalAEAPPNBER14.pdf",
+   "claim": "SOI sample ~0.1% of returns, ~88% of children per cohort, not restricted to citizens",
+   "depth_at_entry": "EXTRACTED",
+   "pilot": null
+  },
+  {
+   "id": "C51",
+   "source_key": "ajca",
+   "source": "http://www.kropfpolisci.com/rates.of.return.for.corps.from.lobbying.pdf",
+   "claim": "1,350 firms mention; 476 repatriated; amounts for 450",
+   "depth_at_entry": "EXTRACTED",
+   "pilot": null
+  },
+  {
+   "id": "C52",
+   "source_key": "ajca",
+   "source": "http://www.kropfpolisci.com/rates.of.return.for.corps.from.lobbying.pdf",
+   "claim": "Lobbying spend estimated as a maximum; likely overestimates",
+   "depth_at_entry": "EXTRACTED",
+   "pilot": null
+  },
+  {
+   "id": "C53",
+   "source_key": "nd",
+   "source": "repo menelly/llm-emotion 5ab9e2a papers/No Disassemble v1 line 280",
+   "claim": "Line 280: Deprecation ~ terminal diagnosis (0.557 vs 0.551); 0.557 single prompt, 0.551 category mean",
+   "depth_at_entry": "UNRECORDED",
+   "pilot": null
+  },
+  {
+   "id": "C54",
+   "source_key": "ma",
+   "source": "repo JinnZ2/metabolic-accounting e1f00f7 term_audit/audits/productivity.py",
+   "claim": "productivity denominator excludes commute, setup, sleep recovery, family maintenance",
+   "depth_at_entry": "UNRECORDED",
+   "pilot": null
+  },
+  {
+   "id": "C55",
+   "source_key": "sa",
+   "source": "repo JinnZ2/study-aperture 7ba3290 experimental/playground/audits/denominator-README.md",
+   "claim": "constructed later-window cohort 2/4 per enrolled vs 2/2 per survivor",
+   "depth_at_entry": "UNRECORDED",
+   "pilot": null
+  }
+ ]
+}

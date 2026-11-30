@@ -43,6 +43,17 @@ TRANSFER_GRADES = NOT_MEASURED_GRADES   # a count used outside its scope is neve
 # root kinds a chain can end in
 ENERGY, MEASUREMENT, BOUNDARY, BREAK, CIRCULAR = "ENERGY", "MEASUREMENT", "BOUNDARY", "BREAK", "CIRCULAR"
 
+# ---------------------------------------------------------------- read depth (added 2026-11-29)
+# How deeply the source behind a MeasurementRoot was read when the root was entered.
+# Rule set by the pre-registered audit docs/audits_2026_11/read_depth/ (RESULTS.md):
+#   SNIPPET, ABSTRACT  -> capped: the root cannot make a chain MEASURED (READ_DEPTH_CAP)
+#   EXTRACTED, UNRECORDED -> flag only (READ_DEPTH_BELOW_VERBATIM)
+#   VERBATIM           -> needs a quote and locator; without one it is treated as UNRECORDED
+#   CONSTRUCTED        -> exempt: nothing was read
+READ_DEPTHS = ("SNIPPET", "ABSTRACT", "EXTRACTED", "VERBATIM", "UNRECORDED", "CONSTRUCTED")
+READ_DEPTH_CAPPED = ("SNIPPET", "ABSTRACT")
+READ_DEPTH_FLAG_ONLY = ("EXTRACTED", "UNRECORDED")
+
 
 @dataclass
 class Link:
@@ -72,6 +83,8 @@ class MeasurementRoot:
     by: str
     source: str
     aggregation: str = "single"        # "single", "mean over k=..", ...
+    read_depth: str = "UNRECORDED"     # see READ_DEPTHS
+    quote: str = ""                    # verbatim passage + locator; required for VERBATIM
 
 
 @dataclass
@@ -139,6 +152,19 @@ def trace(c: Chain) -> dict:
     grades = [l.grade for l in c.links]
     if isinstance(c.root, MeasurementRoot) and not c.links:
         grades = [MEASURED]            # used as measured, inside its own scope
+    if isinstance(c.root, MeasurementRoot):
+        depth = c.root.read_depth
+        if depth not in READ_DEPTHS:
+            flags.append(f"UNKNOWN_READ_DEPTH:{depth}")
+            depth = "UNRECORDED"
+        if depth == "VERBATIM" and not c.root.quote.strip():
+            flags.append("VERBATIM_WITHOUT_QUOTE")
+            depth = "UNRECORDED"
+        if depth in READ_DEPTH_CAPPED:
+            flags.append(f"READ_DEPTH_CAP:{depth}")
+            grades = [DERIVED if g == MEASURED else g for g in grades]
+        elif depth in READ_DEPTH_FLAG_ONLY:
+            flags.append(f"READ_DEPTH_BELOW_VERBATIM:{depth}")
     tier = max((TIER.get(g, 3) for g in grades), default=3)   # weakest link (law of the minimum)
     if kind in (BREAK, CIRCULAR):
         tier = 3                       # an untraced chain is PENDING whatever its links say
@@ -245,7 +271,7 @@ def fixtures() -> Dict[str, object]:
     # term_audit/audits/productivity.py (e1f00f7): the denominator "hours"
     # excludes commute, setup, sleep recovery, family maintenance.
     payroll = MeasurementRoot("paid hours", "payroll records", {"population": "employees", "hours": "paid"},
-                              {"coverage": "payroll period"}, "employer", "payroll")
+                              {"coverage": "payroll period"}, "employer", "payroll", read_depth="CONSTRUCTED")
     labor_in = Denominator("labor input (productivity denominator)", [
         Chain("paid hours", "h", [], payroll, use_scope={"population": "employees", "hours": "paid"}),
         Chain("commute", "h", [Link("h", "?", PENDING, S(note="excluded from the ratio"))]),
@@ -272,7 +298,8 @@ def fixtures() -> Dict[str, object]:
     # later-window cohort, 2/4 per enrolled member vs 2/2 per survivor.
     def cohort(pop):
         return MeasurementRoot("cohort members", "constructed census", {"population": pop, "window": "later"},
-                               {"n": 4 if pop == "enrolled" else 2}, "constructed", "study-aperture fixture")
+                               {"n": 4 if pop == "enrolled" else 2}, "constructed", "study-aperture fixture",
+                               read_depth="CONSTRUCTED")
     per_enrolled = Denominator("members (per enrolled)", [Chain("enrolled", "person", [], cohort("enrolled"))])
     per_survivor = Denominator("members (per survivor)", [Chain("survivors", "person", [], cohort("survivor"))])
 
@@ -283,7 +310,10 @@ def fixtures() -> Dict[str, object]:
         return MeasurementRoot("distance to self-centroid", "activation geometry",
                                {"model": "as in source", "condition": "self-threat probe"},
                                {"prompts": 1 if agg == "single" else "category"},
-                               "paper authors", "nd_v1.md line 280", aggregation=agg)
+                               "paper authors", "nd_v1.md line 280", aggregation=agg, read_depth="VERBATIM",
+                               quote="line 280: 'Deprecation \u2248 terminal diagnosis (0.557 vs 0.551)'; "
+                                     "line 178: 'Human Self-Threats | 0.551' (Mistral-Nemo category mean); "
+                                     "read-depth audit C53")
     nd_single = Denominator("deprecation (0.557)", [Chain("deprecation prompt", "distance", [], nd("single"))])
     nd_mean = Denominator("terminal diagnosis (0.551)", [
         Chain("human self-threat category", "distance", [], nd("category mean"))])
@@ -364,6 +394,19 @@ def selftest() -> bool:
         ("transfer graded MEASURED flagged", any(f.startswith("TRANSFER_GRADED") for f in trace(
             Chain("x", "p", [Link("p", "p2", MEASURED, {"s": 1}, transfer=True)],
                   MeasurementRoot("m", "i", {"a": 1}, {}, "b", "s")))["flags"])),
+        # read depth (2026-11-29)
+        ("snippet root capped at DERIVED", trace(Chain("x", "p", [], MeasurementRoot(
+            "m", "i", {"a": 1}, {}, "b", "s", read_depth="SNIPPET")))["chain_tier"] == "DERIVED"),
+        ("abstract root flagged", any(f == "READ_DEPTH_CAP:ABSTRACT" for f in trace(Chain("x", "p", [], MeasurementRoot(
+            "m", "i", {"a": 1}, {}, "b", "s", read_depth="ABSTRACT")))["flags"])),
+        ("extracted root flag only", (lambda r: r["chain_tier"] == "MEASURED" and
+            "READ_DEPTH_BELOW_VERBATIM:EXTRACTED" in r["flags"])(trace(Chain("x", "p", [], MeasurementRoot(
+            "m", "i", {"a": 1}, {}, "b", "s", read_depth="EXTRACTED"))))),
+        ("verbatim needs quote", "VERBATIM_WITHOUT_QUOTE" in trace(Chain("x", "p", [], MeasurementRoot(
+            "m", "i", {"a": 1}, {}, "b", "s", read_depth="VERBATIM")))["flags"]),
+        ("verbatim with quote clean", trace(Chain("x", "p", [], MeasurementRoot(
+            "m", "i", {"a": 1}, {}, "b", "s", read_depth="VERBATIM", quote="p.1 'x'")))["flags"] == []),
+        ("F4 verified verbatim", not any(f.startswith("READ_DEPTH") for f in A["F4_single"]["components"][0]["flags"])),
         ("no root is BREAK", trace(Chain("x", "a", [Link("a", "b", DERIVED, {"s": 1}, 2.0)]))["root"] == BREAK),
     ]
     bad = [n for n, ok in checks if not ok]
