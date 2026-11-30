@@ -3169,6 +3169,13 @@ text is preserved there; this section now holds the active
 session's notes only.
 
 ### Audit Notes (2026-05-02 onward)
+- Added `docs/audits_2026_11/structured_entry/` (2026-11-29): pre-registered test of
+  structured claim entry (fields + verified verbatim quotes) vs one-sentence entry, same
+  blind reader (fetch-tool extractor), 6 known-error + 12 random confirmed items (prereg
+  e0c5473 before any output). Result NOT ADOPTED: ERROR S 3/6 vs U 2/6; CONFIRMED S 6/12
+  vs U 11/12. Fields carried scope where filled (C06, C07, C19); losses from the quote
+  verifier on tables/slides/two-column PDFs, a layout-bound parser, and a single value
+  slot (C16). Post-hoc (not used): same decision. The blind reader made 0 WRONG entries.
 - Added `docs/audits_2026_11/scope_carry/` + `tools/scope_carry_check.py` (2026-11-29):
   pre-registered lexical scope-carry check (prereg at 70292ec before running). Result NOT
   ADOPTED by the registered rule: catch 4/6 known errors (only C14 for the intended reason),
