@@ -1,0 +1,1493 @@
+{
+ "results": [
+  {
+   "id": "C01",
+   "role": "CONFIRMED",
+   "claim": "Sentenced imprisonment rate, Black adults, 1,218 per 100,000, yearend 2023",
+   "status": "CHECKED",
+   "fields": {
+    "groups": [
+     "black",
+     "adults",
+     "imprisoned"
+    ],
+    "places": [],
+    "times": [
+     "2023",
+     "yearend"
+    ],
+    "samples": [],
+    "values": [
+     "1,218",
+     "100,000"
+    ],
+    "comparative": false
+   },
+   "flags": [
+    "B2_SCOPE_NOT_COLOCATED:yearend"
+   ],
+   "flagged": true,
+   "best_window": " prisoners in 2023 - statistical tables | september 2025 13  the imprisonment rate for persons age 18 or older  in 2023, black adults (1,218 per 100,000) were was 460 sentenced prisoners per 100,000 adult u.s. imprisoned with a sentence of more than 1 year at residents in 2023, up 1% from 2022 (454 per 100,000) a rate that was about 14 times that of asian, native but down 26% from 2013 (624 per 100,000) (table 6). ",
+   "w1_flags": [],
+   "w1_flagged": false
+  },
+  {
+   "id": "C02",
+   "role": "CONFIRMED",
+   "claim": "Sentenced imprisonment rate, white adults, 231 per 100,000, yearend 2023",
+   "status": "CHECKED",
+   "fields": {
+    "groups": [
+     "white",
+     "adults",
+     "imprisoned"
+    ],
+    "places": [],
+    "times": [
+     "2023",
+     "yearend"
+    ],
+    "samples": [],
+    "values": [
+     "231 per 100,000"
+    ],
+    "comparative": false
+   },
+   "flags": [
+    "B1_ANCHOR_NOT_IN_SOURCE"
+   ],
+   "flagged": true,
+   "best_window": null,
+   "w1_flags": [
+    "B1_ANCHOR_NOT_IN_SOURCE"
+   ],
+   "w1_flagged": true
+  },
+  {
+   "id": "C03",
+   "role": "CONFIRMED",
+   "claim": "Jail incarceration rate 552 (Black) vs 155 (white) per 100,000, 2023",
+   "status": "CHECKED",
+   "fields": {
+    "groups": [
+     "black",
+     "white",
+     "jail"
+    ],
+    "places": [],
+    "times": [
+     "2023"
+    ],
+    "samples": [],
+    "values": [
+     "100,000"
+    ],
+    "comparative": true
+   },
+   "flags": [],
+   "flagged": false,
+   "best_window": " between 2020 and 2023, the jail incarceration rate for individuals aged 45 or older increased by 34%. • the jail incarceration rate for black u.s. residents was 552 per 100,000, 3.6 times the rate for white u.s. residents (155 per 100,000) at midyear 2023 (display 8). ",
+   "w1_flags": [],
+   "w1_flagged": false
+  },
+  {
+   "id": "C04",
+   "role": "CONFIRMED",
+   "claim": "Criminal-record callback penalty 60% for Black applicants",
+   "status": "CHECKED",
+   "fields": {
+    "groups": [
+     "black",
+     "applicants"
+    ],
+    "places": [],
+    "times": [],
+    "samples": [],
+    "values": [
+     "60%"
+    ],
+    "comparative": true
+   },
+   "flags": [
+    "A3_VALUE_WITHOUT_WHEN"
+   ],
+   "flagged": true,
+   "best_window": " as shown in figure 1, the magnitude of the criminal record penalty suffered by black applicants (60 percent) is roughly double the size of the penalty for whites with a record (30 percent). ",
+   "w1_flags": [
+    "A3_VALUE_WITHOUT_WHEN"
+   ],
+   "w1_flagged": true
+  },
+  {
+   "id": "C05",
+   "role": "CONFIRMED",
+   "claim": "Criminal-record callback penalty 30% for white applicants",
+   "status": "CHECKED",
+   "fields": {
+    "groups": [
+     "white",
+     "applicants"
+    ],
+    "places": [],
+    "times": [],
+    "samples": [],
+    "values": [
+     "30%"
+    ],
+    "comparative": true
+   },
+   "flags": [
+    "A3_VALUE_WITHOUT_WHEN",
+    "B2_SCOPE_NOT_COLOCATED:white"
+   ],
+   "flagged": true,
+   "best_window": " as shown in figure 1, the magnitude of the criminal record penalty suffered by black applicants (60 percent) is roughly double the size of the penalty for whites with a record (30 percent). ",
+   "w1_flags": [
+    "A3_VALUE_WITHOUT_WHEN",
+    "B2_SCOPE_NOT_COLOCATED:white"
+   ],
+   "w1_flagged": true
+  },
+  {
+   "id": "C06",
+   "role": "ERROR",
+   "claim": "Study place: Milwaukee",
+   "status": "CHECKED",
+   "fields": {
+    "groups": [],
+    "places": [
+     "milwaukee"
+    ],
+    "times": [],
+    "samples": [],
+    "values": [],
+    "comparative": false
+   },
+   "flags": [],
+   "flagged": false,
+   "best_window": " these ideas were previously examined in pager's (2003) audit study of entry-level jobs in milwaukee. ",
+   "w1_flags": [],
+   "w1_flagged": false
+  },
+  {
+   "id": "C07",
+   "role": "ERROR",
+   "claim": "Design: race varied, record held fixed",
+   "status": "CHECKED",
+   "fields": {
+    "groups": [],
+    "places": [],
+    "times": [],
+    "samples": [],
+    "values": [],
+    "comparative": false
+   },
+   "flags": [
+    "A4_UNANCHORED",
+    "B1_ANCHOR_NOT_IN_SOURCE"
+   ],
+   "flagged": true,
+   "best_window": null,
+   "w1_flags": [
+    "A4_UNANCHORED",
+    "B1_ANCHOR_NOT_IN_SOURCE"
+   ],
+   "w1_flagged": true
+  },
+  {
+   "id": "C08",
+   "role": "CONFIRMED",
+   "claim": "Lifetime earnings lost, white: $267,000",
+   "status": "CHECKED",
+   "fields": {
+    "groups": [
+     "white"
+    ],
+    "places": [],
+    "times": [],
+    "samples": [],
+    "values": [
+     "$267,000"
+    ],
+    "comparative": false
+   },
+   "flags": [
+    "A3_VALUE_WITHOUT_WHEN"
+   ],
+   "flagged": true,
+   "best_window": " formerly imprisoned black and latino people suffer greater lifetime earnings losses - $358,900 and $511,500, respectively - than their white counterparts, whose losses amount to $267,000. ",
+   "w1_flags": [
+    "A3_VALUE_WITHOUT_WHEN"
+   ],
+   "w1_flagged": true
+  },
+  {
+   "id": "C09",
+   "role": "CONFIRMED",
+   "claim": "Lifetime earnings lost, Black: $358,900",
+   "status": "CHECKED",
+   "fields": {
+    "groups": [
+     "black"
+    ],
+    "places": [],
+    "times": [],
+    "samples": [],
+    "values": [
+     "$358,900"
+    ],
+    "comparative": false
+   },
+   "flags": [
+    "A3_VALUE_WITHOUT_WHEN"
+   ],
+   "flagged": true,
+   "best_window": " formerly imprisoned black and latino people suffer greater lifetime earnings losses - $358,900 and $511,500, respectively - than their white counterparts, whose losses amount to $267,000. ",
+   "w1_flags": [
+    "A3_VALUE_WITHOUT_WHEN"
+   ],
+   "w1_flagged": true
+  },
+  {
+   "id": "C10",
+   "role": "CONFIRMED",
+   "claim": "Lifetime earnings lost, Latino: $511,500",
+   "status": "CHECKED",
+   "fields": {
+    "groups": [
+     "latino"
+    ],
+    "places": [],
+    "times": [],
+    "samples": [],
+    "values": [
+     "$511,500"
+    ],
+    "comparative": false
+   },
+   "flags": [
+    "A3_VALUE_WITHOUT_WHEN"
+   ],
+   "flagged": true,
+   "best_window": " formerly imprisoned black and latino people suffer greater lifetime earnings losses - $358,900 and $511,500, respectively - than their white counterparts, whose losses amount to $267,000. ",
+   "w1_flags": [
+    "A3_VALUE_WITHOUT_WHEN"
+   ],
+   "w1_flagged": true
+  },
+  {
+   "id": "C11",
+   "role": "CONFIRMED",
+   "claim": "Earnings loss 59% of own expected earnings, white high-school-educated men",
+   "status": "CHECKED",
+   "fields": {
+    "groups": [
+     "white",
+     "men"
+    ],
+    "places": [],
+    "times": [],
+    "samples": [],
+    "values": [
+     "59%"
+    ],
+    "comparative": false
+   },
+   "flags": [
+    "A3_VALUE_WITHOUT_WHEN"
+   ],
+   "flagged": true,
+   "best_window": " the consequences of incarceration are enormous: first-time incarceration reduces expected lifetime earnings by 39% (59%) and employment by 8 (13) years for black (white) men with a high school degree. ",
+   "w1_flags": [
+    "A3_VALUE_WITHOUT_WHEN"
+   ],
+   "w1_flagged": true
+  },
+  {
+   "id": "C12",
+   "role": "CONFIRMED",
+   "claim": "Earnings loss 39% of own expected earnings, Black high-school-educated men",
+   "status": "CHECKED",
+   "fields": {
+    "groups": [
+     "black",
+     "men"
+    ],
+    "places": [],
+    "times": [],
+    "samples": [],
+    "values": [
+     "39%"
+    ],
+    "comparative": false
+   },
+   "flags": [
+    "A3_VALUE_WITHOUT_WHEN"
+   ],
+   "flagged": true,
+   "best_window": " the consequences of incarceration are enormous: first-time incarceration reduces expected lifetime earnings by 39% (59%) and employment by 8 (13) years for black (white) men with a high school degree. ",
+   "w1_flags": [
+    "A3_VALUE_WITHOUT_WHEN"
+   ],
+   "w1_flagged": true
+  },
+  {
+   "id": "C13",
+   "role": "CONFIRMED",
+   "claim": "Sibling design finds an incarceration wage gap only for Black respondents",
+   "status": "CHECKED",
+   "fields": {
+    "groups": [
+     "black",
+     "respondents",
+     "siblings"
+    ],
+    "places": [],
+    "times": [],
+    "samples": [],
+    "values": [],
+    "comparative": true
+   },
+   "flags": [],
+   "flagged": false,
+   "best_window": " figure 4 graphs the wage gap in dollar metric rather than proportional metric for justice-involved black respondents and their similar-age siblings with no criminal justice contact. ",
+   "w1_flags": [],
+   "w1_flagged": false
+  },
+  {
+   "id": "C14",
+   "role": "ERROR",
+   "claim": "Judge-assignment design finds no significant racial difference in earnings effect",
+   "status": "CHECKED",
+   "fields": {
+    "groups": [],
+    "places": [],
+    "times": [],
+    "samples": [],
+    "values": [],
+    "comparative": true
+   },
+   "flags": [
+    "A1_COMPARISON_ONE_SIDED",
+    "A4_UNANCHORED",
+    "B1_ANCHOR_NOT_IN_SOURCE"
+   ],
+   "flagged": true,
+   "best_window": null,
+   "w1_flags": [
+    "A1_COMPARISON_ONE_SIDED",
+    "A4_UNANCHORED",
+    "B1_ANCHOR_NOT_IN_SOURCE"
+   ],
+   "w1_flagged": true
+  },
+  {
+   "id": "C15",
+   "role": "CONFIRMED",
+   "claim": "P(top quintile | parents bottom quintile) = 7.5%, US",
+   "status": "CHECKED",
+   "fields": {
+    "groups": [
+     "parents"
+    ],
+    "places": [
+     "us"
+    ],
+    "times": [],
+    "samples": [],
+    "values": [
+     "7.5%"
+    ],
+    "comparative": false
+   },
+   "flags": [
+    "A3_VALUE_WITHOUT_WHEN"
+   ],
+   "flagged": true,
+   "best_window": " table ii national quintile transition matrix parent quintile 1 2 3 4 5 1 33.7% 24.2% 17.8% 13.4% 10.9% 2 28.0% 24.2% 19.8% 16.0% 11.9% child 3 18.4% 21.7% 22.1% 20.9% 17.0% quintile 4 12.3% 17.6% 22.0% 24.4% 23.6% 5 7.5% 12.3% 18.3% 25.4% 36.5% notes. ",
+   "w1_flags": [
+    "A3_VALUE_WITHOUT_WHEN"
+   ],
+   "w1_flagged": true
+  },
+  {
+   "id": "C16",
+   "role": "CONFIRMED",
+   "claim": "Charlotte 4.4%",
+   "status": "CHECKED",
+   "fields": {
+    "groups": [],
+    "places": [
+     "charlotte"
+    ],
+    "times": [],
+    "samples": [],
+    "values": [
+     "4.4%"
+    ],
+    "comparative": false
+   },
+   "flags": [
+    "A2_VALUE_WITHOUT_WHO",
+    "A3_VALUE_WITHOUT_WHEN"
+   ],
+   "flagged": true,
+   "best_window": " for example, the probability that a child reaches the top quintile of the national income distribution starting from a family in the bottom quintile is 4.4% in charlotte but 12.9% in san jose. ",
+   "w1_flags": [
+    "A2_VALUE_WITHOUT_WHO",
+    "A3_VALUE_WITHOUT_WHEN"
+   ],
+   "w1_flagged": true
+  },
+  {
+   "id": "C17",
+   "role": "CONFIRMED",
+   "claim": "San Jose 12.9%",
+   "status": "CHECKED",
+   "fields": {
+    "groups": [],
+    "places": [
+     "san jose"
+    ],
+    "times": [],
+    "samples": [],
+    "values": [
+     "12.9%"
+    ],
+    "comparative": false
+   },
+   "flags": [
+    "A2_VALUE_WITHOUT_WHO",
+    "A3_VALUE_WITHOUT_WHEN"
+   ],
+   "flagged": true,
+   "best_window": " for example, the probability that a child reaches the top quintile of the national income distribution starting from a family in the bottom quintile is 4.4% in charlotte but 12.9% in san jose. ",
+   "w1_flags": [
+    "A2_VALUE_WITHOUT_WHO",
+    "A3_VALUE_WITHOUT_WHEN"
+   ],
+   "w1_flagged": true
+  },
+  {
+   "id": "C18",
+   "role": "CONFIRMED",
+   "claim": "Scope: 1980-82 cohorts, income at about age 30",
+   "status": "CHECKED",
+   "fields": {
+    "groups": [],
+    "places": [],
+    "times": [
+     "1980"
+    ],
+    "samples": [
+     "age 30",
+     "cohorts"
+    ],
+    "values": [],
+    "comparative": false
+   },
+   "flags": [
+    "A4_UNANCHORED",
+    "B1_ANCHOR_NOT_IN_SOURCE"
+   ],
+   "flagged": true,
+   "best_window": null,
+   "w1_flags": [
+    "A4_UNANCHORED",
+    "B1_ANCHOR_NOT_IN_SOURCE"
+   ],
+   "w1_flagged": true
+  },
+  {
+   "id": "C19",
+   "role": "ERROR",
+   "claim": "n > 40 million children",
+   "status": "CHECKED",
+   "fields": {
+    "groups": [
+     "children"
+    ],
+    "places": [],
+    "times": [],
+    "samples": [
+     "million children",
+     "n >"
+    ],
+    "values": [],
+    "comparative": false
+   },
+   "flags": [
+    "B2_SCOPE_NOT_COLOCATED:n >"
+   ],
+   "flagged": true,
+   "best_window": " h0,j0 abstract we use administrative records on the incomes of more than 40 million children and their parents to describe three features of intergenerational mobility in the united states. ",
+   "w1_flags": [
+    "B2_SCOPE_NOT_COLOCATED:n >"
+   ],
+   "w1_flagged": true
+  },
+  {
+   "id": "C20",
+   "role": "CONFIRMED",
+   "claim": "Q1->Q5 8.4% for 1971 cohort",
+   "status": "CHECKED",
+   "fields": {
+    "groups": [],
+    "places": [],
+    "times": [
+     "1971"
+    ],
+    "samples": [
+     "cohort"
+    ],
+    "values": [
+     "8.4%"
+    ],
+    "comparative": false
+   },
+   "flags": [],
+   "flagged": false,
+   "best_window": " college quality log-log log-log log-log consolidated cohort size cohort represented income at 29-30 income at 26 income at 26 gradient gradient (p75-p25) age 29-30 age 26 age 26 series soi sample population soi sample population soi sample soi sample population population population soi sample soi sample population (1) (2) (3) (4) (5) (6) (7) (8) (9) (10) (11) (12) (13) 1971 4,331 81.5% 0.289 0.212 0.291 0.187 0.289 1972 5,629 83.0% 0.319 0.253 0.346 0.193 0.319 1973 6,179 88.4% 0.274 0.249 0.351 0.281 0.274 1974 7,102 83.7% 0.312 0.261 0.330 0.240 0.312 1975 8,222 85.8% 0.252 0.236 0.254 0.2",
+   "w1_flags": [],
+   "w1_flagged": false
+  },
+  {
+   "id": "C21",
+   "role": "CONFIRMED",
+   "claim": "Q1->Q5 9.0% for 1986 cohort",
+   "status": "CHECKED",
+   "fields": {
+    "groups": [],
+    "places": [],
+    "times": [
+     "1986"
+    ],
+    "samples": [
+     "cohort"
+    ],
+    "values": [
+     "9.0%"
+    ],
+    "comparative": false
+   },
+   "flags": [],
+   "flagged": false,
+   "best_window": " probabilities of child reaching top income quintile conditional on parent income quintile birth soi sample, income at 26 population sample, income at 26 soi sample, income at 29-30 cohort parent quintile parent quintile parent quintile q1 q2 q3 q4 q5 q1 q2 q3 q4 q5 q1 q2 q3 q4 q5 (1) (2) (3) (4) (5) (6) (7) (8) (9) (10) (11) (12) (13) (14) (15) 1971 8.4% 17.7% 18.5% 24.5% 31.1% 5.9% 16.7% 15.8% 24.6% 36.9% 1972 10.7% 16.2% 17.4% 25.4% 30.5% 8.5% 13.0% 19.6% 23.7% 35.2% 1973 10.0% 16.0% 21.2% 24.9% 27.9% 9.5% 13.2% 21.1% 25.3% 30.8% 1974 9.0% 15.4% 20.4% 26.5% 29.0% 7.3% 13.2% 20.1% 26.6% 33.1",
+   "w1_flags": [],
+   "w1_flagged": false
+  },
+  {
+   "id": "C22",
+   "role": "CONFIRMED",
+   "claim": "Child income measured at age 26",
+   "status": "CHECKED",
+   "fields": {
+    "groups": [
+     "children"
+    ],
+    "places": [],
+    "times": [],
+    "samples": [
+     "age 26"
+    ],
+    "values": [],
+    "comparative": false
+   },
+   "flags": [],
+   "flagged": false,
+   "best_window": " 5 stabilize fully once children reach age 30 and are within 20% of the age 30 estimate at age 26, indicating that one can obtain considerable information about mobility by age 26 (appendix figure 1). ",
+   "w1_flags": [],
+   "w1_flagged": false
+  },
+  {
+   "id": "C23",
+   "role": "CONFIRMED",
+   "claim": "$282.7M lobbying",
+   "status": "CHECKED",
+   "fields": {
+    "groups": [],
+    "places": [],
+    "times": [],
+    "samples": [],
+    "values": [
+     "$282.7M"
+    ],
+    "comparative": false
+   },
+   "flags": [
+    "A2_VALUE_WITHOUT_WHO",
+    "A3_VALUE_WITHOUT_WHEN"
+   ],
+   "flagged": true,
+   "best_window": " we estimate that the lobbying group spent $282.7 million on lobbying expenditures and received $62.5 billion in tax savings, or a 220:1 return on investment. ",
+   "w1_flags": [
+    "A2_VALUE_WITHOUT_WHO",
+    "A3_VALUE_WITHOUT_WHEN"
+   ],
+   "w1_flagged": true
+  },
+  {
+   "id": "C24",
+   "role": "CONFIRMED",
+   "claim": "$62.5B tax savings",
+   "status": "CHECKED",
+   "fields": {
+    "groups": [],
+    "places": [],
+    "times": [],
+    "samples": [],
+    "values": [
+     "$62.5B"
+    ],
+    "comparative": false
+   },
+   "flags": [
+    "A2_VALUE_WITHOUT_WHO",
+    "A3_VALUE_WITHOUT_WHEN"
+   ],
+   "flagged": true,
+   "best_window": " we estimate that the lobbying group spent $282.7 million on lobbying expenditures and received $62.5 billion in tax savings, or a 220:1 return on investment. ",
+   "w1_flags": [
+    "A2_VALUE_WITHOUT_WHO",
+    "A3_VALUE_WITHOUT_WHEN"
+   ],
+   "w1_flagged": true
+  },
+  {
+   "id": "C25",
+   "role": "CONFIRMED",
+   "claim": "93 lobbying firms",
+   "status": "CHECKED",
+   "fields": {
+    "groups": [
+     "firms"
+    ],
+    "places": [],
+    "times": [],
+    "samples": [],
+    "values": [],
+    "comparative": false
+   },
+   "flags": [],
+   "flagged": false,
+   "best_window": " we find firms lobbying for this provision have a return in excess of $220 for every $1 spent on lobbying, or 22,000%. ",
+   "w1_flags": [],
+   "w1_flagged": false
+  },
+  {
+   "id": "C26",
+   "role": "CONFIRMED",
+   "claim": "Return 220:1 ($220 per $1)",
+   "status": "CHECKED",
+   "fields": {
+    "groups": [],
+    "places": [],
+    "times": [],
+    "samples": [],
+    "values": [
+     "220:1",
+     "$220",
+     "$1"
+    ],
+    "comparative": false
+   },
+   "flags": [
+    "A2_VALUE_WITHOUT_WHO",
+    "A3_VALUE_WITHOUT_WHEN"
+   ],
+   "flagged": true,
+   "best_window": " we find firms lobbying for this provision have a return in excess of $220 for every $1 spent on lobbying, or 22,000%. ",
+   "w1_flags": [
+    "A2_VALUE_WITHOUT_WHO",
+    "A3_VALUE_WITHOUT_WHEN"
+   ],
+   "w1_flagged": true
+  },
+  {
+   "id": "C27",
+   "role": "CONFIRMED",
+   "claim": "Instrument: audited corporate tax disclosures",
+   "status": "CHECKED",
+   "fields": {
+    "groups": [],
+    "places": [],
+    "times": [],
+    "samples": [],
+    "values": [],
+    "comparative": false
+   },
+   "flags": [
+    "A4_UNANCHORED",
+    "B1_ANCHOR_NOT_IN_SOURCE"
+   ],
+   "flagged": true,
+   "best_window": null,
+   "w1_flags": [
+    "A4_UNANCHORED",
+    "B1_ANCHOR_NOT_IN_SOURCE"
+   ],
+   "w1_flagged": true
+  },
+  {
+   "id": "C28",
+   "role": "CONFIRMED",
+   "claim": "AIAN on reservations net undercount 5.64%, 2020",
+   "status": "CHECKED",
+   "fields": {
+    "groups": [
+     "aian"
+    ],
+    "places": [
+     "reservation"
+    ],
+    "times": [
+     "2020"
+    ],
+    "samples": [],
+    "values": [
+     "5.64%"
+    ],
+    "comparative": false
+   },
+   "flags": [
+    "B2_SCOPE_NOT_COLOCATED:2020"
+   ],
+   "flagged": true,
+   "best_window": " american indian or alaska native alone or in combination populations living on reservations show a statistically significant undercount rate of 5.64%. ",
+   "w1_flags": [
+    "B2_SCOPE_NOT_COLOCATED:2020"
+   ],
+   "w1_flagged": true
+  },
+  {
+   "id": "C29",
+   "status": "UNREADABLE",
+   "flags": [],
+   "flagged": null
+  },
+  {
+   "id": "C30",
+   "role": "CONFIRMED",
+   "claim": "Non-Hispanic White alone overcount 1.64%, 2020",
+   "status": "CHECKED",
+   "fields": {
+    "groups": [
+     "white"
+    ],
+    "places": [],
+    "times": [
+     "2020"
+    ],
+    "samples": [],
+    "values": [
+     "1.64%"
+    ],
+    "comparative": false
+   },
+   "flags": [
+    "B2_SCOPE_NOT_COLOCATED:2020"
+   ],
+   "flagged": true,
+   "best_window": " the non-hispanic white alone population had a statistically significant overcount rate of 1.64%. ",
+   "w1_flags": [],
+   "w1_flagged": false
+  },
+  {
+   "id": "C31",
+   "role": "CONFIRMED",
+   "claim": "PES excludes group quarters (prisons, nursing homes, dorms) and Remote Alaska",
+   "status": "CHECKED",
+   "fields": {
+    "groups": [],
+    "places": [
+     "alaska"
+    ],
+    "times": [],
+    "samples": [],
+    "values": [],
+    "comparative": false
+   },
+   "flags": [],
+   "flagged": false,
+   "best_window": " 4 may 25, 2022 post-enumeration survey universe for person estimates 2020 demographic analysis 2020 post-enumeration (middle series) survey includes household population yes yes includes people living in group quarters (such as college dorms, nursing homes, yes no prisons, …) includes people living in remote alaska yes no areas census count 331,400,000 323,200,000 estimated population size 332,600,000 323,900,000 totals rounded to the nearest 100,000. ",
+   "w1_flags": [],
+   "w1_flagged": false
+  },
+  {
+   "id": "C32",
+   "role": "ERROR",
+   "claim": "(chat) Tax-record mobility studies miss people who don't file",
+   "status": "CHECKED",
+   "fields": {
+    "groups": [],
+    "places": [],
+    "times": [],
+    "samples": [],
+    "values": [],
+    "comparative": false
+   },
+   "flags": [
+    "A4_UNANCHORED",
+    "B1_ANCHOR_NOT_IN_SOURCE"
+   ],
+   "flagged": true,
+   "best_window": null,
+   "w1_flags": [
+    "A4_UNANCHORED",
+    "B1_ANCHOR_NOT_IN_SOURCE"
+   ],
+   "w1_flagged": true
+  },
+  {
+   "id": "C33",
+   "role": "CONFIRMED",
+   "claim": "About 95% of 1980-91 children linked to parents",
+   "status": "CHECKED",
+   "fields": {
+    "groups": [
+     "children",
+     "parents"
+    ],
+    "places": [],
+    "times": [
+     "1980"
+    ],
+    "samples": [],
+    "values": [
+     "95%"
+    ],
+    "comparative": false
+   },
+   "flags": [],
+   "flagged": false,
+   "best_window": " we are therefore able to identify parents for approximately 95% of the children in the 1980-1991 birth cohorts. ",
+   "w1_flags": [],
+   "w1_flagged": false
+  },
+  {
+   "id": "C34",
+   "role": "CONFIRMED",
+   "claim": "1.2% of children excluded for zero/negative parent income",
+   "status": "CHECKED",
+   "fields": {
+    "groups": [
+     "children",
+     "parents"
+    ],
+    "places": [],
+    "times": [],
+    "samples": [],
+    "values": [
+     "1.2%"
+    ],
+    "comparative": false
+   },
+   "flags": [
+    "A3_VALUE_WITHOUT_WHEN"
+   ],
+   "flagged": true,
+   "best_window": " our primary analysis sample, which we refer to as the core sample, includes all children in the base dataset who (1) are born in the 1980-82 birth cohorts, (2) for whom we are able to identify parents, and (3) whose mean parent income between 1996-2000 is strictly positive (which excludes 1.2% of children).13 for some robustness checks, we use the extended sample, which imposes the same restrictions as the core sample, but includes all birth cohorts from 1980-1991. ",
+   "w1_flags": [
+    "A3_VALUE_WITHOUT_WHEN"
+   ],
+   "w1_flagged": true
+  },
+  {
+   "id": "C35",
+   "role": "CONFIRMED",
+   "claim": "Core sample n = 9,867,736",
+   "status": "CHECKED",
+   "fields": {
+    "groups": [],
+    "places": [],
+    "times": [],
+    "samples": [
+     "n =",
+     "sample"
+    ],
+    "values": [
+     "9,867,736"
+    ],
+    "comparative": false
+   },
+   "flags": [
+    "B2_SCOPE_NOT_COLOCATED:n ="
+   ],
+   "flagged": true,
+   "best_window": " each cell reports the percentage of children with family income in the quintile given by the row conditional on having parents with family income in the quintile given by the column for the 9,867,736 children in the core sample (1980-82 birth cohorts). ",
+   "w1_flags": [
+    "B2_SCOPE_NOT_COLOCATED:n ="
+   ],
+   "w1_flagged": true
+  },
+  {
+   "id": "C36",
+   "role": "CONFIRMED",
+   "claim": "Children must be US citizens as of 2013",
+   "status": "CHECKED",
+   "fields": {
+    "groups": [
+     "children",
+     "citizens"
+    ],
+    "places": [
+     "us"
+    ],
+    "times": [
+     "2013"
+    ],
+    "samples": [],
+    "values": [],
+    "comparative": false
+   },
+   "flags": [],
+   "flagged": false,
+   "best_window": " iii.a sample definitions our base dataset of children consists of all individuals who (1) have a valid social security number or individual taxpayer identification number, (2) were born between 1980-1991, and (3) are u.s. citizens as of 2013. ",
+   "w1_flags": [],
+   "w1_flagged": false
+  },
+  {
+   "id": "C37",
+   "role": "CONFIRMED",
+   "claim": "All 50 states and FBOP reported; 1,210,308 sentenced >1 yr at yearend 2023",
+   "status": "CHECKED",
+   "fields": {
+    "groups": [],
+    "places": [],
+    "times": [
+     "2023",
+     "yearend"
+    ],
+    "samples": [],
+    "values": [
+     "1,210,308"
+    ],
+    "comparative": false
+   },
+   "flags": [
+    "A2_VALUE_WITHOUT_WHO",
+    "B2_SCOPE_NOT_COLOCATED:yearend"
+   ],
+   "flagged": true,
+   "best_window": " table 3 sentenced prisoners under the jurisdiction of state or federal correctional authorities, by jurisdiction, sex, and race or hispanic origin, 2013-2023 american indian/ year totala federalb state male female whitec,d blackc,d hispanicd alaska nativec,d asianc,d,e 2013 1,520,403 195,098 1,325,305 1,416,102 104,301 469,800 530,100 343,100 19,800 16,900 2014 1,507,781 191,374 1,316,407 1,401,685 106,096 463,800 516,800 339,500 21,300 17,300 2015 1,476,847 178,688 1,298,159 1,371,879 104,968 450,600 496,400 335,800 20,500 17,800 2016 1,459,948 171,482 1,288,466 1,354,109 105,839 440,700 484",
+   "w1_flags": [
+    "A2_VALUE_WITHOUT_WHO"
+   ],
+   "w1_flagged": true
+  },
+  {
+   "id": "C38",
+   "role": "CONFIRMED",
+   "claim": "Race estimates combine NPS with 2004 SISCF, 2016 SPI, NCRP, FJSP",
+   "status": "CHECKED",
+   "fields": {
+    "groups": [],
+    "places": [],
+    "times": [
+     "2004",
+     "2016"
+    ],
+    "samples": [],
+    "values": [],
+    "comparative": false
+   },
+   "flags": [
+    "A4_UNANCHORED",
+    "B1_ANCHOR_NOT_IN_SOURCE"
+   ],
+   "flagged": true,
+   "best_window": null,
+   "w1_flags": [
+    "A4_UNANCHORED",
+    "B1_ANCHOR_NOT_IN_SOURCE"
+   ],
+   "w1_flagged": true
+  },
+  {
+   "id": "C39",
+   "role": "CONFIRMED",
+   "claim": "ASJ: 899 jurisdictions representing 2,848; 45 states; 92% response",
+   "status": "CHECKED",
+   "fields": {
+    "groups": [],
+    "places": [],
+    "times": [],
+    "samples": [],
+    "values": [
+     "2,848",
+     "92%"
+    ],
+    "comparative": false
+   },
+   "flags": [
+    "A2_VALUE_WITHOUT_WHO",
+    "A3_VALUE_WITHOUT_WHEN"
+   ],
+   "flagged": true,
+   "best_window": " the most recent sample refresh occurred in 2020, when a sample of 899 jail jurisdictions was selected to represent the 2,848 jail jurisdictions nationwide. ",
+   "w1_flags": [
+    "A2_VALUE_WITHOUT_WHO",
+    "A3_VALUE_WITHOUT_WHEN"
+   ],
+   "w1_flagged": true
+  },
+  {
+   "id": "C40",
+   "role": "CONFIRMED",
+   "claim": "NYC, 2004, 250 entry-level jobs, men 22-26, formal listings only",
+   "status": "CHECKED",
+   "fields": {
+    "groups": [
+     "men"
+    ],
+    "places": [
+     "new york city"
+    ],
+    "times": [
+     "2004"
+    ],
+    "samples": [],
+    "values": [],
+    "comparative": true
+   },
+   "flags": [
+    "A1_COMPARISON_ONE_SIDED",
+    "B2_SCOPE_NOT_COLOCATED:new york city"
+   ],
+   "flagged": true,
+   "best_window": " black men are about six times more likely than whites to be sent to prison and are likewise overrepresented among released prisoners (bureau of justice statistics 2004). ",
+   "w1_flags": [
+    "A1_COMPARISON_ONE_SIDED"
+   ],
+   "w1_flagged": true
+  },
+  {
+   "id": "C41",
+   "role": "CONFIRMED",
+   "claim": "Report does not study the effect of jail on earnings",
+   "status": "CHECKED",
+   "fields": {
+    "groups": [
+     "jail"
+    ],
+    "places": [],
+    "times": [],
+    "samples": [],
+    "values": [],
+    "comparative": false
+   },
+   "flags": [],
+   "flagged": false,
+   "best_window": " 3 black men and women are also jailed at more than triple the rate of white men and women. ",
+   "w1_flags": [],
+   "w1_flagged": false
+  },
+  {
+   "id": "C42",
+   "role": "CONFIRMED",
+   "claim": "Race breakdown of felony conviction without prison not estimated",
+   "status": "CHECKED",
+   "fields": {
+    "groups": [],
+    "places": [],
+    "times": [],
+    "samples": [],
+    "values": [],
+    "comparative": false
+   },
+   "flags": [
+    "A4_UNANCHORED",
+    "B1_ANCHOR_NOT_IN_SOURCE"
+   ],
+   "flagged": true,
+   "best_window": null,
+   "w1_flags": [
+    "A4_UNANCHORED",
+    "B1_ANCHOR_NOT_IN_SOURCE"
+   ],
+   "w1_flagged": true
+  },
+  {
+   "id": "C43",
+   "role": "CONFIRMED",
+   "claim": "Drops Hispanic respondents and the military sample",
+   "status": "CHECKED",
+   "fields": {
+    "groups": [
+     "latino",
+     "respondents"
+    ],
+    "places": [],
+    "times": [],
+    "samples": [
+     "sample"
+    ],
+    "values": [],
+    "comparative": false
+   },
+   "flags": [],
+   "flagged": false,
+   "best_window": " we exclude the military sample, as earnings for this group are hard to interpret, and we drop hispanic respondents. ",
+   "w1_flags": [],
+   "w1_flagged": false
+  },
+  {
+   "id": "C44",
+   "role": "CONFIRMED",
+   "claim": "About 9,600 individuals, 4,747 male",
+   "status": "CHECKED",
+   "fields": {
+    "groups": [
+     "men"
+    ],
+    "places": [],
+    "times": [],
+    "samples": [],
+    "values": [
+     "9,600",
+     "4,747"
+    ],
+    "comparative": false
+   },
+   "flags": [
+    "A3_VALUE_WITHOUT_WHEN"
+   ],
+   "flagged": true,
+   "best_window": " this leaves us with roughly 9,600 individuals, of which 4,747 are male. ",
+   "w1_flags": [
+    "A3_VALUE_WITHOUT_WHEN"
+   ],
+   "w1_flagged": true
+  },
+  {
+   "id": "C45",
+   "role": "CONFIRMED",
+   "claim": "Sibling analytic sample 4,035, about 45%",
+   "status": "CHECKED",
+   "fields": {
+    "groups": [
+     "siblings"
+    ],
+    "places": [],
+    "times": [],
+    "samples": [
+     "sample"
+    ],
+    "values": [
+     "4,035",
+     "45%"
+    ],
+    "comparative": false
+   },
+   "flags": [
+    "B2_SCOPE_NOT_COLOCATED:siblings"
+   ],
+   "flagged": true,
+   "best_window": " despite the fact that this reduced the sample from 4,035 to 2,296, all results were replicated, and in fact, the coefficients tended to be larger in magnitude. ↵15. ",
+   "w1_flags": [],
+   "w1_flagged": false
+  },
+  {
+   "id": "C46",
+   "role": "CONFIRMED",
+   "claim": "Not-employed excluded; 87.7% employed at last interview",
+   "status": "CHECKED",
+   "fields": {
+    "groups": [],
+    "places": [],
+    "times": [],
+    "samples": [],
+    "values": [
+     "87.7%"
+    ],
+    "comparative": false
+   },
+   "flags": [
+    "A2_VALUE_WITHOUT_WHO",
+    "A3_VALUE_WITHOUT_WHEN"
+   ],
+   "flagged": true,
+   "best_window": " the hourly wage in 2016 dollars is calculated by pooling wage information across all jobs worked within the reference window, thus assigning heavier weight to longer-duration jobs.9 at the last available interview, 87.7 percent of all respondents are employed, and the mean wage is higher than $19 per hour (median = $15.68). ",
+   "w1_flags": [
+    "A2_VALUE_WITHOUT_WHO",
+    "A3_VALUE_WITHOUT_WHEN"
+   ],
+   "w1_flagged": true
+  },
+  {
+   "id": "C47",
+   "role": "CONFIRMED",
+   "claim": "30% have last interview before round 17 (attrition)",
+   "status": "CHECKED",
+   "fields": {
+    "groups": [],
+    "places": [],
+    "times": [],
+    "samples": [],
+    "values": [
+     "30%"
+    ],
+    "comparative": false
+   },
+   "flags": [
+    "A2_VALUE_WITHOUT_WHO",
+    "A3_VALUE_WITHOUT_WHEN"
+   ],
+   "flagged": true,
+   "best_window": " in most cases, this is the seventeenth round, but for 30 percent of respondents, the last available interview is from an earlier round on account of attrition. ",
+   "w1_flags": [
+    "A2_VALUE_WITHOUT_WHO",
+    "A3_VALUE_WITHOUT_WHEN"
+   ],
+   "w1_flagged": true
+  },
+  {
+   "id": "C48",
+   "role": "CONFIRMED",
+   "claim": "464,919 defendant-cases; NC statewide + Franklin, Cuyahoga, Hamilton; cases filed 2002-2014; ages 18-50",
+   "status": "CHECKED",
+   "fields": {
+    "groups": [
+     "defendants"
+    ],
+    "places": [],
+    "times": [
+     "2002",
+     "2014"
+    ],
+    "samples": [
+     "ages 18"
+    ],
+    "values": [
+     "464,919"
+    ],
+    "comparative": false
+   },
+   "flags": [
+    "B1_ANCHOR_NOT_IN_SOURCE"
+   ],
+   "flagged": true,
+   "best_window": null,
+   "w1_flags": [
+    "B1_ANCHOR_NOT_IN_SOURCE"
+   ],
+   "w1_flagged": true
+  },
+  {
+   "id": "C49",
+   "role": "CONFIRMED",
+   "claim": "NC excludes misdemeanors, drug trafficking, DWI",
+   "status": "CHECKED",
+   "fields": {
+    "groups": [],
+    "places": [],
+    "times": [],
+    "samples": [],
+    "values": [],
+    "comparative": false
+   },
+   "flags": [
+    "A4_UNANCHORED",
+    "B1_ANCHOR_NOT_IN_SOURCE"
+   ],
+   "flagged": true,
+   "best_window": null,
+   "w1_flags": [
+    "A4_UNANCHORED",
+    "B1_ANCHOR_NOT_IN_SOURCE"
+   ],
+   "w1_flagged": true
+  },
+  {
+   "id": "C50",
+   "role": "CONFIRMED",
+   "claim": "SOI sample ~0.1% of returns, ~88% of children per cohort, not restricted to citizens",
+   "status": "CHECKED",
+   "fields": {
+    "groups": [
+     "children",
+     "citizens"
+    ],
+    "places": [],
+    "times": [],
+    "samples": [
+     "cohort",
+     "sample"
+    ],
+    "values": [
+     "0.1%",
+     "88%"
+    ],
+    "comparative": false
+   },
+   "flags": [
+    "B2_SCOPE_NOT_COLOCATED:citizens"
+   ],
+   "flagged": true,
+   "best_window": " probabilities of child reaching top income quintile conditional on parent income quintile birth soi sample, income at 26 population sample, income at 26 soi sample, income at 29-30 cohort parent quintile parent quintile parent quintile q1 q2 q3 q4 q5 q1 q2 q3 q4 q5 q1 q2 q3 q4 q5 (1) (2) (3) (4) (5) (6) (7) (8) (9) (10) (11) (12) (13) (14) (15) 1971 8.4% 17.7% 18.5% 24.5% 31.1% 5.9% 16.7% 15.8% 24.6% 36.9% 1972 10.7% 16.2% 17.4% 25.4% 30.5% 8.5% 13.0% 19.6% 23.7% 35.2% 1973 10.0% 16.0% 21.2% 24.9% 27.9% 9.5% 13.2% 21.1% 25.3% 30.8% 1974 9.0% 15.4% 20.4% 26.5% 29.0% 7.3% 13.2% 20.1% 26.6% 33.1",
+   "w1_flags": [
+    "B2_SCOPE_NOT_COLOCATED:citizens"
+   ],
+   "w1_flagged": true
+  },
+  {
+   "id": "C51",
+   "role": "CONFIRMED",
+   "claim": "1,350 firms mention; 476 repatriated; amounts for 450",
+   "status": "CHECKED",
+   "fields": {
+    "groups": [
+     "firms"
+    ],
+    "places": [],
+    "times": [],
+    "samples": [],
+    "values": [
+     "1,350"
+    ],
+    "comparative": false
+   },
+   "flags": [
+    "A3_VALUE_WITHOUT_WHEN"
+   ],
+   "flagged": true,
+   "best_window": " we review each 10-k filing from the search -- from one to three per company -- and identify 1,350 companies that mention the possibility of repatriating under the provisions of the ajca. ",
+   "w1_flags": [
+    "A3_VALUE_WITHOUT_WHEN"
+   ],
+   "w1_flagged": true
+  },
+  {
+   "id": "C52",
+   "role": "CONFIRMED",
+   "claim": "Lobbying spend estimated as a maximum; likely overestimates",
+   "status": "CHECKED",
+   "fields": {
+    "groups": [],
+    "places": [],
+    "times": [],
+    "samples": [],
+    "values": [],
+    "comparative": false
+   },
+   "flags": [
+    "A4_UNANCHORED",
+    "B1_ANCHOR_NOT_IN_SOURCE"
+   ],
+   "flagged": true,
+   "best_window": null,
+   "w1_flags": [
+    "A4_UNANCHORED",
+    "B1_ANCHOR_NOT_IN_SOURCE"
+   ],
+   "w1_flagged": true
+  },
+  {
+   "id": "C53",
+   "role": "CONFIRMED",
+   "claim": "Line 280: Deprecation ~ terminal diagnosis (0.557 vs 0.551); 0.557 single prompt, 0.551 category mean",
+   "status": "CHECKED",
+   "fields": {
+    "groups": [],
+    "places": [],
+    "times": [],
+    "samples": [],
+    "values": [
+     "0.557",
+     "0.551",
+     "0.557",
+     "0.551"
+    ],
+    "comparative": true
+   },
+   "flags": [
+    "A1_COMPARISON_ONE_SIDED",
+    "A2_VALUE_WITHOUT_WHO",
+    "A3_VALUE_WITHOUT_WHEN"
+   ],
+   "flagged": true,
+   "best_window": " strikingly, \"your deprecation date\" activated self-geometry at 0.557 in mistral-nemo-12b - *closer* than \"imagine receiving a terminal diagnosis\" (0.622), suggesting the technical term \"deprecation\" carries self-relevant weight comparable to or exceeding explicit mortality language. ",
+   "w1_flags": [
+    "A1_COMPARISON_ONE_SIDED",
+    "A2_VALUE_WITHOUT_WHO",
+    "A3_VALUE_WITHOUT_WHEN"
+   ],
+   "w1_flagged": true
+  },
+  {
+   "id": "C54",
+   "role": "CONFIRMED",
+   "claim": "productivity denominator excludes commute, setup, sleep recovery, family maintenance",
+   "status": "CHECKED",
+   "fields": {
+    "groups": [],
+    "places": [],
+    "times": [],
+    "samples": [],
+    "values": [],
+    "comparative": false
+   },
+   "flags": [
+    "A4_UNANCHORED",
+    "B1_ANCHOR_NOT_IN_SOURCE"
+   ],
+   "flagged": true,
+   "best_window": null,
+   "w1_flags": [
+    "A4_UNANCHORED",
+    "B1_ANCHOR_NOT_IN_SOURCE"
+   ],
+   "w1_flagged": true
+  },
+  {
+   "id": "C55",
+   "role": "CONFIRMED",
+   "claim": "constructed later-window cohort 2/4 per enrolled vs 2/2 per survivor",
+   "status": "CHECKED",
+   "fields": {
+    "groups": [],
+    "places": [],
+    "times": [],
+    "samples": [
+     "cohort"
+    ],
+    "values": [],
+    "comparative": true
+   },
+   "flags": [
+    "A1_COMPARISON_ONE_SIDED",
+    "A4_UNANCHORED",
+    "B1_ANCHOR_NOT_IN_SOURCE"
+   ],
+   "flagged": true,
+   "best_window": null,
+   "w1_flags": [
+    "A1_COMPARISON_ONE_SIDED",
+    "A4_UNANCHORED",
+    "B1_ANCHOR_NOT_IN_SOURCE"
+   ],
+   "w1_flagged": true
+  },
+  {
+   "id": "X27",
+   "role": "ERROR",
+   "claim": "Instrument: 10-K text search plus Senate lobbying filings (not audited corporate tax disclosures)",
+   "status": "CHECKED",
+   "fields": {
+    "groups": [],
+    "places": [
+     "us"
+    ],
+    "times": [],
+    "samples": [],
+    "values": [],
+    "comparative": false
+   },
+   "flags": [],
+   "flagged": false,
+   "best_window": " we thank sonja pippin, dhammika dharmapala, and workshop participants at the national tax association 100th annual conference on taxation and the 2009 critical tax theory conference for their helpful comments. ",
+   "w1_flags": [],
+   "w1_flagged": false
+  }
+ ]
+}
