@@ -3169,6 +3169,13 @@ text is preserved there; this section now holds the active
 session's notes only.
 
 ### Audit Notes (2026-05-02 onward)
+- Added `docs/audits_2026_11/scope_carry/` + `tools/scope_carry_check.py` (2026-11-29):
+  pre-registered lexical scope-carry check (prereg at 70292ec before running). Result NOT
+  ADOPTED by the registered rule: catch 4/6 known errors (only C14 for the intended reason),
+  fire 38/49 = 77.6% on confirmed claims (bar <= 40%). Scope loss is relational; a word-list
+  detector can't separate errors from correct shorthand. Structured entry (quoted
+  comparison-group / sample / place / time fields) is the untested next option.
+  Tool selftest 13/13 (`python tools/scope_carry_check.py --selftest`).
 - Added `docs/audits_2026_11/read_depth/` (2026-11-29): pre-registered read-depth audit
   (PREREGISTRATION.md + claims.json committed at 4a0fc11 before any re-read; RESULTS.md +
   results.json after). 55 claims re-read verbatim; 5 CHANGED (blind: 1/50, C14, PMC
