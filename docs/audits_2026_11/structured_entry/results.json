@@ -1,0 +1,246 @@
+{
+ "summary": {
+  "ERROR:U": {
+   "CORRECT": 2,
+   "WRONG": 0,
+   "MISSING": 4,
+   "NO_OUTPUT": 0
+  },
+  "ERROR:S": {
+   "CORRECT": 3,
+   "WRONG": 0,
+   "MISSING": 3,
+   "NO_OUTPUT": 0
+  },
+  "ERROR:S_quote_verify_rate": 0.657,
+  "CONFIRMED:U": {
+   "CORRECT": 11,
+   "WRONG": 0,
+   "MISSING": 1,
+   "NO_OUTPUT": 0
+  },
+  "CONFIRMED:S": {
+   "CORRECT": 6,
+   "WRONG": 0,
+   "MISSING": 6,
+   "NO_OUTPUT": 0
+  },
+  "CONFIRMED:S_quote_verify_rate": 0.797
+ },
+ "results": [
+  {
+   "id": "C06",
+   "role": "ERROR",
+   "U_score": "MISSING",
+   "S_score": "CORRECT",
+   "S_unverified_score": null,
+   "S_fields_filled": 7,
+   "S_fields_verified": 7,
+   "S_unverified_fields": []
+  },
+  {
+   "id": "C07",
+   "role": "ERROR",
+   "U_score": "MISSING",
+   "S_score": "CORRECT",
+   "S_unverified_score": "MISSING",
+   "S_fields_filled": 7,
+   "S_fields_verified": 2,
+   "S_unverified_fields": [
+    "value",
+    "sample",
+    "place",
+    "time",
+    "design"
+   ]
+  },
+  {
+   "id": "C14",
+   "role": "ERROR",
+   "U_score": "CORRECT",
+   "S_score": "MISSING",
+   "S_unverified_score": "CORRECT",
+   "S_fields_filled": 7,
+   "S_fields_verified": 3,
+   "S_unverified_fields": [
+    "value",
+    "measure",
+    "groups",
+    "sample"
+   ]
+  },
+  {
+   "id": "C19",
+   "role": "ERROR",
+   "U_score": "MISSING",
+   "S_score": "CORRECT",
+   "S_unverified_score": null,
+   "S_fields_filled": 7,
+   "S_fields_verified": 7,
+   "S_unverified_fields": []
+  },
+  {
+   "id": "C32",
+   "role": "ERROR",
+   "U_score": "MISSING",
+   "S_score": "MISSING",
+   "S_unverified_score": null,
+   "S_fields_filled": 0,
+   "S_fields_verified": 0,
+   "S_unverified_fields": []
+  },
+  {
+   "id": "X27",
+   "role": "ERROR",
+   "U_score": "CORRECT",
+   "S_score": "MISSING",
+   "S_unverified_score": "CORRECT",
+   "S_fields_filled": 7,
+   "S_fields_verified": 4,
+   "S_unverified_fields": [
+    "value",
+    "sample",
+    "design"
+   ]
+  },
+  {
+   "id": "C02",
+   "role": "CONFIRMED",
+   "U_score": "CORRECT",
+   "S_score": "CORRECT",
+   "S_unverified_score": "CORRECT",
+   "S_fields_filled": 7,
+   "S_fields_verified": 4,
+   "S_unverified_fields": [
+    "groups",
+    "sample",
+    "design"
+   ]
+  },
+  {
+   "id": "C03",
+   "role": "CONFIRMED",
+   "U_score": "CORRECT",
+   "S_score": "CORRECT",
+   "S_unverified_score": "CORRECT",
+   "S_fields_filled": 7,
+   "S_fields_verified": 6,
+   "S_unverified_fields": [
+    "value"
+   ]
+  },
+  {
+   "id": "C08",
+   "role": "CONFIRMED",
+   "U_score": "CORRECT",
+   "S_score": "CORRECT",
+   "S_unverified_score": null,
+   "S_fields_filled": 7,
+   "S_fields_verified": 7,
+   "S_unverified_fields": []
+  },
+  {
+   "id": "C13",
+   "role": "CONFIRMED",
+   "U_score": "CORRECT",
+   "S_score": "MISSING",
+   "S_unverified_score": "CORRECT",
+   "S_fields_filled": 7,
+   "S_fields_verified": 3,
+   "S_unverified_fields": [
+    "value",
+    "groups",
+    "sample",
+    "design"
+   ]
+  },
+  {
+   "id": "C16",
+   "role": "CONFIRMED",
+   "U_score": "CORRECT",
+   "S_score": "MISSING",
+   "S_unverified_score": null,
+   "S_fields_filled": 7,
+   "S_fields_verified": 7,
+   "S_unverified_fields": []
+  },
+  {
+   "id": "C23",
+   "role": "CONFIRMED",
+   "U_score": "CORRECT",
+   "S_score": "CORRECT",
+   "S_unverified_score": null,
+   "S_fields_filled": 7,
+   "S_fields_verified": 7,
+   "S_unverified_fields": []
+  },
+  {
+   "id": "C24",
+   "role": "CONFIRMED",
+   "U_score": "CORRECT",
+   "S_score": "CORRECT",
+   "S_unverified_score": null,
+   "S_fields_filled": 7,
+   "S_fields_verified": 7,
+   "S_unverified_fields": []
+  },
+  {
+   "id": "C31",
+   "role": "CONFIRMED",
+   "U_score": "CORRECT",
+   "S_score": "MISSING",
+   "S_unverified_score": "CORRECT",
+   "S_fields_filled": 6,
+   "S_fields_verified": 1,
+   "S_unverified_fields": [
+    "value",
+    "groups",
+    "sample",
+    "time",
+    "design"
+   ]
+  },
+  {
+   "id": "C34",
+   "role": "CONFIRMED",
+   "U_score": "CORRECT",
+   "S_score": "CORRECT",
+   "S_unverified_score": null,
+   "S_fields_filled": 7,
+   "S_fields_verified": 7,
+   "S_unverified_fields": []
+  },
+  {
+   "id": "C48",
+   "role": "CONFIRMED",
+   "U_score": "CORRECT",
+   "S_score": "MISSING",
+   "S_unverified_score": null,
+   "S_fields_filled": 0,
+   "S_fields_verified": 0,
+   "S_unverified_fields": []
+  },
+  {
+   "id": "C50",
+   "role": "CONFIRMED",
+   "U_score": "MISSING",
+   "S_score": "MISSING",
+   "S_unverified_score": null,
+   "S_fields_filled": 0,
+   "S_fields_verified": 0,
+   "S_unverified_fields": []
+  },
+  {
+   "id": "C52",
+   "role": "CONFIRMED",
+   "U_score": "CORRECT",
+   "S_score": "MISSING",
+   "S_unverified_score": "CORRECT",
+   "S_fields_filled": 7,
+   "S_fields_verified": 6,
+   "S_unverified_fields": [
+    "design"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,503 @@
+{
+ "note": "POST-HOC; not used for the decision",
+ "rows": [
+  {
+   "id": "C06",
+   "role": "ERROR",
+   "S_posthoc": "CORRECT",
+   "fields": 14
+  },
+  {
+   "id": "C07",
+   "role": "ERROR",
+   "S_posthoc": "CORRECT",
+   "fields": 14
+  },
+  {
+   "id": "C14",
+   "role": "ERROR",
+   "S_posthoc": "MISSING",
+   "fields": 14
+  },
+  {
+   "id": "C19",
+   "role": "ERROR",
+   "S_posthoc": "CORRECT",
+   "fields": 14
+  },
+  {
+   "id": "C32",
+   "role": "ERROR",
+   "S_posthoc": "MISSING",
+   "fields": 14
+  },
+  {
+   "id": "X27",
+   "role": "ERROR",
+   "S_posthoc": "MISSING",
+   "fields": 14
+  },
+  {
+   "id": "C02",
+   "role": "CONFIRMED",
+   "S_posthoc": "CORRECT",
+   "fields": 14
+  },
+  {
+   "id": "C03",
+   "role": "CONFIRMED",
+   "S_posthoc": "CORRECT",
+   "fields": 14
+  },
+  {
+   "id": "C08",
+   "role": "CONFIRMED",
+   "S_posthoc": "CORRECT",
+   "fields": 14
+  },
+  {
+   "id": "C13",
+   "role": "CONFIRMED",
+   "S_posthoc": "MISSING",
+   "fields": 14
+  },
+  {
+   "id": "C16",
+   "role": "CONFIRMED",
+   "S_posthoc": "MISSING",
+   "fields": 14
+  },
+  {
+   "id": "C23",
+   "role": "CONFIRMED",
+   "S_posthoc": "CORRECT",
+   "fields": 14
+  },
+  {
+   "id": "C24",
+   "role": "CONFIRMED",
+   "S_posthoc": "CORRECT",
+   "fields": 14
+  },
+  {
+   "id": "C31",
+   "role": "CONFIRMED",
+   "S_posthoc": "MISSING",
+   "fields": 14
+  },
+  {
+   "id": "C34",
+   "role": "CONFIRMED",
+   "S_posthoc": "CORRECT",
+   "fields": 14
+  },
+  {
+   "id": "C48",
+   "role": "CONFIRMED",
+   "S_posthoc": "CORRECT",
+   "fields": 14
+  },
+  {
+   "id": "C50",
+   "role": "CONFIRMED",
+   "S_posthoc": "MISSING",
+   "fields": 14
+  },
+  {
+   "id": "C52",
+   "role": "CONFIRMED",
+   "S_posthoc": "MISSING",
+   "fields": 14
+  }
+ ],
+ "unverified": [
+  {
+   "id": "C07",
+   "field": "value",
+   "shingle_coverage": 0.8,
+   "quote": "> “Across teams, a criminal record reduces the likelihood of a callback or job offer by nearly 50 percent (28 vs. 15 percent).” > > “the magnitude of the criminal record penalty suffered by black appl"
+  },
+  {
+   "id": "C07",
+   "field": "sample",
+   "shingle_coverage": 0.66,
+   "quote": "> “The New York City Hiring Discrimination Study sent matched teams of testers to apply for 250 real entry-level jobs” > > “The testers were well-spoken, clean-shaven young men, ages twenty-two to twe"
+  },
+  {
+   "id": "C07",
+   "field": "place",
+   "shingle_coverage": 0.0,
+   "quote": "> “throughout New York City”"
+  },
+  {
+   "id": "C07",
+   "field": "time",
+   "shingle_coverage": 0.0,
+   "quote": "> “over nine months in 2004.”"
+  },
+  {
+   "id": "C07",
+   "field": "design",
+   "shingle_coverage": 0.71,
+   "quote": "> “They were matched on the basis of their verbal skills, interactional styles (level of eye-contact, demeanor, and verbosity), and physical attractiveness.” > > “Testers were assigned fictitious resu"
+  },
+  {
+   "id": "C14",
+   "field": "value",
+   "shingle_coverage": 0.0,
+   "quote": "“Black (N=249639)|11.90|247.36|0.018|148.60|−0.113|−2159.48|0.007|0.014” and “Not black (N=215280)|6.90|247.12|0.011|100.06|−0.212|−3828.32|0.017|0.000” and “Difference (*p*)|(0.20)|(0.99)|(0.68)|(0.9"
+  },
+  {
+   "id": "C14",
+   "field": "measure",
+   "shingle_coverage": 0.0,
+   "quote": "“Effect 5–9 years post filing” and “W2 earnings”"
+  },
+  {
+   "id": "C14",
+   "field": "groups",
+   "shingle_coverage": null,
+   "quote": "“Black” and “Not black”"
+  },
+  {
+   "id": "C14",
+   "field": "sample",
+   "shingle_coverage": 0.47,
+   "quote": "“All estimates are precision-weighted averages of effects in North Carolina and Ohio” and “Black (N=249639)” and “Not black (N=215280)”"
+  },
+  {
+   "id": "C32",
+   "field": "sample",
+   "shingle_coverage": 0.76,
+   "quote": "“The resulting dataset contains 47.8 million children across all cohorts 1980-1991.” “There are approximately 10 million children in the core sample and 44 million children in the extended sample.”"
+  },
+  {
+   "id": "C32",
+   "field": "time",
+   "shingle_coverage": 0.5,
+   "quote": "“We use data from federal income tax records spanning 1996-2012.” “were born between 1980-1991”"
+  },
+  {
+   "id": "X27",
+   "field": "value",
+   "shingle_coverage": 0.58,
+   "quote": "“Using this measure, there was an overall return of 220 times the investment. ((46,157.5 + 15,897.0)/282.7).”"
+  },
+  {
+   "id": "X27",
+   "field": "sample",
+   "shingle_coverage": 0.5,
+   "quote": "“The 450 firms reporting repatriation amounts” / “We identify lobbying expenditures likely related to the AJCA for 93.”"
+  },
+  {
+   "id": "X27",
+   "field": "design",
+   "shingle_coverage": 0.63,
+   "quote": "“(amount repatriated x 35% x 85%).” / “We gather the registration lobbying expense and lobbying activity from the semi-annual filings available online at http://sopr.senate.gov.” / “For most firms we "
+  },
+  {
+   "id": "C02",
+   "field": "groups",
+   "shingle_coverage": 0.0,
+   "quote": "“white adults (231 per 100,000)”"
+  },
+  {
+   "id": "C02",
+   "field": "sample",
+   "shingle_coverage": 0.52,
+   "quote": "“by dividing the estimated number of sentenced prisoners within each age group under jurisdiction on December 31, 2023, by the estimated number of U.S. residents in each age group”"
+  },
+  {
+   "id": "C02",
+   "field": "design",
+   "shingle_coverage": 0.67,
+   "quote": "“BJS multiplied the result by 100,000 and rounded to the nearest whole number.”"
+  },
+  {
+   "id": "C03",
+   "field": "value",
+   "shingle_coverage": 0.72,
+   "quote": "- “The jail incarceration rate for black U.S. residents was 552 per 100,000, 3.6 times the rate for white U.S. residents (155 per 100,000) at midyear 2023.” - “American Indian and Alaskan Native perso"
+  },
+  {
+   "id": "C13",
+   "field": "value",
+   "shingle_coverage": 0.72,
+   "quote": "- “The wage gap from incarceration is approximately U-shaped with respect to the black wage distribution.” - “Furthermore, the size of the black wage gap varies along the wage distribution; in percent"
+  },
+  {
+   "id": "C13",
+   "field": "groups",
+   "shingle_coverage": 0.76,
+   "quote": "- “formerly incarcerated blacks earn significantly lower wages than their similar-age siblings with no history of criminal justice contact” - “For whites and Latinos, no empirical evidence supports a "
+  },
+  {
+   "id": "C13",
+   "field": "sample",
+   "shingle_coverage": 0.7,
+   "quote": "- “The data used for this study come from the National Longitudinal Survey of Youth 1997 (NLSY97)” - “Despite the fact that this reduced the sample from 4,035 to 2,296, all results were replicated”"
+  },
+  {
+   "id": "C13",
+   "field": "design",
+   "shingle_coverage": 0.67,
+   "quote": "- “We estimate the unconditional quantile regression models with fixed effects for siblings.” - “Because wages differ considerably by race and ethnicity, separate models are estimated for white, Latin"
+  },
+  {
+   "id": "C31",
+   "field": "value",
+   "shingle_coverage": 0.48,
+   "quote": "“Includes people living in group quarters (such as college dorms, nursing homes, prisons, …) Includes people living in Remote Alaska areas” — the PES column gives “No” for both."
+  },
+  {
+   "id": "C31",
+   "field": "groups",
+   "shingle_coverage": 0.6,
+   "quote": "“Includes household population Includes people living in group quarters (such as college dorms, nursing homes, prisons, …) Includes people living in Remote Alaska areas”"
+  },
+  {
+   "id": "C31",
+   "field": "sample",
+   "shingle_coverage": 0.17,
+   "quote": "“Conduct a survey in sample blocks— independently of the census.”"
+  },
+  {
+   "id": "C31",
+   "field": "time",
+   "shingle_coverage": null,
+   "quote": "“2020 Post-Enumeration Survey”"
+  },
+  {
+   "id": "C31",
+   "field": "design",
+   "shingle_coverage": 0.53,
+   "quote": "“Match people in the PES independent survey with enumerations in the census to determine who was missed or counted in error.”"
+  },
+  {
+   "id": "C52",
+   "field": "design",
+   "shingle_coverage": 0.76,
+   "quote": "“For most firms we estimate the maximum amount that could have been spent related to the AJCA.” “Therefore, any bias in our estimated lobbying amounts is likely to overestimate amounts spent lobbying "
+  }
+ ],
+ "split_recheck": [
+  {
+   "id": "C07",
+   "field": "value",
+   "parts": 2,
+   "parts_verified": 2,
+   "unverified_parts": []
+  },
+  {
+   "id": "C07",
+   "field": "sample",
+   "parts": 2,
+   "parts_verified": 2,
+   "unverified_parts": []
+  },
+  {
+   "id": "C07",
+   "field": "place",
+   "parts": 1,
+   "parts_verified": 1,
+   "unverified_parts": []
+  },
+  {
+   "id": "C07",
+   "field": "time",
+   "parts": 1,
+   "parts_verified": 1,
+   "unverified_parts": []
+  },
+  {
+   "id": "C07",
+   "field": "design",
+   "parts": 5,
+   "parts_verified": 5,
+   "unverified_parts": []
+  },
+  {
+   "id": "C14",
+   "field": "value",
+   "parts": 3,
+   "parts_verified": 0,
+   "unverified_parts": [
+    "Black (N=249639)|11.90|247.36|0.018|148.60|−0.113|−2159.48|0.007|0.014",
+    "Not black (N=215280)|6.90|247.12|0.011|100.06|−0.212|−3828.32|0.017|0.000",
+    "Difference (*p*)|(0.20)|(0.99)|(0.68)|(0.90)|(0.16)|(0.23)|(0.51)|(0.24)|"
+   ]
+  },
+  {
+   "id": "C14",
+   "field": "measure",
+   "parts": 2,
+   "parts_verified": 2,
+   "unverified_parts": []
+  },
+  {
+   "id": "C14",
+   "field": "groups",
+   "parts": 1,
+   "parts_verified": 1,
+   "unverified_parts": []
+  },
+  {
+   "id": "C14",
+   "field": "sample",
+   "parts": 3,
+   "parts_verified": 3,
+   "unverified_parts": []
+  },
+  {
+   "id": "C32",
+   "field": "sample",
+   "parts": 2,
+   "parts_verified": 2,
+   "unverified_parts": []
+  },
+  {
+   "id": "C32",
+   "field": "time",
+   "parts": 2,
+   "parts_verified": 2,
+   "unverified_parts": []
+  },
+  {
+   "id": "X27",
+   "field": "value",
+   "parts": 1,
+   "parts_verified": 0,
+   "unverified_parts": [
+    "Using this measure, there was an overall return of 220 times the investment. ((46,157.5 + 15,897.0)/282.7)."
+   ]
+  },
+  {
+   "id": "X27",
+   "field": "sample",
+   "parts": 2,
+   "parts_verified": 2,
+   "unverified_parts": []
+  },
+  {
+   "id": "X27",
+   "field": "design",
+   "parts": 3,
+   "parts_verified": 3,
+   "unverified_parts": []
+  },
+  {
+   "id": "C02",
+   "field": "groups",
+   "parts": 1,
+   "parts_verified": 0,
+   "unverified_parts": [
+    "white adults (231 per 100,000)"
+   ]
+  },
+  {
+   "id": "C02",
+   "field": "sample",
+   "parts": 1,
+   "parts_verified": 0,
+   "unverified_parts": [
+    "by dividing the estimated number of sentenced prisoners within each age group under jurisdiction on December 31, 2023, by the estimated number of U.S."
+   ]
+  },
+  {
+   "id": "C02",
+   "field": "design",
+   "parts": 1,
+   "parts_verified": 0,
+   "unverified_parts": [
+    "BJS multiplied the result by 100,000 and rounded to the nearest whole number."
+   ]
+  },
+  {
+   "id": "C03",
+   "field": "value",
+   "parts": 3,
+   "parts_verified": 3,
+   "unverified_parts": []
+  },
+  {
+   "id": "C13",
+   "field": "value",
+   "parts": 4,
+   "parts_verified": 4,
+   "unverified_parts": []
+  },
+  {
+   "id": "C13",
+   "field": "groups",
+   "parts": 2,
+   "parts_verified": 2,
+   "unverified_parts": []
+  },
+  {
+   "id": "C13",
+   "field": "sample",
+   "parts": 2,
+   "parts_verified": 2,
+   "unverified_parts": []
+  },
+  {
+   "id": "C13",
+   "field": "design",
+   "parts": 4,
+   "parts_verified": 4,
+   "unverified_parts": []
+  },
+  {
+   "id": "C31",
+   "field": "value",
+   "parts": 1,
+   "parts_verified": 0,
+   "unverified_parts": [
+    "Includes people living in group quarters (such as college dorms, nursing homes, prisons, …) Includes people living in Remote Alaska areas"
+   ]
+  },
+  {
+   "id": "C31",
+   "field": "groups",
+   "parts": 1,
+   "parts_verified": 0,
+   "unverified_parts": [
+    "Includes household population Includes people living in group quarters (such as college dorms, nursing homes, prisons, …) Includes people living in Re"
+   ]
+  },
+  {
+   "id": "C31",
+   "field": "sample",
+   "parts": 1,
+   "parts_verified": 0,
+   "unverified_parts": [
+    "Conduct a survey in sample blocks— independently of the census."
+   ]
+  },
+  {
+   "id": "C31",
+   "field": "time",
+   "parts": 1,
+   "parts_verified": 0,
+   "unverified_parts": [
+    "2020 Post-Enumeration Survey"
+   ]
+  },
+  {
+   "id": "C31",
+   "field": "design",
+   "parts": 1,
+   "parts_verified": 0,
+   "unverified_parts": [
+    "Match people in the PES independent survey with enumerations in the census to determine who was missed or counted in error."
+   ]
+  },
+  {
+   "id": "C52",
+   "field": "design",
+   "parts": 3,
+   "parts_verified": 3,
+   "unverified_parts": []
+  }
+ ]
+}
