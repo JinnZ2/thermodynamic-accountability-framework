@@ -1,6 +1,6 @@
 # PR #88 conflict review - 2026-12-02
 
-Status: CLAIMED; canonical integration pending on this draft. This is a review of [original PR #88](https://github.com/JinnZ2/thermodynamic-accountability-framework/pull/88), not a whole-repository audit. The original PR and branch must remain unchanged. No merge is authorized here.
+Status: RESOLUTION_DRAFT; canonical integration preserves both EOF contributions. This is a review of [original PR #88](https://github.com/JinnZ2/thermodynamic-accountability-framework/pull/88), not a whole-repository audit. [Draft #101](https://github.com/JinnZ2/thermodynamic-accountability-framework/pull/101) was opened immediately after the claim commit, before the canonical append. The original PR and branch remain unchanged. Owner approval is pending; no merge is authorized here.
 
 ## Frozen sources
 
@@ -46,3 +46,9 @@ PROPOSED: Append only the exact original suffix, retain a named source copy and 
 OPEN: Owner approval for the agent-rules addition; final preservation, preflight and CI results pending.
 
 FALSIFIER: A newer main carries the exact note, any original-added byte is missing or altered, any pre-existing main byte changes, or another path is actually conflicted under the frozen merge command.
+
+## Integration update
+
+The proposed append is now present. The targeted local preservation check passes: `CLAUDE.md` equals the complete frozen main bytes plus the exact original 460-byte suffix; all 630 other pre-existing main files are unchanged byte-for-byte. All three full local source archives match their Git blob IDs and manifest SHA-256 hashes. The named suffix is unchanged and no scoped file contains conflict markers. `git diff --cached --check` and the staged chat-paste check passed; the latter has no Python files to check. The fallback preflight on the claim commit passed. Final-head preflight, resync and CI are recorded in the final draft body and assigned report, not inferred from this claim-time record.
+
+Canonical semantic choice between the EOF contributions: VOID. The first-push tracking-ref failure described in the source note is preserved, not independently reproduced. Owner approval remains OPEN because this is an agent-rules-file addition. No existing pinned/verbatim record, license, original PR or original branch was edited.
