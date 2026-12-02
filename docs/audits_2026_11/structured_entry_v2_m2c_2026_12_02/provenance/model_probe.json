@@ -1,0 +1,28 @@
+{
+  "status": "OBSERVED",
+  "date": "2026-12-02",
+  "purpose": "model-id availability probe through `pplx llm extract`, before preregistration; neutral input {\"text\":\"Alice works at Acme\"}, instruction 'extract people'; no source, measurand, key or arm prompt",
+  "results": {
+    "not-a-model": "error code auth: model not allowed",
+    "sonar": "auth: model not allowed",
+    "gpt-6-2-sol": "auth: model not allowed",
+    "gemini-4-carbon": "auth: model not allowed",
+    "claude-haiku-5": "auth: model not allowed",
+    "gpt-5-mini": "auth: model not allowed",
+    "gpt-6": "auth: model not allowed",
+    "gpt-6-2": "auth: model not allowed",
+    "gpt-6-luna-mini": "auth: model not allowed",
+    "kimi-k3": "auth: model not allowed",
+    "grok-4-7": "auth: model not allowed",
+    "deepseek-v4-pro": "auth: model not allowed",
+    "gemini-3-flash": "auth: model not allowed",
+    "gemini-neon": "auth: model not allowed",
+    "claude-fable-5-2": "auth: model not allowed",
+    "(no --model)": "result returned; served model id not reported (VOID)",
+    "gpt-6-luna": "result returned (excluded: #103's reader)",
+    "claude-sonnet-5-5": "first: code server 'additionalProperties must be explicitly set to false', retryable false; with additionalProperties false: result returned",
+    "claude-opus-5-5": "code server schema error (same as above); not re-probed",
+    "claude_sonnet_5_5": "code server schema error (alias accepted); not re-probed"
+  },
+  "note": "Raw stdout lines were read in the session but only these summaries are recorded here; the transport probe on the longest source is preserved verbatim in transport_probe_sonnet.json."
+}
