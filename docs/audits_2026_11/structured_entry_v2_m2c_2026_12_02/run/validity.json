@@ -1,0 +1,27 @@
+{
+  "status": "OBSERVED",
+  "planned_slots": 180,
+  "accounted_slots": 180,
+  "terminal_status_counts": {
+    "SUCCESS": 162,
+    "ERROR_UNCLASSIFIED": 18
+  },
+  "attempts_total": 180,
+  "retries_fired": 0,
+  "transport_error_slots": 18,
+  "stop_state": {
+    "set": false,
+    "reason": null,
+    "trigger_slot": null
+  },
+  "nonempty_success_each_arm": {
+    "U": 90,
+    "S": 72
+  },
+  "length_finishes_observed": 0,
+  "length_finish_observability": "VOID: transport exposes no finish_reason; only explicit length signals are counted",
+  "hashes_match": true,
+  "halted": false,
+  "valid": false,
+  "interpretation": "VOID: validity gate failed; literal scorer verdict retained"
+}
