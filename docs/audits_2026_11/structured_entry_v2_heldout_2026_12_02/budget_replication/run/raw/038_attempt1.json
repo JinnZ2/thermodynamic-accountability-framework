@@ -1,0 +1,47 @@
+{
+  "id": "resp_026a590afc9ad094006b10785373b88193997151949d3058ec",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "In 2025, the share of families with an unemployed person rose for White (5.0%), Black (9.0%), and Asian families (5.8%), while it was little changed for Hispanic families (7.7%); Black and Hispanic families remained more likely than White and Asian families to have an unemployed member.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null
+      }
+    }
+  ],
+  "created": 1796241491,
+  "model": "gpt-6-luna",
+  "object": "chat.completion",
+  "metadata": null,
+  "moderation": null,
+  "service_tier": null,
+  "system_fingerprint": "",
+  "usage": {
+    "completion_tokens": 108,
+    "prompt_tokens": 3,
+    "total_tokens": 2128,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": null,
+      "reasoning_tokens": 35,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cache_write_tokens": null,
+      "cached_tokens": null,
+      "image_tokens": null,
+      "text_tokens": null,
+      "cache_creation_input_tokens": 2017
+    },
+    "traffic_type": "on_demand"
+  }
+}

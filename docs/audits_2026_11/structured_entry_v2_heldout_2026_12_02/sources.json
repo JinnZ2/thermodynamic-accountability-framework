@@ -1,0 +1,50 @@
+{
+  "forbrn": {
+    "url": "https://www.bls.gov/news.release/forbrn.nr0.htm",
+    "acquired_utc": "2026-12-02T19:49:00Z/2026-12-02T19:52:00Z",
+    "acquisition": "Manus fetch full Markdown saved file, first fenced narrative block only; technical notes/tables excluded",
+    "snapshot": "source_snapshots/forbrn.md",
+    "source": "sources/forbrn.txt",
+    "sha256": "38189b02ffc32f8b2a033385726e39ab7bae7a66ce41b50f41ab59d7871b6c9c"
+  },
+  "union2": {
+    "url": "https://www.bls.gov/news.release/union2.htm",
+    "acquired_utc": "2026-12-02T19:49:00Z/2026-12-02T19:52:00Z",
+    "acquisition": "Manus fetch full Markdown saved file, first fenced narrative block only; technical notes/tables excluded",
+    "snapshot": "source_snapshots/union2.md",
+    "source": "sources/union2.txt",
+    "sha256": "9a96a1e36899276bfaedaccf1ff24b370de533a8ffbbf33880f14ba2bb82f314"
+  },
+  "disabl": {
+    "url": "https://www.bls.gov/news.release/disabl.htm",
+    "acquired_utc": "2026-12-02T19:49:00Z/2026-12-02T19:52:00Z",
+    "acquisition": "Manus fetch full Markdown saved file, first fenced narrative block only; technical notes/tables excluded",
+    "snapshot": "source_snapshots/disabl.md",
+    "source": "sources/disabl.txt",
+    "sha256": "bc9219330c67d95b37db2c727047dd677127db20397373b6ad53d57d064e404b"
+  },
+  "wkyeng": {
+    "url": "https://www.bls.gov/news.release/wkyeng.htm",
+    "acquired_utc": "2026-12-02T19:49:00Z/2026-12-02T19:52:00Z",
+    "acquisition": "Manus fetch full Markdown saved file, first fenced narrative block only; technical notes/tables excluded",
+    "snapshot": "source_snapshots/wkyeng.md",
+    "source": "sources/wkyeng.txt",
+    "sha256": "efe1e3b2c11ceb706c5eea9850dc97947979251a8c3554b74072fc91e24c5fb6"
+  },
+  "work": {
+    "url": "https://www.bls.gov/news.release/work.htm",
+    "acquired_utc": "2026-12-02T19:49:00Z/2026-12-02T19:52:00Z",
+    "acquisition": "Manus fetch full Markdown saved file, first fenced narrative block only; technical notes/tables excluded",
+    "snapshot": "source_snapshots/work.md",
+    "source": "sources/work.txt",
+    "sha256": "891a599ee057058700d3bba3081828b184d036eb24c58d6af2c1086b64fba81d"
+  },
+  "famee": {
+    "url": "https://www.bls.gov/news.release/famee.htm",
+    "acquired_utc": "2026-12-02T19:49:00Z/2026-12-02T19:52:00Z",
+    "acquisition": "Manus fetch full Markdown saved file, first fenced narrative block only; technical notes/tables excluded",
+    "snapshot": "source_snapshots/famee.md",
+    "source": "sources/famee.txt",
+    "sha256": "50fddef5a241f79b4f7aca168a8c858e11cd9ac70cdadf26ec698f175fb741c7"
+  }
+}
