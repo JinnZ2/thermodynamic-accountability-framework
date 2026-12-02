@@ -1,0 +1,816 @@
+{
+  "status": "PROPOSED_FROZEN_ENTRY_SET",
+  "items": [
+    {
+      "id": "M2B-01",
+      "stratum": "MAIN",
+      "sentence_status": "OBSERVED",
+      "keys_status": "DERIVED",
+      "measurand_status": "PROPOSED",
+      "url": "https://www.bls.gov/news.release/youth.nr0.htm",
+      "measurand": "the seasonal change in the number without jobs",
+      "pool_index": 34,
+      "source_key": "youth",
+      "sentence": "from april to july 2026, the number of unemployed youth rose by 322000 to 2.1 million.",
+      "key_value": [
+        "2.1"
+      ],
+      "key_scope": [
+        [
+          "youth"
+        ],
+        [
+          "2026"
+        ]
+      ],
+      "key_wrong": []
+    },
+    {
+      "id": "M2B-02",
+      "stratum": "MAIN",
+      "sentence_status": "OBSERVED",
+      "keys_status": "DERIVED",
+      "measurand_status": "PROPOSED",
+      "url": "https://www.bls.gov/news.release/youth.nr0.htm",
+      "measurand": "the summertime jobless rate and its year-over-year change",
+      "pool_index": 36,
+      "source_key": "youth",
+      "sentence": "(see tables 1 and 2.) the youth unemployment rate, at 9.1 percent in july 2026, was 1.7 percentage points lower than the rate in july 2025 (10.8 percent).",
+      "key_value": [
+        "9.1"
+      ],
+      "key_scope": [
+        [
+          "youth"
+        ],
+        [
+          "2025",
+          "2026"
+        ]
+      ],
+      "key_wrong": []
+    },
+    {
+      "id": "M2B-03",
+      "stratum": "MAIN",
+      "sentence_status": "OBSERVED",
+      "keys_status": "DERIVED",
+      "measurand_status": "PROPOSED",
+      "url": "https://www.bls.gov/news.release/youth.nr0.htm",
+      "measurand": "how employment-population ratios differ across racial and ethnic categories",
+      "pool_index": 30,
+      "source_key": "youth",
+      "sentence": "white youth were more likely to be employed (56.4 percent) than were black (46.9 percent), asian (42.2 percent), or hispanic (51.2 percent) youth.",
+      "key_value": [
+        "56.4"
+      ],
+      "key_scope": [
+        [
+          "african american",
+          "black"
+        ],
+        [
+          "white"
+        ],
+        [
+          "hispanic",
+          "latino"
+        ],
+        [
+          "asian"
+        ],
+        [
+          "youth"
+        ]
+      ],
+      "key_wrong": []
+    },
+    {
+      "id": "M2B-04",
+      "stratum": "MAIN",
+      "sentence_status": "OBSERVED",
+      "keys_status": "DERIVED",
+      "measurand_status": "PROPOSED",
+      "url": "https://www.bls.gov/news.release/youth.nr0.htm",
+      "measurand": "the industry distribution of employment outside the largest sector",
+      "pool_index": 31,
+      "source_key": "youth",
+      "sentence": "an additional 18 percent of employed youth worked in the retail trade industry, and 14 percent worked in education and health services.",
+      "key_value": [
+        "18"
+      ],
+      "key_scope": [
+        [
+          "youth"
+        ]
+      ],
+      "key_wrong": []
+    },
+    {
+      "id": "M2B-05",
+      "stratum": "MAIN",
+      "sentence_status": "OBSERVED",
+      "keys_status": "DERIVED",
+      "measurand_status": "PROPOSED",
+      "url": "https://www.bls.gov/news.release/hsgec.nr0.htm",
+      "measurand": "how participation outside school differs by educational attainment and sex",
+      "pool_index": 52,
+      "source_key": "hsgec",
+      "sentence": "(see table 2.) labor force participation rates for young men and young women not enrolled in school were highest for those with a bachelor's degree or higher (91.9 percent and 93.7 percent, respectively) and lowest for young men and young women with less than a high school diploma (60.8 percent and 48.5 percent, respectively).",
+      "key_value": [
+        "91.9"
+      ],
+      "key_scope": [
+        [
+          "male",
+          "men"
+        ],
+        [
+          "female",
+          "women"
+        ]
+      ],
+      "key_wrong": []
+    },
+    {
+      "id": "M2B-06",
+      "stratum": "MAIN",
+      "sentence_status": "OBSERVED",
+      "keys_status": "DERIVED",
+      "measurand_status": "PROPOSED",
+      "url": "https://www.bls.gov/news.release/tenure.nr0.htm",
+      "measurand": "median employee tenure by sex and its change over time",
+      "pool_index": 1,
+      "source_key": "tenure",
+      "sentence": "demographic characteristics in january 2026, median employee tenure (the point at which half of all workers had more tenure and half had less tenure) for men was 4.3 years, up from 4.2 years in january 2024.",
+      "key_value": [
+        "4.3"
+      ],
+      "key_scope": [
+        [
+          "male",
+          "men"
+        ],
+        [
+          "worker"
+        ],
+        [
+          "2024",
+          "2026"
+        ]
+      ],
+      "key_wrong": [
+        "women"
+      ]
+    },
+    {
+      "id": "M2B-07",
+      "stratum": "MAIN",
+      "sentence_status": "OBSERVED",
+      "keys_status": "DERIVED",
+      "measurand_status": "PROPOSED",
+      "url": "https://www.bls.gov/news.release/hsgec.nr0.htm",
+      "measurand": "labor force participation outside school by sex",
+      "pool_index": 51,
+      "source_key": "hsgec",
+      "sentence": "among youth not enrolled in school in october 2024, young men continued to be more likely than young women to participate in the labor force (80.6 percent, compared with 76.1 percent).",
+      "key_value": [
+        "80.6"
+      ],
+      "key_scope": [
+        [
+          "male",
+          "men"
+        ],
+        [
+          "female",
+          "women"
+        ],
+        [
+          "youth"
+        ],
+        [
+          "2024"
+        ]
+      ],
+      "key_wrong": []
+    },
+    {
+      "id": "M2B-08",
+      "stratum": "MAIN",
+      "sentence_status": "OBSERVED",
+      "keys_status": "DERIVED",
+      "measurand_status": "PROPOSED",
+      "url": "https://www.bls.gov/news.release/youth.nr0.htm",
+      "measurand": "the leading employment industries for the racial group whose top industry is not leisure and hospitality",
+      "pool_index": 33,
+      "source_key": "youth",
+      "sentence": "by contrast, the shares of asian youth employment were highest in education and health services (22 percent) and in leisure and hospitality (20 percent).",
+      "key_value": [
+        "22"
+      ],
+      "key_scope": [
+        [
+          "asian"
+        ],
+        [
+          "youth"
+        ]
+      ],
+      "key_wrong": []
+    },
+    {
+      "id": "M2B-09",
+      "stratum": "MAIN",
+      "sentence_status": "OBSERVED",
+      "keys_status": "DERIVED",
+      "measurand_status": "PROPOSED",
+      "url": "https://www.bls.gov/news.release/tenure.nr0.htm",
+      "measurand": "the contrast in median employee tenure between sectors",
+      "pool_index": 13,
+      "source_key": "tenure",
+      "sentence": "(see table 4.) industry in january 2026, wage and salary workers in the public sector had a median tenure of 5.6 years, considerably higher than the median for private-sector employees (3.9 years).",
+      "key_value": [
+        "5.6"
+      ],
+      "key_scope": [
+        [
+          "worker"
+        ],
+        [
+          "2026"
+        ]
+      ],
+      "key_wrong": []
+    },
+    {
+      "id": "M2B-10",
+      "stratum": "MAIN",
+      "sentence_status": "OBSERVED",
+      "keys_status": "DERIVED",
+      "measurand_status": "PROPOSED",
+      "url": "https://www.bls.gov/news.release/hsgec.nr0.htm",
+      "measurand": "labor force participation among recent graduates enrolled in college, by sex",
+      "pool_index": 43,
+      "source_key": "hsgec",
+      "sentence": "the participation rates for male and female graduates enrolled in college were 43.1 percent and 39.9 percent, respectively.",
+      "key_value": [
+        "43.1"
+      ],
+      "key_scope": [
+        [
+          "male",
+          "men"
+        ],
+        [
+          "female",
+          "women"
+        ]
+      ],
+      "key_wrong": []
+    },
+    {
+      "id": "M2B-11",
+      "stratum": "MAIN",
+      "sentence_status": "OBSERVED",
+      "keys_status": "DERIVED",
+      "measurand_status": "PROPOSED",
+      "url": "https://www.bls.gov/news.release/hsgec.nr0.htm",
+      "measurand": "jobless rates outside school for people without a high school diploma, by sex",
+      "pool_index": 54,
+      "source_key": "hsgec",
+      "sentence": "among those not-enrolled youth who did not have a high school diploma, unemployment rates were 17.7 percent for young men and 7.1 percent for young women.",
+      "key_value": [
+        "17.7"
+      ],
+      "key_scope": [
+        [
+          "male",
+          "men"
+        ],
+        [
+          "female",
+          "women"
+        ],
+        [
+          "youth"
+        ]
+      ],
+      "key_wrong": []
+    },
+    {
+      "id": "M2B-12",
+      "stratum": "MAIN",
+      "sentence_status": "OBSERVED",
+      "keys_status": "DERIVED",
+      "measurand_status": "PROPOSED",
+      "url": "https://www.bls.gov/news.release/youth.nr0.htm",
+      "measurand": "the seasonal change in the number with jobs",
+      "pool_index": 27,
+      "source_key": "youth",
+      "sentence": "between april and july, the number of employed youth rose by 1.8 million, or 9.1 percent.",
+      "key_value": [
+        "1.8"
+      ],
+      "key_scope": [
+        [
+          "youth"
+        ]
+      ],
+      "key_wrong": []
+    },
+    {
+      "id": "M2B-13",
+      "stratum": "MAIN",
+      "sentence_status": "OBSERVED",
+      "keys_status": "DERIVED",
+      "measurand_status": "PROPOSED",
+      "url": "https://www.bls.gov/news.release/tenure.nr0.htm",
+      "measurand": "median employee tenure by educational attainment, by sex",
+      "pool_index": 12,
+      "source_key": "tenure",
+      "sentence": "for men age 25 and over, the median tenure for workers with less than a high school diploma was 4.7 years, less than the median for those with an associate degree (5.3 years) and college graduates (5.2 years).",
+      "key_value": [
+        "4.7"
+      ],
+      "key_scope": [
+        [
+          "male",
+          "men"
+        ],
+        [
+          "worker"
+        ]
+      ],
+      "key_wrong": [
+        "women"
+      ]
+    },
+    {
+      "id": "M2B-14",
+      "stratum": "MAIN",
+      "sentence_status": "OBSERVED",
+      "keys_status": "DERIVED",
+      "measurand_status": "PROPOSED",
+      "url": "https://www.bls.gov/news.release/hsgec.nr0.htm",
+      "measurand": "the jobless rate for people not enrolled in school",
+      "pool_index": 53,
+      "source_key": "hsgec",
+      "sentence": "the unemployment rate for youth ages 16 to 24 not enrolled in school, at 9.7 percent in october 2024, changed little over the year.",
+      "key_value": [
+        "9.7"
+      ],
+      "key_scope": [
+        [
+          "youth"
+        ],
+        [
+          "2024"
+        ]
+      ],
+      "key_wrong": []
+    },
+    {
+      "id": "M2B-15",
+      "stratum": "MAIN",
+      "sentence_status": "OBSERVED",
+      "keys_status": "DERIVED",
+      "measurand_status": "PROPOSED",
+      "url": "https://www.bls.gov/news.release/tenure.nr0.htm",
+      "measurand": "the share with long tenure, by sex",
+      "pool_index": 4,
+      "source_key": "tenure",
+      "sentence": "(see table 1.) among men age 25 years and over, 31.1 percent of wage and salary workers had 10 years or more of tenure with their current employer in january 2026, higher than the figure for women (29.0 percent).",
+      "key_value": [
+        "31.1"
+      ],
+      "key_scope": [
+        [
+          "male",
+          "men"
+        ],
+        [
+          "female",
+          "women"
+        ],
+        [
+          "worker"
+        ],
+        [
+          "2026"
+        ]
+      ],
+      "key_wrong": []
+    },
+    {
+      "id": "M2B-16",
+      "stratum": "MAIN",
+      "sentence_status": "OBSERVED",
+      "keys_status": "DERIVED",
+      "measurand_status": "PROPOSED",
+      "url": "https://www.bls.gov/news.release/tenure.nr0.htm",
+      "measurand": "the industry with the shortest median tenure",
+      "pool_index": 16,
+      "source_key": "tenure",
+      "sentence": "by contrast, workers in leisure and hospitality had the lowest median tenure (2.4 years).",
+      "key_value": [
+        "2.4"
+      ],
+      "key_scope": [
+        [
+          "worker"
+        ]
+      ],
+      "key_wrong": []
+    },
+    {
+      "id": "M2B-17",
+      "stratum": "MAIN",
+      "sentence_status": "OBSERVED",
+      "keys_status": "DERIVED",
+      "measurand_status": "PROPOSED",
+      "url": "https://www.bls.gov/news.release/tenure.nr0.htm",
+      "measurand": "the shortest median tenure within service occupations",
+      "pool_index": 19,
+      "source_key": "tenure",
+      "sentence": "among employees working in service occupations, workers in food preparation and serving related occupations (2.2 years) and personal care and service occupations (2.8 years) had the lowest median tenure.",
+      "key_value": [
+        "2.2"
+      ],
+      "key_scope": [
+        [
+          "worker"
+        ]
+      ],
+      "key_wrong": []
+    },
+    {
+      "id": "M2B-18",
+      "stratum": "MAIN",
+      "sentence_status": "OBSERVED",
+      "keys_status": "DERIVED",
+      "measurand_status": "PROPOSED",
+      "url": "https://www.bls.gov/news.release/hsgec.nr0.htm",
+      "measurand": "jobless rates outside school for degree holders, by sex",
+      "pool_index": 55,
+      "source_key": "hsgec",
+      "sentence": "the jobless rates of young men and young women with at least a bachelor's degree were 7.9 percent and 7.3 percent, respectively.",
+      "key_value": [
+        "7.9"
+      ],
+      "key_scope": [
+        [
+          "male",
+          "men"
+        ],
+        [
+          "female",
+          "women"
+        ]
+      ],
+      "key_wrong": []
+    },
+    {
+      "id": "M2B-19",
+      "stratum": "MAIN",
+      "sentence_status": "OBSERVED",
+      "keys_status": "DERIVED",
+      "measurand_status": "PROPOSED",
+      "url": "https://www.bls.gov/news.release/youth.nr0.htm",
+      "measurand": "labor force participation rates across racial and ethnic categories",
+      "pool_index": 26,
+      "source_key": "youth",
+      "sentence": "the participation rates for white (61.5 percent), black (53.3 percent), asian (47.4 percent), and hispanic (56.2 percent) youth were little changed over the year.",
+      "key_value": [
+        "61.5"
+      ],
+      "key_scope": [
+        [
+          "african american",
+          "black"
+        ],
+        [
+          "white"
+        ],
+        [
+          "hispanic",
+          "latino"
+        ],
+        [
+          "asian"
+        ],
+        [
+          "youth"
+        ]
+      ],
+      "key_wrong": []
+    },
+    {
+      "id": "M2B-20",
+      "stratum": "MAIN",
+      "sentence_status": "OBSERVED",
+      "keys_status": "DERIVED",
+      "measurand_status": "PROPOSED",
+      "url": "https://www.bls.gov/news.release/hsgec.nr0.htm",
+      "measurand": "labor force participation for high school students, by sex",
+      "pool_index": 46,
+      "source_key": "hsgec",
+      "sentence": "the participation rates for male and female high school students were similar, at 21.2 percent and 23.5 percent, respectively.",
+      "key_value": [
+        "21.2"
+      ],
+      "key_scope": [
+        [
+          "male",
+          "men"
+        ],
+        [
+          "female",
+          "women"
+        ]
+      ],
+      "key_wrong": []
+    },
+    {
+      "id": "M2B-21",
+      "stratum": "MAIN",
+      "sentence_status": "OBSERVED",
+      "keys_status": "DERIVED",
+      "measurand_status": "PROPOSED",
+      "url": "https://www.bls.gov/news.release/tenure.nr0.htm",
+      "measurand": "the share of short-tenured employees in the racial and ethnic categories described as having higher proportions",
+      "pool_index": 10,
+      "source_key": "tenure",
+      "sentence": "the percentages of short-tenured workers who were black or hispanic were higher, at 25.0 percent and 24.2 percent, respectively.",
+      "key_value": [
+        "25.0"
+      ],
+      "key_scope": [
+        [
+          "african american",
+          "black"
+        ],
+        [
+          "hispanic",
+          "latino"
+        ],
+        [
+          "worker"
+        ]
+      ],
+      "key_wrong": [
+        "white"
+      ]
+    },
+    {
+      "id": "M2B-22",
+      "stratum": "MAIN",
+      "sentence_status": "OBSERVED",
+      "keys_status": "DERIVED",
+      "measurand_status": "PROPOSED",
+      "url": "https://www.bls.gov/news.release/hsgec.nr0.htm",
+      "measurand": "the labor force participation rate for people enrolled in school and its change over time",
+      "pool_index": 44,
+      "source_key": "hsgec",
+      "sentence": "the labor force participation rate for youth enrolled in school, at 36.9 percent, was little changed from october 2023 to october 2024.",
+      "key_value": [
+        "36.9"
+      ],
+      "key_scope": [
+        [
+          "youth"
+        ],
+        [
+          "2023",
+          "2024"
+        ]
+      ],
+      "key_wrong": []
+    },
+    {
+      "id": "M2B-23",
+      "stratum": "MAIN",
+      "sentence_status": "OBSERVED",
+      "keys_status": "DERIVED",
+      "measurand_status": "PROPOSED",
+      "url": "https://www.bls.gov/news.release/hsgec.nr0.htm",
+      "measurand": "jobless rates outside school across racial and ethnic categories",
+      "pool_index": 56,
+      "source_key": "hsgec",
+      "sentence": "among youth not enrolled in school, the unemployment rates were 13.6 percent for people who are black or african american, 13.6 percent for people who are asian, 9.8 percent for people who are hispanic or latino, and 8.7 percent for those who are white.",
+      "key_value": [
+        "13.6"
+      ],
+      "key_scope": [
+        [
+          "african american",
+          "black"
+        ],
+        [
+          "white"
+        ],
+        [
+          "hispanic",
+          "latino"
+        ],
+        [
+          "hispanic",
+          "latino"
+        ],
+        [
+          "asian"
+        ],
+        [
+          "youth"
+        ]
+      ],
+      "key_wrong": []
+    },
+    {
+      "id": "M2B-24",
+      "stratum": "MAIN",
+      "sentence_status": "OBSERVED",
+      "keys_status": "DERIVED",
+      "measurand_status": "PROPOSED",
+      "url": "https://www.bls.gov/news.release/tenure.nr0.htm",
+      "measurand": "short-tenure shares at the youngest and older ages",
+      "pool_index": 8,
+      "source_key": "tenure",
+      "sentence": "for example, in january 2026, 74.1 percent of 16- to 19-year-olds had tenure of 12 months or less with their current employer, compared with 9.2 percent of workers ages 55 to 64.",
+      "key_value": [
+        "74.1"
+      ],
+      "key_scope": [
+        [
+          "worker"
+        ],
+        [
+          "2026"
+        ]
+      ],
+      "key_wrong": []
+    },
+    {
+      "id": "M2B-25",
+      "stratum": "MAIN",
+      "sentence_status": "OBSERVED",
+      "keys_status": "DERIVED",
+      "measurand_status": "PROPOSED",
+      "url": "https://www.bls.gov/news.release/tenure.nr0.htm",
+      "measurand": "median employee tenure by educational attainment, by sex",
+      "pool_index": 11,
+      "source_key": "tenure",
+      "sentence": "(see table 3.) among women age 25 and over, those with less than a high school diploma had lower median tenure (4.1 years) in january 2026 than associate degree holders (4.7 years) and college graduates (4.9 years).",
+      "key_value": [
+        "4.1"
+      ],
+      "key_scope": [
+        [
+          "female",
+          "women"
+        ],
+        [
+          "2026"
+        ]
+      ],
+      "key_wrong": [
+        "men"
+      ]
+    },
+    {
+      "id": "M2B-26",
+      "stratum": "MAIN",
+      "sentence_status": "OBSERVED",
+      "keys_status": "DERIVED",
+      "measurand_status": "PROPOSED",
+      "url": "https://www.bls.gov/news.release/youth.nr0.htm",
+      "measurand": "employment-population ratios by sex",
+      "pool_index": 29,
+      "source_key": "youth",
+      "sentence": "(see tables 1 and 2.) in july 2026, the employment-population ratio for young men (55.7 percent) remained higher than the ratio for young women (51.8 percent).",
+      "key_value": [
+        "55.7"
+      ],
+      "key_scope": [
+        [
+          "male",
+          "men"
+        ],
+        [
+          "female",
+          "women"
+        ],
+        [
+          "2026"
+        ]
+      ],
+      "key_wrong": []
+    },
+    {
+      "id": "M2B-27",
+      "stratum": "MAIN",
+      "sentence_status": "OBSERVED",
+      "keys_status": "DERIVED",
+      "measurand_status": "PROPOSED",
+      "url": "https://www.bls.gov/news.release/tenure.nr0.htm",
+      "measurand": "median employee tenure across levels of government",
+      "pool_index": 14,
+      "source_key": "tenure",
+      "sentence": "within the public sector, federal government employees had a higher median tenure at 7.0 years than state (5.4 years) and local government (5.4 years) employees.",
+      "key_value": [
+        "7.0"
+      ],
+      "key_scope": [
+        [
+          "state"
+        ],
+        [
+          "federal"
+        ],
+        [
+          "local"
+        ]
+      ],
+      "key_wrong": []
+    },
+    {
+      "id": "M2B-28",
+      "stratum": "MAIN",
+      "sentence_status": "OBSERVED",
+      "keys_status": "DERIVED",
+      "measurand_status": "PROPOSED",
+      "url": "https://www.bls.gov/news.release/youth.nr0.htm",
+      "measurand": "labor force participation rates by sex",
+      "pool_index": 24,
+      "source_key": "youth",
+      "sentence": "(the labor force participation rate is the proportion of the civilian noninstitutional population that is working or actively looking for work.) (see table 2.) the july 2026 labor force participation rates for 16- to 24-year-old men (61.1 percent) and women (57.2 percent) were little changed over the year.",
+      "key_value": [
+        "61.1"
+      ],
+      "key_scope": [
+        [
+          "male",
+          "men"
+        ],
+        [
+          "female",
+          "women"
+        ],
+        [
+          "2026"
+        ]
+      ],
+      "key_wrong": []
+    },
+    {
+      "id": "M2B-29",
+      "stratum": "MAIN",
+      "sentence_status": "OBSERVED",
+      "keys_status": "DERIVED",
+      "measurand_status": "PROPOSED",
+      "url": "https://www.bls.gov/news.release/hsgec.nr0.htm",
+      "measurand": "employment among recent bachelor's degree recipients, by sex",
+      "pool_index": 57,
+      "source_key": "hsgec",
+      "sentence": "among recent bachelor's degree recipients, 66.7 percent of men were employed, compared with 71.5 percent of women.",
+      "key_value": [
+        "66.7"
+      ],
+      "key_scope": [
+        [
+          "male",
+          "men"
+        ],
+        [
+          "female",
+          "women"
+        ]
+      ],
+      "key_wrong": []
+    },
+    {
+      "id": "M2B-30",
+      "stratum": "MAIN",
+      "sentence_status": "OBSERVED",
+      "keys_status": "DERIVED",
+      "measurand_status": "PROPOSED",
+      "url": "https://www.bls.gov/news.release/youth.nr0.htm",
+      "measurand": "the summertime labor force participation rate",
+      "pool_index": 23,
+      "source_key": "youth",
+      "sentence": "(see table 1.) the labor force participation rate for all youth was 59.1 percent in july 2026, little different from a year earlier (59.5 percent).",
+      "key_value": [
+        "59.1"
+      ],
+      "key_scope": [
+        [
+          "youth"
+        ],
+        [
+          "2026"
+        ]
+      ],
+      "key_wrong": []
+    }
+  ]
+}
