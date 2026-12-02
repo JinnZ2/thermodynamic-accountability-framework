@@ -1,0 +1,22 @@
+OBSERVED: 2026-12-02T21:09:40Z at commit 989f1b6a02822939385c9718a194555e317f3346; Python 3.14.8; no reader call
+OBSERVED input checks: {"status": "OBSERVED", "hashes_match": true, "entries": 30, "planned_slots": 180}
+test_RT01_body_concurrency_error_retryable (tests.test_retry_fixtures.RetryFixtures.test_RT01_body_concurrency_error_retryable) ... ok
+test_RT02_http_429_exception_retryable (tests.test_retry_fixtures.RetryFixtures.test_RT02_http_429_exception_retryable) ... ok
+test_RT03_fatal_budget_stops_globally (tests.test_retry_fixtures.RetryFixtures.test_RT03_fatal_budget_stops_globally) ... ok
+test_RT03b_platform_model_not_allowed_fatal (tests.test_retry_fixtures.RetryFixtures.test_RT03b_platform_model_not_allowed_fatal) ... ok
+test_RT04_successful_empty_no_retry (tests.test_retry_fixtures.RetryFixtures.test_RT04_successful_empty_no_retry) ... ok
+test_RT05_successful_truncated_no_retry (tests.test_retry_fixtures.RetryFixtures.test_RT05_successful_truncated_no_retry) ... ok
+test_RT06_unknown_body_error_unclassified_preserved (tests.test_retry_fixtures.RetryFixtures.test_RT06_unknown_body_error_unclassified_preserved) ... ok
+test_RT07_global_stop_during_pending_retry (tests.test_retry_fixtures.RetryFixtures.test_RT07_global_stop_during_pending_retry) ... ok
+test_RT08_retry_exhaustion_keeps_both_attempts (tests.test_retry_fixtures.RetryFixtures.test_RT08_retry_exhaustion_keeps_both_attempts) ... ok
+test_RT09_config_controls_attempt_limit (tests.test_retry_fixtures.RetryFixtures.test_RT09_config_controls_attempt_limit) ... ok
+test_RT10_bounded_backoff_recovers_capacity_limited_transport (tests.test_retry_fixtures.RetryFixtures.test_RT10_bounded_backoff_recovers_capacity_limited_transport) ... ok
+test_cli_error_shape_is_exception_path (tests.test_retry_fixtures.TransportParserFixture.test_cli_error_shape_is_exception_path) ... ok
+test_model_not_allowed_shape_is_fatal (tests.test_retry_fixtures.TransportParserFixture.test_model_not_allowed_shape_is_fatal) ... ok
+test_schema_server_error_is_unclassified_not_transient (tests.test_retry_fixtures.TransportParserFixture.test_schema_server_error_is_unclassified_not_transient) ... ok
+test_success_shape (tests.test_retry_fixtures.TransportParserFixture.test_success_shape) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.008s
+
+OK
