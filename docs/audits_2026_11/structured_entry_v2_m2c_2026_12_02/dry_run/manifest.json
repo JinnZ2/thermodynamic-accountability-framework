@@ -1,0 +1,83 @@
+{
+  "status": "OBSERVED",
+  "mode": "dry_run",
+  "runner_commit_sha": "4842711d98f105980d3b431427edbe0ca101b092",
+  "prereg_file_sha256": {
+    "PREREGISTRATION.md": "35114982c6526896cd652b1ae50b67a4a865ad53dff0321d6cce98ac35190b51",
+    "config.json": "512e4a22dbfce4ea5d280ff68bdc3d68297083e4c9d4aa3f962ae817a0646143",
+    "retry_policy.py": "9f5c477420cbb86e2bf4ed6df52c4512ca8febbceefd3d9fd9f864860ebbbfc3",
+    "run_experiment.py": "a5809e46af6595cb9840625862620068421f4b5c65006f6df37a087a95e54f30",
+    "tests/test_retry_fixtures.py": "cdafb365af41be9fd4202dea46f82b5f896d48377aaf72fbd1d9141ab0b8b3fc"
+  },
+  "started_utc": "2026-12-02T21:09:45.218140+00:00",
+  "python": "3.14.8",
+  "reader": {
+    "model": "claude-sonnet-5-5",
+    "operator": "Perplexity Computer (perplexity.ai) cloud sandbox; platform CLI `pplx llm extract` (one JSONL line per invocation)",
+    "substitution": "new-reader test, not a replication of #103 (gpt-6-luna) or #99",
+    "max_tokens": 1600,
+    "timeout_seconds": 180,
+    "reasoning_effort": "VOID: not settable through this transport",
+    "instruction_suffix": "\n\nThe user message is in the field reader_input. Put your complete answer text, exactly as you would write it, in the field answer.",
+    "input_field": "reader_input",
+    "output_schema": {
+      "type": "object",
+      "properties": {
+        "answer": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "answer"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "concurrency": 1,
+  "retry_policy": {
+    "max_retries": 1,
+    "backoff_seconds": 30,
+    "backoff_multiplier": 2,
+    "backoff_max_seconds": 60,
+    "fatal_http_status": [
+      400,
+      401,
+      403,
+      404
+    ],
+    "fatal_codes": [
+      "auth"
+    ],
+    "fatal_tokens": [
+      "budget",
+      "insufficient",
+      "unsupported",
+      "unauthorized",
+      "invalid session",
+      "blocked",
+      "not ready",
+      "not allowed"
+    ],
+    "transient_http_status": [
+      408,
+      409,
+      429
+    ],
+    "transient_http_status_min_5xx": 500,
+    "transient_exception_types": [
+      "TimeoutExpired",
+      "APITimeoutError",
+      "APIConnectionError",
+      "ConnectionError"
+    ],
+    "transient_tokens": [
+      "concurren",
+      "limit",
+      "timeout",
+      "temporar",
+      "overload"
+    ]
+  },
+  "finished_utc": "2026-12-02T21:10:30.921651+00:00",
+  "passed": true
+}
