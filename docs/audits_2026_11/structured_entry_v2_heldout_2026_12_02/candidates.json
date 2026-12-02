@@ -1,0 +1,2521 @@
+{
+  "seed": 20261202,
+  "candidates": [
+    {
+      "source_key": "famee",
+      "url": "https://www.bls.gov/news.release/famee.htm",
+      "sentence": "among mothers who had children under age 3, the unemployment rate for those with other marital statuses was more than three times higher than that for married mothers (8.9 percent versus 2.5 percent).",
+      "key_value": [
+        "8.9"
+      ],
+      "key_scope": [
+        [
+          "child",
+          "children"
+        ]
+      ],
+      "key_wrong": [
+        "parents"
+      ],
+      "order": 0,
+      "status": "SELECTED"
+    },
+    {
+      "source_key": "forbrn",
+      "url": "https://www.bls.gov/news.release/forbrn.nr0.htm",
+      "sentence": "foreign-born workers were less likely than native-born workers to be employed in management, professional, and related occupations (36.8 percent versus 45.2 percent) and in sales and office occupations (13.6 percent versus 19.9 percent).",
+      "key_value": [
+        "36.8"
+      ],
+      "key_scope": [
+        [
+          "worker"
+        ]
+      ],
+      "key_wrong": [],
+      "order": 1,
+      "status": "SELECTED"
+    },
+    {
+      "source_key": "forbrn",
+      "url": "https://www.bls.gov/news.release/forbrn.nr0.htm",
+      "sentence": "the rate for native-born men (65.8 percent) was little changed over the year, while the rate for native-born women declined to 57.5 percent.",
+      "key_value": [
+        "65.8"
+      ],
+      "key_scope": [
+        [
+          "male",
+          "men"
+        ],
+        [
+          "female",
+          "women"
+        ]
+      ],
+      "key_wrong": [],
+      "order": 2,
+      "status": "SELECTED"
+    },
+    {
+      "source_key": "forbrn",
+      "url": "https://www.bls.gov/news.release/forbrn.nr0.htm",
+      "sentence": "data on people of hispanic or latino ethnicity are presented separately.) --foreign-born men continued to participate in the labor force at a considerably higher rate in 2025 (76.9 percent) than their native-born counterparts (65.8 percent).",
+      "key_value": [
+        "76.9"
+      ],
+      "key_scope": [
+        [
+          "hispanic",
+          "latino"
+        ],
+        [
+          "hispanic",
+          "latino"
+        ],
+        [
+          "male",
+          "men"
+        ],
+        [
+          "2025"
+        ]
+      ],
+      "key_wrong": [
+        "women"
+      ],
+      "order": 3,
+      "status": "R_FRAGMENT"
+    },
+    {
+      "source_key": "forbrn",
+      "url": "https://www.bls.gov/news.release/forbrn.nr0.htm",
+      "sentence": "by comparison, the labor force participation rate of foreign-born mothers with children ages 6 to 17 (70.3 percent) was 10.7 percentage points lower than that for native-born mothers with children ages 6 to 17 (81.0 percent).",
+      "key_value": [
+        "70.3"
+      ],
+      "key_scope": [
+        [
+          "child",
+          "children"
+        ]
+      ],
+      "key_wrong": [
+        "parents"
+      ],
+      "order": 4,
+      "status": "SELECTED"
+    },
+    {
+      "source_key": "famee",
+      "url": "https://www.bls.gov/news.release/famee.htm",
+      "sentence": "these data on employment, unemployment, and family relationships are collected as part of the current population survey (cps), a monthly survey of about 60000 households.",
+      "key_value": [
+        "60000"
+      ],
+      "key_scope": [
+        [
+          "household"
+        ]
+      ],
+      "key_wrong": [],
+      "order": 5,
+      "status": "SELECTED"
+    },
+    {
+      "source_key": "wkyeng",
+      "url": "https://www.bls.gov/news.release/wkyeng.htm",
+      "sentence": "among women, usual weekly earnings were also highest for workers ages 35 to 64.",
+      "key_value": [
+        "35"
+      ],
+      "key_scope": [
+        [
+          "female",
+          "women"
+        ],
+        [
+          "worker"
+        ]
+      ],
+      "key_wrong": [
+        "men"
+      ],
+      "order": 6,
+      "status": "SELECTED"
+    },
+    {
+      "source_key": "union2",
+      "url": "https://www.bls.gov/news.release/union2.htm",
+      "sentence": "meanwhile, the unionization rate for men increased 0.2 percentage point to 10.4 percent, and the number of men who were union members was 7.9 million.",
+      "key_value": [
+        "0.2"
+      ],
+      "key_scope": [
+        [
+          "male",
+          "men"
+        ]
+      ],
+      "key_wrong": [
+        "women"
+      ],
+      "order": 7,
+      "status": "SELECTED"
+    },
+    {
+      "source_key": "wkyeng",
+      "url": "https://www.bls.gov/news.release/wkyeng.htm",
+      "sentence": "among college graduates with advanced degrees (master's, professional, and doctoral degrees), the highest earning 10 percent of male workers made $4985 or more per week, compared with $3572 or more for their female counterparts.",
+      "key_value": [
+        "4985"
+      ],
+      "key_scope": [
+        [
+          "male",
+          "men"
+        ],
+        [
+          "female",
+          "women"
+        ],
+        [
+          "worker"
+        ]
+      ],
+      "key_wrong": [],
+      "order": 8,
+      "status": "SELECTED"
+    },
+    {
+      "source_key": "work",
+      "url": "https://www.bls.gov/news.release/work.htm",
+      "sentence": "(see table 1.) people of hispanic or latino ethnicity (67.4 percent) or people who are asian (66.6 percent) were more likely to have worked in 2024 than people who are white (63.8 percent) or black (62.7 percent).",
+      "key_value": [
+        "67.4"
+      ],
+      "key_scope": [
+        [
+          "african american",
+          "black"
+        ],
+        [
+          "white"
+        ],
+        [
+          "hispanic",
+          "latino"
+        ],
+        [
+          "hispanic",
+          "latino"
+        ],
+        [
+          "asian"
+        ],
+        [
+          "2024"
+        ]
+      ],
+      "key_wrong": [],
+      "order": 9,
+      "status": "SELECTED"
+    },
+    {
+      "source_key": "forbrn",
+      "url": "https://www.bls.gov/news.release/forbrn.nr0.htm",
+      "sentence": "the ratio for foreign-born men edged down to 73.9 percent while the ratio for foreign-born women changed little at 53.7 percent.",
+      "key_value": [
+        "73.9"
+      ],
+      "key_scope": [
+        [
+          "male",
+          "men"
+        ],
+        [
+          "female",
+          "women"
+        ]
+      ],
+      "key_wrong": [],
+      "order": 10,
+      "status": "SELECTED"
+    },
+    {
+      "source_key": "forbrn",
+      "url": "https://www.bls.gov/news.release/forbrn.nr0.htm",
+      "sentence": "the unemployment rate for both foreign-born men (3.9 percent) and foreign-born women (4.5 percent) changed little in 2025.",
+      "key_value": [
+        "3.9"
+      ],
+      "key_scope": [
+        [
+          "male",
+          "men"
+        ],
+        [
+          "female",
+          "women"
+        ],
+        [
+          "2025"
+        ]
+      ],
+      "key_wrong": [],
+      "order": 11,
+      "status": "SELECTED"
+    },
+    {
+      "source_key": "disabl",
+      "url": "https://www.bls.gov/news.release/disabl.htm",
+      "sentence": "conversely, people with a disability were slightly less likely than those with no disability to be employed by local government (5.4 percent compared with 6.2 percent).",
+      "key_value": [
+        "5.4"
+      ],
+      "key_scope": [
+        [
+          "local"
+        ]
+      ],
+      "key_wrong": [],
+      "order": 12,
+      "status": "SELECTED"
+    },
+    {
+      "source_key": "work",
+      "url": "https://www.bls.gov/news.release/work.htm",
+      "sentence": "men remained more likely to work full time than women (85.6 percent versus 75.1 percent).",
+      "key_value": [
+        "85.6"
+      ],
+      "key_scope": [
+        [
+          "male",
+          "men"
+        ],
+        [
+          "female",
+          "women"
+        ]
+      ],
+      "key_wrong": [],
+      "order": 13,
+      "status": "SELECTED"
+    },
+    {
+      "source_key": "union2",
+      "url": "https://www.bls.gov/news.release/union2.htm",
+      "sentence": "the union membership rate--the percent of wage and salary workers who were members of unions --was 10.0 percent in 2025, little changed from the prior year, the u.s.",
+      "key_value": [
+        "10.0"
+      ],
+      "key_scope": [
+        [
+          "worker"
+        ],
+        [
+          "2025"
+        ]
+      ],
+      "key_wrong": [],
+      "order": 14,
+      "status": "R_FRAGMENT"
+    },
+    {
+      "source_key": "work",
+      "url": "https://www.bls.gov/news.release/work.htm",
+      "sentence": "in 2024, men continued to have a higher work-experience unemployment rate than women (8.7 percent and 7.8 percent, respectively).",
+      "key_value": [
+        "8.7"
+      ],
+      "key_scope": [
+        [
+          "male",
+          "men"
+        ],
+        [
+          "female",
+          "women"
+        ],
+        [
+          "2024"
+        ]
+      ],
+      "key_wrong": [],
+      "order": 15,
+      "status": "SELECTED"
+    },
+    {
+      "source_key": "famee",
+      "url": "https://www.bls.gov/news.release/famee.htm",
+      "sentence": "among families with an unemployed member, both those maintained by women and those maintained by men were less likely to also include an employed family member (56.0 percent and 63.8 percent, respectively) than married-couple families (81.4 percent).",
+      "key_value": [
+        "56.0"
+      ],
+      "key_scope": [
+        [
+          "male",
+          "men"
+        ],
+        [
+          "female",
+          "women"
+        ]
+      ],
+      "key_wrong": [],
+      "order": 16,
+      "status": "SELECTED"
+    },
+    {
+      "source_key": "forbrn",
+      "url": "https://www.bls.gov/news.release/forbrn.nr0.htm",
+      "sentence": "(see table 4.) among employed men, the disparity was especially great in natural resources, construction, and maintenance occupations--21.9 percent of the foreign born worked in this occupational field in 2025, versus 14.2 percent of the native born.",
+      "key_value": [
+        "14.2"
+      ],
+      "key_scope": [
+        [
+          "male",
+          "men"
+        ],
+        [
+          "2025"
+        ]
+      ],
+      "key_wrong": [
+        "women"
+      ],
+      "order": 17,
+      "status": "R_CAP"
+    },
+    {
+      "source_key": "wkyeng",
+      "url": "https://www.bls.gov/news.release/wkyeng.htm",
+      "sentence": "(see table 4.) --by educational attainment, full-time workers age 25 and over without a high school diploma had median weekly earnings of $819, compared with $993 for high school graduates (no college) and $1752 for those holding at least a bachelor's degree.",
+      "key_value": [
+        "819"
+      ],
+      "key_scope": [
+        [
+          "worker"
+        ]
+      ],
+      "key_wrong": [],
+      "order": 18,
+      "status": "SELECTED"
+    },
+    {
+      "source_key": "forbrn",
+      "url": "https://www.bls.gov/news.release/forbrn.nr0.htm",
+      "sentence": "(see table 1.) labor force participation rates for the foreign born varied across the major race and ethnicity groups in 2025, ranging from 61.5 percent for foreign-born people who are white to 70.4 percent for those who are black or african american.",
+      "key_value": [
+        "61.5"
+      ],
+      "key_scope": [
+        [
+          "african american",
+          "black"
+        ],
+        [
+          "white"
+        ],
+        [
+          "2025"
+        ]
+      ],
+      "key_wrong": [],
+      "order": 19,
+      "status": "R_CAP"
+    },
+    {
+      "source_key": "forbrn",
+      "url": "https://www.bls.gov/news.release/forbrn.nr0.htm",
+      "sentence": "by contrast, 56.2 percent of foreign-born women were labor force participants, lower than the participation rate of 57.5 percent for native-born women.",
+      "key_value": [
+        "56.2"
+      ],
+      "key_scope": [
+        [
+          "female",
+          "women"
+        ]
+      ],
+      "key_wrong": [
+        "men"
+      ],
+      "order": 20,
+      "status": "R_CAP"
+    },
+    {
+      "source_key": "work",
+      "url": "https://www.bls.gov/news.release/work.htm",
+      "sentence": "the rates for hispanic workers (9.8 percent) and asian workers (6.7 percent) showed little or no change.",
+      "key_value": [
+        "9.8"
+      ],
+      "key_scope": [
+        [
+          "hispanic",
+          "latino"
+        ],
+        [
+          "asian"
+        ],
+        [
+          "worker"
+        ]
+      ],
+      "key_wrong": [],
+      "order": 21,
+      "status": "SELECTED"
+    },
+    {
+      "source_key": "forbrn",
+      "url": "https://www.bls.gov/news.release/forbrn.nr0.htm",
+      "sentence": "the jobless rates for native-born men and women increased (to 4.5 percent and 4.1 percent, respectively).",
+      "key_value": [
+        "4.5"
+      ],
+      "key_scope": [
+        [
+          "male",
+          "men"
+        ],
+        [
+          "female",
+          "women"
+        ]
+      ],
+      "key_wrong": [],
+      "order": 22,
+      "status": "R_CAP"
+    },
+    {
+      "source_key": "forbrn",
+      "url": "https://www.bls.gov/news.release/forbrn.nr0.htm",
+      "sentence": "among the native born, jobless rates were highest for people who are black or african american (7.0 percent), followed by those who are hispanic or latino (5.7 percent), asian (4.2 percent), and white (3.4 percent).",
+      "key_value": [
+        "7.0"
+      ],
+      "key_scope": [
+        [
+          "african american",
+          "black"
+        ],
+        [
+          "white"
+        ],
+        [
+          "hispanic",
+          "latino"
+        ],
+        [
+          "hispanic",
+          "latino"
+        ],
+        [
+          "asian"
+        ]
+      ],
+      "key_wrong": [],
+      "order": 23,
+      "status": "R_CAP"
+    },
+    {
+      "source_key": "famee",
+      "url": "https://www.bls.gov/news.release/famee.htm",
+      "sentence": "in 2025, 68.0 percent of mothers with children under age 6 participated in the labor force compared with 78.2 percent of mothers whose youngest child was ages 6 to 17.",
+      "key_value": [
+        "68.0"
+      ],
+      "key_scope": [
+        [
+          "child",
+          "children"
+        ],
+        [
+          "2025"
+        ]
+      ],
+      "key_wrong": [
+        "parents"
+      ],
+      "order": 24,
+      "status": "SELECTED"
+    },
+    {
+      "source_key": "union2",
+      "url": "https://www.bls.gov/news.release/union2.htm",
+      "sentence": "the percentage of workers represented by a union was 11.2 percent in 2025, little different than a year earlier.",
+      "key_value": [
+        "11.2"
+      ],
+      "key_scope": [
+        [
+          "worker"
+        ],
+        [
+          "2025"
+        ]
+      ],
+      "key_wrong": [],
+      "order": 25,
+      "status": "SELECTED"
+    },
+    {
+      "source_key": "forbrn",
+      "url": "https://www.bls.gov/news.release/forbrn.nr0.htm",
+      "sentence": "(see table 4.) --the median usual weekly earnings of foreign-born full-time wage and salary workers were $1059 in 2025, compared with $1236 for their native-born counterparts.",
+      "key_value": [
+        "1059"
+      ],
+      "key_scope": [
+        [
+          "worker"
+        ],
+        [
+          "2025"
+        ]
+      ],
+      "key_wrong": [],
+      "order": 26,
+      "status": "R_CAP"
+    },
+    {
+      "source_key": "famee",
+      "url": "https://www.bls.gov/news.release/famee.htm",
+      "sentence": "the proportion of families with an unemployed person rose for white families (to 5.0 percent), black families (to 9.0 percent), and asian families (to 5.8 percent) in 2025.",
+      "key_value": [
+        "5.0"
+      ],
+      "key_scope": [
+        [
+          "african american",
+          "black"
+        ],
+        [
+          "white"
+        ],
+        [
+          "asian"
+        ],
+        [
+          "2025"
+        ]
+      ],
+      "key_wrong": [],
+      "order": 27,
+      "status": "SELECTED"
+    },
+    {
+      "source_key": "disabl",
+      "url": "https://www.bls.gov/news.release/disabl.htm",
+      "sentence": "among the major race and ethnicity groups, the jobless rates for people with a disability who are black or african american (11.8 percent) or hispanic or latino (9.5 percent) were higher than the rate for those who are white (7.3 percent).",
+      "key_value": [
+        "11.8"
+      ],
+      "key_scope": [
+        [
+          "african american",
+          "black"
+        ],
+        [
+          "white"
+        ],
+        [
+          "hispanic",
+          "latino"
+        ],
+        [
+          "hispanic",
+          "latino"
+        ]
+      ],
+      "key_wrong": [],
+      "order": 28,
+      "status": "SELECTED"
+    },
+    {
+      "source_key": "work",
+      "url": "https://www.bls.gov/news.release/work.htm",
+      "sentence": "(see table 3.) among the major race and ethnicity groups, the work-experience unemployment rates for black workers (11.7 percent) and white workers (7.6 percent) increased in 2024.",
+      "key_value": [
+        "11.7"
+      ],
+      "key_scope": [
+        [
+          "african american",
+          "black"
+        ],
+        [
+          "white"
+        ],
+        [
+          "worker"
+        ],
+        [
+          "2024"
+        ]
+      ],
+      "key_wrong": [],
+      "order": 29,
+      "status": "SELECTED"
+    },
+    {
+      "source_key": "forbrn",
+      "url": "https://www.bls.gov/news.release/forbrn.nr0.htm",
+      "sentence": "the rate for foreign-born men edged down to 76.9 percent and the rate for foreign-born women changed little over the year at 56.2 percent.",
+      "key_value": [
+        "76.9"
+      ],
+      "key_scope": [
+        [
+          "male",
+          "men"
+        ],
+        [
+          "female",
+          "women"
+        ]
+      ],
+      "key_wrong": [],
+      "order": 30,
+      "status": "R_CAP"
+    },
+    {
+      "source_key": "famee",
+      "url": "https://www.bls.gov/news.release/famee.htm",
+      "sentence": "(see table 2.) families with children in 2025, 32.9 million families, or nearly two-fifths of all families, included children under age 18.",
+      "key_value": [
+        "32.9"
+      ],
+      "key_scope": [
+        [
+          "child",
+          "children"
+        ],
+        [
+          "2025"
+        ]
+      ],
+      "key_wrong": [
+        "parents"
+      ],
+      "order": 31,
+      "status": "R_CAP"
+    },
+    {
+      "source_key": "famee",
+      "url": "https://www.bls.gov/news.release/famee.htm",
+      "sentence": "nieces, nephews, grandchildren, other related and unrelated children, and children not living in the household are not included.) at least one parent was employed in 91.6 percent of families with children, little changed from the prior year.",
+      "key_value": [
+        "91.6"
+      ],
+      "key_scope": [
+        [
+          "child",
+          "children"
+        ]
+      ],
+      "key_wrong": [
+        "parents"
+      ],
+      "order": 32,
+      "status": "R_CAP"
+    },
+    {
+      "source_key": "wkyeng",
+      "url": "https://www.bls.gov/news.release/wkyeng.htm",
+      "sentence": "white women earned 81.6 percent as much as their male counterparts, compared with 95.6 percent for black women, 81.8 percent for asian women, and 89.4 percent for hispanic women.",
+      "key_value": [
+        "81.6"
+      ],
+      "key_scope": [
+        [
+          "african american",
+          "black"
+        ],
+        [
+          "white"
+        ],
+        [
+          "hispanic",
+          "latino"
+        ],
+        [
+          "asian"
+        ],
+        [
+          "female",
+          "women"
+        ],
+        [
+          "male",
+          "men"
+        ]
+      ],
+      "key_wrong": [
+        "female",
+        "men"
+      ],
+      "order": 33,
+      "status": "SELECTED"
+    },
+    {
+      "source_key": "union2",
+      "url": "https://www.bls.gov/news.release/union2.htm",
+      "sentence": "the gap between union membership rates for men and women has narrowed considerably since 1983, when rates for men and women were 24.7 percent and 14.6 percent, respectively.",
+      "key_value": [
+        "24.7"
+      ],
+      "key_scope": [
+        [
+          "male",
+          "men"
+        ],
+        [
+          "female",
+          "women"
+        ]
+      ],
+      "key_wrong": [],
+      "order": 34,
+      "status": "SELECTED"
+    },
+    {
+      "source_key": "disabl",
+      "url": "https://www.bls.gov/news.release/disabl.htm",
+      "sentence": "the unemployment rate for people with a disability who are asian was 7.9 percent.",
+      "key_value": [
+        "7.9"
+      ],
+      "key_scope": [
+        [
+          "asian"
+        ]
+      ],
+      "key_wrong": [],
+      "order": 35,
+      "status": "SELECTED"
+    },
+    {
+      "source_key": "forbrn",
+      "url": "https://www.bls.gov/news.release/forbrn.nr0.htm",
+      "sentence": "among men, median weekly earnings for the foreign born ($1153) were 84.5 percent of the earnings of the native born ($1364).",
+      "key_value": [
+        "1153"
+      ],
+      "key_scope": [
+        [
+          "male",
+          "men"
+        ]
+      ],
+      "key_wrong": [
+        "women"
+      ],
+      "order": 36,
+      "status": "R_CAP"
+    },
+    {
+      "source_key": "forbrn",
+      "url": "https://www.bls.gov/news.release/forbrn.nr0.htm",
+      "sentence": "participation rates for the native born showed less variation across the major race and ethnicity groups, ranging from 60.5 percent for native-born people who are white to 66.7 percent for those who are asian.",
+      "key_value": [
+        "60.5"
+      ],
+      "key_scope": [
+        [
+          "white"
+        ],
+        [
+          "asian"
+        ]
+      ],
+      "key_wrong": [
+        "black"
+      ],
+      "order": 37,
+      "status": "R_CAP"
+    },
+    {
+      "source_key": "famee",
+      "url": "https://www.bls.gov/news.release/famee.htm",
+      "sentence": "(see tables 1 and 4.) parents the labor force participation rate--the percent of the population working or looking for work--for all mothers with children under age 18 was 73.9 percent in 2025, little changed from the prior year.",
+      "key_value": [
+        "73.9"
+      ],
+      "key_scope": [
+        [
+          "child",
+          "children"
+        ],
+        [
+          "parent",
+          "parents"
+        ],
+        [
+          "2025"
+        ]
+      ],
+      "key_wrong": [],
+      "order": 38,
+      "status": "R_CAP"
+    },
+    {
+      "source_key": "wkyeng",
+      "url": "https://www.bls.gov/news.release/wkyeng.htm",
+      "sentence": "median weekly earnings of the nation's 122.2 million full-time wage and salary workers were $1232 in the third quarter of 2026 (not seasonally adjusted), the u.s.",
+      "key_value": [
+        "122.2"
+      ],
+      "key_scope": [
+        [
+          "worker"
+        ],
+        [
+          "2026"
+        ]
+      ],
+      "key_wrong": [],
+      "order": 39,
+      "status": "R_FRAGMENT"
+    },
+    {
+      "source_key": "wkyeng",
+      "url": "https://www.bls.gov/news.release/wkyeng.htm",
+      "sentence": "highlights from the third-quarter data: --median weekly earnings of full-time workers were $1232 in the third quarter of 2026.",
+      "key_value": [
+        "1232"
+      ],
+      "key_scope": [
+        [
+          "worker"
+        ],
+        [
+          "2026"
+        ]
+      ],
+      "key_wrong": [],
+      "order": 40,
+      "status": "SELECTED"
+    },
+    {
+      "source_key": "famee",
+      "url": "https://www.bls.gov/news.release/famee.htm",
+      "sentence": "among families with an unemployed member, black families remained less likely to also have at least one family member who was working in 2025 (63.0 percent of families) than white (73.9 percent), asian (78.2 percent), and hispanic (72.9 percent) families.",
+      "key_value": [
+        "63.0"
+      ],
+      "key_scope": [
+        [
+          "african american",
+          "black"
+        ],
+        [
+          "white"
+        ],
+        [
+          "hispanic",
+          "latino"
+        ],
+        [
+          "asian"
+        ],
+        [
+          "2025"
+        ]
+      ],
+      "key_wrong": [],
+      "order": 41,
+      "status": "R_CAP"
+    },
+    {
+      "source_key": "union2",
+      "url": "https://www.bls.gov/news.release/union2.htm",
+      "sentence": "(see table 1.) --nonunion workers had median weekly earnings that were 84 percent of earnings for workers who were union members ($1174 versus $1404).",
+      "key_value": [
+        "1174"
+      ],
+      "key_scope": [
+        [
+          "worker"
+        ]
+      ],
+      "key_wrong": [],
+      "order": 42,
+      "status": "SELECTED"
+    },
+    {
+      "source_key": "disabl",
+      "url": "https://www.bls.gov/news.release/disabl.htm",
+      "sentence": "(see table a.) in 2025, the unemployment rate for men with a disability increased by 0.9 percentage point to 8.4 percent and the rate for women with a disability was little changed at 8.1 percent.",
+      "key_value": [
+        "0.9"
+      ],
+      "key_scope": [
+        [
+          "male",
+          "men"
+        ],
+        [
+          "female",
+          "women"
+        ],
+        [
+          "2025"
+        ]
+      ],
+      "key_wrong": [],
+      "order": 43,
+      "status": "SELECTED"
+    },
+    {
+      "source_key": "wkyeng",
+      "url": "https://www.bls.gov/news.release/wkyeng.htm",
+      "sentence": "earnings of asian men ($1841) and women ($1506) were higher than those of their white counterparts.",
+      "key_value": [
+        "1841"
+      ],
+      "key_scope": [
+        [
+          "white"
+        ],
+        [
+          "asian"
+        ],
+        [
+          "male",
+          "men"
+        ],
+        [
+          "female",
+          "women"
+        ]
+      ],
+      "key_wrong": [
+        "black"
+      ],
+      "order": 44,
+      "status": "R_CAP"
+    },
+    {
+      "source_key": "work",
+      "url": "https://www.bls.gov/news.release/work.htm",
+      "sentence": "the rates for both men and women were up by 0.4 percentage point over the year.",
+      "key_value": [
+        "0.4"
+      ],
+      "key_scope": [
+        [
+          "male",
+          "men"
+        ],
+        [
+          "female",
+          "women"
+        ]
+      ],
+      "key_wrong": [],
+      "order": 45,
+      "status": "R_CAP"
+    },
+    {
+      "source_key": "wkyeng",
+      "url": "https://www.bls.gov/news.release/wkyeng.htm",
+      "sentence": "median earnings for hispanic men were $1028, or 73.7 percent of the median for white men.",
+      "key_value": [
+        "1028"
+      ],
+      "key_scope": [
+        [
+          "white"
+        ],
+        [
+          "hispanic",
+          "latino"
+        ],
+        [
+          "male",
+          "men"
+        ]
+      ],
+      "key_wrong": [
+        "black",
+        "women"
+      ],
+      "order": 46,
+      "status": "R_CAP"
+    },
+    {
+      "source_key": "forbrn",
+      "url": "https://www.bls.gov/news.release/forbrn.nr0.htm",
+      "sentence": "in 2025, men accounted for 56.6 percent of the foreign-born labor force, higher than native born, at 52.1 percent.",
+      "key_value": [
+        "56.6"
+      ],
+      "key_scope": [
+        [
+          "male",
+          "men"
+        ],
+        [
+          "2025"
+        ]
+      ],
+      "key_wrong": [
+        "women"
+      ],
+      "order": 47,
+      "status": "R_CAP"
+    },
+    {
+      "source_key": "work",
+      "url": "https://www.bls.gov/news.release/work.htm",
+      "sentence": "men (81.9 percent) continued to be more likely to work year-round than women (78.6 percent) in 2024.",
+      "key_value": [
+        "81.9"
+      ],
+      "key_scope": [
+        [
+          "male",
+          "men"
+        ],
+        [
+          "female",
+          "women"
+        ],
+        [
+          "2024"
+        ]
+      ],
+      "key_wrong": [],
+      "order": 48,
+      "status": "R_CAP"
+    },
+    {
+      "source_key": "wkyeng",
+      "url": "https://www.bls.gov/news.release/wkyeng.htm",
+      "sentence": "men and women employed in service occupations earned the least, $876 and $760, respectively.",
+      "key_value": [
+        "876"
+      ],
+      "key_scope": [
+        [
+          "male",
+          "men"
+        ],
+        [
+          "female",
+          "women"
+        ]
+      ],
+      "key_wrong": [],
+      "order": 49,
+      "status": "R_CAP"
+    },
+    {
+      "source_key": "forbrn",
+      "url": "https://www.bls.gov/news.release/forbrn.nr0.htm",
+      "sentence": "(see table 1.) --people who are of hispanic or latino ethnicity accounted for nearly one-half (47.3 percent) of the foreign-born labor force in 2025, and those who are asian accounted for about one-quarter (25.9 percent).",
+      "key_value": [
+        "47.3"
+      ],
+      "key_scope": [
+        [
+          "hispanic",
+          "latino"
+        ],
+        [
+          "hispanic",
+          "latino"
+        ],
+        [
+          "asian"
+        ],
+        [
+          "2025"
+        ]
+      ],
+      "key_wrong": [],
+      "order": 50,
+      "status": "R_CAP"
+    },
+    {
+      "source_key": "forbrn",
+      "url": "https://www.bls.gov/news.release/forbrn.nr0.htm",
+      "sentence": "median earnings for foreign-born women ($960) were 85.9 percent of the earnings of native-born women ($1118).",
+      "key_value": [
+        "960"
+      ],
+      "key_scope": [
+        [
+          "female",
+          "women"
+        ]
+      ],
+      "key_wrong": [
+        "men"
+      ],
+      "order": 51,
+      "status": "R_CAP"
+    },
+    {
+      "source_key": "work",
+      "url": "https://www.bls.gov/news.release/work.htm",
+      "sentence": "(see table 1.) among the major race and ethnicity groups, asian (83.3 percent), black (83.0 percent), and hispanic or latino (81.7 percent) workers were more likely to work full time than white workers (80.2 percent).",
+      "key_value": [
+        "83.3"
+      ],
+      "key_scope": [
+        [
+          "african american",
+          "black"
+        ],
+        [
+          "white"
+        ],
+        [
+          "hispanic",
+          "latino"
+        ],
+        [
+          "hispanic",
+          "latino"
+        ],
+        [
+          "asian"
+        ],
+        [
+          "worker"
+        ]
+      ],
+      "key_wrong": [],
+      "order": 52,
+      "status": "R_CAP"
+    },
+    {
+      "source_key": "famee",
+      "url": "https://www.bls.gov/news.release/famee.htm",
+      "sentence": "the share of families maintained by men with an employed member (86.2 percent) increased by 1.4 percentage points over the year, while the share of families maintained by women with an employed member (79.2 percent) was little changed.",
+      "key_value": [
+        "86.2"
+      ],
+      "key_scope": [
+        [
+          "male",
+          "men"
+        ],
+        [
+          "female",
+          "women"
+        ]
+      ],
+      "key_wrong": [],
+      "order": 53,
+      "status": "R_CAP"
+    },
+    {
+      "source_key": "union2",
+      "url": "https://www.bls.gov/news.release/union2.htm",
+      "sentence": "selected characteristics of union members in 2025, the unionization rate for women was little changed over the year at 9.6 percent, and the number of women who were union members was 6.8 million.",
+      "key_value": [
+        "9.6"
+      ],
+      "key_scope": [
+        [
+          "female",
+          "women"
+        ],
+        [
+          "2025"
+        ]
+      ],
+      "key_wrong": [
+        "men"
+      ],
+      "order": 54,
+      "status": "SELECTED"
+    },
+    {
+      "source_key": "famee",
+      "url": "https://www.bls.gov/news.release/famee.htm",
+      "sentence": "this likelihood decreased by 0.4 percentage point for white families (to 78.9 percent) in 2025.",
+      "key_value": [
+        "0.4"
+      ],
+      "key_scope": [
+        [
+          "white"
+        ],
+        [
+          "2025"
+        ]
+      ],
+      "key_wrong": [
+        "black"
+      ],
+      "order": 55,
+      "status": "R_CAP"
+    },
+    {
+      "source_key": "forbrn",
+      "url": "https://www.bls.gov/news.release/forbrn.nr0.htm",
+      "sentence": "the occupational disparity for women was pronounced in service occupations--29.9 percent of the foreign born worked in that occupation group, compared with 18.4 percent of the native born.",
+      "key_value": [
+        "18.4"
+      ],
+      "key_scope": [
+        [
+          "female",
+          "women"
+        ]
+      ],
+      "key_wrong": [
+        "men"
+      ],
+      "order": 56,
+      "status": "R_CAP"
+    },
+    {
+      "source_key": "union2",
+      "url": "https://www.bls.gov/news.release/union2.htm",
+      "sentence": "over the year, the union membership rate increased for white (+0.3 percentage point) and hispanic (+0.4 percentage point) workers and was little changed for black and asian workers.",
+      "key_value": [
+        "0.3"
+      ],
+      "key_scope": [
+        [
+          "african american",
+          "black"
+        ],
+        [
+          "white"
+        ],
+        [
+          "hispanic",
+          "latino"
+        ],
+        [
+          "asian"
+        ],
+        [
+          "worker"
+        ]
+      ],
+      "key_wrong": [],
+      "order": 57,
+      "status": "R_CAP"
+    },
+    {
+      "source_key": "forbrn",
+      "url": "https://www.bls.gov/news.release/forbrn.nr0.htm",
+      "sentence": "for example, among high school graduates (no college), full-time workers who are foreign born earned 85.5 percent as much as their native-born counterparts in 2025 ($851 versus $995 per week).",
+      "key_value": [
+        "85.5"
+      ],
+      "key_scope": [
+        [
+          "worker"
+        ],
+        [
+          "2025"
+        ]
+      ],
+      "key_wrong": [],
+      "order": 58,
+      "status": "R_CAP"
+    },
+    {
+      "source_key": "union2",
+      "url": "https://www.bls.gov/news.release/union2.htm",
+      "sentence": "(see table 1.) --black workers remained more likely to be union members (11.4 percent) than white (9.9 percent), asian (8.7 percent), and hispanic (8.9 percent) workers.",
+      "key_value": [
+        "11.4"
+      ],
+      "key_scope": [
+        [
+          "white"
+        ],
+        [
+          "hispanic",
+          "latino"
+        ],
+        [
+          "asian"
+        ],
+        [
+          "worker"
+        ]
+      ],
+      "key_wrong": [
+        "black"
+      ],
+      "order": 59,
+      "status": "R_CAP"
+    },
+    {
+      "source_key": "disabl",
+      "url": "https://www.bls.gov/news.release/disabl.htm",
+      "sentence": "the data on people with a disability are collected as part of the current population survey, a monthly sample survey of about 60000 households that provides statistics on employment and unemployment in the united states.",
+      "key_value": [
+        "60000"
+      ],
+      "key_scope": [
+        [
+          "national",
+          "u.s.",
+          "united states"
+        ],
+        [
+          "household"
+        ]
+      ],
+      "key_wrong": [],
+      "order": 60,
+      "status": "SELECTED"
+    },
+    {
+      "source_key": "disabl",
+      "url": "https://www.bls.gov/news.release/disabl.htm",
+      "sentence": "people with a disability were also less likely to be employed as private wage and salary workers than were those with no disability (76.8 percent compared with 80.7 percent).",
+      "key_value": [
+        "76.8"
+      ],
+      "key_scope": [
+        [
+          "worker"
+        ]
+      ],
+      "key_wrong": [],
+      "order": 61,
+      "status": "R_CAP"
+    },
+    {
+      "source_key": "union2",
+      "url": "https://www.bls.gov/news.release/union2.htm",
+      "sentence": "(see table 1.) among the major race and ethnicity groups, black workers continued to have a higher union membership rate in 2025 (11.4 percent) than white (9.9 percent), asian (8.7 percent), and hispanic (8.9 percent) workers.",
+      "key_value": [
+        "11.4"
+      ],
+      "key_scope": [
+        [
+          "african american",
+          "black"
+        ],
+        [
+          "white"
+        ],
+        [
+          "hispanic",
+          "latino"
+        ],
+        [
+          "asian"
+        ],
+        [
+          "worker"
+        ],
+        [
+          "2025"
+        ]
+      ],
+      "key_wrong": [],
+      "order": 62,
+      "status": "R_CAP"
+    },
+    {
+      "source_key": "union2",
+      "url": "https://www.bls.gov/news.release/union2.htm",
+      "sentence": "younger workers--those ages 16 to 24--had the lowest union membership rate, at 4.7 percent.",
+      "key_value": [
+        "4.7"
+      ],
+      "key_scope": [
+        [
+          "worker"
+        ]
+      ],
+      "key_wrong": [],
+      "order": 63,
+      "status": "R_CAP"
+    },
+    {
+      "source_key": "wkyeng",
+      "url": "https://www.bls.gov/news.release/wkyeng.htm",
+      "sentence": "by sex, median weekly earnings for black men were $1040, or 74.6 percent of the median for white men ($1394).",
+      "key_value": [
+        "1040"
+      ],
+      "key_scope": [
+        [
+          "african american",
+          "black"
+        ],
+        [
+          "white"
+        ],
+        [
+          "male",
+          "men"
+        ]
+      ],
+      "key_wrong": [
+        "women"
+      ],
+      "order": 64,
+      "status": "R_CAP"
+    },
+    {
+      "source_key": "union2",
+      "url": "https://www.bls.gov/news.release/union2.htm",
+      "sentence": "the union membership rate continued to be highest in local government (37.8 percent), which employs many workers in heavily unionized occupations, such as police officers, firefighters, and teachers.",
+      "key_value": [
+        "37.8"
+      ],
+      "key_scope": [
+        [
+          "local"
+        ],
+        [
+          "worker"
+        ]
+      ],
+      "key_wrong": [],
+      "order": 65,
+      "status": "R_CAP"
+    },
+    {
+      "source_key": "union2",
+      "url": "https://www.bls.gov/news.release/union2.htm",
+      "sentence": "(see tables 2 and 4.) union membership by state across states, the rates of union membership varied widely, ranging from below 5 percent to nearly 25 percent.",
+      "key_value": [
+        "25"
+      ],
+      "key_scope": [
+        [
+          "state"
+        ]
+      ],
+      "key_wrong": [
+        "federal"
+      ],
+      "order": 66,
+      "status": "R_CAP"
+    },
+    {
+      "source_key": "union2",
+      "url": "https://www.bls.gov/news.release/union2.htm",
+      "sentence": "union representation in 2025, 16.5 million wage and salary workers were represented by a union.",
+      "key_value": [
+        "16.5"
+      ],
+      "key_scope": [
+        [
+          "worker"
+        ],
+        [
+          "2025"
+        ]
+      ],
+      "key_wrong": [],
+      "order": 67,
+      "status": "R_CAP"
+    },
+    {
+      "source_key": "union2",
+      "url": "https://www.bls.gov/news.release/union2.htm",
+      "sentence": "in 2025, the union membership rate continued to be higher for full-time workers (10.9 percent) than for part-time workers (5.7 percent).",
+      "key_value": [
+        "10.9"
+      ],
+      "key_scope": [
+        [
+          "worker"
+        ],
+        [
+          "2025"
+        ]
+      ],
+      "key_wrong": [],
+      "order": 68,
+      "status": "R_CAP"
+    },
+    {
+      "source_key": "forbrn",
+      "url": "https://www.bls.gov/news.release/forbrn.nr0.htm",
+      "sentence": "among the foreign born, the unemployment rate for people who are black or african american (5.9 percent) was higher than the rates for people who are hispanic or latino (4.4 percent), white (3.9 percent), and asian (3.3 percent).",
+      "key_value": [
+        "5.9"
+      ],
+      "key_scope": [
+        [
+          "african american",
+          "black"
+        ],
+        [
+          "white"
+        ],
+        [
+          "hispanic",
+          "latino"
+        ],
+        [
+          "hispanic",
+          "latino"
+        ],
+        [
+          "asian"
+        ]
+      ],
+      "key_wrong": [],
+      "order": 69,
+      "status": "R_CAP"
+    },
+    {
+      "source_key": "famee",
+      "url": "https://www.bls.gov/news.release/famee.htm",
+      "sentence": "the share of hispanic families with an unemployed person (7.7 percent) was little changed over the year.",
+      "key_value": [
+        "7.7"
+      ],
+      "key_scope": [
+        [
+          "hispanic",
+          "latino"
+        ]
+      ],
+      "key_wrong": [],
+      "order": 70,
+      "status": "R_CAP"
+    },
+    {
+      "source_key": "forbrn",
+      "url": "https://www.bls.gov/news.release/forbrn.nr0.htm",
+      "sentence": "earnings in 2025, median usual weekly earnings of foreign-born full-time wage and salary workers ($1059) were 85.7 percent of the earnings of their native-born counterparts ($1236).",
+      "key_value": [
+        "1059"
+      ],
+      "key_scope": [
+        [
+          "worker"
+        ],
+        [
+          "2025"
+        ]
+      ],
+      "key_wrong": [],
+      "order": 71,
+      "status": "R_CAP"
+    },
+    {
+      "source_key": "famee",
+      "url": "https://www.bls.gov/news.release/famee.htm",
+      "sentence": "the participation rate for fathers with children under age 18 was also little changed at 93.7 percent in 2025.",
+      "key_value": [
+        "93.7"
+      ],
+      "key_scope": [
+        [
+          "child",
+          "children"
+        ],
+        [
+          "2025"
+        ]
+      ],
+      "key_wrong": [
+        "parents"
+      ],
+      "order": 72,
+      "status": "R_CAP"
+    },
+    {
+      "source_key": "work",
+      "url": "https://www.bls.gov/news.release/work.htm",
+      "sentence": "(see table 1.) --the proportion of workers who worked full time, year-round (working 50 to 52 weeks) in 2024 was 69.8 percent, little changed from the prior year.",
+      "key_value": [
+        "69.8"
+      ],
+      "key_scope": [
+        [
+          "worker"
+        ],
+        [
+          "2024"
+        ]
+      ],
+      "key_wrong": [],
+      "order": 73,
+      "status": "R_CAP"
+    },
+    {
+      "source_key": "forbrn",
+      "url": "https://www.bls.gov/news.release/forbrn.nr0.htm",
+      "sentence": "in 2025, foreign-born mothers with children under age 18 were less likely to be labor force participants than were native-born mothers--64.8 percent versus 76.9 percent.",
+      "key_value": [
+        "76.9"
+      ],
+      "key_scope": [
+        [
+          "child",
+          "children"
+        ],
+        [
+          "2025"
+        ]
+      ],
+      "key_wrong": [
+        "parents"
+      ],
+      "order": 74,
+      "status": "R_CAP"
+    },
+    {
+      "source_key": "famee",
+      "url": "https://www.bls.gov/news.release/famee.htm",
+      "sentence": "however, employed fathers of older children and those with younger children were about equally likely to work full time (95 percent and 96 percent, respectively).",
+      "key_value": [
+        "95"
+      ],
+      "key_scope": [
+        [
+          "child",
+          "children"
+        ]
+      ],
+      "key_wrong": [
+        "parents"
+      ],
+      "order": 75,
+      "status": "R_CAP"
+    },
+    {
+      "source_key": "union2",
+      "url": "https://www.bls.gov/news.release/union2.htm",
+      "sentence": "by age, workers ages 45 to 54 had the highest union membership rate in 2025, at 12.6 percent.",
+      "key_value": [
+        "12.6"
+      ],
+      "key_scope": [
+        [
+          "worker"
+        ],
+        [
+          "2025"
+        ]
+      ],
+      "key_wrong": [],
+      "order": 76,
+      "status": "R_CAP"
+    },
+    {
+      "source_key": "work",
+      "url": "https://www.bls.gov/news.release/work.htm",
+      "sentence": "among these workers, 21.5 percent looked for work for 27 weeks or more, up from the year before.",
+      "key_value": [
+        "21.5"
+      ],
+      "key_scope": [
+        [
+          "worker"
+        ]
+      ],
+      "key_wrong": [],
+      "order": 77,
+      "status": "R_CAP"
+    },
+    {
+      "source_key": "forbrn",
+      "url": "https://www.bls.gov/news.release/forbrn.nr0.htm",
+      "sentence": "in 2025, foreign-born workers age 25 and over with less than a high school diploma had median weekly earnings of $745 per week, while those with a bachelor's degree and higher earned $1762 per week.",
+      "key_value": [
+        "745"
+      ],
+      "key_scope": [
+        [
+          "worker"
+        ],
+        [
+          "2025"
+        ]
+      ],
+      "key_wrong": [],
+      "order": 78,
+      "status": "R_CAP"
+    },
+    {
+      "source_key": "famee",
+      "url": "https://www.bls.gov/news.release/famee.htm",
+      "sentence": "among married-couple families with children, 97.4 percent had at least one employed parent in 2025, and in 66.3 percent of these families both parents were employed.",
+      "key_value": [
+        "97.4"
+      ],
+      "key_scope": [
+        [
+          "child",
+          "children"
+        ],
+        [
+          "parent",
+          "parents"
+        ],
+        [
+          "2025"
+        ]
+      ],
+      "key_wrong": [],
+      "order": 79,
+      "status": "R_CAP"
+    },
+    {
+      "source_key": "forbrn",
+      "url": "https://www.bls.gov/news.release/forbrn.nr0.htm",
+      "sentence": "people who are white comprised 15.0 percent of the foreign-born labor force and those who are black or african american comprised 10.7 percent, compared with 67.7 percent and 12.4 percent, respectively, of the native-born labor force.",
+      "key_value": [
+        "15.0"
+      ],
+      "key_scope": [
+        [
+          "african american",
+          "black"
+        ],
+        [
+          "white"
+        ]
+      ],
+      "key_wrong": [],
+      "order": 80,
+      "status": "R_CAP"
+    },
+    {
+      "source_key": "forbrn",
+      "url": "https://www.bls.gov/news.release/forbrn.nr0.htm",
+      "sentence": "among the native born, the participation rates of people who are white and people who are black or african american declined over the year (60.5 percent and 60.6 percent, respectively).",
+      "key_value": [
+        "60.5"
+      ],
+      "key_scope": [
+        [
+          "african american",
+          "black"
+        ],
+        [
+          "white"
+        ]
+      ],
+      "key_wrong": [],
+      "order": 81,
+      "status": "R_CAP"
+    },
+    {
+      "source_key": "union2",
+      "url": "https://www.bls.gov/news.release/union2.htm",
+      "sentence": "(see table 1.) earnings among full-time wage and salary workers, union members had median usual weekly earnings of $1404 in 2025, while nonunion workers had median usual weekly earnings of $1174.",
+      "key_value": [
+        "1404"
+      ],
+      "key_scope": [
+        [
+          "worker"
+        ],
+        [
+          "2025"
+        ]
+      ],
+      "key_wrong": [],
+      "order": 82,
+      "status": "R_CAP"
+    },
+    {
+      "source_key": "forbrn",
+      "url": "https://www.bls.gov/news.release/forbrn.nr0.htm",
+      "sentence": "the labor force participation rates of foreign-born and native-born fathers with children under age 18 were more similar, at 93.9 percent and 93.6 percent, respectively.",
+      "key_value": [
+        "93.9"
+      ],
+      "key_scope": [
+        [
+          "child",
+          "children"
+        ]
+      ],
+      "key_wrong": [
+        "parents"
+      ],
+      "order": 83,
+      "status": "R_CAP"
+    },
+    {
+      "source_key": "famee",
+      "url": "https://www.bls.gov/news.release/famee.htm",
+      "sentence": "unless otherwise noted, families include those with and without children under age 18.",
+      "key_value": [
+        "18"
+      ],
+      "key_scope": [
+        [
+          "child",
+          "children"
+        ]
+      ],
+      "key_wrong": [
+        "parents"
+      ],
+      "order": 84,
+      "status": "R_CAP"
+    },
+    {
+      "source_key": "forbrn",
+      "url": "https://www.bls.gov/news.release/forbrn.nr0.htm",
+      "sentence": "occupation in 2025, foreign-born workers were more likely than native-born workers to be employed in service occupations (21.2 percent versus 15.6 percent);",
+      "key_value": [
+        "21.2"
+      ],
+      "key_scope": [
+        [
+          "worker"
+        ],
+        [
+          "2025"
+        ]
+      ],
+      "key_wrong": [],
+      "order": 85,
+      "status": "R_CAP"
+    },
+    {
+      "source_key": "forbrn",
+      "url": "https://www.bls.gov/news.release/forbrn.nr0.htm",
+      "sentence": "the unemployment rate for the foreign born in the united states was 4.2 percent in 2025, unchanged from a year earlier, the u.s.",
+      "key_value": [
+        "4.2"
+      ],
+      "key_scope": [
+        [
+          "national",
+          "u.s.",
+          "united states"
+        ],
+        [
+          "2025"
+        ]
+      ],
+      "key_wrong": [],
+      "order": 86,
+      "status": "R_FRAGMENT"
+    },
+    {
+      "source_key": "forbrn",
+      "url": "https://www.bls.gov/news.release/forbrn.nr0.htm",
+      "sentence": "however, among those with a bachelor's degree and higher, the earnings of foreign-born workers were higher than the earnings of native-born workers ($1762 versus $1735 per week).",
+      "key_value": [
+        "1762"
+      ],
+      "key_scope": [
+        [
+          "worker"
+        ]
+      ],
+      "key_wrong": [],
+      "order": 87,
+      "status": "R_CAP"
+    },
+    {
+      "source_key": "wkyeng",
+      "url": "https://www.bls.gov/news.release/wkyeng.htm",
+      "sentence": "(see table 2.) --by age, usual weekly earnings were highest for men ages 35 to 64.",
+      "key_value": [
+        "35"
+      ],
+      "key_scope": [
+        [
+          "male",
+          "men"
+        ]
+      ],
+      "key_wrong": [
+        "women"
+      ],
+      "order": 88,
+      "status": "R_CAP"
+    },
+    {
+      "source_key": "wkyeng",
+      "url": "https://www.bls.gov/news.release/wkyeng.htm",
+      "sentence": "(see table 2.) --among the major race and ethnicity groups, median weekly earnings of full-time workers who are hispanic ($981) were lower than those who are black ($1012), white ($1261), or asian ($1633).",
+      "key_value": [
+        "981"
+      ],
+      "key_scope": [
+        [
+          "african american",
+          "black"
+        ],
+        [
+          "white"
+        ],
+        [
+          "hispanic",
+          "latino"
+        ],
+        [
+          "asian"
+        ],
+        [
+          "worker"
+        ]
+      ],
+      "key_wrong": [],
+      "order": 89,
+      "status": "R_CAP"
+    },
+    {
+      "source_key": "work",
+      "url": "https://www.bls.gov/news.release/work.htm",
+      "sentence": "the proportion of people who are white that worked at some time during the year decreased by 0.4 percentage point from the prior year, while the proportions for other groups were little changed.",
+      "key_value": [
+        "0.4"
+      ],
+      "key_scope": [
+        [
+          "white"
+        ]
+      ],
+      "key_wrong": [
+        "black"
+      ],
+      "order": 90,
+      "status": "R_CAP"
+    },
+    {
+      "source_key": "wkyeng",
+      "url": "https://www.bls.gov/news.release/wkyeng.htm",
+      "sentence": "the differences were smaller among women, as black women's median earnings were $994, or 87.4 percent of those for white women ($1137), and earnings for hispanic women were $919, or 80.8 percent of those for white women.",
+      "key_value": [
+        "994"
+      ],
+      "key_scope": [
+        [
+          "african american",
+          "black"
+        ],
+        [
+          "white"
+        ],
+        [
+          "hispanic",
+          "latino"
+        ],
+        [
+          "female",
+          "women"
+        ]
+      ],
+      "key_wrong": [
+        "men"
+      ],
+      "order": 91,
+      "status": "R_CAP"
+    },
+    {
+      "source_key": "wkyeng",
+      "url": "https://www.bls.gov/news.release/wkyeng.htm",
+      "sentence": "(see table 3.) --among the major occupational groups, people employed full time in management, professional, and related occupations had the highest median weekly earnings--$1910 for men and $1493 for women.",
+      "key_value": [
+        "1493"
+      ],
+      "key_scope": [
+        [
+          "male",
+          "men"
+        ],
+        [
+          "female",
+          "women"
+        ]
+      ],
+      "key_wrong": [],
+      "order": 92,
+      "status": "R_CAP"
+    },
+    {
+      "source_key": "disabl",
+      "url": "https://www.bls.gov/news.release/disabl.htm",
+      "sentence": "those with a disability were slightly more likely to be employed by the federal government than were their counterparts with no disability (3.4 percent compared with 2.4 percent).",
+      "key_value": [
+        "3.4"
+      ],
+      "key_scope": [
+        [
+          "federal"
+        ]
+      ],
+      "key_wrong": [
+        "state"
+      ],
+      "order": 93,
+      "status": "R_CAP"
+    },
+    {
+      "source_key": "wkyeng",
+      "url": "https://www.bls.gov/news.release/wkyeng.htm",
+      "sentence": "women had median weekly earnings of $1127, or 83.4 percent of the $1352 median for men.",
+      "key_value": [
+        "1127"
+      ],
+      "key_scope": [
+        [
+          "male",
+          "men"
+        ],
+        [
+          "female",
+          "women"
+        ]
+      ],
+      "key_wrong": [],
+      "order": 94,
+      "status": "R_CAP"
+    },
+    {
+      "source_key": "famee",
+      "url": "https://www.bls.gov/news.release/famee.htm",
+      "sentence": "(included are biological, step-, or adopted children living in the household who are under age 18.",
+      "key_value": [
+        "18"
+      ],
+      "key_scope": [
+        [
+          "child",
+          "children"
+        ]
+      ],
+      "key_wrong": [
+        "parents"
+      ],
+      "order": 95,
+      "status": "R_CAP"
+    },
+    {
+      "source_key": "wkyeng",
+      "url": "https://www.bls.gov/news.release/wkyeng.htm",
+      "sentence": "men and women ages 16 to 24 had the lowest median weekly earnings, $813 and $720, respectively.",
+      "key_value": [
+        "813"
+      ],
+      "key_scope": [
+        [
+          "male",
+          "men"
+        ],
+        [
+          "female",
+          "women"
+        ]
+      ],
+      "key_wrong": [],
+      "order": 96,
+      "status": "R_CAP"
+    },
+    {
+      "source_key": "famee",
+      "url": "https://www.bls.gov/news.release/famee.htm",
+      "sentence": "in 2025, 80 percent of employed mothers with children ages 6 to 17 worked full time compared with 77 percent of mothers with children under age 6.",
+      "key_value": [
+        "80"
+      ],
+      "key_scope": [
+        [
+          "child",
+          "children"
+        ],
+        [
+          "2025"
+        ]
+      ],
+      "key_wrong": [
+        "parents"
+      ],
+      "order": 97,
+      "status": "R_CAP"
+    },
+    {
+      "source_key": "union2",
+      "url": "https://www.bls.gov/news.release/union2.htm",
+      "sentence": "workers represented by a union include both union members (14.7 million) and workers who report no union affiliation but whose jobs are covered by a union contract (1.8 million).",
+      "key_value": [
+        "14.7"
+      ],
+      "key_scope": [
+        [
+          "worker"
+        ]
+      ],
+      "key_wrong": [],
+      "order": 98,
+      "status": "R_CAP"
+    },
+    {
+      "source_key": "forbrn",
+      "url": "https://www.bls.gov/news.release/forbrn.nr0.htm",
+      "sentence": "data on nativity are collected as part of the current population survey (cps), a monthly sample survey of approximately 60000 households.",
+      "key_value": [
+        "60000"
+      ],
+      "key_scope": [
+        [
+          "household"
+        ]
+      ],
+      "key_wrong": [],
+      "order": 99,
+      "status": "R_CAP"
+    },
+    {
+      "source_key": "disabl",
+      "url": "https://www.bls.gov/news.release/disabl.htm",
+      "sentence": "in 2025, about 30 percent of those with a disability usually worked part time compared with about 17 percent of workers without a disability.",
+      "key_value": [
+        "30"
+      ],
+      "key_scope": [
+        [
+          "worker"
+        ],
+        [
+          "2025"
+        ]
+      ],
+      "key_wrong": [],
+      "order": 100,
+      "status": "R_CAP"
+    },
+    {
+      "source_key": "union2",
+      "url": "https://www.bls.gov/news.release/union2.htm",
+      "sentence": "(see the technical note in this news release.) highlights from the 2025 data: --the union membership rate of public-sector workers (32.9 percent) continued to be more than five times higher than the rate of private-sector workers (5.9 percent).",
+      "key_value": [
+        "32.9"
+      ],
+      "key_scope": [
+        [
+          "worker"
+        ],
+        [
+          "2025"
+        ]
+      ],
+      "key_wrong": [],
+      "order": 101,
+      "status": "R_CAP"
+    },
+    {
+      "source_key": "forbrn",
+      "url": "https://www.bls.gov/news.release/forbrn.nr0.htm",
+      "sentence": "the ratio for both native-born men and women decreased (to 62.9 percent and 55.2 percent, respectively).",
+      "key_value": [
+        "62.9"
+      ],
+      "key_scope": [
+        [
+          "male",
+          "men"
+        ],
+        [
+          "female",
+          "women"
+        ]
+      ],
+      "key_wrong": [],
+      "order": 102,
+      "status": "R_CAP"
+    },
+    {
+      "source_key": "forbrn",
+      "url": "https://www.bls.gov/news.release/forbrn.nr0.htm",
+      "sentence": "among women with children under age 3, the participation rate for foreign-born mothers was 52.4 percent, 16.1 percentage points below that for native-born mothers (68.5 percent).",
+      "key_value": [
+        "52.4"
+      ],
+      "key_scope": [
+        [
+          "female",
+          "women"
+        ],
+        [
+          "child",
+          "children"
+        ]
+      ],
+      "key_wrong": [
+        "men",
+        "parents"
+      ],
+      "order": 103,
+      "status": "R_CAP"
+    },
+    {
+      "source_key": "work",
+      "url": "https://www.bls.gov/news.release/work.htm",
+      "sentence": "the percentage of women who worked was unchanged at 59.4 percent, while the percentage of men who worked was down by 0.5 percentage point to 68.7 percent.",
+      "key_value": [
+        "59.4"
+      ],
+      "key_scope": [
+        [
+          "male",
+          "men"
+        ],
+        [
+          "female",
+          "women"
+        ]
+      ],
+      "key_wrong": [],
+      "order": 104,
+      "status": "R_CAP"
+    },
+    {
+      "source_key": "work",
+      "url": "https://www.bls.gov/news.release/work.htm",
+      "sentence": "by race and ethnicity, the share of individuals who worked year-round was 80.6 percent for white workers, 79.5 percent for black workers, 82.2 percent for asian workers, and 80.1 percent for hispanic workers.",
+      "key_value": [
+        "80.6"
+      ],
+      "key_scope": [
+        [
+          "african american",
+          "black"
+        ],
+        [
+          "white"
+        ],
+        [
+          "hispanic",
+          "latino"
+        ],
+        [
+          "asian"
+        ],
+        [
+          "worker"
+        ]
+      ],
+      "key_wrong": [],
+      "order": 105,
+      "status": "R_CAP"
+    },
+    {
+      "source_key": "union2",
+      "url": "https://www.bls.gov/news.release/union2.htm",
+      "sentence": "(see table 3.) --men continued to have a higher union membership rate (10.4 percent) than women (9.6 percent).",
+      "key_value": [
+        "10.4"
+      ],
+      "key_scope": [
+        [
+          "female",
+          "women"
+        ]
+      ],
+      "key_wrong": [
+        "men"
+      ],
+      "order": 106,
+      "status": "R_CAP"
+    },
+    {
+      "source_key": "forbrn",
+      "url": "https://www.bls.gov/news.release/forbrn.nr0.htm",
+      "sentence": "(see table 1.) in 2025, nearly one-half (47.3 percent) of the foreign-born labor force was hispanic or latino, and about one-quarter (25.9 percent) was asian.",
+      "key_value": [
+        "47.3"
+      ],
+      "key_scope": [
+        [
+          "hispanic",
+          "latino"
+        ],
+        [
+          "hispanic",
+          "latino"
+        ],
+        [
+          "asian"
+        ],
+        [
+          "2025"
+        ]
+      ],
+      "key_wrong": [],
+      "order": 107,
+      "status": "R_CAP"
+    },
+    {
+      "source_key": "forbrn",
+      "url": "https://www.bls.gov/news.release/forbrn.nr0.htm",
+      "sentence": "those of hispanic or latino ethnicity and those who are asian made up much lower percentages of the native-born labor force, at 13.8 percent and 2.8 percent, respectively.",
+      "key_value": [
+        "13.8"
+      ],
+      "key_scope": [
+        [
+          "hispanic",
+          "latino"
+        ],
+        [
+          "hispanic",
+          "latino"
+        ],
+        [
+          "asian"
+        ]
+      ],
+      "key_wrong": [],
+      "order": 108,
+      "status": "R_CAP"
+    },
+    {
+      "source_key": "famee",
+      "url": "https://www.bls.gov/news.release/famee.htm",
+      "sentence": "conversely, fathers with children under age 6 were more likely to participate in the labor force than those whose youngest child was ages 6 to 17 (95.3 percent versus 92.5 percent).",
+      "key_value": [
+        "95.3"
+      ],
+      "key_scope": [
+        [
+          "child",
+          "children"
+        ]
+      ],
+      "key_wrong": [
+        "parents"
+      ],
+      "order": 109,
+      "status": "R_CAP"
+    },
+    {
+      "source_key": "wkyeng",
+      "url": "https://www.bls.gov/news.release/wkyeng.htm",
+      "sentence": "for example, women ages 16 to 24 earned 88.6 percent as much as men in the same age group, while the women's-to-men's earnings ratio was 78.1 percent for those age 55 and over.",
+      "key_value": [
+        "88.6"
+      ],
+      "key_scope": [
+        [
+          "male",
+          "men"
+        ],
+        [
+          "female",
+          "women"
+        ]
+      ],
+      "key_wrong": [],
+      "order": 110,
+      "status": "R_CAP"
+    },
+    {
+      "source_key": "disabl",
+      "url": "https://www.bls.gov/news.release/disabl.htm",
+      "sentence": "among the major race and ethnicity groups, people who are white (about 13 percent) or black or african american (about 14 percent) had a higher prevalence of disability than those who are asian (about 6 percent) or hispanic or latino (about 9 percent).",
+      "key_value": [
+        "13"
+      ],
+      "key_scope": [
+        [
+          "african american",
+          "black"
+        ],
+        [
+          "white"
+        ],
+        [
+          "hispanic",
+          "latino"
+        ],
+        [
+          "hispanic",
+          "latino"
+        ],
+        [
+          "asian"
+        ]
+      ],
+      "key_wrong": [],
+      "order": 111,
+      "status": "R_CAP"
+    },
+    {
+      "source_key": "forbrn",
+      "url": "https://www.bls.gov/news.release/forbrn.nr0.htm",
+      "sentence": "both white and asian foreign-born workers earned more than their native-born counterparts, by 14.9 percent and 5.8 percent, respectively.",
+      "key_value": [
+        "14.9"
+      ],
+      "key_scope": [
+        [
+          "white"
+        ],
+        [
+          "asian"
+        ],
+        [
+          "worker"
+        ]
+      ],
+      "key_wrong": [
+        "black"
+      ],
+      "order": 112,
+      "status": "R_CAP"
+    },
+    {
+      "source_key": "union2",
+      "url": "https://www.bls.gov/news.release/union2.htm",
+      "sentence": "the number of wage and salary workers belonging to unions was 14.7 million in 2025.",
+      "key_value": [
+        "14.7"
+      ],
+      "key_scope": [
+        [
+          "worker"
+        ],
+        [
+          "2025"
+        ]
+      ],
+      "key_wrong": [],
+      "order": 113,
+      "status": "R_CAP"
+    },
+    {
+      "source_key": "famee",
+      "url": "https://www.bls.gov/news.release/famee.htm",
+      "sentence": "the likelihood of having an employed family member changed little over the year for black (80.1 percent), asian (87.8 percent), and hispanic (87.4 percent) families.",
+      "key_value": [
+        "80.1"
+      ],
+      "key_scope": [
+        [
+          "african american",
+          "black"
+        ],
+        [
+          "hispanic",
+          "latino"
+        ],
+        [
+          "asian"
+        ]
+      ],
+      "key_wrong": [
+        "white"
+      ],
+      "order": 114,
+      "status": "R_CAP"
+    }
+  ]
+}
