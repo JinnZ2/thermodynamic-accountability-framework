@@ -1,0 +1,25 @@
+{
+  "status": "OBSERVED",
+  "raw_attempt_count": 180,
+  "slots": 180,
+  "unique_slots": 180,
+  "attempt_count_distribution": {
+    "1": 180
+  },
+  "terminal_by_arm": {
+    "U": {
+      "ERROR": 84,
+      "SUCCESS": 6
+    },
+    "S": {
+      "SUCCESS": 8,
+      "ERROR": 82
+    }
+  },
+  "error_codes": {
+    "llm_concurrency_limit": 166
+  },
+  "raw_request_response_files_complete": true,
+  "preregistered_retry_deviation": "llm_concurrency_limit treated as nontransient; no second attempt for 166 rejected slots",
+  "new_reader_generations_after_run": 0
+}
