@@ -27,3 +27,9 @@ PYTHONDONTWRITEBYTECODE=1 python3 run_experiment.py --rescore
 OBSERVED: The API reader is requested as `gpt-6-luna`, low reasoning effort, 1600 maximum completion tokens, through the sandbox OpenAI-compatible API. The original Perplexity fetch extractor is unavailable here. This is a disclosed new-reader test of the corrected scorer, not an exact-reader replication. The committing agent's model is unknown; it is not inferred from the API reader. No credentials are included in artifacts.
 
 OBSERVED: Verbatim source data, imported historical records, and raw model responses are preserved as data; newly authored assertions and interpretation are tagged. Hidden model build, internal caching, population-estimate validation, and GPT's later blind review remain VOID. The lexical scoring and three-source clustering limitations are fixed before the run in NULL.md. No adoption policy, DRT/PRT/PGL entry, or original result is changed, and no merge is attempted.
+
+## Recorded outcome
+
+OBSERVED: The registered run preserved all 180 attempted slots, but only U 6/90 and S 8/90 returned nonempty text; 166 requests were rejected with `llm_concurrency_limit`. The runner did not recognize that code as transient and made no second attempt for those slots. This retry-classification deviation is recorded in [RESULTS.md](RESULTS.md), not repaired after seeing outputs.
+
+DERIVED: The literal corrected-scorer verdict is NOT ADOPTED (b=0, c=1, p=1.0, zero WRONG majorities), but the preregistered validity gate fails. Whether RECOMMEND holds is therefore inconclusive / VOID, not a substantive negative finding. All raw responses/errors remain available for the later blind review. Deterministic rescoring reproduced the full result JSON without any new reader calls.

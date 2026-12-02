@@ -1,0 +1,18 @@
+{
+  "status": "OBSERVED",
+  "planned_calls": 180,
+  "accounted_slots": 180,
+  "terminal_status_counts": {
+    "ERROR": 166,
+    "SUCCESS": 14
+  },
+  "nonempty_success_each_arm": {
+    "U": 6,
+    "S": 8
+  },
+  "length_finishes": 0,
+  "fatal_errors": [],
+  "hashes_match": true,
+  "valid": false,
+  "interpretation": "VOID: infrastructure-limited; literal scorer verdict retained"
+}
