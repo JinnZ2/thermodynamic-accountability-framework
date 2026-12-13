@@ -117,6 +117,40 @@ O4 drying energy per ton at a named plant
 O5 A1 vs A2 gap on one real shared asset (one lidar campaign)
 ```
 
+## 9. The money layer (owner, voice 2026-12-13 18:16-18:22 EST)
+
+Owner: count how many hands the money passes through to fund the well, keep the trucks and freight going and
+keep the wellhead going, and what each hop costs: servers, power and cooling, software-as-a-service,
+cybersecurity, cross-market analysis, the stock market, enforcement. "Let's try to put some kind of numbers,
+even if it's cents."
+
+Model: `in_progress/dcea_money_layer.py` (stdlib; every input tagged; PENDING never counted as 0).
+
+```text
+energy per transaction, three tiers
+  T1 processing only   ~4e-5 kWh/txn   SOURCED (IMF FinTech Note 2022/006, TIPS)
+  T2 payment system    ~0.04 kWh/txn   SOURCED (same note, card issuer 2019, incl. its overhead)
+  T3 fully loaded      ~$5-15/txn back-office cost x ~4 MJ/$   SRC-RECALL (R8 + R13)
+  T4 financing         interest, fees, underwriting, hedging margin = 10-30% of capex, x ~4 MJ/$   PROPOSED
+paper barrels          exchange turnover ~12x physical crude by value (RBA Bulletin Sep 2012, 2011 data;
+                       OTC excluded, so a floor)   SOURCED
+
+first run (low / high case)
+  transactions to first barrel        920 / 11,360
+  transactions per year             1,064 / 10,720
+  transactions over well life      11,560 / 225,760
+  back-office cost, life          $57,800 / $3.4M
+  T3 vs well output             0.008% / 0.06%
+  (T3 + T4) vs energy in          2.3% / 1.1%      (energy in sized from an assumed wellhead EROI 20 / 10)
+```
+
+Reading (DERIVED, thin): per-transaction handling is small against the well's output. The money layer shows
+up against energy IN, the EROI denominator: one to a few percent from handling and financing alone, before the
+PENDING rows (SaaS and cybersecurity at stand-alone cost, OTC derivatives, audit and regulator time, lawsuits,
+server cooling water, and the money system itself that every hop rides on: central banks, clearing, markets).
+The transaction counts are PROPOSED ranges; sourcing them (division-order counts, a vendor list for one
+completion, a payroll count) is the next step.
+
 ## Falsifier
 
 If a sourced, stamped full-chain count for a real well shows the pre-wellhead chain, road share and sand
