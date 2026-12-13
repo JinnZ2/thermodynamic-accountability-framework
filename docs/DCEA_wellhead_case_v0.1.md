@@ -233,6 +233,38 @@ measure from OUTSIDE the well's books (a floor, anchored outside their ledger):
 Running total (DERIVED, thin): T3 through T7, the high case is now roughly 12-22% of the well's energy in;
 the low case stays near zero.
 
+## 13. Joules per account, bottom-up (owner, voice 2026-12-13 18:39-18:44 EST)
+
+Owner: "Start with the joules ... whether it's an account of $5 or an account of $5 million, it takes
+approximately the same. What are the joules there? Let's start doing the math." And: the more shells, the
+more records that must be guarded, encrypted, automated, audited, touched to prove they are there, stored and
+cooled: complexity can overwhelm even a field where oil is pouring out. Federal and legal retention runs long.
+
+Model: `in_progress/joules_per_account.py` (stdlib; anchors tagged; balance amount never enters).
+
+```text
+one account, one year         low          high
+  storage (record+logs)       4.5 J        10 kJ
+  nightly batch compute       1.1 kJ       219 kJ
+  statements, reports out     18 J         43 kJ
+  security operations         3.0 kJ       2.2 MJ
+  MACHINE total               4.1 kJ       2.4 MJ
+  human, metabolic (body)     6.0 kJ       0.86 MJ
+  human, supported (economy)  2.7 MJ       640 MJ     (cost x MJ/$, DCEA R13: the larger, softer number)
+
+break-even   $5 stands for ~20 MJ (R13) · keeping it one year: 2.7-640 MJ all-in
+             → a small balance can cost more energy to keep for a year than it stands for
+             the cost per account is flat; the balance is not
+retention after the account closes (machine part keeps running):
+             tax 3-7 yr · entity formation/ownership 7-30 yr · well/environmental 20-50 yr ·
+             litigation hold / counsel practice: open-ended ("keep it forever")
+shape        output grows with the oil; overhead grows with entity count × links × retention years,
+             which can outgrow the oil → past a point the complexity eats the surplus (DERIVED)
+```
+
+Next math step: count accounts per well chain (royalty, payroll, vendor, loan, hedge, entity bank accounts)
+and multiply by this per-account figure and by the retention years of each record class.
+
 ## Falsifier
 
 If a sourced, stamped full-chain count for a real well shows the pre-wellhead chain, road share and sand
