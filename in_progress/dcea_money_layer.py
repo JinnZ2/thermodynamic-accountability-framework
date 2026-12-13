@@ -59,6 +59,47 @@ CAPEX_USD = ("SRC-RECALL: horizontal Permian well ~$8-12M drilled and completed"
 FINANCE_SHARE = ("PROPOSED: interest, fees, underwriting, hedging margin as share of capex", 0.10, 0.30)
 
 
+# ---- T5 touch layer (owner, voice 2026-12-13 18:25-18:29 EST) ---------------------------------
+# "how many times are people touching that number having that number have to be pulled up ...
+#  and that's in each and every single aspect" / "every contractor ... their own attribution of that
+#  to all of their employees" / "every time somebody wants to go against that loan or against that
+#  balance ... interest or hedge against it ... or leverage it ... going in again on something of an
+#  original. So you're not looking at just a few thousand."
+# Structure: one ORIGINAL balance spawns derived claims (loan, hedge, insurance, leverage, securitization,
+# contractor receivables); each claim is held on its own books by its own parties, each party keeps its
+# own copy, reads it machine-side every day and human-side on logins, reports, audits, compliance.
+# Derived claims can spawn further claims (depth). Touches multiply; they do not add.
+TOUCH = {
+    # (tag, low, high)
+    "derived claims per original":   ("PROPOSED", 5, 15),     # loan, hedge, insurance, leverage, receivables...
+    "derivation depth":              ("PROPOSED", 1, 2),      # claims on claims
+    "wells per derived claim":       ("PROPOSED: hedges, credit lines, insurance cover portfolios", 200, 20),
+    "parties per claim":             ("PROPOSED", 3, 6),      # holder, counterparty, bank, auditor, insurer, regulator
+    "copies per party":              ("PROPOSED", 3, 6),      # primary, replicas, backups
+    "machine reads per copy per day":("PROPOSED", 2, 50),     # batch risk, interest accrual, reconciliation
+    "human touches per party per yr":("PROPOSED: most handling is machine-side; people pull at month-end, audit, dispute", 1, 6),
+}
+ORIGINALS_PER_WELL = ("PROPOSED: balances, loans, invoices, royalty and payroll accounts tied to one well", 50, 600)
+E_MACHINE_READ_J = ("SRC-RECALL: a replicated database read incl. data-centre overhead ~1e-3 to 1 J; boundary disputed", 1e-3, 1.0)
+E_HUMAN_TOUCH = ("PROPOSED: a person pulling and checking the number, ~5-15 min at back-office cost, x MJ/$", None, None)
+HUMAN_MIN_COST_USD = ("SRC-RECALL: fully loaded back-office ~$1/min order of magnitude", 1.0)
+
+
+def touch_layer(i):
+    g = lambda k: TOUCH[k][i]
+    claims = sum(g("derived claims per original") ** d for d in range(1, g("derivation depth") + 1))
+    # originals sit with this well; derived claims are portfolio-level, so the well carries its share
+    holdings = ORIGINALS_PER_WELL[i] * (1 + claims / g("wells per derived claim")) * g("parties per claim")
+    machine = holdings * g("copies per party") * g("machine reads per copy per day") * 365
+    human = holdings * g("human touches per party per yr")
+    minutes = 5 if i == 1 else 10
+    e_machine_mj = machine * E_MACHINE_READ_J[i] / 1e6
+    e_human_mj = human * minutes * HUMAN_MIN_COST_USD[1] * MJ_PER_USD[1]
+    fte = human * minutes / 60 / 1800          # ~1,800 working hours per full-time person per year
+    return dict(holdings=holdings, machine_touches_yr=machine, human_touches_yr=human, fte=fte,
+                machine_MJ_yr=e_machine_mj, human_MJ_yr=e_human_mj)
+
+
 def _case(i):
     return "low" if i == 1 else "high"
 
@@ -105,6 +146,17 @@ def report():
               f"  T4 financing cost as energy    {d['T4_MJ']:>14,.0f} MJ",
               f"  energy in (EROI-sized)         {d['energy_in_MJ']:>14,.0f} MJ",
               f"  (T3+T4) / energy in            {d['T3T4_share_of_energy_in']:>14.3%}", ""]
+    L += ["T5 TOUCH LAYER (per year; one original balance spawns claims, parties, copies, reads)"]
+    for i in (1, 2):
+        t = touch_layer(i)
+        L += [f"  [{_case(i)}] holdings {t['holdings']:,.0f} · machine touches {t['machine_touches_yr']:,.0f}"
+              f" · human touches {t['human_touches_yr']:,.0f} (~{t['fte']:,.1f} full-time people)",
+              f"         machine energy {t['machine_MJ_yr']:,.1f} MJ/yr · human-touch energy {t['human_MJ_yr']:,.0f} MJ/yr"]
+    L += ["  ceiling check: human touches must fit inside staff actually employed; a case that needs more",
+          "  people than exist for one well is a wrong input, not a finding (first run hit this; fixed by",
+          "  charging portfolio-level claims per well and cutting human touches per holding)",
+          "  measurement that settles it: count back-office staff hours per well directly (operator, lender,",
+          "  insurer, each contractor's accounting) instead of building them up from touches", ""]
     L += ["PENDING (not counted, not zero): software-as-a-service and cybersecurity per well (stand-alone, R2);",
           "  OTC derivatives; audit and regulator time; lawsuits; water for server cooling;",
           "  the energy of the money system itself that every hop rides on (central banks, clearing, markets)."]

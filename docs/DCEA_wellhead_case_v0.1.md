@@ -151,6 +151,31 @@ server cooling water, and the money system itself that every hop rides on: centr
 The transaction counts are PROPOSED ranges; sourcing them (division-order counts, a vendor list for one
 completion, a payroll count) is the next step.
 
+## 10. The touch layer (owner, voice 2026-12-13 18:25-18:29 EST)
+
+Owner: the cost is not moving the money but how many times people and machines pull the number up: the bank,
+the lender, the insurer each confirming it is there; every contractor carrying it into its own books and
+attributing it to its own employees; and every claim built on the original balance (interest, hedges,
+leverage) bringing its own people, compliance and insurance back to the same number. "So you're not looking
+at just a few thousand."
+
+```text
+structure   ORIGINAL balance → derived claims (loan, hedge, insurance, leverage, receivables) → claims on claims
+            each claim: own parties · each party: own copies · each copy: machine reads daily · people pull it
+            touches MULTIPLY with claims × depth × parties × copies; they do not add
+model       T5 in in_progress/dcea_money_layer.py (all inputs PROPOSED, ranges)
+first run   low:  154 holdings · 337 k machine touches/yr · ~0 staff · ~3 GJ/yr
+            high: 46,800 holdings · 5.1 billion machine touches/yr · ~26 full-time people · ~11 TJ/yr
+            high case over a 20-year life ≈ 9% of energy in (EROI-sized) · low case negligible
+ceiling     first high run needed tens of millions of full-time people for one well: impossible, so a wrong
+            input. Fix: hedges, credit lines and insurance cover portfolios, so a well carries its share;
+            most handling is machine-side. Human touches have to fit inside staff that actually exist.
+reading     DERIVED, thin: machine reads are cheap even at billions; the load is people. The range is wide
+            (0 to ~9% of energy in) because the inputs are guesses.
+settles it  count back-office staff hours per well directly: operator, lender, insurer, and each
+            contractor's accounting, instead of building them up from touches
+```
+
 ## Falsifier
 
 If a sourced, stamped full-chain count for a real well shows the pre-wellhead chain, road share and sand
