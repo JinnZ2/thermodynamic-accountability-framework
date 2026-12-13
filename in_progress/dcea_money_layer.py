@@ -100,6 +100,38 @@ def touch_layer(i):
                 machine_MJ_yr=e_machine_mj, human_MJ_yr=e_human_mj)
 
 
+# ---- T6 record tail (owner, voice 2026-12-13 18:31-18:34 EST) ----------------------------------
+# "the touches that have to be saved after the touch ... the audit of the touches ... all the way
+#  backwards ... security ... any kind of cron job ... the maintenance of all of that"
+# "that's future generations that are going to have to pay for that well."
+# Every machine touch writes a log entry; entries are kept by rule for years, replicated, backed up,
+# encrypted, re-read by security scans and audits; audits leave their own logs. The tail runs past
+# the well's last barrel by the retention period.
+TAIL = {
+    "bytes per log entry":            ("PROPOSED", 200, 1000),
+    "replicas incl. backups":         ("PROPOSED", 3, 6),
+    "retention years":                ("SRC-RECALL: broker records 6 yr (some rules), bank practice ~7 yr; legal holds longer", 6, 10),
+    "security re-reads per entry/yr": ("PROPOSED: SIEM scans, integrity checks", 1, 12),
+    "audit-of-audit factor":          ("PROPOSED: audits log their own reads; adds a fraction on top", 1.05, 1.3),
+}
+KWH_PER_TB_YEAR = ("SRC-RECALL: replicated online storage incl. facility overhead, order 10 kWh per TB-year; boundary disputed", 5.0, 20.0)
+HARDWARE_REFRESH = ("PENDING: embodied energy of servers and drives replaced every ~3-5 yr across the tail", None)
+
+
+def record_tail(i):
+    t = touch_layer(i)
+    g = lambda k: TAIL[k][i]
+    life = WELL_LIFE_YEARS[i]
+    entries_yr = t["machine_touches_yr"] * g("audit-of-audit factor")
+    tb_written_yr = entries_yr * g("bytes per log entry") * g("replicas incl. backups") / 1e12
+    # each year's entries are held for the retention period: TB-years per year written
+    tb_years = tb_written_yr * g("retention years") * life
+    storage_mj = tb_years * KWH_PER_TB_YEAR[i] * KWH_MJ
+    reread_mj = entries_yr * g("security re-reads per entry/yr") * g("retention years") * life * E_MACHINE_READ_J[i] / 1e6
+    return dict(entries_yr=entries_yr, tb_written_yr=tb_written_yr, tail_years_after_last_barrel=g("retention years"),
+                storage_MJ_life=storage_mj, reread_MJ_life=reread_mj)
+
+
 def _case(i):
     return "low" if i == 1 else "high"
 
@@ -157,6 +189,16 @@ def report():
           "  charging portfolio-level claims per well and cutting human touches per holding)",
           "  measurement that settles it: count back-office staff hours per well directly (operator, lender,",
           "  insurer, each contractor's accounting) instead of building them up from touches", ""]
+    L += ["T6 RECORD TAIL (logs kept, replicated, re-read, audited; runs past the last barrel)"]
+    for i in (1, 2):
+        r6 = record_tail(i)
+        L += [f"  [{_case(i)}] log entries {r6['entries_yr']:,.0f}/yr · written {r6['tb_written_yr']:,.3f} TB/yr"
+              f" · tail {r6['tail_years_after_last_barrel']} yr after last barrel",
+              f"         storage {r6['storage_MJ_life']:,.1f} MJ · security re-reads {r6['reread_MJ_life']:,.1f} MJ (whole life + tail)"]
+    L += ["  PENDING: hardware refresh across the tail; people who run retention, legal holds and audits", ""]
+    L += ["BOND FOREST (structure only, PENDING): issue → underwriters → rating agencies → trustee → central",
+          "  depository → dealer trades → funds and ETFs → repo collateral (rehypothecation chains) → credit default",
+          "  swaps written on it; each holder keeps its own books, audits, compliance and record tail.", ""]
     L += ["PENDING (not counted, not zero): software-as-a-service and cybersecurity per well (stand-alone, R2);",
           "  OTC derivatives; audit and regulator time; lawsuits; water for server cooling;",
           "  the energy of the money system itself that every hop rides on (central banks, clearing, markets)."]
