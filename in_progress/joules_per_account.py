@@ -62,6 +62,44 @@ def per_account_year(i):
                 machine_J=machine, metabolic_J=metabolic_j, supported_J=supported_j)
 
 
+# ---- the chain: accounts around one well (owner, voice 2026-12-13 18:50 EST: "Yes, please") ------------
+# (tag, low, high, retention class). Counts are accounts that exist because this well exists, or the
+# well's share of shared ones. Each is kept active for the well's life, then by its retention class.
+CHAIN = {
+    "royalty / mineral owner accounts":  ("PROPOSED: owners 20-500", 20, 500, "well / environmental records"),
+    "working-interest partner accounts": ("PROPOSED", 2, 30, "entity formation / ownership"),
+    "vendor / contractor accounts":      ("PROPOSED: rig, sand, rail, trucks, water, pumps, crews, suppliers", 30, 200, "tax records"),
+    "payroll accounts (well's share)":   ("PROPOSED: workers whose pay is charged to this well", 20, 300, "tax records"),
+    "loan / credit facility (share)":    ("PROPOSED", 1, 10, "entity formation / ownership"),
+    "hedge / derivative positions":      ("PROPOSED: well's share of portfolio hedges", 1, 20, "tax records"),
+    "insurance policies (share)":        ("PROPOSED", 2, 15, "litigation hold / counsel practice"),
+    "entity bank + ledger accounts":     ("PROPOSED: each LLC in the chain, well's share (see T7)", 1, 60, "entity formation / ownership"),
+    "regulatory / permit filings":       ("PROPOSED: state, federal, environmental registrations", 5, 40, "well / environmental records"),
+    "tax registrations / returns":       ("PROPOSED: severance, income, property, sales/use", 4, 30, "tax records"),
+}
+WELL_LIFE = (None, 10, 20)
+ENERGY_IN_MJ = (None, 152_500_000, 2_440_000_000)   # from dcea_money_layer.py (EROI-sized), low / high
+OPEN_ENDED_CAP_YEARS = 50                            # litigation hold has no end; capped here and FLAGGED
+
+
+def chain_total(i):
+    a = per_account_year(i)
+    rows, machine, allin = [], 0.0, 0.0
+    for name, (tag, lo, hi, rclass) in CHAIN.items():
+        n = (lo, hi)[i - 1]
+        _, rlo, rhi = RETENTION[rclass]
+        r = (rlo, rhi)[i - 1]
+        capped = r is None
+        r = OPEN_ENDED_CAP_YEARS if capped else r
+        years = WELL_LIFE[i] + r
+        m = n * a["machine_J"] * years
+        # people stop touching most records after closure: human cost over active life only
+        h = n * a["supported_J"] * WELL_LIFE[i]
+        rows.append((name, n, years, capped, m, h))
+        machine += m; allin += m + h
+    return rows, machine, allin
+
+
 def fmt(j):
     for unit, f in (("GJ", 1e9), ("MJ", 1e6), ("kJ", 1e3)):
         if abs(j) >= f:
@@ -88,6 +126,17 @@ def report():
         L.append(f"  ${bal:>9,}  ≈ {fmt(eq):>10}   one year kept: machine {fmt(lo['machine_J'])}-{fmt(hi['machine_J'])},"
                  f" all-in {fmt(lo['machine_J'] + lo['supported_J'])}-{fmt(hi['machine_J'] + hi['supported_J'])}")
     L += ["  (a small balance can cost more energy to keep for a year than it stands for)", ""]
+    L += ["THE CHAIN AROUND ONE WELL (accounts x per-account-year x (well life + retention))"]
+    for i, case in ((1, "low"), (2, "high")):
+        rows, machine, allin = chain_total(i)
+        n_total = sum(r[1] for r in rows)
+        L.append(f"  [{case}] {n_total:,} accounts")
+        for name, n, years, capped, m, h in rows:
+            flag = " (open-ended, capped)" if capped else ""
+            L.append(f"    {name:<36} {n:>5} x {years:>3} yr{flag:<22} machine {fmt(m):>10} · people {fmt(h):>10}")
+        L.append(f"    TOTAL machine {fmt(machine)} · all-in {fmt(allin)}"
+                 f" · all-in / energy in {allin / (ENERGY_IN_MJ[i] * 1e6):.3%}")
+    L += [""]
     L += ["RETENTION after the account closes (each class keeps the machine part running):"]
     for k, (tag, lo, hi) in RETENTION.items():
         L.append(f"  {k:<36} {lo}-{hi if hi else 'open-ended'} yr   [{tag}]")
