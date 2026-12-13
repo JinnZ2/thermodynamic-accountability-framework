@@ -209,6 +209,30 @@ Reading (DERIVED, thin): adding T3 through T6, the high case reaches roughly 10-
 in; the low case stays near zero. The spread is the measurement gap. What closes it: back-office staff
 hours per well (T5), and the record volume and retention actually held per well (T6).
 
+## 12. Per-entity overhead, and why the well's books can't count it (owner, voice 2026-12-13 18:36-18:39 EST)
+
+Owner: back-office hours can't be read off the well's own books. Many people are called in for a period,
+general contractors, off-book accountants; shell companies each with dedicated back-office suppliers (one
+has three people, another one, another ten). And every shell or LLC created is "another whole record system
+that has to be updated and kept ... audited, book kept ... and the records kept ad infinitum."
+
+```text
+T7 fixed stack per legal entity, whatever it produces:
+     registered agent · annual state filing · own tax return · own bank accounts · own books ·
+     audit or review · record retention · persists for years after dissolution
+     → the load scales with HOW MANY ENTITIES, not with how much oil comes up
+first run   low:  0.05 entity-equivalents carried by the well · ~2 staff h/yr · ~6 GJ over 13 yr
+            high: 7.5 entity-equivalents · ~4,500 staff h/yr · ~32 TJ over 30 yr ≈ 1.3% of energy in
+measure from OUTSIDE the well's books (a floor, anchored outside their ledger):
+     · finance and accounting employment in the producing region ÷ active wells (labor statistics)
+     · LLC and subsidiary counts per operator (state business registries; 10-K Exhibit 21 lists)
+     · physical signs: office floor area, electricity draw, weekday parking
+     off-book work stays above the floor: the floor is what the outside record can prove
+```
+
+Running total (DERIVED, thin): T3 through T7, the high case is now roughly 12-22% of the well's energy in;
+the low case stays near zero.
+
 ## Falsifier
 
 If a sourced, stamped full-chain count for a real well shows the pre-wellhead chain, road share and sand
