@@ -176,6 +176,39 @@ settles it  count back-office staff hours per well directly: operator, lender, i
             contractor's accounting, instead of building them up from touches
 ```
 
+## 11. Record tail, bond forest, and the shared grid (owner, voice 2026-12-13 18:29-18:34 EST)
+
+Owner: count the touches saved after the touch, the audit of the touches, the chain all the way back,
+the security, the log rewrites, the cron jobs and the maintenance. "That's future generations that are
+going to have to pay for that well." And: corporate bonds grow "a whole nother different kind of tree".
+And: financialization is the biggest competitor of AI, because the parts that keep track of billions of
+touches for one real product draw on the same base.
+
+```text
+T6 record tail   every machine touch writes a log entry → kept by rule for years, replicated, backed up,
+                 encrypted → re-read by security scans and audits → audits log their own reads
+                 the tail runs PAST the last barrel by the retention period (6-10 yr in the model)
+first run        low:  ~0.35 M entries/yr · storage and re-reads negligible
+                 high: ~6.7 billion entries/yr · ~40 TB/yr written · ~16.6 TJ over life + tail
+                       ≈ 0.7% of energy in (EROI-sized), on top of T3-T5
+PENDING          hardware refresh every ~3-5 yr across the whole tail (embodied energy of servers and
+                 drives); the people who run retention, legal holds and audits
+
+bond forest      issue → underwriters → rating agencies → trustee → central depository → dealer trades →
+(structure)      funds and ETFs → repo collateral (the same bond can back several deals in a chain) →
+                 credit default swaps written on it · each holder: own books, audits, compliance, record tail
+                 the well is the only physical thing at the root
+
+shared grid      finance data centres and AI data centres draw on the same power, cooling water and chips
+(DERIVED)        (global data centres ~415 TWh in 2024, ~945 TWh projected for 2030: IEA, Energy and AI);
+                 every watt spent re-reading and retaining a balance is not available for other use
+                 the finance share of that total: PENDING (not published as such)
+```
+
+Reading (DERIVED, thin): adding T3 through T6, the high case reaches roughly 10-20% of the well's energy
+in; the low case stays near zero. The spread is the measurement gap. What closes it: back-office staff
+hours per well (T5), and the record volume and retention actually held per well (T6).
+
 ## Falsifier
 
 If a sourced, stamped full-chain count for a real well shows the pre-wellhead chain, road share and sand
