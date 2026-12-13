@@ -132,6 +132,31 @@ def record_tail(i):
                 storage_MJ_life=storage_mj, reread_MJ_life=reread_mj)
 
 
+# ---- T7 per-entity overhead (owner, voice 2026-12-13 18:36-18:39 EST) ---------------------------
+# Owner: back-office hours cannot be read off the well's own books: shells, LLCs, contractors, off-book
+# accountants and each shell's dedicated back-office suppliers never land there. "For every shell company
+# they create, now you've just created another whole record system that has to be updated and kept ...
+# audited, book kept ... and the records kept ad infinitum."
+# Each legal entity carries a FIXED stack whatever it produces: registered agent, annual state filing, its
+# own tax return, bank accounts, books, audit or review, record retention. Load scales with entity COUNT.
+ENTITY = {
+    "entities in the chain around a well": ("PROPOSED: operator subsidiaries + contractor shells + their dedicated suppliers", 10, 150),
+    "wells each entity serves":            ("PROPOSED: an entity's overhead is shared across the wells it touches", 200, 20),
+    "staff hours per entity per year":     ("PROPOSED: filings, tax, books, bank, review, retention", 40, 600),
+    "years an entity persists after":      ("PROPOSED: dissolution lags; records kept after", 3, 10),
+}
+HOUR_COST_USD = ("SRC-RECALL: fully loaded admin/accounting hour ~$60 order of magnitude", 60.0)
+
+
+def entity_overhead(i):
+    g = lambda k: ENTITY[k][i]
+    share = g("entities in the chain around a well") / g("wells each entity serves")
+    hours_yr = share * g("staff hours per entity per year")
+    years = WELL_LIFE_YEARS[i] + g("years an entity persists after")
+    mj = hours_yr * years * HOUR_COST_USD[1] * MJ_PER_USD[1]
+    return dict(entity_share=share, hours_yr=hours_yr, years=years, MJ_life=mj)
+
+
 def _case(i):
     return "low" if i == 1 else "high"
 
@@ -196,6 +221,14 @@ def report():
               f" · tail {r6['tail_years_after_last_barrel']} yr after last barrel",
               f"         storage {r6['storage_MJ_life']:,.1f} MJ · security re-reads {r6['reread_MJ_life']:,.1f} MJ (whole life + tail)"]
     L += ["  PENDING: hardware refresh across the tail; people who run retention, legal holds and audits", ""]
+    L += ["T7 PER-ENTITY OVERHEAD (fixed stack per legal entity; scales with entity count, not output)"]
+    for i in (1, 2):
+        e = entity_overhead(i)
+        L += [f"  [{_case(i)}] entity-equivalents carried by the well {e['entity_share']:.2f} · {e['hours_yr']:,.0f} staff h/yr"
+              f" · {e['years']} yr · {e['MJ_life']:,.0f} MJ"]
+    L += ["  measure from OUTSIDE the well's books (top-down floor): finance/accounting employment in the producing",
+          "  region ÷ wells (labor statistics); LLC and subsidiary counts per operator (state registries, 10-K",
+          "  Exhibit 21 subsidiary lists); physical signs (office floor area, electricity, weekday parking)", ""]
     L += ["BOND FOREST (structure only, PENDING): issue → underwriters → rating agencies → trustee → central",
           "  depository → dealer trades → funds and ETFs → repo collateral (rehypothecation chains) → credit default",
           "  swaps written on it; each holder keeps its own books, audits, compliance and record tail.", ""]
