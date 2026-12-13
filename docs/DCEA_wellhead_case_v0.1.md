@@ -265,6 +265,34 @@ shape        output grows with the oil; overhead grows with entity count × link
 Next math step: count accounts per well chain (royalty, payroll, vendor, loan, hedge, entity bank accounts)
 and multiply by this per-account figure and by the retention years of each record class.
 
+## 14. The account chain around one well, and the structural incentive (owner, voice 2026-12-13 18:44-18:50 EST)
+
+Owner, correcting a reading: "I didn't say they were hiding anything or that there's this deliberate thing. It's
+a structural, and it is incentivized to hide it off the books and to externalize the costs. That is exactly what
+makes it look efficient." "The more you externalize, the better that your books look. The better your stock
+looks ... The problem with that is, is by externalizing the cost, you end up with 2008." And: AI can do these
+calculations and make the hidden not hidden: "if it takes one quarter of a joule for a thousand records ...
+that's fine. Add it up though."
+
+```text
+bottom-up chain (in_progress/joules_per_account.py): accounts x per-account-year x (well life + retention)
+  low   86 accounts    machine 6.6 MJ · all-in 2.3 GJ    ≈ 0.002% of energy in
+  high  1,205 accounts machine 143 GJ · all-in 15.6 TJ   ≈ 0.64% of energy in
+        largest rows: royalty owners (500 x 70 yr), payroll (300), vendors (200), entity accounts (60)
+        insurance under litigation hold is open-ended: capped at 50 yr and FLAGGED, not closed
+
+two instruments, one well (DERIVED, thin)
+  top-down layers T3-T7 (dcea_money_layer.py), high case   ~12-22% of energy in
+  bottom-up account chain, high case                        ~0.6% of energy in
+  they are NOT added (overlap). The gap between them is the finding: the bottom-up count only sees the
+  accounts it knows to list. Whatever sits between ~0.6% and ~12-22% is load the account list doesn't
+  reach: claims on claims, entity count, touches by people outside the listed accounts, the record tail.
+  The disagreement says where to look next, not which number is true.
+
+structural incentive (owner)   externalized cost = better margin = rewarded; the cost doesn't vanish, it
+                               moves to a ledger nobody is summing (2008: off-balance-sheet vehicles)
+```
+
 ## Falsifier
 
 If a sourced, stamped full-chain count for a real well shows the pre-wellhead chain, road share and sand
