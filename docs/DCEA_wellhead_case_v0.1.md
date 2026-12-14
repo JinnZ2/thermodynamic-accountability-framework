@@ -740,8 +740,10 @@ anchor 2  failure library: what not to do. Each case read for the mechanism, the
   Deepwater Horizon 2010       pressure test read as passing against the      a failing reading may not be
                                data; cement check skipped under schedule      re-read to pass; skipped checks
                                                                               void completion
-  Aliso Canyon 2015            decades-old well, one barrier left, no         old wells carry a barrier count;
-                               deep shutoff; leak ran months                  one barrier = not done
+  Aliso Canyon 2015            [corrected after sourcing: casing corrosion    prior leaks get a cause on
+                               from water and microbes; no wall-thickness     record; listed old assets get a
+                               inspections required; 60 prior casing leaks    dated test. ("one barrier, no deep
+                               never investigated; well listed, not tested]   shutoff" was recall, NOT sourced)
   Challenger 1986              known deviation accepted run after run         a deviation repeated is not
                                ("normalization of deviance")                  evidence it is safe
   737 MAX 2018-19              checking delegated to the builder; one          the checker is not the builder
@@ -755,7 +757,8 @@ anchor 2  failure library: what not to do. Each case read for the mechanism, the
                                                                               has no named payer (Indus F10)
 anchor 3  repetition: the same result from independent families, sites and windows before "done" (owner:
           "by repeat, and by audit"); one run, one model, one person = not done
-status    candidate frame, PROPOSED; failure cases not yet read at source this session
+status    candidate frame, PROPOSED. Written up as a procedure: docs/bend_completion_procedure_v0.1.md
+          (checks C1-C9, blocks, error log; 4 of 7 cases quoted from source, 3 PENDING)
 ```
 
 ## Falsifier
