@@ -654,6 +654,17 @@ size anchors from this account (DERIVED)
   instrumentation was arriving during the owner's time; before that the plumb bob and eyes were the gauge.
     Each sensor added moves cost from h (walk, look, plumb) to the §15.8 tree (manufacture, calibration,
     software, comms). Net direction PENDING; it is not free either way.
+sensors did not replace the round (owner OBSERVED, voice 19:59): "even on the newer sensors ... you had to go to
+  each of the monitoring, go look in what the pressure is ... what the tank is, how much the velocity is ... Then
+  you'd have to walk look for any corrosion, any kind of crusting on any of the valves ... this whole manual
+  process ... sometimes the sensors didn't pick up any corrosion that is going on in any of the tanks. or in any of
+  the valves ... depending whether it was raining ... or what the weather was doing ... the monitoring systems
+  would sometimes go out so i don't exactly know how they're doing that nowadays"
+  -> in the owner's period, sensors ADDED to the manual round, they did not substitute for it:
+     cost = manual h + full §15.8 sensor tree, not one or the other (DERIVED)
+  -> two sensor gaps observed: corrosion and crusting on tanks and valves not detected; outages with weather.
+     Each gap is why the manual check stays (DCEA R5 failure backup is the human with eyes on the valve)
+  -> current practice NOT KNOWN to the owner ("they may have updated"); PENDING, not assumed improved
 open  what each visit wrote down and turned in (the record each round adds) -> asked, not yet answered
 ```
 
