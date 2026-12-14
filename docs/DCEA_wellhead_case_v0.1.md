@@ -782,6 +782,15 @@ chain (each step its own tree; all PENDING unless marked)
                                              and solids left over to haul again)
   W6 the residue's own tail                  disposal wells and pits become old wells and old sites; the
                                              §15.10 rule applies to them too: no end date
+storage site (owner OBSERVED, voice 20:36): "when it does go finally get to whatever storage site, that needs
+  continual maintenance for long periods of time. That salt water is not going to go away. Those uh, radiation,
+  those chemicals do not just evaporate from the water ... storing it in a pool lined pool doesn't make it go away."
+  physics (Claude, DERIVED + SRC-RECALL): evaporation removes water, not salt, metals or radionuclides; produced
+  water can carry naturally occurring radioactive material (radium, SRC-RECALL, PENDING source). A lined pond
+  CONCENTRATES what it holds: the residue gets stronger as the water leaves. The liner (t, polymer) ages and
+  needs leak detection, inspection and replacement; the residue needs its own handling and disposal site.
+  -> W4-W6 carry a contaminant inventory (kg salt, kg metals, Bq) that is conserved, only moved or concentrated;
+     the storage site inherits the §15.10 rule: no end date, maintained as long as the inventory sits there
 shape (DERIVED)  water scales with the well's AGE, not its oil: late-life wells move the most water per barrel.
   So the water chain is largest exactly when the oil is smallest, and continues as long as anything is produced.
   It is a second tail, parallel to the safety tail, and both outlive the production accounts.
