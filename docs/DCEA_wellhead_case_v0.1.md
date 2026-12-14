@@ -672,10 +672,21 @@ record per visit (owner OBSERVED, voice 20:00): "the pressure ... whatever ... s
   what they were looking for with the vibrations. I just knew that vibrations was bad."
   fields   pressure · each sensed gas by type and percent (H2S, CO2, others) · vibration readings · plus the
            tank level, water, corrosion/crusting observations from the round above
-  purpose of the vibration reading: owner VOID (not told); stated concern was water already down hole
+  purpose of the vibration reading: owner VOID (not told); stated concern was water already down hole.
+    owner (20:01): "kind of like a thumper ... vibration echoes at certain hertz ranges and when they came back
+    up, they were reading certain ranges of how fast or slow". Claude reading (PROPOSED, SRC-RECALL, unconfirmed):
+    an acoustic fluid-level shot (echometer): a pulse down the casing, echoes off collars give speed down hole,
+    echo off the fluid gives fluid height; a rising level between visits = fluid entering; noise in certain
+    bands can mean flow behind casing (a leak). Fits "vibrations was bad": something moving that should not.
   each visit adds one record to the §11 tail; that record now has no end date (§15.10), so every round's
   record is kept, stored, secured and re-read for as long as the well stands
-open  how each record was turned in, to whom, and how long it is kept -> next question
+record path (owner OBSERVED, voice 20:02): "i turned it on in a paper and i gave it to uh, the foreman that was
+  in charge of looking at all these that would coordinate then with whoever he had to coordinate to ... he took it
+  to i guess the oklahoma commission or whatever else"
+  hops   field paper (owner) -> foreman (compiles, coordinates) -> state commission (owner's inference)
+  each hop: a copy or a re-keying (h), a place it is stored (paper t, floor m2, or server J), a check (h).
+  the foreman's coordination is the §15.9 reporting slice; the commission's intake is Indus L5 / GLM R5
+  open    how long each hop keeps it (operator, foreman's file, commission) -> PENDING; commission rules readable
 ```
 
 ## Falsifier
