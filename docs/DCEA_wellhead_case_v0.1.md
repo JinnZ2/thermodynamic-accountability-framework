@@ -504,6 +504,15 @@ needs to be taken place. I had to go out there and do that manually on many well
 years. And I still had to go do that. So that still is going to be a running cost for that well."
 
 ```text
+Owner OBSERVED (voice 19:42): "there was wells out there that are a hundred years old that I had to go and
+manually check. I had to test. I had to make sure that that it wasn't leaking. I mean, I can tell you that stuff
+that stuff goes on uh, just for a few decades."
+
+horizon (DERIVED from the line above)  safety tail observed on wells ~100 yr old -> the model's 50 yr cap
+  (joules_per_account.py, litigation-hold class, FLAGGED) and the 20-50 yr well/environmental retention class
+  are both shorter than an observed safety tail. Set the safety-class horizon to >= 100 yr, open-ended, PENDING
+  an end condition (verified plug + monitoring release), not a retention schedule.
+
 states that still carry the safety tree (owner OBSERVED)
   capped / shut in · defect · in default · never run · dry, never utilized
   -> the §15.8 tree (ST1-ST10) has no end date tied to production
