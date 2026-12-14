@@ -689,6 +689,12 @@ record path (owner OBSERVED, voice 20:02): "i turned it on in a paper and i gave
     give it to whoever they needed to give it to."
   structure  one foreman per group of wells (e.g. ~7); several foremen across one round. A round spanning groups
     makes one hand-off per foreman, and each foreman relays separately: the hops multiply by groups visited.
+  sign-off (owner, 20:03): "they just had to look at me and be like, 'Yeah, okay, I need your certification that
+    you're doing that.' ... so I had to sign off on it. But that was the report that they needed, to represent
+    their well to Oklahoma or whatever."
+    -> the operator's statement to the state about the well rests on the field worker's signed reading. The
+       signature is the custody point where a physical reading becomes a legal record. It carries the signer's
+       certification upkeep (training, renewals: GPT M5, GLM R6) and liability; both run as long as rounds do.
   allocation the foreman's reporting time is shared by the group: per well = foreman reporting h / wells in group
     (A1 time share, §3)
   each hop: a copy or a re-keying (h), a place it is stored (paper t, floor m2, or server J), a check (h).
