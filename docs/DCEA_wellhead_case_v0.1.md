@@ -684,6 +684,13 @@ record path (owner OBSERVED, voice 20:02): "i turned it on in a paper and i gave
   in charge of looking at all these that would coordinate then with whoever he had to coordinate to ... he took it
   to i guess the oklahoma commission or whatever else"
   hops   field paper (owner) -> foreman (compiles, coordinates) -> state commission (owner's inference)
+  owner (20:03): "it was the foreman of each well because certain wells had a foreman that managed like that those
+    seven wells, and other ones had a foreman that managed those ones ... I had to give these to them, so they could
+    give it to whoever they needed to give it to."
+  structure  one foreman per group of wells (e.g. ~7); several foremen across one round. A round spanning groups
+    makes one hand-off per foreman, and each foreman relays separately: the hops multiply by groups visited.
+  allocation the foreman's reporting time is shared by the group: per well = foreman reporting h / wells in group
+    (A1 time share, §3)
   each hop: a copy or a re-keying (h), a place it is stored (paper t, floor m2, or server J), a check (h).
   the foreman's coordination is the §15.9 reporting slice; the commission's intake is Indus L5 / GLM R5
   open    how long each hop keeps it (operator, foreman's file, commission) -> PENDING; commission rules readable
