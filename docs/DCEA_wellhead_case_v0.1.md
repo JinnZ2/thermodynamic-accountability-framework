@@ -205,8 +205,8 @@ shared grid      finance data centres and AI data centres draw on the same power
                  the finance share of that total: PENDING (not published as such)
 ```
 
-Reading (DERIVED, thin): adding T3 through T6, the high case reaches roughly 10-20% of the well's energy
-in; the low case stays near zero. The spread is the measurement gap. What closes it: back-office staff
+Reading (DERIVED, thin): adding T3 through T6, the high case reaches ~11% of the well's energy
+in; the low case ~2.2% [corrected 2026-12-13, §15.1; was "10-20%" and "near zero"]. The spread is the measurement gap. What closes it: back-office staff
 hours per well (T5), and the record volume and retention actually held per well (T6).
 
 ## 12. Per-entity overhead, and why the well's books can't count it (owner, voice 2026-12-13 18:36-18:39 EST)
@@ -230,8 +230,9 @@ measure from OUTSIDE the well's books (a floor, anchored outside their ledger):
      off-book work stays above the floor: the floor is what the outside record can prove
 ```
 
-Running total (DERIVED, thin): T3 through T7, the high case is now roughly 12-22% of the well's energy in;
-the low case stays near zero.
+Running total (DERIVED, thin): T3 through T7, the high case is ~12% of the well's energy in; the low case ~2.3%
+(mostly the T4 financing proxy). [corrected 2026-12-13, see §15.1: the earlier "12-22%" and "low near zero"
+did not reproduce from the code inputs]
 
 ## 13. Joules per account, bottom-up (owner, voice 2026-12-13 18:39-18:44 EST)
 
@@ -282,15 +283,107 @@ bottom-up chain (in_progress/joules_per_account.py): accounts x per-account-year
         insurance under litigation hold is open-ended: capped at 50 yr and FLAGGED, not closed
 
 two instruments, one well (DERIVED, thin)
-  top-down layers T3-T7 (dcea_money_layer.py), high case   ~12-22% of energy in
+  top-down layers T3-T7 (dcea_money_layer.py), high case   ~12% of energy in [was 12-22%, §15.1]
   bottom-up account chain, high case                        ~0.6% of energy in
   they are NOT added (overlap). The gap between them is the finding: the bottom-up count only sees the
-  accounts it knows to list. Whatever sits between ~0.6% and ~12-22% is load the account list doesn't
+  accounts it knows to list. Whatever sits between ~0.6% and ~12% is load the account list doesn't
   reach: claims on claims, entity count, touches by people outside the listed accounts, the record tail.
   The disagreement says where to look next, not which number is true.
 
 structural incentive (owner)   externalized cost = better margin = rewarded; the cost doesn't vanish, it
                                moves to a ledger nobody is summing (2008: off-balance-sheet vehicles)
+```
+
+## 15. WO-FORM1 returns: correction, two write-ups, the dry-well record (owner, voice 2026-12-13 19:22-19:25 EST)
+
+Returns on the JinnZ2 bus, dispatch/returns/WO-FORM1/: Indus (Sarvam), GPT (GPT-6.2), Perplexity (GLM 5.3),
+Grok (summary only; full file not received). All self-report. Claude's own sketch stays sealed until the roll
+call closes.
+
+### 15.1 Correction (found by GPT, rechecked by Claude from the code at 7fc8b6a)
+
+```text
+high   T3 13.5 + T4 14.4 + T5 224.6 (11.23 TJ/yr x 20) + T6 16.6 + T7 32.4  = 301.7 TJ / 2,440 TJ = 12.4%
+low    T3 0.23 + T4 3.2  + T5 0.03                     + T6 ~0  + T7 0.006 =   3.5 TJ /   152 TJ =  2.3%
+was    "12-22%" high, "near zero" low. Neither reproduces. Corrected in §11, §12 and §14.
+still  the sum assumes the layers are disjoint; GPT flags T5/T7 overlap with T3 fully loaded cost, and T4 is
+       a money transfer standing in for joules, not measured joules. 12.4% is a ceiling on these inputs, not a
+       measurement.
+staff  T5 implies 46,800 staff h per well-year; the account chain implies 2,410. A 19x split in one quantity.
+```
+
+### 15.2 Two write-ups, side by side
+
+Owner: "we could write it up two different ways ... It's not allowing the hidden gaps to be seen. And what
+we're trying to do is make sure those hidden gaps are not growing faster than the cracks."
+
+```text
+                     A. ON THE BOOKS (Indus G5)              B. CHASE THE LOAD (Grok, GPT, GLM)
+measure              one joint-interest billing statement    the load wherever it went: Grok, one full
+                     (JIB), one well, one year; India: PSC   insurance + regulatory + settlement +
+                     cost-recovery statement                 abandonment cycle + data-centre share;
+                                                             GPT, census of every company's admin hours
+                                                             for one well-year; GLM, accounts-payable
+                                                             ledger + each counterparty's own stack
+record keyed on      the well (Indus F7, N4)                 the actor and its measured throughput (Grok);
+                                                             physical event IDs shared across ledgers (GPT)
+sees                 everything already allocated to the     what left the books: counterparty stacks,
+                     well, named entities, one document      agencies, courts, idle equipment, post-closure
+                     that already exists                     custody, commutes, buildings
+cannot see           anything never allocated to the well:   needs many sources; slower; overlap must be
+                     off-book, externalized, not invoiced    checked before summing (GPT stop rule)
+reads as             a floor: what the books admit           a ceiling attempt: where the books leaked to
+```
+
+Neither replaces the other. The finding is the distance between them, A to B, and how that distance moves.
+
+### 15.3 The rate test: hidden gap vs cracks (DERIVED from the owner's line; PROPOSED as a measurement)
+
+```text
+gap(t)     = B(t) - A(t)            per well-year, same well, same window, same units (J, h, L, t)
+cracks(t)  = physical signs the well and its region show directly, independent of either ledger:
+             deferred integrity work (workovers, casing and cement logs, Indus N1/N7), road condition
+             (ESAL, §4), orphan-well and bond shortfall counts, outage counts, staff turnover
+watch      d(gap)/dt  vs  d(cracks)/dt
+           gap growing faster than cracks  -> load is accumulating where nothing is watching yet
+           cracks growing with a flat gap  -> the load is already landing; the ledgers are late
+           both flat                        -> the form holds, for now
+instrument check: A is only useful here because it is fixed; B is only useful because it moves.
+```
+
+### 15.4 The dry-well record (owner, voice 2026-12-13, earlier in the session)
+
+Owner: "the primary thing is more server load, more electrical load, more competition for the same kind of
+devices, rare earth minerals ... to keep record states throughout X amount of time ... when the well is
+already dry. We have to ask, does that make sense? Is there a better way to go about this?"
+
+```text
+options (PROPOSED; energy effect PENDING, each needs a sourced kWh/TB-yr and device-life anchor)
+  O-a voyage closeout   when the well is plugged, settle every account and fold the record into one final
+                        record per well (Indus F8: the retention clock rides on the well, so it ends)
+  O-b cold storage      move the final record off spinning, replicated disk to tape or equivalent with near-
+                        zero idle draw; read only on request. Cuts T6 storage + security re-read energy and
+                        device refresh (rare-earth magnets, drives) across the tail
+  O-c one shared record one record per well instead of each of ~50 parties keeping its own copy; parties hold
+                        a pointer + hash. GPT M6 (custody handoff) and M9 (deletion done properly) are the
+                        loads this option moves rather than removes
+  O-d append-only       corrections beside the original, never rewritten (GLM "strap"): makes O-a and O-c
+                        safe to do, because folding the record cannot lose what was corrected
+check   the closeout itself costs h and J (GPT M6, M9); count it, then compare with the tail it replaces
+```
+
+### 15.5 Loads named by the returns (not yet in the model; all PENDING, overlap unchecked)
+
+```text
+idle assets during paperwork delay (Indus L1, GPT M7) · overhead crowding out integrity work (Indus N1) ·
+standby capacity (GPT M1) · recovery drills (M2) · upgrade churn (M3) · exceptions and rework (M4, Indus L11) ·
+training and turnover (GPT M5, GLM R6, Indus L9) · post-closure custody (M6) · deletion (M9) ·
+counterparty stacks (GLM R1) · office buildings and commutes (GLM R2-R3, Indus L2) · title records and
+courthouses (GLM R4, Indus L8) · agency reporting (GLM R5, Indus L5) · insolvency (GLM R7) · paper and
+cash logistics (GLM R8, Indus L7) · cooling water (Indus L4) · fab share of hardware (Indus L3) ·
+the counting itself (Indus L13, GPT N7, Grok)
+also flagged: "% of energy in" moves with EROI (Indus N3, N9): report absolute joules per barrel beside it;
+$->MJ applied to discounted dollars carries the discount into the joules (Indus N2)
 ```
 
 ## Falsifier
