@@ -597,6 +597,14 @@ end condition (DERIVED)  no date. Set by water still coming up, past releases, a
 bearer added  future generations: they inherit the bore, the plug, the water zones and the round, and pay in
   J, h, L and water quality for a well whose output was spent before they were born. Every tail cost in
   §11-§15 with no end date lands here.
+rule check (Claude, sourced this session)  Oklahoma OAC 165:10-11-3 (duty to plug: 72 h / 90 days / 1 yr by
+  casing) and 165:10-11-9 (temporary exemption: permit "valid for a period of five (5) years", fluid level tests
+  "annually each of the five (5) years") name no 50-year figure and no end to post-plugging monitoring. Source of
+  the 50 the owner was told: NOT FOUND. Owner reading stands: wells older than 50 yr still under monitoring.
+model change (in_progress/joules_per_account.py)  well/environmental class now open-ended (was 20-50 yr);
+  horizon 100 yr as a floor, FLAGGED (was 50, Claude placeholder); post-closure safety rounds added per well:
+  high ~13.9 TJ over 100 yr (0.57% of energy in), about the size of the whole account chain (15.6 TJ).
+  horizon sweep, chain + safety, high: 50 yr 0.92% · 100 yr 1.21% · 150 yr 1.50%. The cap moves the answer.
 accounting rule (PROPOSED)  carry the safety + containment tail as an open-ended stream per well, dated by year,
   with a named payer each year (F10), never discounted to near zero by the length of the horizon (Indus N2).
 ```

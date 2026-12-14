@@ -42,7 +42,9 @@ RETENTION = {
     # record class: (tag, years kept after the account closes)
     "tax records":                        ("SRC-RECALL: mostly 3-7 yr", 3, 7),
     "entity formation / ownership":       ("SRC-RECALL: life of entity + years after", 7, 30),
-    "well / environmental records":       ("SRC-RECALL: follow the well through plugging and beyond; decades", 20, 50),
+    # was 20-50 yr (SRC-RECALL). Owner OBSERVED 2026-12-13: wells ~100 yr old still monitored; a stated 50 yr end
+    # did not hold where a past release reached water (case K1, wellhead doc §15.9-§15.10). No end date.
+    "well / environmental records":       ("OWNER OBSERVED: wells ~100 yr old still monitored; ends when the water says so", None, None),
     "litigation hold / counsel practice": ("OWNER + SRC-RECALL: 'keep it forever' in practice; open-ended", 30, None),
 }
 
@@ -79,7 +81,22 @@ CHAIN = {
 }
 WELL_LIFE = (None, 10, 20)
 ENERGY_IN_MJ = (None, 152_500_000, 2_440_000_000)   # from dcea_money_layer.py (EROI-sized), low / high
-OPEN_ENDED_CAP_YEARS = 50                            # litigation hold has no end; capped here and FLAGGED
+# open-ended classes have no end; the run needs a horizon. Was 50 (Claude placeholder, shorter than observed).
+# Now 100 = the oldest wells the owner has seen still monitored: a FLOOR on the tail, not an end. FLAGGED.
+OPEN_ENDED_CAP_YEARS = 100
+HORIZON_SWEEP = (50, 100, 150)                       # shows how much the answer depends on the cap
+
+# post-closure safety rounds: per WELL, not per account (owner OBSERVED: manual checks, tanks, sulfur, salt
+# water and oil contained, on capped / shut-in / dry / never-run wells; wellhead doc §15.9-§15.10)
+SAFETY_ROUND = {
+    "visits per year":         ("PROPOSED: TX asks an annual test of inactive wells >25 yr (RRC H-15); more where water", 1, 12),
+    "hours per visit incl drive": ("PROPOSED", 2.0, 8.0),
+    "round trip km":           ("PROPOSED: rural lease roads", 40.0, 300.0),
+    "fuel L per km":           ("SRC-RECALL: pickup ~0.12, water truck ~0.35", 0.12, 0.35),
+    "water hauled m3 per year": ("PROPOSED: 0 where dry; owner OBSERVED hauling off plugged wells", 0.0, 200.0),
+}
+DIESEL_MJ_PER_L = 38.6                               # SRC-RECALL
+HAUL_MJ_PER_M3 = (None, 50.0, 300.0)                 # PROPOSED: truck fuel per m3 hauled, by distance
 
 
 def chain_total(i):
@@ -93,11 +110,28 @@ def chain_total(i):
         r = OPEN_ENDED_CAP_YEARS if capped else r
         years = WELL_LIFE[i] + r
         m = n * a["machine_J"] * years
-        # people stop touching most records after closure: human cost over active life only
+        # people stop touching most ACCOUNT records after closure (human cost over active life only);
+        # the people who keep going out to the WELL are counted once, per well, in safety_tail()
         h = n * a["supported_J"] * WELL_LIFE[i]
         rows.append((name, n, years, capped, m, h))
         machine += m; allin += m + h
     return rows, machine, allin
+
+
+def safety_tail(i, horizon=None):
+    """Per well, from shut-in to the horizon. Fuel + hauling + people (metabolic and supported)."""
+    horizon = OPEN_ENDED_CAP_YEARS if horizon is None else horizon
+    g = lambda k: SAFETY_ROUND[k][i]
+    visits = g("visits per year")
+    fuel_j = visits * g("round trip km") * g("fuel L per km") * DIESEL_MJ_PER_L * 1e6
+    haul_j = g("water hauled m3 per year") * HAUL_MJ_PER_M3[i] * 1e6
+    hours = visits * g("hours per visit incl drive")
+    metabolic_j = hours * 3600 * BODY_W[i]
+    supported_j = hours * HOUR_COST_USD[i] * MJ_PER_USD[i] * 1e6
+    per_year = fuel_j + haul_j + supported_j
+    return dict(per_year_J=per_year, fuel_J=fuel_j, haul_J=haul_j, hours=hours,
+                metabolic_J=metabolic_j, supported_J=supported_j, years=horizon,
+                total_J=per_year * horizon)
 
 
 def fmt(j):
@@ -137,9 +171,28 @@ def report():
         L.append(f"    TOTAL machine {fmt(machine)} · all-in {fmt(allin)}"
                  f" · all-in / energy in {allin / (ENERGY_IN_MJ[i] * 1e6):.3%}")
     L += [""]
+    L += ["POST-CLOSURE SAFETY ROUNDS, per well (owner OBSERVED; no end date: horizon is a floor, FLAGGED)"]
+    for i, case in ((1, "low"), (2, "high")):
+        t = safety_tail(i)
+        L.append(f"  [{case}] {t['hours']:.0f} h/yr · fuel {fmt(t['fuel_J'])}/yr · hauling {fmt(t['haul_J'])}/yr"
+                 f" · people (supported) {fmt(t['supported_J'])}/yr -> {fmt(t['total_J'])} over {t['years']} yr"
+                 f" = {t['total_J'] / (ENERGY_IN_MJ[i] * 1e6):.3%} of energy in")
+    L += ["  a never-run or dry well carries this with zero output: net negative from day one", ""]
+    L += ["HORIZON SWEEP (open-ended classes + safety tail; the cap is a choice, not a finding)"]
+    for i, case in ((1, "low"), (2, "high")):
+        cells = []
+        for hz in HORIZON_SWEEP:
+            global OPEN_ENDED_CAP_YEARS
+            keep = OPEN_ENDED_CAP_YEARS; OPEN_ENDED_CAP_YEARS = hz
+            _, _, allin = chain_total(i); allin += safety_tail(i, hz)["total_J"]
+            OPEN_ENDED_CAP_YEARS = keep
+            cells.append(f"{hz} yr {allin / (ENERGY_IN_MJ[i] * 1e6):.3%}")
+        L.append(f"  [{case}] " + " · ".join(cells))
+    L += [""]
     L += ["RETENTION after the account closes (each class keeps the machine part running):"]
     for k, (tag, lo, hi) in RETENTION.items():
-        L.append(f"  {k:<36} {lo}-{hi if hi else 'open-ended'} yr   [{tag}]")
+        span = "open-ended" if lo is None else f"{lo}-{hi if hi else 'open-ended'}"
+        L.append(f"  {k:<36} {span} yr   [{tag}]")
     L += ["", "PENDING: hardware embodied energy per stored TB; the cooling water per kWh; the network",
           "  backbone share; the regulator's own systems that receive the reports."]
     return "\n".join(L)
