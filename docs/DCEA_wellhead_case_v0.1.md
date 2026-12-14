@@ -495,6 +495,43 @@ measurement  one well: list every safety sensor and interlock; for each, the ST1
              life; that gives J/yr for the safety class, beside the claim-touch class, same well, same year.
 ```
 
+### 15.9 Safety runs after the well stops, and on wells that never ran (owner, voice 2026-12-13 19:40-19:42 EST)
+
+Owner OBSERVED (field channel: wellhead work, OK/TX/NM): "even after that well is capped, you still have to keep
+that safety on that on that well. Uh, it doesn't matter if it's considered a defect well or if it's a default or
+if it hasn't been run ... even if you consider it a dry well and it hasn't utilized, all that safety stuff still
+needs to be taken place. I had to go out there and do that manually on many wells that were been shut down for
+years. And I still had to go do that. So that still is going to be a running cost for that well."
+
+```text
+states that still carry the safety tree (owner OBSERVED)
+  capped / shut in · defect · in default · never run · dry, never utilized
+  -> the §15.8 tree (ST1-ST10) has no end date tied to production
+
+when the automation is gone or not trusted: the manual round (DCEA R5 failure backup, owner OBSERVED)
+  truck to site (diesel J, road share §4) · driver/technician h · gauge and test kit (t) · reading logged
+  (record tail §11) · repeated at an interval, for years
+  size PENDING: visits/yr x (round-trip km x L/km + on-site h) x years shut in
+
+consequence (DERIVED)
+  never-run or dry well   J_out = 0 for its whole life; safety J > 0 every year -> net negative from day one,
+                          carried by whoever pays (Indus F10: operator, then bond, then state orphan fund)
+  shut-in well            J_out(t) = 0 after shut-in; safety J(t) continues -> §15.7 D4 year-by-year line
+                          stays below zero for as long as the well stands
+  any well                the safety class is the one running cost that outlives every account in §14;
+                          it ends only when the well is plugged AND the plug is verified, and P&A monitoring
+                          can extend it past that (§15.4)
+
+roles on site (Claude's split, PROPOSED; owner asked how to read them)
+  foreman / company man   field coordination of crews, trucks, equipment, safety calls = running the well;
+                          daily reports, tickets, sign-offs, incident logs = reporting touches (§10 tree)
+  on-site safety person   site walks, stop-work, JSAs, tailgates, permit-to-work checks = safety class;
+                          incident reports, training records, OSHA logs = reporting touches. More of this
+                          role lands in the safety class than the foreman's does
+measurement  per basin: count of wells in each state above (state commission records), visit interval and
+             round-trip distance per state (operator or contractor logs), years in each state
+```
+
 ## Falsifier
 
 If a sourced, stamped full-chain count for a real well shows the pre-wellhead chain, road share and sand
