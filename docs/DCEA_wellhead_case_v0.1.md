@@ -761,6 +761,53 @@ status    candidate frame, PROPOSED. Written up as a procedure: docs/bend_comple
           (checks C1-C9, blocks, error log; 4 of 7 cases quoted from source, 3 PENDING)
 ```
 
+### 15.13 Produced water: a waste stream that runs past the well (owner, voice 2026-12-13 20:36 EST)
+
+Owner OBSERVED: "salt water is a waste product that needs to be transported. continuously while the well is in
+production. Plus, it needs to be storaged. Plus, it needs to be maintained for whatever period until the
+saltwater itself is processed. That's a that's another one of those very, very, very long, drawn out things that
+goes beyond the well." (Field channel: owner hauled water off wells, §15.9-§15.11.)
+
+```text
+chain (each step its own tree; all PENDING unless marked)
+  W1 produced continuously with the oil      m3/day per well; the volume often exceeds the oil (SRC-RECALL) and
+                                             rises as the well ages (water cut) while oil falls (§15.7 D4)
+  W2 stored on site                          tanks (steel t, coating), containment berms, level checks (§15.11
+                                             tank round: bottoming, corrosion, crusting)
+  W3 hauled                                  truck km x L/km x loads, or pipeline (pumps J, line t, leak checks);
+                                             road share by ESAL (§4); driver h; manifests (Kimi L2)
+  W4 stored again off site                   disposal-facility tanks and pits; their own rounds
+  W5 processed or disposed                   injection well (pump J, well integrity tests, its own safety tree
+                                             §15.8 and its own tail §15.9-§15.10), or treatment (J per m3, brine
+                                             and solids left over to haul again)
+  W6 the residue's own tail                  disposal wells and pits become old wells and old sites; the
+                                             §15.10 rule applies to them too: no end date
+shape (DERIVED)  water scales with the well's AGE, not its oil: late-life wells move the most water per barrel.
+  So the water chain is largest exactly when the oil is smallest, and continues as long as anything is produced.
+  It is a second tail, parallel to the safety tail, and both outlive the production accounts.
+measurement  per well: m3/yr produced water by year of life (state commission production reports often carry
+  it), haul distance to disposal, disposal method, energy per m3 at the disposal or treatment site.
+```
+
+### 15.14 A transparent well for the straight-grain pilot: MSEEL (sourced this session)
+
+Kimi F12: pilot where the grain is straight, one operator, one well. Claude, asked by the owner whether a
+transparent well exists, named MSEEL; owner: "let's document that."
+
+```text
+what      Marcellus Shale Energy and Environment Laboratory, DOE NETL award DE-FE0024297. West Virginia
+          University with operator Northeast Natural Energy; main site at NNE's Morgantown Industrial Park, WV,
+          second site at Boggess near Core, WV
+measured  drilling (cores, logs), completion (fiber optics, surface seismic), "Continuous monitoring of flowback
+          and produced waters", baseline noise, air and surface water, emission audits, production by fiber
+public    data portal at mseel.org; NETL describes "open, collaborative science"; final report on OSTI
+covers    the PHYSICAL side of one operator's wells: real meter readings for W1-W5 and the well itself
+does not  the money side: back office, entities, account chain, record tail (§9-§14) are not in it
+use       physical denominator and produced-water chain from measured data; the money side still needs the
+          outside-the-books census (§12, §15.6, Kimi G5, Indus S1) for the same operator
+source    NETL project page FE0024297 (fetched 2026-12-13); mseel.org itself NOT opened this session
+```
+
 ## Falsifier
 
 If a sourced, stamped full-chain count for a real well shows the pre-wellhead chain, road share and sand
