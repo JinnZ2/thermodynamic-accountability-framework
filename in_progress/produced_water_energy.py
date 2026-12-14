@@ -19,6 +19,18 @@ STEPS = {
     "organics (benzene etc.)":   (None, None, "PENDING", "air-stripped (to air) or onto carbon; only "
                                   "organics can be destroyed (oxidized to CO2)"),
     "crystallizer to dryness":   (None, None, "PENDING", "zero-liquid discharge; more than desalting alone"),
+    # owner, voice 2026-12-13 20:5x: "are we adding in ... the carbon after that is a soak and the disposal of
+    # that ... the benzene that goes into the air, the burned benzene, or any of those other products that are
+    # burned as combustibles? ... what is all in there?" -> each its own line, PENDING, never zero
+    "spent carbon: regeneration": (None, None, "PENDING", "furnace fuel to drive organics off the carbon; the "
+                                  "off-gas needs its own afterburner (more fuel); carbon loss replaced"),
+    "spent carbon: landfill":    (None, None, "PENDING", "if not regenerated: hauled to a waste site, its own tail"),
+    "benzene vented (stripping)": (None, None, "PENDING (kg/yr, not kWh)", "mass released to air, downwind; a "
+                                  "load on bodies and air, carried as kg, not converted away"),
+    "benzene / organics burned": (None, None, "PENDING", "fuel for the oxidizer or flare; CO2 out; incomplete "
+                                  "combustion products where it does not burn clean"),
+    "treatment chemicals":       (None, None, "PENDING", "each reagent (precipitants, coagulants, antiscalants, "
+                                  "acids) has its own making + hauling chain (DCEA R1)"),
     "residue custody, forever":  (None, None, "PENDING", "the cake and sludge get the §15.10 no-end-date rule"),
 }
 

@@ -873,6 +873,13 @@ B. TREATMENT: where each contaminant goes (in_progress/produced_water_energy.py)
   organics (benzene)     PENDING   air-stripped (to air) or onto carbon; the ONLY part that can be destroyed
   crystallizer, dryness  PENDING   more than desalting alone
   residue custody        PENDING   cake and sludge: §15.10 rule, no end date
+  spent carbon           PENDING   regenerated in a furnace (fuel; off-gas needs an afterburner) or landfilled
+  benzene vented         PENDING   kg to air downwind: a mass load on air and bodies, carried as kg, not as kWh
+  benzene / organics burned PENDING oxidizer or flare fuel; CO2; incomplete-combustion products
+  treatment chemicals    PENDING   each reagent's own making + hauling chain (DCEA R1)
+  (owner, voice 20:5x: "are we adding in ... the carbon ... and the disposal of that ... the benzene that goes into
+   the air, the burned benzene ... what is all in there?" Answer at that time: only desalting had a number; these
+   lines added at her yes)
   -> treatment does not remove metals or radium from the world; it turns a large volume of dirty water into a small
      pile of concentrated waste that must be guarded
   desalting only, per bbl of oil: young well (2-4 water:oil) 0.19-0.56% of the oil's energy; old well (20-50)
@@ -881,6 +888,11 @@ B. TREATMENT: where each contaminant goes (in_progress/produced_water_energy.py)
   scale: desalting all ~15 million bbl/day of Permian injectate would take ~24-36 GWh/day, before the PENDING steps
 
 C. IS ANY OF IT IN EROI? (open question; PENDING)
+  owner (voice 20:4x): "if you want to talk about EROI, I I mean something isn't quite adding up here." Claude: a
+                published ratio holds inside the fence drawn at the wellhead; moved out to where the costs land
+                (treatment, residue custody, spills, induced quakes, leaky old wells, plugging, a century of
+                monitoring) it drops, by an amount nobody has measured. Owner: "another tangled ball of yarn."
+                Method answer: follow one loose end all the way (the one-well pilot), then check the ball against it.
   in practice   disposal by injection is the default because it is cheapest; treatment energy is mostly not spent,
                 so it cannot appear in any EROI. What appears instead (if at all) is the pumping energy of injection.
   in this model energy in is sized from an assumed wellhead EROI (20 / 10; §9). Whether the studies behind such
