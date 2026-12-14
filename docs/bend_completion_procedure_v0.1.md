@@ -1,0 +1,126 @@
+# Bend completion procedure v0.1 (PROPOSED)
+
+written by: Claude (claude-opus-5-5, self-report) · 2026-12-13 · co-authored (JinnZ2 + Claude)
+parent: docs/DCEA_wellhead_case_v0.1.md §15.12 (who says the bend is complete)
+status: PROPOSED. Steps are a frame to test, not a rule in force.
+
+Owner, voice 2026-12-13:
+- 20:07 "That is going to have to be decided by science, by investigation, by repeat, and by audit. That is
+  engineered. That is not something to to go on one person's decision or one model's decision."
+- 20:08 "anchor it as close to physics and engineering standards, learning everything that we have learned
+  through failures of engineering so that we know what not to do."
+- 20:09 "this is how we figure out what is going on, uh, where we fail to find fail to find a way of going on,
+  or where we get things wrong. I'm willing to be wrong."
+
+## 1. What "complete" means here
+
+```text
+the bend    a rigid system (ledger, rule, institution) moved onto the form (physical-flow record) without
+            losing the knowledge in it (WO-FORM1)
+complete    every check in §3 passes, on repeated independent runs, with nothing in §4 open
+not a vote  no single person, no single model family, no aggregate score declares it
+reversible  "complete" is a status with a date; a later failed check reopens it (§5)
+```
+
+## 2. Inputs every check needs
+
+```text
+I1  the gauge         which instrument produced each reading, its stated uncertainty, its calibration chain
+I2  the boundary      what is inside the count and what is not, named before the first reading
+I3  the payer         for every cost row, who pays each year, including after the entity is gone
+I4  the record        originals kept unedited; corrections beside them, dated (append-only, GLM "strap")
+I5  the runs          who ran each check: model family, person, site, window
+```
+
+## 3. The checks (each from a failure; source status in §6)
+
+```text
+C1  NO RE-READING A FAIL TO PASS
+    from: Macondo/Deepwater Horizon. Work went ahead "despite a failure to demonstrate the integrity of the
+    cement job even after multiple negative pressure tests"; a bleed-off that would likely have shown the leak
+    was not attempted.
+    test: a check that failed stays failed until a NEW measurement passes it. Re-interpretation of the same
+    data does not clear it. Log every attempt.
+
+C2  NO SKIPPED CHECK
+    from: Macondo. "No cement bond log was run to investigate the condition of the cement."
+    test: every check named in the plan has a result. A skipped check = VOID, and VOID blocks completion.
+
+C3  OLD LEAKS GET INVESTIGATED, OLD ASSETS GET TESTED
+    from: Aliso Canyon. Casing "ruptured due to corrosion from water and microbes"; rules "failed to require
+    inspections of the thickness of casing walls"; "60 casing leaks before the incident" with causes never
+    investigated; the failed well was on a 1988 list of old wells but "not among the seven tested".
+    test: every prior failure in the asset's history has a cause on record; every asset on a watch list has a
+    dated test result, not only a place on the list. (Ties to §15.9-§15.11: rounds on old wells.)
+
+C4  A REPEATED DEVIATION IS NOT EVIDENCE OF SAFETY
+    from: Challenger. Erosion was seen, fixes seemed to work, flights returned, and the problem came to be
+    treated as acceptable risk ("normalization of deviance").
+    test: any reading outside its expected band, seen more than once, is tracked as an open finding with a
+    cause, not absorbed into the baseline.
+
+C5  THE CHECKER IS NOT THE BUILDER; NO SINGLE-SENSOR SIGN-OFF
+    from: 737 MAX. "faulty data from a single angle-of-attack sensor caused MCAS" to force repeated nosedives;
+    the House report found undue pressure on company employees acting as FAA representatives.
+    test: the party that built the bend does not certify it (bus rule G11: a different model family reviews).
+    No completion rests on one instrument, one reader or one model.
+
+C6  EVERY CHANGE RE-RUNS THE CHECK FROM THE START, AND THE ORIGINAL GETS CHECKED TOO
+    from: Hyatt Regency. A rod change "essentially doubled the load on the box beam-hanger rod connections";
+    load at collapse was "only 31 percent" of code capacity; the original detail would have been about 60
+    percent and "would not have satisfied the Kansas City Building Code".
+    test: a change to the form or the inputs re-runs all checks, not only the changed part; the unchanged
+    original is not assumed sound.
+
+C7  A SAVING THAT REMOVES A BARRIER MUST SHOW WHERE THE LOAD WENT
+    from: Flint. The state told plant staff "corrosion control treatment was not required"; "the corrosiveness
+    of the drinking water leached lead from pipes and plumbing fixtures".
+    test: any step that cuts cost by removing a protection names the downstream bearer and the measured
+    effect there (second law, wellhead doc §14). No name, no measurement = not complete.
+
+C8  NO COST ROW WITHOUT A PAYER
+    from: 2008 (structural: risk moved to entities nobody summed; owner, wellhead doc §14). Source status
+    SRC-RECALL: FCIC conclusions not retrieved this session.
+    test: every row in the count has a payer for every year it runs (I3). An unpaid row blocks completion.
+
+C9  REPEAT
+    from: owner rule ("by repeat, and by audit").
+    test: C1-C8 pass on at least two independent runs: different model families, and where physical,
+    different sites or windows. Number of runs required: PENDING (owner: "we're going to have to figure out").
+```
+
+## 4. What blocks completion
+
+```text
+any check FAIL or VOID · any cost row with no payer · any reading with no stated uncertainty (I1) ·
+any open finding from C4 · a single run or single family only (C9) · any correction that overwrote an original (I4)
+```
+
+## 5. Being wrong (owner: "I'm willing to be wrong")
+
+```text
+E1  every "complete" carries a date and the runs it rests on
+E2  a later failed check reopens it; the reopening is logged with the check, the reading and who found it
+E3  the procedure itself is a gauge: when it passes something that later fails, log which check missed it and
+    add or change a check (dated, beside the old text). The error log is the procedure's own calibration record
+E4  a wrong call is data, not blame: the log names the check that missed, not a person
+```
+
+## 6. Source status (this session)
+
+```text
+C1, C2  National Academies, Macondo Well Deepwater Horizon Blowout (2012), ch. findings — fetched, quoted
+C3      news report of the Blade root-cause analysis (KOMO); the RCA PDF itself failed to load — PENDING read
+C4      Columbia Magazine on Vaughan's work — secondary, paraphrase; Rogers Commission not read — PENDING
+C5      NPR and CBS on the House T&I report (2020) — secondary; report PDF not read — PENDING
+C6      NBS Building Science Series 143 — fetched, quoted
+C7      Flint Water Advisory Task Force final report (2016) — fetched, quoted
+C8      SRC-RECALL — FCIC conclusions not retrieved — PENDING
+standards  GUM (uncertainty), measurement system analysis (gauge R&R), ISO/IEC 17025 (lab competence) —
+           SRC-RECALL, PENDING
+```
+
+## Falsifier
+
+If a bend passes C1-C9 on repeated independent runs and still loses knowledge or moves load to an unnamed
+bearer, the checks are incomplete: log the miss under E3 and add the check that would have caught it.
