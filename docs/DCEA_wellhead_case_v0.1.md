@@ -531,6 +531,23 @@ consequence (DERIVED)
                           it ends only when the well is plugged AND the plug is verified, and P&A monitoring
                           can extend it past that (§15.4)
 
+who bears it (owner, voice 19:44): "this is a cost of that well. This is a running cost that is borne by the
+people, by the state, by the people around it, by the water tables. and by any crew that is out there ... when I
+went out and was transporting the water from these plugged wells ... I was still having to monitor them there's
+some of them that are very very very old and they still need monitoring so I don't know if there was something
+wrong with it or whatnot I didn't get too much into that but still needed monitoring"
+  bearers   state (orphan fund, agency h) · people around the well · water tables (L, quality) · the crews who
+            haul water off plugged wells and run the checks (diesel J, h, exposure)
+  OBSERVED  water hauled from plugged wells; very old plugged wells still under monitoring
+  VOID      why each one needed it (defect, leak, rule, or routine) — owner did not look into it
+  paper end vs physical end (Claude, DERIVED + one source)
+    paper     plugging verified, site restored, bond released -> routine checks usually stop (state rules
+              vary; PENDING per state)
+    Texas     inactive wells over 25 yr old get an H-15 test (fluid level or mechanical integrity) requested
+              ANNUALLY while inactive (RRC H-15 Program FAQ, rrc.texas.gov, fetched this session)
+    physical  cement and casing degrade; a plugged well can leak decades later; with the operator gone it
+              becomes an orphan well. The ground sets the end, not the paperwork.
+
 roles on site (Claude's split, PROPOSED; owner asked how to read them)
   foreman / company man   field coordination of crews, trucks, equipment, safety calls = running the well;
                           daily reports, tickets, sign-offs, incident logs = reporting touches (§10 tree)
