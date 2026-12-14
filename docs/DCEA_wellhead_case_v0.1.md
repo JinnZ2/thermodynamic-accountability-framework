@@ -424,6 +424,33 @@ falsifier        record-keeping share of new capacity flat while account counts 
 fits §15.3       gap(t) gets an outside meter; cracks(t) gets the queue and sacrifice series
 ```
 
+### 15.7 Model defects found by Perplexity-Interactive-Gemini (ran both scripts at 7fc8b6a)
+
+Return: JinnZ2 dispatch/returns/WO-FORM1/Perplexity-Interactive-Gemini.md (Gemini 4 Carbon, self-report).
+
+```text
+D1  comparator shift (NT-02)  low -> high changes well output 8x AND halves EROI, so energy in grows 16x;
+    (T3+T4)/energy in FALLS from 2.25% to 1.15% though per-txn cost and finance share both triple.
+    fix (PROPOSED): hold one reference well fixed, sweep only the money-layer inputs. NOT YET APPLIED.
+D2  rent welded to dissipation (NT-02, T1)  T4 turns a $3.6M interest/fee spread into 14.4 TJ at 4 MJ/$ as
+    if burned at the bank. A transfer of claims is not joules burned. fix (PROPOSED): split the money layer
+    into (a) physical dissipation [J, t, L, h] and (b) claim transfers [UNANCHORED]. NOT YET APPLIED.
+D3  labour closure (G03-G04)  T5 high = 46,800 staff h per well-year = 26 full-time people per well;
+    x ~1e5 US horizontal wells = ~2.6 million back-office staff for oil wells alone. Fails closure against
+    the employment that exists. T5 high is 74.5% of the 301.7 TJ top-down sum, so the 12.4% rests mostly on
+    one input that cannot be true at sector scale. The ceiling check in the code tests one well, not the
+    sector. fix: run the ceiling against sector employment (count from labour statistics). NOT YET APPLIED.
+D4  time-resolved EROI (NT-03)  a shale well gives ~50-75% of its oil in years 1-3; admin, brine cut,
+    record tail stay flat or grow. Year-by-year net flow crosses below 1 well before the lifetime average
+    says; the tail is carried by younger wells. Report J_out(t) - J_in(t) - J_admin(t) per year.
+D5  touches are two things (NT-04)  safety/custody touches coupled to a valve, brake, aquifer or a body
+    (BOP tests, cement logs, hours of service, manifests) vs claim-on-claim touches with no actuator.
+    Cutting all touches as waste would cut the ones that stop blowouts. Keep the first class; count both.
+settling test (G05)  one basin, one year: admin/legal/finance payroll hours (labour statistics by industry
+    and occupation) + metered office and data-centre electricity and cooling water, over metered basin
+    output and energy in. Bounded between the account chain's floor and the corrected top-down ceiling.
+```
+
 ## Falsifier
 
 If a sourced, stamped full-chain count for a real well shows the pre-wellhead chain, road share and sand
