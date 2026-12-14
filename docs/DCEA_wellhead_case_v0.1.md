@@ -695,11 +695,36 @@ record path (owner OBSERVED, voice 20:02): "i turned it on in a paper and i gave
     -> the operator's statement to the state about the well rests on the field worker's signed reading. The
        signature is the custody point where a physical reading becomes a legal record. It carries the signer's
        certification upkeep (training, renewals: GPT M5, GLM R6) and liability; both run as long as rounds do.
+  trace direction (owner + Claude, voice 20:04-20:05): owner on why the signature: "so they know who to blame."
+    Claude: the trace lands on the worker on the tank steps while the owning entity can sell, merge or dissolve.
+    Owner: "that doesn't sound right." -> DERIVED: the record traces risk to the person with no say over the
+    well and away from whoever took the output. Indus F7/F10 (key on the well, name the payer) is the fix shape:
+    the trace should run to the profit-taker and the payer of last resort, not only to the signer.
   allocation the foreman's reporting time is shared by the group: per well = foreman reporting h / wells in group
     (A1 time share, §3)
   each hop: a copy or a re-keying (h), a place it is stored (paper t, floor m2, or server J), a check (h).
   the foreman's coordination is the §15.9 reporting slice; the commission's intake is Indus L5 / GLM R5
   open    how long each hop keeps it (operator, foreman's file, commission) -> PENDING; commission rules readable
+```
+
+### 15.12 Who says the bend is complete (Luna's VOID; owner answer, voice 2026-12-13 20:07 EST)
+
+Luna (WO-FORM1 return): "VOID who has authority to declare the bend complete."
+Owner: "Who decides when the warp is done or when the mold is done? That is going to have to be decided by
+science, by investigation, by repeat, and by audit. That is engineered. That is not something to to go on one
+person's decision or one model's decision. That is that is something that we're going to have to figure out."
+
+```text
+rule (owner)        completion is an engineered criterion, not an authority: investigation, repetition, audit.
+                    No single person, no single model.
+open (owner)        "something that we're going to have to figure out" -> the criterion itself is PENDING
+candidate pieces already on the table (returns; PROPOSED, not chosen)
+  GPT      clamp holds until physical balances close within a predeclared uncertainty AND exception and
+           obligation reconstruction tests pass; no cutover on an aggregate score
+  Indus    rate test §15.3: d(gap)/dt vs d(cracks)/dt held flat over repeated windows
+  GLM      drying is generational; anything needing daily defence is a clamp that never came off
+  Luna     residuals published during a dual-ledger settling period
+  bus      cross-family review (AGENT_ROUTINE G11): no single model family signs off
 ```
 
 ## Falsifier
