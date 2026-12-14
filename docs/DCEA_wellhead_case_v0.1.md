@@ -451,6 +451,50 @@ settling test (G05)  one basin, one year: admin/legal/finance payroll hours (lab
     output and energy in. Bounded between the account chain's floor and the corrected top-down ceiling.
 ```
 
+### 15.8 The safety touch and its dependency tree (owner, voice 2026-12-13 19:39 EST)
+
+Owner: "Something ... that is a touch directly for safety is we need to find how small that percentage is,
+but that is valid ... if that touch is needed for safety then that actually does need to be added in as a
+running cost because in order for that touch to happen you have to have an entire software then you have to
+have the design platform of that software that is specific to that well and what that well is calibrated to and
+each and every different sensor for that well that adds to that calibration so that one touch can be accurate
+so that brings up another whole dependency tree".
+
+```text
+two quantities (both PENDING)
+  share    safety touches / all touches for one well-year. Owner: likely small. Measure it: classify every
+           touch in one well's record by actuator coupling (valve, brake, aquifer, body) vs claim-on-claim
+           (§15.7 D5). The small class is kept; it is not overhead to cut.
+  cost     each safety touch carries its own running tree. Charged to the well as a running cost (DCEA R1
+           full chain, R2 stand-alone, R5 failure backup), not as "admin".
+
+one safety touch (e.g. a pressure reading that trips a shut-in) needs, at the moment it happens:
+  ST1 the sensor itself                 manufacture (J, t incl. rare earths and electronics), install h
+  ST2 every sensor that feeds the same  pressure, temperature, flow, gas, vibration: each its own ST1
+      calibration                       a reading is only as good as its cross-checks
+  ST3 calibration of each sensor        calibration truck or bench (diesel J, technician h), reference
+                                        standard, test gas or prover (t), interval set by drift
+  ST4 traceability chain                each reference standard calibrated against a higher one
+                                        (calibration lab J, h, shipping J); the chain ends at a national
+                                        standard. Shared across many wells: allocate A1 and A2 (§3)
+  ST5 well-specific configuration       set points, alarm limits, the well's own model (completion,
+                                        pressure envelope, fluids) built and kept current (engineer h)
+  ST6 the software                      control / SCADA application, its licence and update cycle (dev h,
+                                        server J, cooling L), security patching (§13 security term)
+  ST7 the design platform               the toolchain the software was built and is maintained on (vendor
+                                        dev h, compute J), carried per well as a stand-alone share (R2)
+  ST8 comms and power for the reading   telemetry link, site power or battery, backup (R5)
+  ST9 the human who acts on it          on-call h, travel J, training h (GPT M5) when the trip fires
+  ST10 failure backup                   manual gauge, test procedure, spare sensor on the shelf (R5)
+  each ST node has its own maintenance interval and replacement life; the tree runs as long as the
+  touch is required, which for P&A monitoring can outlast production (§15.4 dry-well record)
+
+consequence (DERIVED, thin)  the safety class is small in count and large in tree. "Cut touches" and "keep
+safety touches" are both true only if the count is split by class and the tree is charged per class.
+measurement  one well: list every safety sensor and interlock; for each, the ST1-ST10 rows with interval and
+             life; that gives J/yr for the safety class, beside the claim-touch class, same well, same year.
+```
+
 ## Falsifier
 
 If a sourced, stamped full-chain count for a real well shows the pre-wellhead chain, road share and sand
