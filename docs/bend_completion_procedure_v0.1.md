@@ -85,14 +85,34 @@ C8  NO COST ROW WITHOUT A PAYER
 
 C9  REPEAT
     from: owner rule ("by repeat, and by audit").
-    test: C1-C8 pass on at least two independent runs: different model families, and where physical,
+    test: C1-C8 and C10 pass on at least two independent runs: different model families, and where physical,
     different sites or windows. Number of runs required: PENDING (owner: "we're going to have to figure out").
 ```
+
+C10 NOTHING IS CUT UNTIL WHAT IT SUPPORTS IS MAPPED (owner approved, voice 2026-12-13 20:20)
+    from: owner, voice 20:12-20:16. "there's going to be a time where memory or where storage or where amount of
+    storage needs to be become an issue ... external circumstances, cyber threat, whatever it is." "choices will
+    be made on whatever can be ... not seen on the books. that can be cut. And if you don't know what that is
+    supporting or not supporting, or whether it's doing multiple jobs, then whatever is cut is not seen. And ...
+    if it's not seen, then the cracks that will form from there will not actually be able to be structurally um,
+    even known to be a problem." "it would be mostly considered like a black swan event." "it's such a repeat
+    event of a pattern that it's it's pretty predictable."
+    test: before any record, touch, process, storage or compute is cut, every job it does is listed, seen or
+    unseen, with what depends on it. An unmapped item may not be cut; "looks unused" is not a map. Upstream of
+    C7: C7 asks where the load went after a cut, C10 asks what was holding before it.
+    scarcity order (DERIVED from §15.7 D5, §15.8): under a storage or power squeeze, safety and actuator-coupled
+    records are mapped and kept first; claim-on-claim records are the first candidates to compress or shed, and
+    only after C10 shows nothing physical rests on them.
+    pattern (owner + Claude, voice 20:16-20:18, DERIVED): in a squeeze the layer closest to the claims holds the
+    strongest protections and keeps its storage and power; the layer closest to the physics (maintenance, safety
+    records, research, open-reasoning AI use) is cut first; the crack shows later where nothing was counted.
+    A repeat of a visible pattern is a forecast, not a black swan. ("gray rhino", Wucker: SRC-RECALL)
+    not sourced: memory and storage price rises from data-centre demand (Claude, voice) — SRC-RECALL, PENDING
 
 ## 4. What blocks completion
 
 ```text
-any check FAIL or VOID · any cost row with no payer · any reading with no stated uncertainty (I1) ·
+any check FAIL or VOID · any cut of an unmapped item (C10) · any cost row with no payer · any reading with no stated uncertainty (I1) ·
 any open finding from C4 · a single run or single family only (C9) · any correction that overwrote an original (I4)
 ```
 
@@ -104,6 +124,8 @@ E2  a later failed check reopens it; the reopening is logged with the check, the
 E3  the procedure itself is a gauge: when it passes something that later fails, log which check missed it and
     add or change a check (dated, beside the old text). The error log is the procedure's own calibration record
 E4  a wrong call is data, not blame: the log names the check that missed, not a person
+E5  failures are recorded and never buried (owner agreed, voice 20:11): the failure log is append-only like the
+    record itself (I4); a failure that is hidden is a second failure
 ```
 
 ## 6. Source status (this session)
@@ -122,5 +144,5 @@ standards  GUM (uncertainty), measurement system analysis (gauge R&R), ISO/IEC 1
 
 ## Falsifier
 
-If a bend passes C1-C9 on repeated independent runs and still loses knowledge or moves load to an unnamed
+If a bend passes C1-C10 on repeated independent runs and still loses knowledge or moves load to an unnamed
 bearer, the checks are incomplete: log the miss under E3 and add the check that would have caught it.
