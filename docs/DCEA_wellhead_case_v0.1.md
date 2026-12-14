@@ -665,7 +665,17 @@ sensors did not replace the round (owner OBSERVED, voice 19:59): "even on the ne
   -> two sensor gaps observed: corrosion and crusting on tanks and valves not detected; outages with weather.
      Each gap is why the manual check stays (DCEA R5 failure backup is the human with eyes on the valve)
   -> current practice NOT KNOWN to the owner ("they may have updated"); PENDING, not assumed improved
-open  what each visit wrote down and turned in (the record each round adds) -> asked, not yet answered
+record per visit (owner OBSERVED, voice 20:00): "the pressure ... whatever ... sensors ... readings I was getting
+  ... what kind in what percentages. Hydrogen sulfide was coming up. I needed to put that in. Uh, carbon dioxide or
+  whatever else was sensed ... any kind of vibration readings ... these were like really deep wells ... they were
+  more worried about um, the water or whatever was already down there. causing vibration. I'm not exactly sure
+  what they were looking for with the vibrations. I just knew that vibrations was bad."
+  fields   pressure · each sensed gas by type and percent (H2S, CO2, others) · vibration readings · plus the
+           tank level, water, corrosion/crusting observations from the round above
+  purpose of the vibration reading: owner VOID (not told); stated concern was water already down hole
+  each visit adds one record to the §11 tail; that record now has no end date (§15.10), so every round's
+  record is kept, stored, secured and re-read for as long as the well stands
+open  how each record was turned in, to whom, and how long it is kept -> next question
 ```
 
 ## Falsifier
