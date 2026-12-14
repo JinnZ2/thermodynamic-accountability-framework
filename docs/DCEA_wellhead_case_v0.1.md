@@ -567,6 +567,40 @@ measurement  per basin: count of wells in each state above (state commission rec
              round-trip distance per state (operator or contractor logs), years in each state
 ```
 
+### 15.10 The well never leaves; future generations carry it (owner, voice 2026-12-13 19:46-19:50 EST)
+
+Owner OBSERVED: "even after 50 years, if it's if there is still water, they have to still uh, put it so that the
+water is pumped in um, any kind of salt water or any kind of oil slick or whatever is going on still needs to be
+contained." Asked whether the cap is 50 years: Claude could not confirm; the 50 in joules_per_account.py is a
+placeholder cap (Claude's), and the rule behind the 50 the owner was told is NOT CHECKED.
+"there was a lot of different wells. Each one had their own little thing they needed to do." One of the first
+wells in an old central-Oklahoma field "still needs to be monitored and that is old damn well" (location kept
+coarse; the commission's well records by location are the recovery path; owner's field photos were deleted).
+"they could be capped they could be pulled up ... the water tanks still need to be checked you still need to do
+the sulfur you still need to make sure it's everything is fine ... what is considered reconditioned because these
+wells are never they never go away they they are not reconditioned". And: "that is future generations having to
+pay that".
+
+```text
+recurring tasks on old, capped or pulled wells (owner OBSERVED; each well its own set)
+  water tanks checked · sulfur (H2S) checked · salt water and oil contained and pumped while water still comes
+  · site checked "everything is fine" · reported to the state commission
+  each: visit interval x (round trip J + on-site h + kit t) + hauled water (L, truck J) + record (§11), PENDING
+
+"reclaimed" vs the well (DERIVED)
+  paper    equipment off, pits closed, graded, reseeded, soil test, bond released = the top of the ground
+  physical casing and cement through every water zone, an aging plug, tanks, sulfur, migration paths stay
+           -> reclamation signs off the surface; the wellbore is never reclaimed
+end condition (DERIVED)  no date. Set by water still coming up, past releases, and who sits downgradient (K1).
+  any fixed retention or monitoring cap in the model (50 yr) is a placeholder and is shorter than observed.
+
+bearer added  future generations: they inherit the bore, the plug, the water zones and the round, and pay in
+  J, h, L and water quality for a well whose output was spent before they were born. Every tail cost in
+  §11-§15 with no end date lands here.
+accounting rule (PROPOSED)  carry the safety + containment tail as an open-ended stream per well, dated by year,
+  with a named payer each year (F10), never discounted to near zero by the length of the horizon (Indus N2).
+```
+
 ## Falsifier
 
 If a sourced, stamped full-chain count for a real well shows the pre-wellhead chain, road share and sand
