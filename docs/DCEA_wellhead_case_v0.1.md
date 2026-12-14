@@ -609,6 +609,54 @@ accounting rule (PROPOSED)  carry the safety + containment tail as an open-ended
   with a named payer each year (F10), never discounted to near zero by the length of the horizon (Indus N2).
 ```
 
+### 15.11 One round, start to finish (owner OBSERVED, voice 2026-12-13 19:57 EST)
+
+Owner field channel: hundreds of wells worked in Texas, thousands in Oklahoma; "if you ... ask me something about
+how the operations work, I can tell you." Well names are lease names; location is the recovery key.
+
+Owner, verbatim (condensed only by cutting filler): "I would go in there with a ... truck. just in case they had
+any water or ... anything that had to be contained that pulled out. A lot of times, some of these old wells had
+just a lot of ... what they called concentrates ... you'd empty the concentrate. You have to shut the whole truck
+down, shut the pump down, shut everything else down. And keep the truck away. Obviously, have your personal
+protection on and then your sensor out there. And you'd go over and you'd check any of the air around it. Then
+you'd walk up the steps to the tank. You'd bottom tank it. You'd see if there's any extra water coming out. You
+would check ... if there was any corrosion going on in any of the shutoffs any of the pumps the switches ... they
+were starting to just put sensors in when I was there ... I used to use a plumb bob, and that's the main way that
+I measured anything. ... if it was a capped well ... you can just drive the truck in there, the pickup, and then
+you would go in through the gates after you get the code ... They generally lay gravel over it, still in a fenced
+in area, so nobody can use the land around any kind of plugged well. ... you'd see for any kind of bubbling that is
+coming up through the surface, any kind of surface discoloration. You'd have your sensor readings out, you would
+put on this ... vibration thing onto the well so that you could sense any kind of vibrations that were coming up,
+any kind of gases. You generally leave that alone for about half an hour. You come back and it would give you a
+bunch of readings if you did it right."
+
+```text
+visit type V1: well with tank, "concentrates" (owner's term; kept as said, technical reading PENDING)
+  R1  drive in with a vacuum/water truck            diesel J, road share (§4), driver h
+  R2  shut truck, pump, everything down; truck kept away  idle avoided; ignition control (H2S/gas)
+  R3  PPE on, gas sensor out, check the air          PPE t (consumable), sensor = §15.8 ST1-ST4 tree
+  R4  up the tank steps, bottom the tank             plumb bob (manual gauge, R5 backup), h
+  R5  check for extra water                          if present: pump off and haul (L, truck J, disposal)
+  R6  empty the concentrate                          L hauled, disposal site J (PENDING destination)
+  R7  inspect shutoffs, pumps, switches for corrosion  h; parts replaced later (t, J)
+visit type V2: capped / plugged well
+  P1  pickup in; gate code obtained                  diesel J; the code is itself a record + a custody step
+  P2  site: gravel pad, fenced                       land fenced out of use for as long as the well stands
+  P3  walk the surface: bubbling, discoloration      h; observation = the cheapest leak sensor there is
+  P4  gas sensor readings                            §15.8 tree
+  P5  vibration sensor clamped on the well           sensor tree; ~30 min dwell (owner)
+  P6  return, collect readings "if you did it right" readings -> record (§11 tail), competence (GPT M5)
+size anchors from this account (DERIVED)
+  on-site time per V2 visit >= ~30 min dwell + setup + walk; drive time on top -> the 2-8 h/visit placeholder
+    in joules_per_account.py SAFETY_ROUND is consistent; low end may be short where gates and lease roads add time
+  new cost line, land: fenced pad area x years the well stands (m2-yr, owner OBSERVED fenced and unusable);
+    the surface is NOT returned while the well needs monitoring, which contradicts "reclaimed" (§15.10)
+  instrumentation was arriving during the owner's time; before that the plumb bob and eyes were the gauge.
+    Each sensor added moves cost from h (walk, look, plumb) to the §15.8 tree (manufacture, calibration,
+    software, comms). Net direction PENDING; it is not free either way.
+open  what each visit wrote down and turned in (the record each round adds) -> asked, not yet answered
+```
+
 ## Falsifier
 
 If a sourced, stamped full-chain count for a real well shows the pre-wellhead chain, road share and sand
