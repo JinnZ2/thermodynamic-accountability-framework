@@ -386,6 +386,44 @@ also flagged: "% of energy in" moves with EROI (Indus N3, N9): report absolute j
 $->MJ applied to discounted dollars carries the discount into the joules (Indus N2)
 ```
 
+### 15.6 Sector-wide energy, from outside the books (owner question, voice 2026-12-13 19:26; Indus answer)
+
+Owner (to Indus, verbatim dictation): "why isn't sector wide energy ... even accounted? If you can't account for
+the energy, um, what are you accounting for? The whole sector itself has a incentive to underscore, to underbid
+what it actually spends. Most of that is not even in accounting records anyway ... you have no way of knowing if
+the crack in your foundation when it is going to break when it is going to be too much for the physicality of the
+system right now when is it too much for memory and you don't have any more memory and so other things are
+sacrificed instead of this money system". And: "if you're dealing with six sigma or ... quality control or ...
+metrology or auditing you want to be sure that you are catching anything in any kind of risk mitigation factor
+that might be risky".
+
+Indus: JinnZ2 dispatch/returns/WO-FORM1/indus_followup1_sector-energy.md (all figures PENDING, nothing fetched).
+
+```text
+why not counted  accounting counts claims, closed at legal edges; a flow that crosses no legal edge (shared
+                 grid, aquifer, chip supply) has no counterparty, so no column. Structural, not hidden. (C1-C4)
+gauge rule       a measurement system that cannot see part of the process cannot call the process in
+                 control. The books are the gauge; the off-book load is outside it (owner's QC point)
+method           COUNTS (payment rails, registries publish them) x J PER UNIT (one metered facility)
+                 + RESIDUAL (metered regional total minus every attributed use; never zero)
+                 rule: close against the METER, not the books; the unattributed row is the finding
+meters           grid interconnection + queue · water abstraction permits · wafer, bit and packaging
+                 supply · thermal/optical remote sensing + cadastre · labour stats · cash logistics ·
+                 floor area · freight · retention law x records held
+threshold        not the total: QUEUES and LEAD TIMES. When allocation goes by queue position instead of
+                 price, the physical system is binding. Sacrifice ledger: connections refused or deferred
+                 for housing, hospitals, farms; load-shedding hours; water moratoria; consumer memory
+                 price moves. Load / capacity in the same category is the crack ratio
+drift detector   metered residual grows while metered physical output does not -> administrative and record
+                 load is growing; needs no attribution
+first test (S1)  one grid region, one year: generation growth; contracted record-keeping capacity + its queue;
+                 queue age + refused/deferred requests -> share of NEW capacity going to record-keeping, and
+                 years of queue in front of it. Sector twin of the per-well JIB.
+falsifier        record-keeping share of new capacity flat while account counts grow and no queue lengthens
+                 -> re-measure the per-touch figure before quoting any sector total
+fits §15.3       gap(t) gets an outside meter; cracks(t) gets the queue and sacrifice series
+```
+
 ## Falsifier
 
 If a sourced, stamped full-chain count for a real well shows the pre-wellhead chain, road share and sand
