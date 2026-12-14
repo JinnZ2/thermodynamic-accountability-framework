@@ -727,6 +727,37 @@ candidate pieces already on the table (returns; PROPOSED, not chosen)
   bus      cross-family review (AGENT_ROUTINE G11): no single model family signs off
 ```
 
+Owner (20:08): "let's try to find a way to anchor it as close to physics and engineering standards, learning
+everything that we have learned through failures of engineering so that we know what not to do."
+
+```text
+anchor 1  measurement standards (SRC-RECALL, to be sourced): uncertainty stated per reading (GUM); the gauge is
+          tested before the process is judged (measurement system analysis / gauge R&R); labs and calibrations
+          traceable to a national standard (ISO/IEC 17025). Completion cannot be declared on an untested gauge.
+anchor 2  failure library: what not to do. Each case read for the mechanism, then turned into a test the bend
+          must pass. All SRC-RECALL; each needs its investigation report read before use.
+  case                         mechanism (what failed)                       test it gives the bend
+  Deepwater Horizon 2010       pressure test read as passing against the      a failing reading may not be
+                               data; cement check skipped under schedule      re-read to pass; skipped checks
+                                                                              void completion
+  Aliso Canyon 2015            decades-old well, one barrier left, no         old wells carry a barrier count;
+                               deep shutoff; leak ran months                  one barrier = not done
+  Challenger 1986              known deviation accepted run after run         a deviation repeated is not
+                               ("normalization of deviance")                  evidence it is safe
+  737 MAX 2018-19              checking delegated to the builder; one          the checker is not the builder
+                               sensor drove the control                       (G11); no single-sensor sign-off
+  Hyatt Regency 1981           a design change made without re-running the     every change re-runs the check
+                               load check                                     from the start
+  Flint 2014                   corrosion control dropped to cut cost;         cost saving that removes a
+                               damage showed later, downstream                barrier must show where the
+                                                                              load went (second law, §14)
+  2008 off-balance-sheet       risk moved to entities nobody summed            no completion while a cost row
+                                                                              has no named payer (Indus F10)
+anchor 3  repetition: the same result from independent families, sites and windows before "done" (owner:
+          "by repeat, and by audit"); one run, one model, one person = not done
+status    candidate frame, PROPOSED; failure cases not yet read at source this session
+```
+
 ## Falsifier
 
 If a sourced, stamped full-chain count for a real well shows the pre-wellhead chain, road share and sand
