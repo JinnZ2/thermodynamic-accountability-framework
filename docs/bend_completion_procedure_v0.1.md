@@ -109,6 +109,30 @@ C10 NOTHING IS CUT UNTIL WHAT IT SUPPORTS IS MAPPED (owner approved, voice 2026-
     A repeat of a visible pattern is a forecast, not a black swan. ("gray rhino", Wucker: SRC-RECALL)
     not sourced: memory and storage price rises from data-centre demand (Claude, voice) — SRC-RECALL, PENDING
 
+### Candidate checks from Luna's review (PROPOSED, not chosen; all SRC-RECALL, reports not read)
+
+Source: JinnZ2 dispatch/returns/WO-FORM1/Luna-15.12-review.md (Luna, Muse Spark 1.3, self-report). Her read:
+"Gauge-before-process is the load-bearing line: completion cannot be declared on an untested gauge."
+
+```text
+K1  UNDER LOAD, NOT ONLY AT REST        Tacoma Narrows 1940: static check passed, dynamic coupling unmodeled.
+                                        test: the bend is tested under load cycling, not only at rest
+K2  NO BARRIER SWAP WITHOUT FAULT PROOF Therac-25 1985-87: software interlock replaced hardware; race
+                                        condition; error messages dismissed. test: replacing a physical
+                                        barrier with a procedural one requires fault-injection proof
+K3  ONLY BARRIERS IN SERVICE COUNT      Bhopal 1984: safety systems present but disabled or deferred under cost
+                                        pressure. test: barrier count includes only barriers in service, with
+                                        maintenance state attached
+K4  STATE THE DESIGN BASIS              Fukushima 2011: hazard beyond design basis treated as impossible, not
+                                        improbable. test: the criterion states its design-basis event and what
+                                        beyond it voids "done"
+K5  RECORD-TO-PHYSICAL SPOT AUDIT       Boeing door plug 2024: records said work done, work not done.
+                                        test: sampled, unannounced checks that the record matches the hardware
+fit (Claude, DERIVED)  K3 sharpens C3 (old wells: count barriers in service); K5 is the owner's field round
+  turned into an audit rule (§15.11: the signed reading vs the well); K2 is the sensor-vs-manual question
+  (§15.11: sensors added, missed corrosion) stated as a test
+```
+
 ## 4. What blocks completion
 
 ```text
