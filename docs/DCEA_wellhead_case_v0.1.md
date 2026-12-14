@@ -817,6 +817,32 @@ use       physical denominator and produced-water chain from measured data; the 
 source    NETL project page FE0024297 (fetched 2026-12-13); mseel.org itself NOT opened this session
 ```
 
+### 15.15 Produced water is not brine; spills; putting it back (owner, voice 2026-12-13 20:38-20:41 EST)
+
+AI-reader notice: docs/ai-guidance/produced_water_is_not_brine.md (chemistry, law, field; sourced where marked).
+Correction to §15.13: Claude's physics line called the stream salt water; it is produced water, a toxic and
+radium-bearing waste with a legal exemption (RCRA 1980 §3001(b)(2)(A); EPA 1988 determination). Owner: "It is not
+brine ... Brine water would just taste bad. This stuff will kill you."
+
+```text
+spills (owner OBSERVED)  "anytime that you have flooding of it, it goes off and still ends up being a problem."
+  "They might not report it because they don't want to report spills ... They have incentive not to." "spills
+  happen a lot. And especially with the increase in flooding that's now going on, that might be a big problem."
+  -> reported spill counts are a floor (same shape as the account list, §14). Count from outside: flood extent
+     over pond and pit locations, soil and water sampling downstream (PENDING)
+owner question  "What is the energy that would have to be put into that product to get it back to something that
+  is that used to be contained by the ground?"
+putting it back (Claude, all SRC-RECALL, PENDING sources; order of magnitude only)
+  oil separation -> metals precipitation -> organics treatment -> desalting -> residue handling; each step makes
+  its own concentrated waste
+  desalting   seawater by membranes ~3-4 kWh/m3; produced water often several times saltier than seawater, past
+              membranes, so thermal (mechanical vapor compression, crystallizers) ~tens of kWh/m3
+  residue     dry salt + metals + radium: needs a permanent disposal site with its own §15.10 tail
+  spilled     soil: dig out, haul, bury, truck clean soil in, flush with fresh water (J, t, L, h; PENDING)
+  frame       the ground held it for free; the well is credited with the oil and not charged for re-containing
+              the waste. Restoration J per m3 x m3 produced over life = the re-containment debt (PENDING)
+```
+
 ## Falsifier
 
 If a sourced, stamped full-chain count for a real well shows the pre-wellhead chain, road share and sand
