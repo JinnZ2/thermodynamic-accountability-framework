@@ -843,6 +843,54 @@ putting it back (Claude, all SRC-RECALL, PENDING sources; order of magnitude onl
               the waste. Restoration J per m3 x m3 produced over life = the re-containment debt (PENDING)
 ```
 
+### 15.16 Where injected water goes; the energy to treat it; is any of it in EROI (owner, voice 2026-12-13 20:42-20:45 EST)
+
+Owner: "what is the energy to take care of what the ground took care of for free? And is that charged back to the
+well?" "full treatment ... That means that you ... actually are treating the radium in it, you're treating the
+barium, you're treating the benzene. Where where are those things going?" "when you shove that stuff back down ...
+you have every incentive to say that you can put it back down there and that it will contain it. Is that what
+the ... area was containing with the same structure, or is it now ... because it has been fracked? having unstable
+structures to it." "write up like what it actually takes for energy to process it. And ... ask if any of that is
+being added into the wells ... into the price of what the wells are getting for EROI."
+
+```text
+A. INJECTION: not back where it came from (sourced where marked)
+  Oklahoma   USGS: the 2016 M5.8 Pawnee sequence "appears to have been induced by high-volume wastewater disposal
+             within 10 km". Claude, SRC-RECALL: disposal went largely into the Arbuckle, a deep layer on basement
+             rock and its faults; pressure built and slipped faults. Arbuckle detail PENDING source.
+  W. Texas   Texas Tribune 2024-08-07: "About 15 million barrels, or 630 million gallons, of produced water are
+             injected" in the Permian each day (K. Smye, UT Austin); an SMU study traced wastewater 12 miles to a
+             2022 burst "to the surface through a previously plugged West Texas oil well"; "Overpressurization of
+             aquifers due to disposal of produced water is a problem" (D. DiGiulio, former EPA).
+  answer to the owner (DERIVED)  the container is not the one the oil came from and is not sealed: a different
+             layer, pressurized past what it held, crossed by old wells and faults. "The ground will hold it" is a
+             claim with failures on record, not a property of the ground.
+
+B. TREATMENT: where each contaminant goes (in_progress/produced_water_energy.py)
+  desalting, thermal     10-15 kWh/m3 (SPE: thermal "as high as 10 to 15 kWh/m3")   salt -> dry cake -> landfill
+  oil / solids           PENDING                                                     recovered, burned or disposed
+  Ba / Sr / Ra           PENDING   co-precipitate as sulfate sludge = radioactive waste -> special landfill or a well
+  organics (benzene)     PENDING   air-stripped (to air) or onto carbon; the ONLY part that can be destroyed
+  crystallizer, dryness  PENDING   more than desalting alone
+  residue custody        PENDING   cake and sludge: §15.10 rule, no end date
+  -> treatment does not remove metals or radium from the world; it turns a large volume of dirty water into a small
+     pile of concentrated waste that must be guarded
+  desalting only, per bbl of oil: young well (2-4 water:oil) 0.19-0.56% of the oil's energy; old well (20-50)
+     1.9-7.0%. Correction to Claude's voice estimate (20-40 kWh/m3, ~1% young, 5-15% old): the sourced thermal
+     figure is 10-15 kWh/m3, so desalting alone is about half that; the other steps are unsized, not zero.
+  scale: desalting all ~15 million bbl/day of Permian injectate would take ~24-36 GWh/day, before the PENDING steps
+
+C. IS ANY OF IT IN EROI? (open question; PENDING)
+  in practice   disposal by injection is the default because it is cheapest; treatment energy is mostly not spent,
+                so it cannot appear in any EROI. What appears instead (if at all) is the pumping energy of injection.
+  in this model energy in is sized from an assumed wellhead EROI (20 / 10; §9). Whether the studies behind such
+                figures include produced-water hauling, injection, monitoring, spills, induced-seismicity response,
+                blowouts through old wells, or treatment is NOT CHECKED. Default reading until checked: not included.
+  question to put to runners: for each published oil or shale-well EROI figure, list which of these are inside
+                its boundary: W1-W6 (§15.13), treatment B, spills and flood loss, injection-pressure failures A,
+                residue custody. Unlisted = outside, carried as PENDING beside the EROI, never as zero.
+```
+
 ## Falsifier
 
 If a sourced, stamped full-chain count for a real well shows the pre-wellhead chain, road share and sand
