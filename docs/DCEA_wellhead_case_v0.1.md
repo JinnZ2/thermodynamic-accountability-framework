@@ -539,7 +539,16 @@ wrong with it or whatnot I didn't get too much into that but still needed monito
   bearers   state (orphan fund, agency h) · people around the well · water tables (L, quality) · the crews who
             haul water off plugged wells and run the checks (diesel J, h, exposure)
   OBSERVED  water hauled from plugged wells; very old plugged wells still under monitoring
-  VOID      why each one needed it (defect, leak, rule, or routine) — owner did not look into it
+  VOID      why each one needed it (defect, leak, rule, or routine) — owner did not look into it, EXCEPT:
+  case K1 (owner OBSERVED, voice 19:45): Oklahoma; reporting went to the Oklahoma Corporation Commission. "they
+            said that it should have been 50 years. But this a residential area went uh, down from there, and the
+            reason this well had to be monitored even after X amount of years was because it had previously spread
+            into uh, water."
+            -> the stated 50 yr end did not hold; a past release into water, with homes downgradient, kept the
+               well under monitoring past it. End condition is set by what the well already did to the water and
+               who sits below it, not by elapsed years. (DERIVED)
+            -> bearers here include the downgradient households and their water, in a measured way: the
+               monitoring itself is the record that the cost exists
   paper end vs physical end (Claude, DERIVED + one source)
     paper     plugging verified, site restored, bond released -> routine checks usually stop (state rules
               vary; PENDING per state)
