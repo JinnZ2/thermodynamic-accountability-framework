@@ -891,6 +891,51 @@ C. IS ANY OF IT IN EROI? (open question; PENDING)
                 residue custody. Unlisted = outside, carried as PENDING beside the EROI, never as zero.
 ```
 
+### 15.17 MSEEL measured data: the physical side, one operator (owner, voice 2026-12-13 20:47 EST)
+
+Owner: "let's at least try to pull the information from that West Virginia and see the physical information that
+we can get." Source: NETL quarterly progress report, DE-FE0024297, Jan-Mar 2018 (fetched 2026-12-13; quotes and
+table values as extracted, PDF not re-read line by line).
+
+```text
+access     mseel.org (named by NETL as the data portal) now REDIRECTS to an unrelated health-care site: the public
+           portal for a federally funded open-science well is gone. Data survive in NETL report PDFs; EDX/OSTI
+           datasets NOT yet located. (A preservation failure of its own: the record tail ended at a domain renewal.)
+
+produced water vs frac fluid injected (Table 4.3; bbl = gal / 42, Claude)
+  well    days   produced gal   ~bbl     injected gal   returned   bbl water per MMCF gas
+  MIP 3H   865     511,724     12,184    10,404,198      4.9%        4.18
+  MIP 5H   866     292,900      6,974     9,687,888      3.0%        3.75
+  MIP 4H  2318     576,009     13,714     4,160,982     13.8%        4.44
+  MIP 6H  2318     255,697      6,088     3,042,396      8.4%        4.00
+  rate     "from nearly 500 bbl/day to less than 1 bbl/day after one year" (~6 bbl/day average)
+  why the wells differ: report says it "remains an unanswered question"
+  DERIVED  86-97% of the injected frac fluid did NOT come back: it stays in the formation. Another case of "the
+           ground holds it", now with ~9-10 million gallons per new well.
+
+chemistry (as reported)
+  TDS      3H 100,000-150,000 mg/L, rising to ~190,000 by day 806 (a second section of the same report gives
+           ~50 -> ~150 g/L; the two do not fully agree); 5H up to ~250 g/L, last sample ~80 g/L.
+           seawater ~35 g/L (SRC-RECALL) -> this water runs ~3-7x seawater: past membrane range, thermal only
+           (fits §15.16 B)
+  radium   226+228 combined max ~20,000 pCi/L (3H, day 251); 5H about half; 4H/6H below 9,000 until choked;
+           4H after reopening 58 then 3,719 pCi/L. EPA drinking-water limit for combined radium 5 pCi/L
+           (SRC-RECALL) -> peak ~4,000x that limit. Matches USGS Marcellus range (§15.15 notice).
+           Note: NETL's summary page calls radionuclides "consistently below WV Department of Protection levels";
+           that is a regulatory frame for a waste stream, not a drinking-water frame. Both stated, neither dropped.
+  benzene  3H/5H mostly below 30 ug/L, spikes at days 321 and 694 (41 ug/L, unconfirmed); later below 5 ug/L
+  Ba, Sr, Cl  no absolute values in this report; Sr/Ca and Ba/Ca rose over time
+
+fuel   dual-fuel (gas-diesel) engines could cut onsite diesel 19-63% in drilling, 52% in stimulation (lesson 6)
+
+what this gives the model (DERIVED)
+  - Marcellus gas wells make LITTLE water (~4 bbl per MMCF) compared with Permian oil wells (several bbl water per
+    bbl oil, §15.16): the water tail depends on the basin; one basin's ratio does not transfer
+  - desalting only (§15.16, 1.6-2.4 kWh/bbl): MIP 3H's ~12,200 bbl over 865 days -> ~19-29 MWh. Small in energy;
+    the residue (salt cake + ~20,000 pCi/L radium sludge) is the long tail, not the kWh
+  - gas volumes: not in this excerpt; production data PENDING (WV DEP production records, or later NETL reports)
+```
+
 ## Falsifier
 
 If a sourced, stamped full-chain count for a real well shows the pre-wellhead chain, road share and sand
