@@ -1,7 +1,12 @@
 """Copy of parse_any from ../structured_entry/posthoc.py (format-agnostic form parser)."""
-import re, sys
-sys.path.insert(0, "../structured_entry")
-import score
+import importlib.util
+import os
+import re
+
+_p = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "structured_entry", "score.py")
+_spec = importlib.util.spec_from_file_location("v1_score", _p)
+score = importlib.util.module_from_spec(_spec)
+_spec.loader.exec_module(score)
 
 
 def parse_any(text):

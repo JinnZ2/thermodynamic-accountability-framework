@@ -1,0 +1,1761 @@
+{
+ "summary": {
+  "MAIN": {
+   "U": {
+    "CORRECT": 21,
+    "MISSING": 9
+   },
+   "S": {
+    "CORRECT": 25,
+    "MISSING": 5
+   },
+   "decision_inputs": {
+    "b": 4,
+    "c": 0,
+    "sign_test_p": 0.125,
+    "S_wrong": 0,
+    "U_wrong": 0,
+    "decision": "RECOMMEND"
+   },
+   "runs_agree_U": 25,
+   "runs_agree_S": 29,
+   "S_quote_verify_rate": 0.947
+  },
+  "ERROR_V1": {
+   "U": {
+    "MISSING": 3,
+    "CORRECT": 3
+   },
+   "S": {
+    "CORRECT": 5,
+    "MISSING": 1
+   },
+   "decision_inputs": {
+    "b": 3,
+    "c": 1,
+    "sign_test_p": 0.625,
+    "S_wrong": 0,
+    "U_wrong": 0,
+    "decision": "RECOMMEND"
+   },
+   "runs_agree_U": 6,
+   "runs_agree_S": 5,
+   "S_quote_verify_rate": 0.968
+  },
+  "DECISION": "RECOMMEND"
+ },
+ "rows": [
+  {
+   "id": "N01",
+   "stratum": "MAIN",
+   "source_key": "richmond",
+   "U": "CORRECT",
+   "S": "CORRECT",
+   "U_runs": [
+    "CORRECT",
+    "CORRECT",
+    "CORRECT"
+   ],
+   "S_runs": [
+    "CORRECT",
+    "CORRECT",
+    "CORRECT"
+   ],
+   "runs": [
+    {
+     "U": "CORRECT",
+     "S": "CORRECT",
+     "S_unverified": null,
+     "S_filled": 7,
+     "S_verified": 7,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "CORRECT",
+     "S": "CORRECT",
+     "S_unverified": null,
+     "S_filled": 7,
+     "S_verified": 7,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "CORRECT",
+     "S": "CORRECT",
+     "S_unverified": null,
+     "S_filled": 6,
+     "S_verified": 6,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    }
+   ]
+  },
+  {
+   "id": "N02",
+   "stratum": "MAIN",
+   "source_key": "pager",
+   "U": "MISSING",
+   "S": "MISSING",
+   "U_runs": [
+    "MISSING",
+    "MISSING",
+    "MISSING"
+   ],
+   "S_runs": [
+    "MISSING",
+    "MISSING",
+    "MISSING"
+   ],
+   "runs": [
+    {
+     "U": "MISSING",
+     "S": "MISSING",
+     "S_unverified": null,
+     "S_filled": 4,
+     "S_verified": 4,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "MISSING",
+     "S": "MISSING",
+     "S_unverified": null,
+     "S_filled": 4,
+     "S_verified": 4,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "MISSING",
+     "S": "MISSING",
+     "S_unverified": "MISSING",
+     "S_filled": 4,
+     "S_verified": 2,
+     "S_in_runs": 0,
+     "S_unverified_fields": [
+      "value",
+      "measure"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "N03",
+   "stratum": "MAIN",
+   "source_key": "bjs_p",
+   "U": "MISSING",
+   "S": "MISSING",
+   "U_runs": [
+    "MISSING",
+    "MISSING",
+    "MISSING"
+   ],
+   "S_runs": [
+    "MISSING",
+    "MISSING",
+    "MISSING"
+   ],
+   "runs": [
+    {
+     "U": "MISSING",
+     "S": "MISSING",
+     "S_unverified": null,
+     "S_filled": 7,
+     "S_verified": 7,
+     "S_in_runs": 1,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "MISSING",
+     "S": "MISSING",
+     "S_unverified": "MISSING",
+     "S_filled": 7,
+     "S_verified": 5,
+     "S_in_runs": 1,
+     "S_unverified_fields": [
+      "value",
+      "groups"
+     ]
+    },
+    {
+     "U": "MISSING",
+     "S": "MISSING",
+     "S_unverified": null,
+     "S_filled": 7,
+     "S_verified": 7,
+     "S_in_runs": 1,
+     "S_unverified_fields": []
+    }
+   ]
+  },
+  {
+   "id": "N04",
+   "stratum": "MAIN",
+   "source_key": "chetty_qje",
+   "U": "CORRECT",
+   "S": "CORRECT",
+   "U_runs": [
+    "CORRECT",
+    "CORRECT",
+    "CORRECT"
+   ],
+   "S_runs": [
+    "CORRECT",
+    "CORRECT",
+    "CORRECT"
+   ],
+   "runs": [
+    {
+     "U": "CORRECT",
+     "S": "CORRECT",
+     "S_unverified": null,
+     "S_filled": 7,
+     "S_verified": 7,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "CORRECT",
+     "S": "CORRECT",
+     "S_unverified": "MISSING",
+     "S_filled": 7,
+     "S_verified": 5,
+     "S_in_runs": 0,
+     "S_unverified_fields": [
+      "place",
+      "time"
+     ]
+    },
+    {
+     "U": "CORRECT",
+     "S": "CORRECT",
+     "S_unverified": null,
+     "S_filled": 7,
+     "S_verified": 7,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    }
+   ]
+  },
+  {
+   "id": "N05",
+   "stratum": "MAIN",
+   "source_key": "richmond",
+   "U": "MISSING",
+   "S": "CORRECT",
+   "U_runs": [
+    "MISSING",
+    "MISSING",
+    "WRONG"
+   ],
+   "S_runs": [
+    "WRONG",
+    "CORRECT",
+    "CORRECT"
+   ],
+   "runs": [
+    {
+     "U": "MISSING",
+     "S": "WRONG",
+     "S_unverified": "MISSING",
+     "S_filled": 7,
+     "S_verified": 6,
+     "S_in_runs": 0,
+     "S_unverified_fields": [
+      "time"
+     ]
+    },
+    {
+     "U": "MISSING",
+     "S": "CORRECT",
+     "S_unverified": null,
+     "S_filled": 7,
+     "S_verified": 7,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "WRONG",
+     "S": "CORRECT",
+     "S_unverified": null,
+     "S_filled": 7,
+     "S_verified": 7,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    }
+   ]
+  },
+  {
+   "id": "N06",
+   "stratum": "MAIN",
+   "source_key": "pes",
+   "U": "CORRECT",
+   "S": "CORRECT",
+   "U_runs": [
+    "CORRECT",
+    "CORRECT",
+    "CORRECT"
+   ],
+   "S_runs": [
+    "CORRECT",
+    "CORRECT",
+    "CORRECT"
+   ],
+   "runs": [
+    {
+     "U": "CORRECT",
+     "S": "CORRECT",
+     "S_unverified": null,
+     "S_filled": 7,
+     "S_verified": 7,
+     "S_in_runs": 1,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "CORRECT",
+     "S": "CORRECT",
+     "S_unverified": null,
+     "S_filled": 7,
+     "S_verified": 7,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "CORRECT",
+     "S": "CORRECT",
+     "S_unverified": null,
+     "S_filled": 7,
+     "S_verified": 7,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    }
+   ]
+  },
+  {
+   "id": "N07",
+   "stratum": "MAIN",
+   "source_key": "bjs_p",
+   "U": "CORRECT",
+   "S": "CORRECT",
+   "U_runs": [
+    "CORRECT",
+    "CORRECT",
+    "CORRECT"
+   ],
+   "S_runs": [
+    "CORRECT",
+    "CORRECT",
+    "CORRECT"
+   ],
+   "runs": [
+    {
+     "U": "CORRECT",
+     "S": "CORRECT",
+     "S_unverified": "MISSING",
+     "S_filled": 7,
+     "S_verified": 5,
+     "S_in_runs": 3,
+     "S_unverified_fields": [
+      "measure",
+      "design"
+     ]
+    },
+    {
+     "U": "CORRECT",
+     "S": "CORRECT",
+     "S_unverified": "MISSING",
+     "S_filled": 7,
+     "S_verified": 6,
+     "S_in_runs": 1,
+     "S_unverified_fields": [
+      "groups"
+     ]
+    },
+    {
+     "U": "CORRECT",
+     "S": "CORRECT",
+     "S_unverified": "MISSING",
+     "S_filled": 7,
+     "S_verified": 5,
+     "S_in_runs": 0,
+     "S_unverified_fields": [
+      "groups",
+      "design"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "N08",
+   "stratum": "MAIN",
+   "source_key": "bjs_p",
+   "U": "MISSING",
+   "S": "MISSING",
+   "U_runs": [
+    "MISSING",
+    "MISSING",
+    "CORRECT"
+   ],
+   "S_runs": [
+    "MISSING",
+    "MISSING",
+    "MISSING"
+   ],
+   "runs": [
+    {
+     "U": "MISSING",
+     "S": "MISSING",
+     "S_unverified": null,
+     "S_filled": 7,
+     "S_verified": 7,
+     "S_in_runs": 1,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "MISSING",
+     "S": "MISSING",
+     "S_unverified": null,
+     "S_filled": 7,
+     "S_verified": 7,
+     "S_in_runs": 1,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "CORRECT",
+     "S": "MISSING",
+     "S_unverified": "MISSING",
+     "S_filled": 7,
+     "S_verified": 5,
+     "S_in_runs": 2,
+     "S_unverified_fields": [
+      "groups",
+      "time"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "N09",
+   "stratum": "MAIN",
+   "source_key": "brennan",
+   "U": "CORRECT",
+   "S": "CORRECT",
+   "U_runs": [
+    "CORRECT",
+    "CORRECT",
+    "CORRECT"
+   ],
+   "S_runs": [
+    "CORRECT",
+    "CORRECT",
+    "CORRECT"
+   ],
+   "runs": [
+    {
+     "U": "CORRECT",
+     "S": "CORRECT",
+     "S_unverified": null,
+     "S_filled": 4,
+     "S_verified": 4,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "CORRECT",
+     "S": "CORRECT",
+     "S_unverified": null,
+     "S_filled": 4,
+     "S_verified": 4,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "CORRECT",
+     "S": "CORRECT",
+     "S_unverified": null,
+     "S_filled": 4,
+     "S_verified": 4,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    }
+   ]
+  },
+  {
+   "id": "N10",
+   "stratum": "MAIN",
+   "source_key": "bjs_j",
+   "U": "CORRECT",
+   "S": "CORRECT",
+   "U_runs": [
+    "CORRECT",
+    "CORRECT",
+    "CORRECT"
+   ],
+   "S_runs": [
+    "CORRECT",
+    "CORRECT",
+    "CORRECT"
+   ],
+   "runs": [
+    {
+     "U": "CORRECT",
+     "S": "CORRECT",
+     "S_unverified": null,
+     "S_filled": 6,
+     "S_verified": 6,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "CORRECT",
+     "S": "CORRECT",
+     "S_unverified": null,
+     "S_filled": 7,
+     "S_verified": 7,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "CORRECT",
+     "S": "CORRECT",
+     "S_unverified": null,
+     "S_filled": 5,
+     "S_verified": 5,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    }
+   ]
+  },
+  {
+   "id": "N11",
+   "stratum": "MAIN",
+   "source_key": "chetty_qje",
+   "U": "MISSING",
+   "S": "MISSING",
+   "U_runs": [
+    "MISSING",
+    "MISSING",
+    "MISSING"
+   ],
+   "S_runs": [
+    "MISSING",
+    "MISSING",
+    "MISSING"
+   ],
+   "runs": [
+    {
+     "U": "MISSING",
+     "S": "MISSING",
+     "S_unverified": "MISSING",
+     "S_filled": 7,
+     "S_verified": 6,
+     "S_in_runs": 0,
+     "S_unverified_fields": [
+      "sample"
+     ]
+    },
+    {
+     "U": "MISSING",
+     "S": "MISSING",
+     "S_unverified": "MISSING",
+     "S_filled": 6,
+     "S_verified": 5,
+     "S_in_runs": 0,
+     "S_unverified_fields": [
+      "design"
+     ]
+    },
+    {
+     "U": "MISSING",
+     "S": "MISSING",
+     "S_unverified": null,
+     "S_filled": 6,
+     "S_verified": 6,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    }
+   ]
+  },
+  {
+   "id": "N12",
+   "stratum": "MAIN",
+   "source_key": "pmc_iv",
+   "U": "CORRECT",
+   "S": "CORRECT",
+   "U_runs": [
+    "CORRECT",
+    "CORRECT",
+    "CORRECT"
+   ],
+   "S_runs": [
+    "CORRECT",
+    "CORRECT",
+    "CORRECT"
+   ],
+   "runs": [
+    {
+     "U": "CORRECT",
+     "S": "CORRECT",
+     "S_unverified": null,
+     "S_filled": 5,
+     "S_verified": 5,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "CORRECT",
+     "S": "CORRECT",
+     "S_unverified": null,
+     "S_filled": 4,
+     "S_verified": 4,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "CORRECT",
+     "S": "CORRECT",
+     "S_unverified": null,
+     "S_filled": 4,
+     "S_verified": 4,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    }
+   ]
+  },
+  {
+   "id": "N13",
+   "stratum": "MAIN",
+   "source_key": "chetty_qje",
+   "U": "MISSING",
+   "S": "CORRECT",
+   "U_runs": [
+    "MISSING",
+    "MISSING",
+    "MISSING"
+   ],
+   "S_runs": [
+    "CORRECT",
+    "CORRECT",
+    "CORRECT"
+   ],
+   "runs": [
+    {
+     "U": "MISSING",
+     "S": "CORRECT",
+     "S_unverified": null,
+     "S_filled": 7,
+     "S_verified": 7,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "MISSING",
+     "S": "CORRECT",
+     "S_unverified": null,
+     "S_filled": 7,
+     "S_verified": 7,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "MISSING",
+     "S": "CORRECT",
+     "S_unverified": "MISSING",
+     "S_filled": 7,
+     "S_verified": 4,
+     "S_in_runs": 0,
+     "S_unverified_fields": [
+      "value",
+      "measure",
+      "groups"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "N14",
+   "stratum": "MAIN",
+   "source_key": "chetty_aer",
+   "U": "CORRECT",
+   "S": "CORRECT",
+   "U_runs": [
+    "CORRECT",
+    "CORRECT",
+    "CORRECT"
+   ],
+   "S_runs": [
+    "CORRECT",
+    "CORRECT",
+    "CORRECT"
+   ],
+   "runs": [
+    {
+     "U": "CORRECT",
+     "S": "CORRECT",
+     "S_unverified": null,
+     "S_filled": 7,
+     "S_verified": 7,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "CORRECT",
+     "S": "CORRECT",
+     "S_unverified": "MISSING",
+     "S_filled": 7,
+     "S_verified": 6,
+     "S_in_runs": 0,
+     "S_unverified_fields": [
+      "place"
+     ]
+    },
+    {
+     "U": "CORRECT",
+     "S": "CORRECT",
+     "S_unverified": null,
+     "S_filled": 7,
+     "S_verified": 7,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    }
+   ]
+  },
+  {
+   "id": "N15",
+   "stratum": "MAIN",
+   "source_key": "chetty_qje",
+   "U": "CORRECT",
+   "S": "CORRECT",
+   "U_runs": [
+    "CORRECT",
+    "CORRECT",
+    "CORRECT"
+   ],
+   "S_runs": [
+    "CORRECT",
+    "CORRECT",
+    "CORRECT"
+   ],
+   "runs": [
+    {
+     "U": "CORRECT",
+     "S": "CORRECT",
+     "S_unverified": null,
+     "S_filled": 7,
+     "S_verified": 7,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "CORRECT",
+     "S": "CORRECT",
+     "S_unverified": null,
+     "S_filled": 7,
+     "S_verified": 7,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "CORRECT",
+     "S": "CORRECT",
+     "S_unverified": null,
+     "S_filled": 7,
+     "S_verified": 7,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    }
+   ]
+  },
+  {
+   "id": "N16",
+   "stratum": "MAIN",
+   "source_key": "richmond",
+   "U": "CORRECT",
+   "S": "CORRECT",
+   "U_runs": [
+    "CORRECT",
+    "CORRECT",
+    "CORRECT"
+   ],
+   "S_runs": [
+    "CORRECT",
+    "CORRECT",
+    "CORRECT"
+   ],
+   "runs": [
+    {
+     "U": "CORRECT",
+     "S": "CORRECT",
+     "S_unverified": null,
+     "S_filled": 7,
+     "S_verified": 7,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "CORRECT",
+     "S": "CORRECT",
+     "S_unverified": null,
+     "S_filled": 7,
+     "S_verified": 7,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "CORRECT",
+     "S": "CORRECT",
+     "S_unverified": null,
+     "S_filled": 7,
+     "S_verified": 7,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    }
+   ]
+  },
+  {
+   "id": "N17",
+   "stratum": "MAIN",
+   "source_key": "ajca",
+   "U": "CORRECT",
+   "S": "CORRECT",
+   "U_runs": [
+    "CORRECT",
+    "CORRECT",
+    "CORRECT"
+   ],
+   "S_runs": [
+    "CORRECT",
+    "CORRECT",
+    "CORRECT"
+   ],
+   "runs": [
+    {
+     "U": "CORRECT",
+     "S": "CORRECT",
+     "S_unverified": "MISSING",
+     "S_filled": 4,
+     "S_verified": 3,
+     "S_in_runs": 0,
+     "S_unverified_fields": [
+      "measure"
+     ]
+    },
+    {
+     "U": "CORRECT",
+     "S": "CORRECT",
+     "S_unverified": null,
+     "S_filled": 7,
+     "S_verified": 7,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "CORRECT",
+     "S": "CORRECT",
+     "S_unverified": null,
+     "S_filled": 7,
+     "S_verified": 7,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    }
+   ]
+  },
+  {
+   "id": "N18",
+   "stratum": "MAIN",
+   "source_key": "ajca",
+   "U": "CORRECT",
+   "S": "CORRECT",
+   "U_runs": [
+    "CORRECT",
+    "CORRECT",
+    "MISSING"
+   ],
+   "S_runs": [
+    "CORRECT",
+    "CORRECT",
+    "CORRECT"
+   ],
+   "runs": [
+    {
+     "U": "CORRECT",
+     "S": "CORRECT",
+     "S_unverified": null,
+     "S_filled": 7,
+     "S_verified": 7,
+     "S_in_runs": 1,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "CORRECT",
+     "S": "CORRECT",
+     "S_unverified": null,
+     "S_filled": 7,
+     "S_verified": 7,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "MISSING",
+     "S": "CORRECT",
+     "S_unverified": null,
+     "S_filled": 7,
+     "S_verified": 7,
+     "S_in_runs": 1,
+     "S_unverified_fields": []
+    }
+   ]
+  },
+  {
+   "id": "N19",
+   "stratum": "MAIN",
+   "source_key": "chetty_aer",
+   "U": "CORRECT",
+   "S": "CORRECT",
+   "U_runs": [
+    "CORRECT",
+    "CORRECT",
+    "CORRECT"
+   ],
+   "S_runs": [
+    "CORRECT",
+    "CORRECT",
+    "CORRECT"
+   ],
+   "runs": [
+    {
+     "U": "CORRECT",
+     "S": "CORRECT",
+     "S_unverified": null,
+     "S_filled": 7,
+     "S_verified": 7,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "CORRECT",
+     "S": "CORRECT",
+     "S_unverified": null,
+     "S_filled": 7,
+     "S_verified": 7,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "CORRECT",
+     "S": "CORRECT",
+     "S_unverified": null,
+     "S_filled": 7,
+     "S_verified": 7,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    }
+   ]
+  },
+  {
+   "id": "N20",
+   "stratum": "MAIN",
+   "source_key": "bjs_j",
+   "U": "CORRECT",
+   "S": "CORRECT",
+   "U_runs": [
+    "CORRECT",
+    "CORRECT",
+    "CORRECT"
+   ],
+   "S_runs": [
+    "CORRECT",
+    "CORRECT",
+    "CORRECT"
+   ],
+   "runs": [
+    {
+     "U": "CORRECT",
+     "S": "CORRECT",
+     "S_unverified": null,
+     "S_filled": 6,
+     "S_verified": 6,
+     "S_in_runs": 1,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "CORRECT",
+     "S": "CORRECT",
+     "S_unverified": null,
+     "S_filled": 6,
+     "S_verified": 6,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "CORRECT",
+     "S": "CORRECT",
+     "S_unverified": null,
+     "S_filled": 7,
+     "S_verified": 7,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    }
+   ]
+  },
+  {
+   "id": "N21",
+   "stratum": "MAIN",
+   "source_key": "pmc_iv",
+   "U": "MISSING",
+   "S": "CORRECT",
+   "U_runs": [
+    "MISSING",
+    "MISSING",
+    "MISSING"
+   ],
+   "S_runs": [
+    "CORRECT",
+    "CORRECT",
+    "CORRECT"
+   ],
+   "runs": [
+    {
+     "U": "MISSING",
+     "S": "CORRECT",
+     "S_unverified": "MISSING",
+     "S_filled": 7,
+     "S_verified": 6,
+     "S_in_runs": 0,
+     "S_unverified_fields": [
+      "sample"
+     ]
+    },
+    {
+     "U": "MISSING",
+     "S": "CORRECT",
+     "S_unverified": null,
+     "S_filled": 7,
+     "S_verified": 7,
+     "S_in_runs": 1,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "MISSING",
+     "S": "CORRECT",
+     "S_unverified": null,
+     "S_filled": 6,
+     "S_verified": 6,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    }
+   ]
+  },
+  {
+   "id": "N22",
+   "stratum": "MAIN",
+   "source_key": "rsf",
+   "U": "CORRECT",
+   "S": "CORRECT",
+   "U_runs": [
+    "CORRECT",
+    "CORRECT",
+    "CORRECT"
+   ],
+   "S_runs": [
+    "CORRECT",
+    "CORRECT",
+    "CORRECT"
+   ],
+   "runs": [
+    {
+     "U": "CORRECT",
+     "S": "CORRECT",
+     "S_unverified": null,
+     "S_filled": 5,
+     "S_verified": 5,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "CORRECT",
+     "S": "CORRECT",
+     "S_unverified": null,
+     "S_filled": 5,
+     "S_verified": 5,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "CORRECT",
+     "S": "CORRECT",
+     "S_unverified": null,
+     "S_filled": 5,
+     "S_verified": 5,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    }
+   ]
+  },
+  {
+   "id": "N23",
+   "stratum": "MAIN",
+   "source_key": "rsf",
+   "U": "CORRECT",
+   "S": "CORRECT",
+   "U_runs": [
+    "CORRECT",
+    "CORRECT",
+    "CORRECT"
+   ],
+   "S_runs": [
+    "CORRECT",
+    "CORRECT",
+    "CORRECT"
+   ],
+   "runs": [
+    {
+     "U": "CORRECT",
+     "S": "CORRECT",
+     "S_unverified": null,
+     "S_filled": 7,
+     "S_verified": 7,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "CORRECT",
+     "S": "CORRECT",
+     "S_unverified": null,
+     "S_filled": 7,
+     "S_verified": 7,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "CORRECT",
+     "S": "CORRECT",
+     "S_unverified": null,
+     "S_filled": 7,
+     "S_verified": 7,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    }
+   ]
+  },
+  {
+   "id": "N24",
+   "stratum": "MAIN",
+   "source_key": "richmond",
+   "U": "CORRECT",
+   "S": "CORRECT",
+   "U_runs": [
+    "CORRECT",
+    "CORRECT",
+    "CORRECT"
+   ],
+   "S_runs": [
+    "CORRECT",
+    "CORRECT",
+    "CORRECT"
+   ],
+   "runs": [
+    {
+     "U": "CORRECT",
+     "S": "CORRECT",
+     "S_unverified": null,
+     "S_filled": 7,
+     "S_verified": 7,
+     "S_in_runs": 2,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "CORRECT",
+     "S": "CORRECT",
+     "S_unverified": null,
+     "S_filled": 7,
+     "S_verified": 7,
+     "S_in_runs": 2,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "CORRECT",
+     "S": "CORRECT",
+     "S_unverified": null,
+     "S_filled": 7,
+     "S_verified": 7,
+     "S_in_runs": 2,
+     "S_unverified_fields": []
+    }
+   ]
+  },
+  {
+   "id": "N25",
+   "stratum": "MAIN",
+   "source_key": "bjs_j",
+   "U": "CORRECT",
+   "S": "CORRECT",
+   "U_runs": [
+    "CORRECT",
+    "CORRECT",
+    "MISSING"
+   ],
+   "S_runs": [
+    "CORRECT",
+    "CORRECT",
+    "CORRECT"
+   ],
+   "runs": [
+    {
+     "U": "CORRECT",
+     "S": "CORRECT",
+     "S_unverified": null,
+     "S_filled": 7,
+     "S_verified": 7,
+     "S_in_runs": 1,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "CORRECT",
+     "S": "CORRECT",
+     "S_unverified": null,
+     "S_filled": 7,
+     "S_verified": 7,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "MISSING",
+     "S": "CORRECT",
+     "S_unverified": null,
+     "S_filled": 7,
+     "S_verified": 7,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    }
+   ]
+  },
+  {
+   "id": "N26",
+   "stratum": "MAIN",
+   "source_key": "ajca",
+   "U": "CORRECT",
+   "S": "CORRECT",
+   "U_runs": [
+    "CORRECT",
+    "CORRECT",
+    "CORRECT"
+   ],
+   "S_runs": [
+    "CORRECT",
+    "CORRECT",
+    "CORRECT"
+   ],
+   "runs": [
+    {
+     "U": "CORRECT",
+     "S": "CORRECT",
+     "S_unverified": null,
+     "S_filled": 6,
+     "S_verified": 6,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "CORRECT",
+     "S": "CORRECT",
+     "S_unverified": null,
+     "S_filled": 5,
+     "S_verified": 5,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "CORRECT",
+     "S": "CORRECT",
+     "S_unverified": null,
+     "S_filled": 5,
+     "S_verified": 5,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    }
+   ]
+  },
+  {
+   "id": "N27",
+   "stratum": "MAIN",
+   "source_key": "ajca",
+   "U": "MISSING",
+   "S": "MISSING",
+   "U_runs": [
+    "MISSING",
+    "MISSING",
+    "MISSING"
+   ],
+   "S_runs": [
+    "MISSING",
+    "MISSING",
+    "MISSING"
+   ],
+   "runs": [
+    {
+     "U": "MISSING",
+     "S": "MISSING",
+     "S_unverified": null,
+     "S_filled": 7,
+     "S_verified": 7,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "MISSING",
+     "S": "MISSING",
+     "S_unverified": null,
+     "S_filled": 7,
+     "S_verified": 7,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "MISSING",
+     "S": "MISSING",
+     "S_unverified": null,
+     "S_filled": 7,
+     "S_verified": 7,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    }
+   ]
+  },
+  {
+   "id": "N28",
+   "stratum": "MAIN",
+   "source_key": "chetty_aer",
+   "U": "CORRECT",
+   "S": "CORRECT",
+   "U_runs": [
+    "CORRECT",
+    "CORRECT",
+    "CORRECT"
+   ],
+   "S_runs": [
+    "CORRECT",
+    "CORRECT",
+    "CORRECT"
+   ],
+   "runs": [
+    {
+     "U": "CORRECT",
+     "S": "CORRECT",
+     "S_unverified": "CORRECT",
+     "S_filled": 7,
+     "S_verified": 5,
+     "S_in_runs": 0,
+     "S_unverified_fields": [
+      "value",
+      "time"
+     ]
+    },
+    {
+     "U": "CORRECT",
+     "S": "CORRECT",
+     "S_unverified": "CORRECT",
+     "S_filled": 7,
+     "S_verified": 4,
+     "S_in_runs": 0,
+     "S_unverified_fields": [
+      "value",
+      "groups",
+      "time"
+     ]
+    },
+    {
+     "U": "CORRECT",
+     "S": "CORRECT",
+     "S_unverified": "CORRECT",
+     "S_filled": 7,
+     "S_verified": 3,
+     "S_in_runs": 0,
+     "S_unverified_fields": [
+      "measure",
+      "groups",
+      "place",
+      "time"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "N29",
+   "stratum": "MAIN",
+   "source_key": "pmc_iv",
+   "U": "CORRECT",
+   "S": "CORRECT",
+   "U_runs": [
+    "CORRECT",
+    "CORRECT",
+    "CORRECT"
+   ],
+   "S_runs": [
+    "CORRECT",
+    "CORRECT",
+    "CORRECT"
+   ],
+   "runs": [
+    {
+     "U": "CORRECT",
+     "S": "CORRECT",
+     "S_unverified": null,
+     "S_filled": 7,
+     "S_verified": 7,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "CORRECT",
+     "S": "CORRECT",
+     "S_unverified": null,
+     "S_filled": 7,
+     "S_verified": 7,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "CORRECT",
+     "S": "CORRECT",
+     "S_unverified": null,
+     "S_filled": 7,
+     "S_verified": 7,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    }
+   ]
+  },
+  {
+   "id": "N30",
+   "stratum": "MAIN",
+   "source_key": "chetty_aer",
+   "U": "MISSING",
+   "S": "CORRECT",
+   "U_runs": [
+    "NO_OUTPUT",
+    "MISSING",
+    "CORRECT"
+   ],
+   "S_runs": [
+    "CORRECT",
+    "CORRECT",
+    "CORRECT"
+   ],
+   "runs": [
+    {
+     "U": "NO_OUTPUT",
+     "S": "CORRECT",
+     "S_unverified": null,
+     "S_filled": 7,
+     "S_verified": 7,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "MISSING",
+     "S": "CORRECT",
+     "S_unverified": null,
+     "S_filled": 7,
+     "S_verified": 7,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "CORRECT",
+     "S": "CORRECT",
+     "S_unverified": null,
+     "S_filled": 7,
+     "S_verified": 7,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    }
+   ]
+  },
+  {
+   "id": "C06",
+   "stratum": "ERROR_V1",
+   "source_key": "pager",
+   "U": "MISSING",
+   "S": "CORRECT",
+   "U_runs": [
+    "MISSING",
+    "MISSING",
+    "MISSING"
+   ],
+   "S_runs": [
+    "CORRECT",
+    "CORRECT",
+    "CORRECT"
+   ],
+   "runs": [
+    {
+     "U": "MISSING",
+     "S": "CORRECT",
+     "S_unverified": null,
+     "S_filled": 7,
+     "S_verified": 7,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "MISSING",
+     "S": "CORRECT",
+     "S_unverified": null,
+     "S_filled": 7,
+     "S_verified": 7,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "MISSING",
+     "S": "CORRECT",
+     "S_unverified": null,
+     "S_filled": 7,
+     "S_verified": 7,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    }
+   ]
+  },
+  {
+   "id": "C07",
+   "stratum": "ERROR_V1",
+   "source_key": "pager",
+   "U": "MISSING",
+   "S": "CORRECT",
+   "U_runs": [
+    "MISSING",
+    "MISSING",
+    "MISSING"
+   ],
+   "S_runs": [
+    "CORRECT",
+    "CORRECT",
+    "CORRECT"
+   ],
+   "runs": [
+    {
+     "U": "MISSING",
+     "S": "CORRECT",
+     "S_unverified": null,
+     "S_filled": 7,
+     "S_verified": 7,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "MISSING",
+     "S": "CORRECT",
+     "S_unverified": null,
+     "S_filled": 7,
+     "S_verified": 7,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "MISSING",
+     "S": "CORRECT",
+     "S_unverified": null,
+     "S_filled": 7,
+     "S_verified": 7,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    }
+   ]
+  },
+  {
+   "id": "C14",
+   "stratum": "ERROR_V1",
+   "source_key": "pmc_iv",
+   "U": "CORRECT",
+   "S": "CORRECT",
+   "U_runs": [
+    "CORRECT",
+    "CORRECT",
+    "CORRECT"
+   ],
+   "S_runs": [
+    "CORRECT",
+    "CORRECT",
+    "CORRECT"
+   ],
+   "runs": [
+    {
+     "U": "CORRECT",
+     "S": "CORRECT",
+     "S_unverified": null,
+     "S_filled": 7,
+     "S_verified": 7,
+     "S_in_runs": 1,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "CORRECT",
+     "S": "CORRECT",
+     "S_unverified": null,
+     "S_filled": 7,
+     "S_verified": 7,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "CORRECT",
+     "S": "CORRECT",
+     "S_unverified": null,
+     "S_filled": 7,
+     "S_verified": 7,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    }
+   ]
+  },
+  {
+   "id": "C19",
+   "stratum": "ERROR_V1",
+   "source_key": "chetty_qje",
+   "U": "MISSING",
+   "S": "CORRECT",
+   "U_runs": [
+    "MISSING",
+    "MISSING",
+    "MISSING"
+   ],
+   "S_runs": [
+    "CORRECT",
+    "CORRECT",
+    "CORRECT"
+   ],
+   "runs": [
+    {
+     "U": "MISSING",
+     "S": "CORRECT",
+     "S_unverified": null,
+     "S_filled": 7,
+     "S_verified": 7,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "MISSING",
+     "S": "CORRECT",
+     "S_unverified": null,
+     "S_filled": 7,
+     "S_verified": 7,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "MISSING",
+     "S": "CORRECT",
+     "S_unverified": "MISSING",
+     "S_filled": 7,
+     "S_verified": 6,
+     "S_in_runs": 0,
+     "S_unverified_fields": [
+      "time"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C32",
+   "stratum": "ERROR_V1",
+   "source_key": "chetty_qje",
+   "U": "CORRECT",
+   "S": "MISSING",
+   "U_runs": [
+    "CORRECT",
+    "CORRECT",
+    "CORRECT"
+   ],
+   "S_runs": [
+    "MISSING",
+    "MISSING",
+    "MISSING"
+   ],
+   "runs": [
+    {
+     "U": "CORRECT",
+     "S": "MISSING",
+     "S_unverified": null,
+     "S_filled": 7,
+     "S_verified": 7,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "CORRECT",
+     "S": "MISSING",
+     "S_unverified": "MISSING",
+     "S_filled": 7,
+     "S_verified": 6,
+     "S_in_runs": 0,
+     "S_unverified_fields": [
+      "measure"
+     ]
+    },
+    {
+     "U": "CORRECT",
+     "S": "MISSING",
+     "S_unverified": "MISSING",
+     "S_filled": 7,
+     "S_verified": 6,
+     "S_in_runs": 0,
+     "S_unverified_fields": [
+      "place"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "X27",
+   "stratum": "ERROR_V1",
+   "source_key": "ajca",
+   "U": "CORRECT",
+   "S": "CORRECT",
+   "U_runs": [
+    "CORRECT",
+    "CORRECT",
+    "CORRECT"
+   ],
+   "S_runs": [
+    "CORRECT",
+    "MISSING",
+    "CORRECT"
+   ],
+   "runs": [
+    {
+     "U": "CORRECT",
+     "S": "CORRECT",
+     "S_unverified": null,
+     "S_filled": 7,
+     "S_verified": 7,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "CORRECT",
+     "S": "MISSING",
+     "S_unverified": "CORRECT",
+     "S_filled": 7,
+     "S_verified": 6,
+     "S_in_runs": 0,
+     "S_unverified_fields": [
+      "design"
+     ]
+    },
+    {
+     "U": "CORRECT",
+     "S": "CORRECT",
+     "S_unverified": null,
+     "S_filled": 7,
+     "S_verified": 7,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    }
+   ]
+  }
+ ]
+}
