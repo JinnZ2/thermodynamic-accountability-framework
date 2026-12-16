@@ -212,7 +212,7 @@ No more "democracy" as a label. Only democracy as a **measured property**.
 
 ## License
 
-GPL 3.0 — this protocol is sovereign. Use it, fork it, improve it. Do not let the core capture it.
+CC0 1.0 Universal — this protocol is sovereign. Use it, fork it, improve it. Do not let the core capture it.
 
 ---
 
@@ -456,7 +456,7 @@ If less than 50% of a representative sample answers Yes to both questions, the s
 
 ## Distribution License
 
-GPL 3.0. This instrument is sovereign. Copy it, use it, modify it. Do not let any institution claim exclusive ownership.
+CC0 1.0 Universal. This instrument is sovereign. Copy it, use it, modify it. Do not let any institution claim exclusive ownership.
 ```
 
 ---
@@ -843,7 +843,7 @@ Until then, you are building.
 
 ## License
 
-GPL 3.0. Share this template. Modify it. Use it to build what the core will not provide.
+CC0 1.0 Universal. Share this template. Modify it. Use it to build what the core will not provide.
 ```
 
 ---
@@ -1091,33 +1091,8 @@ If you use this case, cite it with care.
 File 9: LICENSE
 
 ```markdown
-                    GNU GENERAL PUBLIC LICENSE
-                       Version 3, 29 June 2007
-
- Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>
- Everyone is permitted to copy and distribute verbatim copies
- of this license document, but changing it is not allowed.
-
-...
-
-This program is free software: you can redistribute it and/or modify
-it under the terms of the GNU General Public License as published by
-the Free Software Foundation, either version 3 of the License, or
-(at your option) any later version.
-
-This program is distributed in the hope that it will be useful,
-but WITHOUT ANY WARRANTY; without even the implied warranty of
-MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
-GNU General Public License for more details.
-
-You should have received a copy of the GNU General Public License
-along with this program.  If not, see <https://www.gnu.org/licenses/>.
-
----
-
-## Additional Permission
-
-This license does not prohibit use by sovereign nodes, periphery communities, or any group operating outside core institutional channels. The authors explicitly encourage forking, modification, and deployment by any group whose C_cam > 50.
+CC0 1.0 Universal. The full legal code is in the repository root LICENSE.
+The GPL 3.0 text that stood here is kept in LICENSE_HISTORY.md.
 ```
 
 ---

@@ -138,4 +138,4 @@ No more "democracy" as a label. Only democracy as a **measured property**.
 
 ## License
 
-GPL 3.0 — this protocol is sovereign. Use it, fork it, improve it. Do not let the core capture it.
+CC0 1.0 Universal — this protocol is sovereign. Use it, fork it, improve it. Do not let the core capture it.
