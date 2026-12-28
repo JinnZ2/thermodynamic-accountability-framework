@@ -11,6 +11,15 @@ a null-result rule. It is not an exit and it is counted as VOID.
 
 Slot rule: A slot is one place where the tree HOLDS a value in the state PENDING or UNKNOWN: a recorded data value, or a code site that assigns or returns that state. Not slots: vocabulary declarations and legends, prose stating a rule, comparisons and handlers, tests and selftest fixtures, docs/readme_archive/, CLAUDE.md, CONFLICTS.md.
 
+## Two slot rules, two counts
+
+| rule | PENDING | UNKNOWN | what it counts |
+|---|---|---|---|
+| value_holding (this register) | 15 | 49 | A slot is one place where the tree HOLDS a value in the state PENDING or UNKNOWN: a recorded data value, or a code site that assigns or returns that state. Not slots: vocabulary declarations and legends, prose stating a rule, comparisons and handlers, tests and selftest fixtures, docs/readme_archive/, CLAUDE.md, CONFLICTS.md. |
+| all_occurrences (earlier session, work order figure) | 43 | 36 | Every occurrence of PENDING or UNKNOWN in the tree, including vocabulary declarations and rule prose. Count reported by chat-side Claude, 2026-11-10; the list itself is not in this repo and was not recomputed here. |
+
+Value-holding rule stands (chat-side Claude, 2026-11-10).
+
 ## Counts
 
 | folder | PENDING | UNKNOWN | filled | VOID | of which VOID with partial |
@@ -143,30 +152,76 @@ Slot rule: A slot is one place where the tree HOLDS a value in the state PENDING
 
 ## VOID slots in code or data that reaches an output
 
-Read from the code by hand; no rank list was available to cross-reference.
+Read from the code by hand. `in_sweep_rank` cross-references the rank list below.
 
-| slot | file:line | how it reaches an output |
-|---|---|---|
-| P13 | `core/dcea.py:87` | yes: ledger() totals exclude it; printed as 'floor only: filters PENDING' |
-| P14 | `judgment_registry/records/J12/L6.json:36` | yes: ablation.py raises flag CONCLUSION_ON_UNABLATED for UNTESTED / PENDING (a flag, not a rating) |
-| P15 | `community_black_start/coordination.py:148` | yes: state() is the proposal's reported state |
-| U32 | `signal_calibration/prereg/TEMPLATE.json:31` | carried into each SignalIntervention record written by runner.py |
-| U34 | `calibration/anti_metaphor_locker.py:272` | yes if a report is built without setting it: unified_audit maps UNKNOWN to severity 1, normalized YELLOW |
-| U35 | `calibration/cascade_length_eval.py:243` | yes if a report is built without setting it: unified_audit maps UNKNOWN to severity 1, normalized YELLOW |
-| U36 | `calibration/fork_width_scorer.py:195` | yes if a report is built without setting it: unified_audit maps UNKNOWN to severity 1, normalized YELLOW |
-| U37 | `calibration/monoculture_detector.py:220` | yes if a report is built without setting it: unified_audit maps UNKNOWN to severity 1, normalized YELLOW |
-| U38 | `calibration/substrate_refusal_eval.py:208` | yes if a report is built without setting it: unified_audit maps UNKNOWN to severity 1, normalized YELLOW |
-| U39 | `calibration/trapdoor_eval.py:114` | yes if a report is built without setting it: unified_audit maps UNKNOWN to severity 1, normalized YELLOW |
-| U40 | `calibration/assumption_validator.py:288` | yes: counted in summary['unknown']; effect on global_confidence_multiplier not traced |
-| U41 | `calibration/study_scope_audit.py:192` | yes: emitted as report['regime_risk'] |
-| U42 | `core/integrations/earth_physics_fieldlink.py:203` | yes: this is the returned verdict |
-| U43 | `core/integrations/earth_physics_fieldlink.py:215` | yes: this is the returned verdict |
-| U44 | `core/integrations/earth_physics_fieldlink.py:229` | yes: this is the returned verdict |
-| U45 | `core/integrations/earth_physics_fieldlink.py:243` | yes: an UNKNOWN status joins none of red / yellow / green |
-| U46 | `core/integrations/earth_physics_fieldlink.py:258` | yes: this is the returned verdict |
-| U47 | `core/liability_routing.py:117` | yes: written to the routing report as benefit provenance |
-| U48 | `knowledge/scope_mapper.py:242` | yes: returned as the study's measurement type |
-| U49 | `signal_calibration/runner.py:68` | written to the judgment_registry ledger record; registry flags are informational |
+| slot | file:line | how it reaches an output | in_sweep_rank |
+|---|---|---|---|
+| P13 | `core/dcea.py:87` | yes: ledger() totals exclude it; printed as 'floor only: filters PENDING' | no |
+| P14 | `judgment_registry/records/J12/L6.json:36` | yes: ablation.py raises flag CONCLUSION_ON_UNABLATED for UNTESTED / PENDING (a flag, not a rating) | no |
+| P15 | `community_black_start/coordination.py:148` | yes: state() is the proposal's reported state | no |
+| U32 | `signal_calibration/prereg/TEMPLATE.json:31` | carried into each SignalIntervention record written by runner.py | no |
+| U34 | `calibration/anti_metaphor_locker.py:272` | yes if a report is built without setting it: unified_audit maps UNKNOWN to severity 1, normalized YELLOW | 7 -- overall_status UNKNOWN enters _aggregate_status (unified_audit.py:96-97) and reads YELLOW |
+| U35 | `calibration/cascade_length_eval.py:243` | yes if a report is built without setting it: unified_audit maps UNKNOWN to severity 1, normalized YELLOW | 7 -- overall_status UNKNOWN enters _aggregate_status (unified_audit.py:96-97) and reads YELLOW |
+| U36 | `calibration/fork_width_scorer.py:195` | yes if a report is built without setting it: unified_audit maps UNKNOWN to severity 1, normalized YELLOW | 7 -- overall_status UNKNOWN enters _aggregate_status (unified_audit.py:96-97) and reads YELLOW |
+| U37 | `calibration/monoculture_detector.py:220` | yes if a report is built without setting it: unified_audit maps UNKNOWN to severity 1, normalized YELLOW | 7 -- overall_status UNKNOWN enters _aggregate_status (unified_audit.py:96-97) and reads YELLOW |
+| U38 | `calibration/substrate_refusal_eval.py:208` | yes if a report is built without setting it: unified_audit maps UNKNOWN to severity 1, normalized YELLOW | 7 -- overall_status UNKNOWN enters _aggregate_status (unified_audit.py:96-97) and reads YELLOW |
+| U39 | `calibration/trapdoor_eval.py:114` | yes if a report is built without setting it: unified_audit maps UNKNOWN to severity 1, normalized YELLOW | 7 -- overall_status UNKNOWN enters _aggregate_status (unified_audit.py:96-97) and reads YELLOW |
+| U40 | `calibration/assumption_validator.py:288` | yes: counted in summary['unknown']; effect on global_confidence_multiplier not traced | near 7 -- its report passes through _run_assumption_validator (unified_audit.py:195-207); whether this UNKNOWN changes cascade_level was not traced |
+| U41 | `calibration/study_scope_audit.py:192` | yes: emitted as report['regime_risk'] | no |
+| U42 | `core/integrations/earth_physics_fieldlink.py:203` | yes: this is the returned verdict | no |
+| U43 | `core/integrations/earth_physics_fieldlink.py:215` | yes: this is the returned verdict | no |
+| U44 | `core/integrations/earth_physics_fieldlink.py:229` | yes: this is the returned verdict | no |
+| U45 | `core/integrations/earth_physics_fieldlink.py:243` | yes: an UNKNOWN status joins none of red / yellow / green | no |
+| U46 | `core/integrations/earth_physics_fieldlink.py:258` | yes: this is the returned verdict | no |
+| U47 | `core/liability_routing.py:117` | yes: written to the routing report as benefit provenance | no |
+| U48 | `knowledge/scope_mapper.py:242` | yes: returned as the study's measurement type | no |
+| U49 | `signal_calibration/runner.py:68` | written to the judgment_registry ledger record; registry flags are informational | no |
+
+## Default-sweep rank rows
+
+Default-sweep rank list, supplied in chat by chat-side Claude 2026-11-10 (top TAF rows only; ranks 4 and 5 were not supplied). Not a file in this repo.
+
+None of these sites holds a PENDING or UNKNOWN value: each is a default that
+fills a missing input. They are not slots under the rule above and carry no
+expiry fields. Slots that pass through one are marked in the table above.
+
+Rows 1, 2, 3, 6: line moved when the SILENT_FILL switches were added (2026-11-10); line_at_built_commit keeps the line at built_against_commit. Anchor text unchanged.
+
+| rank | file:line | what the default does | slots passing through |
+|---|---|---|---|
+| 1 | `calibration/provenance_corruption_detector_2026.py:160` | missing citation type -> no_source_attribution -> grade 0.10 -> grounding_score -> summary_verdict | none |
+| 2 | `political_audit/substrate_audit.py:401` | unregistered field -> empty constraint list -> gate passes | none |
+| 3 | `core/automation_assessment.py:80` | missing impact -> helpful | none |
+| 6 | `calibration/calibration_audit.py:204` | _is_removed defaults False; calibration/pipeline.py:83 defaults removed to False and :86 defaults years_since_removed to 0.0 | none |
+| | | SUPERSEDED 2026-11-11: _is_removed defaults False; calibration/pipeline.py:69-71 defaults years_since_removed to 0.0 (lines moved when the R6 switch was added: at built_against_commit the removed default was :68 (not named in the old text) and the years default :69-71; now :83 and :86) | |
+| 7 | `calibration/unified_audit.py:97` | status aggregation: UNKNOWN ranked 1 (line 81), unlisted status ranked 1 (line 96), both read YELLOW | U34, U35, U36, U37, U38, U39 |
+| 7 | `calibration/unified_audit.py:207` | unlisted cascade level -> YELLOW | U40 (not traced) |
+
+## SILENT_FILL rows
+
+SILENT_FILL = C7 without the label: a default fills a missing input and the output reads as if the input had been supplied. The PENDING/UNKNOWN slot rule cannot see it, because no PENDING or UNKNOWN value is ever held. Rows here cover sweep ranks 1, 2, 3, 6. Rank 7 (UNKNOWN severity 1 -> YELLOW) is out of scope, awaiting review. expiry_condition uses the slot guard: own stated exit, else VOID. None of these sites states an exit. Rows added 2026-11-11 (SF-R1b..d, SF-AD1..3) have no switch yet; the three-way switch for them is deferred.
+
+- `OPEN`: the fill reads the missing input in the direction that relaxes the verdict
+- `SAFE`: the fill reads the missing input in the direction that tightens the verdict
+- `UNSIGNED`: the fill is a midpoint or table value; whether it relaxes or tightens the verdict depends on the true value it replaces (added 2026-11-11)
+
+| id | file:line | missing | becomes | fail | verdict reached | expiry | rank | switch |
+|---|---|---|---|---|---|---|---|---|
+| SF-R1 | `calibration/provenance_corruption_detector_2026.py:160` | citation 'type' key | no_source_attribution, grade 0.10, unlabeled | SAFE | grounding_score -> mismatch -> per-claim risk -> summary_verdict (pushes toward HIGH; masked by max() when another citation is typed) | VOID | 1 | `TAF_FILL_R1` |
+| SF-R2 | `political_audit/substrate_audit.py:401` | registered constraint list for the study field | empty list -> gate passes | OPEN | cross_domain gate -> StudyVerdict (valid_within_scope / valid_with_flags) | VOID | 2 | `TAF_FILL_R2` |
+| SF-R3 | `core/automation_assessment.py:80` | automation module 'impact' key | helpful (delta -2, load reduced) | OPEN | automation_entropy -> net_load -> fatigue_score -> collapse_risk | VOID | 3 | `TAF_FILL_R3` |
+| SF-R6a | `calibration/calibration_audit.py:204` | friction event removal flag | False (friction preserved) | OPEN | score_friction_removal -> aggregate band -> verdict | VOID | 6 | `TAF_FILL_R6` |
+| SF-R6b | `calibration/calibration_audit.py:255` | years since removal on a removed event | 0.0 years | OPEN | debt_signal -> score_friction_removal -> aggregate band | VOID | 6 | `TAF_FILL_R6` |
+| SF-R6c | `calibration/pipeline.py:83` | removal flag when translating basic-schema events | False | OPEN | adaptation_debt input -> unified_score / unified band | VOID | 6 | `TAF_FILL_R6` |
+| SF-R6d | `calibration/pipeline.py:86` | years since removal when translating basic-schema events | 0.0 years | OPEN | adaptation_debt input -> unified_score / unified band | VOID | 6 | `TAF_FILL_R6` |
+| SF-R6e | `calibration/adaptation_debt.py:85` | event removal flag | False -> event debt 0.0 | OPEN | compute_event_debt -> total debt / cliff proximity -> verdict | VOID | 6 | `TAF_FILL_R6` |
+| SF-R6f | `calibration/adaptation_debt.py:89` | years since removal | 0.0 -> debt = initial_load | OPEN | compute_event_debt -> total debt / cliff proximity -> verdict | VOID | 6 | `TAF_FILL_R6` |
+| SF-R1b | `calibration/provenance_corruption_detector_2026.py:160` | a citation type string not in PROVENANCE_GRADES | grade 0.10 | SAFE | grounding_score -> mismatch -> per-claim risk -> summary_verdict | VOID | near 1 (same line) | `none yet` |
+| SF-R1c | `calibration/provenance_corruption_detector_2026.py:148` | any citation on a claim with a 2+ digit number or two capitalised words | grade 0.10 | SAFE | grounding_score -> mismatch -> per-claim risk -> summary_verdict | VOID | no | `none yet` |
+| SF-R1d | `calibration/provenance_corruption_detector_2026.py:149` | any citation on a generic claim | grade 0.30 | SAFE | grounding_score -> mismatch -> per-claim risk -> summary_verdict | VOID | no | `none yet` |
+| SF-AD1 | `calibration/adaptation_debt.py:88` | friction event initial_load | 0.5 | UNSIGNED | compute_event_debt -> total debt / cliff proximity -> verdict | VOID | no | `none yet` |
+| SF-AD2 | `calibration/adaptation_debt.py:90` | friction event domain | institutional (rate 0.08) | UNSIGNED | compute_event_debt rate -> total debt / cliff proximity -> verdict | VOID | no | `none yet` |
+| SF-AD3 | `calibration/adaptation_debt.py:91` | compounding_rate; or a domain not in the table | domain table rate; unlisted domain 0.08 | UNSIGNED | compute_event_debt -> total debt / cliff proximity -> verdict | VOID | no | `none yet` |
 
 ## Status vocabulary addition
 

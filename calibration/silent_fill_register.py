@@ -52,11 +52,11 @@ REGISTER = [
      "memorialization_extinction: none flagged -> 0.0 (GREEN). Not a 0.5, "
      "but the same move: absence read as the best value",
      "A void | B assumed | C baseline", True),
-    ("SF07", "SILENT_FILL", "calibration_audit.py", 216, "score=0.5,",
+    ("SF07", "SILENT_FILL", "calibration_audit.py", 228, "score=0.5,",
      "adaptation_debt (friction removal): no friction events -> 0.5",
      "A void | B assumed | C baseline", True),
 
-    ("SF08", "SILENT_FILL", "schema.py", 95, "return 0.0, Band.GREEN",
+    ("SF08", "SILENT_FILL", "schema.py", 117, "return 0.0, Band.GREEN",
      "CalibrationReport.aggregate with no scores -> 0.0 GREEN",
      "registered only", False),
     ("SF09", "SILENT_FILL", "observation_dependence.py", 68, "score=0.5,",
@@ -66,9 +66,9 @@ REGISTER = [
      "observation_dependence: no events -> 0.5", "registered only", False),
     ("SF11", "SILENT_FILL", "observation_dependence.py", 141, "score=0.5,",
      "observation_dependence: no events -> 0.5", "registered only", False),
-    ("SF12", "SILENT_FILL", "adaptation_debt.py", 92, "score=0.5,",
+    ("SF12", "SILENT_FILL", "adaptation_debt.py", 116, "score=0.5,",
      "adaptation_debt: no friction events -> 0.5", "registered only", False),
-    ("SF13", "SILENT_FILL", "adaptation_debt.py", 129, "score=0.5,",
+    ("SF13", "SILENT_FILL", "adaptation_debt.py", 156, "score=0.5,",
      "adaptation_debt: no friction events -> 0.5", "registered only", False),
 
     ("UC01", "UNSOURCED_CONSTANT", "confidence_unknown_experiment.py", 27,

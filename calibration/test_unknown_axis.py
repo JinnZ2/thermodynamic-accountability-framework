@@ -117,6 +117,12 @@ class TestPipelineNotMeasured(unittest.TestCase):
         from pipeline import _aggregate, NOT_MEASURED
         self.assertEqual(_aggregate({}), (None, "undetermined", "NO_MODULES_RUN"))
 
+    def test_module_without_a_score_is_not_averaged_away(self):
+        from types import SimpleNamespace as R
+        from pipeline import _aggregate, MODULE_SCORE_VOID
+        reports = {"a": R(aggregate_score=None), "b": R(aggregate_score=0.2)}
+        self.assertEqual(_aggregate(reports), (None, "undetermined", MODULE_SCORE_VOID))
+
 
 class TestConfidenceExperiment(unittest.TestCase):
 

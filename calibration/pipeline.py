@@ -24,13 +24,14 @@ License: CC0.
 
 import json
 from typing import Any
-from schema import CalibrationReport, Band, EMBEDDED_PROMPT
+from schema import CalibrationReport, Band, EMBEDDED_PROMPT, fill_r6_mode
 from calibration_audit import run_calibration_audit
 from observation_dependence import run_observation_audit
 from adaptation_debt import run_adaptation_debt_audit
 
 NOT_MEASURED = "NOT_MEASURED"   # retired as a band (2026-11-11); name kept for importers
 NO_MODULES_RUN = "NO_MODULES_RUN"
+MODULE_SCORE_VOID = "MODULE_SCORE_VOID"   # a module ran and returned no score (fill_r6=void)
 
 
 def _aggregate(reports: dict) -> tuple:
@@ -38,18 +39,23 @@ def _aggregate(reports: dict) -> tuple:
 
     No module ran -> (None, Band.UNKNOWN, NO_MODULES_RUN), never a score
     of 0.0 (2026-11-11: #84 three-value shape plus #81's no-score ->
-    UNKNOWN rule, chosen by JinnZ2). Note:
+    UNKNOWN rule, chosen by JinnZ2). A module that ran and returned no
+    score (fill_r6=void) -> (None, Band.UNKNOWN, MODULE_SCORE_VOID), never an
+    average of the modules that did. Note:
     calibration_audit always runs in run_unified_audit, so via that
     function the empty branch is not reached; it is tested here directly.
     """
     module_scores = [r.aggregate_score for r in reports.values()]
     if not module_scores:
         return None, Band.UNKNOWN.value, NO_MODULES_RUN
+    if any(x is None for x in module_scores):
+        return None, Band.UNKNOWN.value, MODULE_SCORE_VOID
     agg_score = sum(module_scores) / len(module_scores)
     return round(agg_score, 4), Band.from_score(agg_score).value, None
 
 
-def run_unified_audit(system_desc: dict[str, Any]) -> dict[str, Any]:
+def run_unified_audit(system_desc: dict[str, Any],
+                      fill_r6: "str | None" = None) -> dict[str, Any]:
     """
     Run all three audits and produce unified report.
 
@@ -59,10 +65,11 @@ def run_unified_audit(system_desc: dict[str, Any]) -> dict[str, Any]:
         - skill_log                             (observation_dependence)
         - friction_events                       (adaptation_debt)
     """
+    mode = fill_r6_mode(fill_r6)
     reports = {}
 
     # Module 1: full diagnostic
-    reports["calibration"] = run_calibration_audit(system_desc)
+    reports["calibration"] = run_calibration_audit(system_desc, fill_r6=mode)
 
     # Module 2: observation dependence (needs skill_log)
     if "skill_log" in system_desc:
@@ -78,6 +85,19 @@ def run_unified_audit(system_desc: dict[str, Any]) -> dict[str, Any]:
         for e in system_desc["friction_events"]:
             if "initial_load" in e:
                 debt_events.append(e)
+            elif mode == "void":
+                # Same translation, but a missing flag stays None and a
+                # missing years field stays absent (no silent 0.0).
+                ev = {
+                    "name": e.get("type", "unnamed"),
+                    "domain": e.get("domain", "institutional"),
+                    "initial_load": e.get("initial_load", 0.5),
+                    "removed": e.get("was_removed", e.get("removed")),
+                }
+                yrs = e.get("years_since_removal", e.get("years_since_removed"))
+                if yrs is not None:
+                    ev["years_since_removed"] = yrs
+                debt_events.append(ev)
             else:
                 # Auto-translate from basic schema
                 debt_events.append({
@@ -95,7 +115,7 @@ def run_unified_audit(system_desc: dict[str, Any]) -> dict[str, Any]:
             "friction_events": debt_events,
             "cliff_threshold": system_desc.get("cliff_threshold", 10.0),
         }
-        reports["adaptation_debt"] = run_adaptation_debt_audit(debt_input)
+        reports["adaptation_debt"] = run_adaptation_debt_audit(debt_input, fill_r6=mode)
 
     # Aggregate across modules
     unified_score, unified_band, not_measured_reason = _aggregate(reports)
@@ -123,6 +143,9 @@ def run_unified_audit(system_desc: dict[str, Any]) -> dict[str, Any]:
             "modules_run": list(reports.keys()),
             "license": "CC0",
             "schema_version": "1.0",
+            **({"fill_r6": {"mode": mode,
+                            "label": "PROPOSED" if mode == "assumed" else "VOID"}}
+               if mode != "baseline" else {}),
         },
     }
     return unified
