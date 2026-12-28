@@ -1,0 +1,32 @@
+{
+  "status": "OBSERVED",
+  "checks": {
+    "injected_attempt1_retryable_by_T3_concurren": true,
+    "retry_decision_RETRY": true,
+    "observed_backoff_ge_30s": true,
+    "attempt2_real_call_recorded": true,
+    "no_fatal": true,
+    "transport_error_slots_le_1": true,
+    "all_10_accounted": true,
+    "real_reader_calls": 10
+  },
+  "passed": true,
+  "sleeps": [
+    30
+  ],
+  "terminal_status_counts": {
+    "SUCCESS": 10
+  },
+  "outputs": {
+    "dry00": "TRANSPORT_OK",
+    "dry01": "TRANSPORT_OK",
+    "dry02": "TRANSPORT_OK",
+    "dry03": "TRANSPORT_OK",
+    "dry04": "TRANSPORT_OK",
+    "dry05": "TRANSPORT_OK",
+    "dry06": "TRANSPORT_OK",
+    "dry07": "TRANSPORT_OK",
+    "dry08": "TRANSPORT_OK",
+    "dry09": "TRANSPORT_OK"
+  }
+}
