@@ -3688,6 +3688,25 @@ session's notes only.
   $86.49-131.91 from raw inputs vs stated $86-133 (rounded rows); annual
   $22,403-34,231 vs stated $22,300-34,600; share 38.2%-58.4%. Floor only:
   filters PENDING. Findings in DCEA_checks.md; the delivered docs are unedited.
+- Added `metrology/drop_electrification_corrosion/` (2026-11-03):
+  operator WORK ORDER (verbatim, received truncated mid-Task-2) for
+  scaling Ni et al. Nature 2026 lab drop-charge corrosion against
+  outdoor panel data. Task 1 methods_extract.md BLOCKED (paper hosts
+  denied by session egress; 0 values entered, fields NOT ACCESSED).
+  Task 3 panel_datasets.md: 15 datasets, all fields (snippet); no
+  polymer-coated-Cu dataset with sheltered controls found. Task 2
+  exposure_index.py: station -> hourly rain -> Marshall-Palmer drop
+  flux -> STUB charge weight (NotParameterized) -> vector profile;
+  28-check offline selftest; NOAA fetch NOT_TESTABLE here. Stdlib only.
+  Follow-up (same day): order re-received complete (receipt 2,
+  verbatim in WORK_ORDER.md). Pipeline rebuilt to it: wet-hour filter,
+  index = SUM_wet rain x weight(RH, T) (stub), runoff-geometry drop count
+  (named params, no defaults), site stamps (distance, elevation delta,
+  terrain) -> PROPOSED*** uncertainty band + fit_weight, index_by_site.csv,
+  built-in gradient check (NOT_TESTABLE: no site has damage + index).
+  36-check selftest. Added sites.csv, gaps.md. README impact-count
+  reading SUPERSEDED (kept): impact vs runoff counts differ x20-160, not
+  the "~5 orders" stated in chat.
 - Added `labor_thermodynamics/driver_hours_evidence_register.py`
   (2026-09-23): register of what the record can and cannot answer
   about driver hours, fatigue, and tenure. Gaps are the product:

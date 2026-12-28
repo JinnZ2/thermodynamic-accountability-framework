@@ -24,3 +24,5 @@ folders should follow, see `calibration/RELATIONSHIP.md`.
                                   (tornado, fire, hurricane, drought,
                                   flood) plus the audit ecosystem
 - `us_wildfire_audit_registry.md` worked-example audit registry
+- `drop_electrification_corrosion/` UNFINISHED: raindrop charge and corrosion;
+                                  its index is empty until the paper is read
