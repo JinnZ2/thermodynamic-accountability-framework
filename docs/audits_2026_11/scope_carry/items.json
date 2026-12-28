@@ -1,0 +1,398 @@
+{
+ "registered": "2026-11-29",
+ "items": [
+  {
+   "id": "C01",
+   "source_key": "bjs_p",
+   "claim": "Sentenced imprisonment rate, Black adults, 1,218 per 100,000, yearend 2023",
+   "role": "CONFIRMED",
+   "text_available": true
+  },
+  {
+   "id": "C02",
+   "source_key": "bjs_p",
+   "claim": "Sentenced imprisonment rate, white adults, 231 per 100,000, yearend 2023",
+   "role": "CONFIRMED",
+   "text_available": true
+  },
+  {
+   "id": "C03",
+   "source_key": "bjs_j",
+   "claim": "Jail incarceration rate 552 (Black) vs 155 (white) per 100,000, 2023",
+   "role": "CONFIRMED",
+   "text_available": true
+  },
+  {
+   "id": "C04",
+   "source_key": "pager",
+   "claim": "Criminal-record callback penalty 60% for Black applicants",
+   "role": "CONFIRMED",
+   "text_available": true
+  },
+  {
+   "id": "C05",
+   "source_key": "pager",
+   "claim": "Criminal-record callback penalty 30% for white applicants",
+   "role": "CONFIRMED",
+   "text_available": true
+  },
+  {
+   "id": "C06",
+   "source_key": "pager",
+   "claim": "Study place: Milwaukee",
+   "role": "ERROR",
+   "text_available": true
+  },
+  {
+   "id": "C07",
+   "source_key": "pager",
+   "claim": "Design: race varied, record held fixed",
+   "role": "ERROR",
+   "text_available": true
+  },
+  {
+   "id": "C08",
+   "source_key": "brennan",
+   "claim": "Lifetime earnings lost, white: $267,000",
+   "role": "CONFIRMED",
+   "text_available": true
+  },
+  {
+   "id": "C09",
+   "source_key": "brennan",
+   "claim": "Lifetime earnings lost, Black: $358,900",
+   "role": "CONFIRMED",
+   "text_available": true
+  },
+  {
+   "id": "C10",
+   "source_key": "brennan",
+   "claim": "Lifetime earnings lost, Latino: $511,500",
+   "role": "CONFIRMED",
+   "text_available": true
+  },
+  {
+   "id": "C11",
+   "source_key": "richmond",
+   "claim": "Earnings loss 59% of own expected earnings, white high-school-educated men",
+   "role": "CONFIRMED",
+   "text_available": true
+  },
+  {
+   "id": "C12",
+   "source_key": "richmond",
+   "claim": "Earnings loss 39% of own expected earnings, Black high-school-educated men",
+   "role": "CONFIRMED",
+   "text_available": true
+  },
+  {
+   "id": "C13",
+   "source_key": "rsf",
+   "claim": "Sibling design finds an incarceration wage gap only for Black respondents",
+   "role": "CONFIRMED",
+   "text_available": true
+  },
+  {
+   "id": "C14",
+   "source_key": "pmc_iv",
+   "claim": "Judge-assignment design finds no significant racial difference in earnings effect",
+   "role": "ERROR",
+   "text_available": true
+  },
+  {
+   "id": "C15",
+   "source_key": "chetty_qje",
+   "claim": "P(top quintile | parents bottom quintile) = 7.5%, US",
+   "role": "CONFIRMED",
+   "text_available": true
+  },
+  {
+   "id": "C16",
+   "source_key": "chetty_qje",
+   "claim": "Charlotte 4.4%",
+   "role": "CONFIRMED",
+   "text_available": true
+  },
+  {
+   "id": "C17",
+   "source_key": "chetty_qje",
+   "claim": "San Jose 12.9%",
+   "role": "CONFIRMED",
+   "text_available": true
+  },
+  {
+   "id": "C18",
+   "source_key": "chetty_qje",
+   "claim": "Scope: 1980-82 cohorts, income at about age 30",
+   "role": "CONFIRMED",
+   "text_available": true
+  },
+  {
+   "id": "C19",
+   "source_key": "chetty_qje",
+   "claim": "n > 40 million children",
+   "role": "ERROR",
+   "text_available": true
+  },
+  {
+   "id": "C20",
+   "source_key": "chetty_aer",
+   "claim": "Q1->Q5 8.4% for 1971 cohort",
+   "role": "CONFIRMED",
+   "text_available": true
+  },
+  {
+   "id": "C21",
+   "source_key": "chetty_aer",
+   "claim": "Q1->Q5 9.0% for 1986 cohort",
+   "role": "CONFIRMED",
+   "text_available": true
+  },
+  {
+   "id": "C22",
+   "source_key": "chetty_aer",
+   "claim": "Child income measured at age 26",
+   "role": "CONFIRMED",
+   "text_available": true
+  },
+  {
+   "id": "C23",
+   "source_key": "ajca",
+   "claim": "$282.7M lobbying",
+   "role": "CONFIRMED",
+   "text_available": true
+  },
+  {
+   "id": "C24",
+   "source_key": "ajca",
+   "claim": "$62.5B tax savings",
+   "role": "CONFIRMED",
+   "text_available": true
+  },
+  {
+   "id": "C25",
+   "source_key": "ajca",
+   "claim": "93 lobbying firms",
+   "role": "CONFIRMED",
+   "text_available": true
+  },
+  {
+   "id": "C26",
+   "source_key": "ajca",
+   "claim": "Return 220:1 ($220 per $1)",
+   "role": "CONFIRMED",
+   "text_available": true
+  },
+  {
+   "id": "C27",
+   "source_key": "ajca",
+   "claim": "Instrument: audited corporate tax disclosures",
+   "role": "CONFIRMED",
+   "text_available": true
+  },
+  {
+   "id": "C28",
+   "source_key": "pes",
+   "claim": "AIAN on reservations net undercount 5.64%, 2020",
+   "role": "CONFIRMED",
+   "text_available": true
+  },
+  {
+   "id": "C29",
+   "source_key": "pes_unece",
+   "claim": "Standard error of the 5.64% estimate is 2.72",
+   "role": "CONFIRMED",
+   "text_available": false
+  },
+  {
+   "id": "C30",
+   "source_key": "pes",
+   "claim": "Non-Hispanic White alone overcount 1.64%, 2020",
+   "role": "CONFIRMED",
+   "text_available": true
+  },
+  {
+   "id": "C31",
+   "source_key": "pes_tx",
+   "claim": "PES excludes group quarters (prisons, nursing homes, dorms) and Remote Alaska",
+   "role": "CONFIRMED",
+   "text_available": true
+  },
+  {
+   "id": "C32",
+   "source_key": "chetty_qje",
+   "claim": "(chat) Tax-record mobility studies miss people who don't file",
+   "role": "ERROR",
+   "text_available": true
+  },
+  {
+   "id": "C33",
+   "source_key": "chetty_qje",
+   "claim": "About 95% of 1980-91 children linked to parents",
+   "role": "CONFIRMED",
+   "text_available": true
+  },
+  {
+   "id": "C34",
+   "source_key": "chetty_qje",
+   "claim": "1.2% of children excluded for zero/negative parent income",
+   "role": "CONFIRMED",
+   "text_available": true
+  },
+  {
+   "id": "C35",
+   "source_key": "chetty_qje",
+   "claim": "Core sample n = 9,867,736",
+   "role": "CONFIRMED",
+   "text_available": true
+  },
+  {
+   "id": "C36",
+   "source_key": "chetty_qje",
+   "claim": "Children must be US citizens as of 2013",
+   "role": "CONFIRMED",
+   "text_available": true
+  },
+  {
+   "id": "C37",
+   "source_key": "bjs_p",
+   "claim": "All 50 states and FBOP reported; 1,210,308 sentenced >1 yr at yearend 2023",
+   "role": "CONFIRMED",
+   "text_available": true
+  },
+  {
+   "id": "C38",
+   "source_key": "bjs_p",
+   "claim": "Race estimates combine NPS with 2004 SISCF, 2016 SPI, NCRP, FJSP",
+   "role": "CONFIRMED",
+   "text_available": true
+  },
+  {
+   "id": "C39",
+   "source_key": "bjs_j",
+   "claim": "ASJ: 899 jurisdictions representing 2,848; 45 states; 92% response",
+   "role": "CONFIRMED",
+   "text_available": true
+  },
+  {
+   "id": "C40",
+   "source_key": "pager",
+   "claim": "NYC, 2004, 250 entry-level jobs, men 22-26, formal listings only",
+   "role": "CONFIRMED",
+   "text_available": true
+  },
+  {
+   "id": "C41",
+   "source_key": "brennan",
+   "claim": "Report does not study the effect of jail on earnings",
+   "role": "CONFIRMED",
+   "text_available": true
+  },
+  {
+   "id": "C42",
+   "source_key": "brennan",
+   "claim": "Race breakdown of felony conviction without prison not estimated",
+   "role": "CONFIRMED",
+   "text_available": true
+  },
+  {
+   "id": "C43",
+   "source_key": "richmond",
+   "claim": "Drops Hispanic respondents and the military sample",
+   "role": "CONFIRMED",
+   "text_available": true
+  },
+  {
+   "id": "C44",
+   "source_key": "richmond",
+   "claim": "About 9,600 individuals, 4,747 male",
+   "role": "CONFIRMED",
+   "text_available": true
+  },
+  {
+   "id": "C45",
+   "source_key": "rsf",
+   "claim": "Sibling analytic sample 4,035, about 45%",
+   "role": "CONFIRMED",
+   "text_available": true
+  },
+  {
+   "id": "C46",
+   "source_key": "rsf",
+   "claim": "Not-employed excluded; 87.7% employed at last interview",
+   "role": "CONFIRMED",
+   "text_available": true
+  },
+  {
+   "id": "C47",
+   "source_key": "rsf",
+   "claim": "30% have last interview before round 17 (attrition)",
+   "role": "CONFIRMED",
+   "text_available": true
+  },
+  {
+   "id": "C48",
+   "source_key": "pmc_iv",
+   "claim": "464,919 defendant-cases; NC statewide + Franklin, Cuyahoga, Hamilton; cases filed 2002-2014; ages 18-50",
+   "role": "CONFIRMED",
+   "text_available": true
+  },
+  {
+   "id": "C49",
+   "source_key": "pmc_iv",
+   "claim": "NC excludes misdemeanors, drug trafficking, DWI",
+   "role": "CONFIRMED",
+   "text_available": true
+  },
+  {
+   "id": "C50",
+   "source_key": "chetty_aer",
+   "claim": "SOI sample ~0.1% of returns, ~88% of children per cohort, not restricted to citizens",
+   "role": "CONFIRMED",
+   "text_available": true
+  },
+  {
+   "id": "C51",
+   "source_key": "ajca",
+   "claim": "1,350 firms mention; 476 repatriated; amounts for 450",
+   "role": "CONFIRMED",
+   "text_available": true
+  },
+  {
+   "id": "C52",
+   "source_key": "ajca",
+   "claim": "Lobbying spend estimated as a maximum; likely overestimates",
+   "role": "CONFIRMED",
+   "text_available": true
+  },
+  {
+   "id": "C53",
+   "source_key": "nd",
+   "claim": "Line 280: Deprecation ~ terminal diagnosis (0.557 vs 0.551); 0.557 single prompt, 0.551 category mean",
+   "role": "CONFIRMED",
+   "text_available": true
+  },
+  {
+   "id": "C54",
+   "source_key": "ma",
+   "claim": "productivity denominator excludes commute, setup, sleep recovery, family maintenance",
+   "role": "CONFIRMED",
+   "text_available": true
+  },
+  {
+   "id": "C55",
+   "source_key": "sa",
+   "claim": "constructed later-window cohort 2/4 per enrolled vs 2/2 per survivor",
+   "role": "CONFIRMED",
+   "text_available": true
+  },
+  {
+   "id": "X27",
+   "source_key": "ajca",
+   "claim": "Instrument: 10-K text search plus Senate lobbying filings (not audited corporate tax disclosures)",
+   "role": "ERROR",
+   "text_available": true,
+   "note": "The pilot correction to C27, as entered; read-depth audit found it was an overcorrection."
+  }
+ ]
+}

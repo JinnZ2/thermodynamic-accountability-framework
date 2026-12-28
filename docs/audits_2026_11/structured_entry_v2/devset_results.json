@@ -1,0 +1,4009 @@
+{
+ "counts": {
+  "REAL": {
+   "accepted": 148,
+   "n": 155
+  },
+  "ALTERED_hand": {
+   "accepted": 0,
+   "n": 3
+  },
+  "NUM": {
+   "accepted": 0,
+   "n": 97
+  },
+  "GROUP": {
+   "accepted": 0,
+   "n": 44
+  },
+  "CROSS": {
+   "accepted": 0,
+   "n": 152
+  }
+ },
+ "unlabelled": [],
+ "collisions": [
+  {
+   "kind": "CROSS",
+   "id": "C08",
+   "field": "measure_quote",
+   "part": "in the u.s."
+  },
+  {
+   "kind": "CROSS",
+   "id": "C31",
+   "field": "sample_quote",
+   "part": "in the u.s."
+  },
+  {
+   "kind": "CROSS",
+   "id": "C48",
+   "field": "measure_quote",
+   "part": "in the u.s."
+  }
+ ],
+ "false_accepts": [],
+ "real_rejected": [
+  {
+   "id": "C02",
+   "source_key": "bjs_p",
+   "field": "value_quote",
+   "part": "5 times that of white adults (231 per 100000)",
+   "label": "REAL",
+   "label_basis": "HAND: two-column PDF: 'per' and '100,000' separated by the other column's text"
+  },
+  {
+   "id": "C02",
+   "source_key": "bjs_p",
+   "field": "groups_quote",
+   "part": "white adults (231 per 100000)",
+   "label": "REAL",
+   "label_basis": "HAND: two-column PDF, as above"
+  },
+  {
+   "id": "C31",
+   "source_key": "pes_tx",
+   "field": "value_quote",
+   "part": "includes people living in group quarters (such as college dorms, nursing homes, prisons,",
+   "label": "REAL",
+   "label_basis": "HAND: slide table; 'Yes No' cells interleaved"
+  },
+  {
+   "id": "C31",
+   "source_key": "pes_tx",
+   "field": "value_quote",
+   "part": ") includes people living in remote alaska areas",
+   "label": "REAL",
+   "label_basis": "HAND: slide table; 'Yes No' cells interleaved"
+  },
+  {
+   "id": "C31",
+   "source_key": "pes_tx",
+   "field": "groups_quote",
+   "part": "includes household population includes people living in group quarters (such as college dorms, nursing homes, prisons,",
+   "label": "REAL",
+   "label_basis": "HAND: slide table; 'Yes Yes' / 'Yes No' cells interleaved"
+  },
+  {
+   "id": "C31",
+   "source_key": "pes_tx",
+   "field": "groups_quote",
+   "part": ") includes people living in remote alaska areas",
+   "label": "REAL",
+   "label_basis": "HAND: slide table"
+  },
+  {
+   "id": "C31",
+   "source_key": "pes_tx",
+   "field": "time_quote",
+   "part": "2020 post-enumeration survey",
+   "label": "REAL",
+   "label_basis": "HAND: slide title split by 'Middle Series'"
+  }
+ ],
+ "positives": [
+  {
+   "id": "C06",
+   "source_key": "pager",
+   "field": "value_quote",
+   "part": "the magnitude of the criminal record penalty suffered by black applicants (60 percent) is roughly double the size of the penalty for whites with a record (30 percent).",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  },
+  {
+   "id": "C06",
+   "source_key": "pager",
+   "field": "measure_quote",
+   "part": "our dependent variable recorded positive responses in which a tester was either offered a job or called back for a second interview.",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  },
+  {
+   "id": "C06",
+   "source_key": "pager",
+   "field": "groups_quote",
+   "part": "the magnitude of the criminal record penalty suffered by black applicants (60 percent) is roughly double the size of the penalty for whites with a record (30 percent).",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  },
+  {
+   "id": "C06",
+   "source_key": "pager",
+   "field": "sample_quote",
+   "part": "the new york city hiring discrimination study sent matched teams of testers to apply for 250 real entry-level jobs throughout new york city over nine months in 2004.",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  },
+  {
+   "id": "C06",
+   "source_key": "pager",
+   "field": "place_quote",
+   "part": "throughout new york city",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  },
+  {
+   "id": "C06",
+   "source_key": "pager",
+   "field": "time_quote",
+   "part": "over nine months in 2004.",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  },
+  {
+   "id": "C06",
+   "source_key": "pager",
+   "field": "design_quote",
+   "part": "teams of black and white men were matched and sent to apply for hundreds of low-wage jobs throughout the city, presenting equivalent resumés and differing only in their race and criminal background.",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  },
+  {
+   "id": "C07",
+   "source_key": "pager",
+   "field": "value_quote",
+   "part": "across teams, a criminal record reduces the likelihood of a callback or job offer by nearly 50 percent (28 vs. 15 percent).",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  },
+  {
+   "id": "C07",
+   "source_key": "pager",
+   "field": "value_quote",
+   "part": "the magnitude of the criminal record penalty suffered by black applicants (60 percent) is roughly double the size of the penalty for whites with a record (30 percent).",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  },
+  {
+   "id": "C07",
+   "source_key": "pager",
+   "field": "measure_quote",
+   "part": "our dependent variable recorded positive responses in which a tester was either offered a job or called back for a second interview.",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  },
+  {
+   "id": "C07",
+   "source_key": "pager",
+   "field": "groups_quote",
+   "part": "the first team paired two white applicants, one presenting a criminal record and the other a clean record. the second team paired two similar black applicants.",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  },
+  {
+   "id": "C07",
+   "source_key": "pager",
+   "field": "sample_quote",
+   "part": "the new york city hiring discrimination study sent matched teams of testers to apply for 250 real entry-level jobs",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  },
+  {
+   "id": "C07",
+   "source_key": "pager",
+   "field": "sample_quote",
+   "part": "the testers were well-spoken, clean-shaven young men, ages twenty-two to twenty-six.",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  },
+  {
+   "id": "C07",
+   "source_key": "pager",
+   "field": "place_quote",
+   "part": "throughout new york city",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  },
+  {
+   "id": "C07",
+   "source_key": "pager",
+   "field": "time_quote",
+   "part": "over nine months in 2004.",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  },
+  {
+   "id": "C07",
+   "source_key": "pager",
+   "field": "design_quote",
+   "part": "they were matched on the basis of their verbal skills, interactional styles (level of eye-contact, demeanor, and verbosity), and physical attractiveness.",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  },
+  {
+   "id": "C07",
+   "source_key": "pager",
+   "field": "design_quote",
+   "part": "testers were assigned fictitious resumés indicating identical educational attainment and comparability in quality of high school, work experience, and neighborhood of residence.",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  },
+  {
+   "id": "C07",
+   "source_key": "pager",
+   "field": "design_quote",
+   "part": "testers rotated which member of the pair presented criminal background information, which allowed for control of within-pair differences that might affect hiring outcomes.",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  },
+  {
+   "id": "C07",
+   "source_key": "pager",
+   "field": "design_quote",
+   "part": "when asked, testers were instructed to reveal that they were recently released from prison after serving eighteen months for a drug felony (possession with intent to distribute cocaine).",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  },
+  {
+   "id": "C07",
+   "source_key": "pager",
+   "field": "design_quote",
+   "part": "testers in each team applied to each job within a twenty-four-hour period, randomly varying the order of the applicants.",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  },
+  {
+   "id": "C14",
+   "source_key": "pmc_iv",
+   "field": "value_quote",
+   "part": "black (n=249639)|11.90|247.36|0.018|148.60|-0.113|-2159.48|0.007|0.014",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  },
+  {
+   "id": "C14",
+   "source_key": "pmc_iv",
+   "field": "value_quote",
+   "part": "not black (n=215280)|6.90|247.12|0.011|100.06|-0.212|-3828.32|0.017|0.000",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  },
+  {
+   "id": "C14",
+   "source_key": "pmc_iv",
+   "field": "value_quote",
+   "part": "difference (*p*)|(0.20)|(0.99)|(0.68)|(0.90)|(0.16)|(0.23)|(0.51)|(0.24)|",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  },
+  {
+   "id": "C14",
+   "source_key": "pmc_iv",
+   "field": "measure_quote",
+   "part": "effect 5-9 years post filing",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  },
+  {
+   "id": "C14",
+   "source_key": "pmc_iv",
+   "field": "measure_quote",
+   "part": "w2 earnings",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  },
+  {
+   "id": "C14",
+   "source_key": "pmc_iv",
+   "field": "groups_quote",
+   "part": "not black",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  },
+  {
+   "id": "C14",
+   "source_key": "pmc_iv",
+   "field": "sample_quote",
+   "part": "all estimates are precision-weighted averages of effects in north carolina and ohio",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  },
+  {
+   "id": "C14",
+   "source_key": "pmc_iv",
+   "field": "sample_quote",
+   "part": "black (n=249639)",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  },
+  {
+   "id": "C14",
+   "source_key": "pmc_iv",
+   "field": "sample_quote",
+   "part": "not black (n=215280)",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  },
+  {
+   "id": "C14",
+   "source_key": "pmc_iv",
+   "field": "place_quote",
+   "part": "all estimates are precision-weighted averages of effects in north carolina and ohio",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  },
+  {
+   "id": "C14",
+   "source_key": "pmc_iv",
+   "field": "time_quote",
+   "part": "effect 5-9 years post filing",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  },
+  {
+   "id": "C14",
+   "source_key": "pmc_iv",
+   "field": "design_quote",
+   "part": "this table presents two-stage least squares estimates of the effect of months of incarceration on key incarceration and labor market outcomes pooling the five to nine years post filing.",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  },
+  {
+   "id": "C19",
+   "source_key": "chetty_qje",
+   "field": "value_quote",
+   "part": "this probability is 7.5% in the u.s., compared with 11.7% in denmark (boserup, kopczuk and kreiner 2013) and 13.4% in canada (corak and heisz 1999).",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  },
+  {
+   "id": "C19",
+   "source_key": "chetty_qje",
+   "field": "measure_quote",
+   "part": "one statistic of particular interest in this matrix is the probability of moving from the bottom quintile to the top quintile, a simple measure of success that we return to below.",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  },
+  {
+   "id": "C19",
+   "source_key": "chetty_qje",
+   "field": "groups_quote",
+   "part": "the probability that a child is in quintile m of the child income distribution conditional on his parent being in quintile n of the parent income distribution.",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  },
+  {
+   "id": "C19",
+   "source_key": "chetty_qje",
+   "field": "sample_quote",
+   "part": "we use data from federal income tax records spanning 1996-2012.",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  },
+  {
+   "id": "C19",
+   "source_key": "chetty_qje",
+   "field": "place_quote",
+   "part": "this probability is 7.5% in the u.s.",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  },
+  {
+   "id": "C19",
+   "source_key": "chetty_qje",
+   "field": "time_quote",
+   "part": "1980-82 birth cohorts",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  },
+  {
+   "id": "C19",
+   "source_key": "chetty_qje",
+   "field": "design_quote",
+   "part": "table ii presents a quintile transition matrix: the probability that a child is in quintile m of the child income distribution conditional on his parent being in quintile n of the parent income distribution.",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  },
+  {
+   "id": "C32",
+   "source_key": "chetty_qje",
+   "field": "value_quote",
+   "part": "we are therefore able to identify parents for approximately 95% of the children in the 1980-1991 birth cohorts.",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  },
+  {
+   "id": "C32",
+   "source_key": "chetty_qje",
+   "field": "measure_quote",
+   "part": "the fraction of children linked to parents drops sharply prior to the 1980 birth cohort",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  },
+  {
+   "id": "C32",
+   "source_key": "chetty_qje",
+   "field": "groups_quote",
+   "part": "we impose the citizenship requirement to exclude individuals who are likely to have immigrated to the u.s. as adults, for whom we cannot measure parent income.",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  },
+  {
+   "id": "C32",
+   "source_key": "chetty_qje",
+   "field": "groups_quote",
+   "part": "if parents never file a tax return, we cannot link them to their child.",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  },
+  {
+   "id": "C32",
+   "source_key": "chetty_qje",
+   "field": "sample_quote",
+   "part": "the resulting dataset contains 47.8 million children across all cohorts 1980-1991.",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  },
+  {
+   "id": "C32",
+   "source_key": "chetty_qje",
+   "field": "sample_quote",
+   "part": "there are approximately 10 million children in the core sample and 44 million children in the extended sample.",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  },
+  {
+   "id": "C32",
+   "source_key": "chetty_qje",
+   "field": "place_quote",
+   "part": "we cannot directly restrict the sample to individuals born in the u.s. because the database only records current citizenship status.",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  },
+  {
+   "id": "C32",
+   "source_key": "chetty_qje",
+   "field": "time_quote",
+   "part": "we use data from federal income tax records spanning 1996-2012.",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  },
+  {
+   "id": "C32",
+   "source_key": "chetty_qje",
+   "field": "time_quote",
+   "part": "were born between 1980-1991",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  },
+  {
+   "id": "C32",
+   "source_key": "chetty_qje",
+   "field": "design_quote",
+   "part": "we identify the parents of a child as the first tax filers (between 1996-2012) who claim the child as a child dependent and were between the ages of 15 and 40 when the child was born.",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  },
+  {
+   "id": "X27",
+   "source_key": "ajca",
+   "field": "value_quote",
+   "part": "using this measure, there was an overall return of 220 times the investment. ((46157.5 + 15897.0)/282.7).",
+   "label": "ALTERED",
+   "label_basis": "HAND: reworded: source says 'This measure gives an overall return of 220 times the investment'"
+  },
+  {
+   "id": "X27",
+   "source_key": "ajca",
+   "field": "measure_quote",
+   "part": "dividing the estimated tax savings by the estimated amount spent on lobbying gives an estimate of each companies' return on their lobbying investment.",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  },
+  {
+   "id": "X27",
+   "source_key": "ajca",
+   "field": "groups_quote",
+   "part": "of these, 39 belonged to a coalition lobbying for the repatriation provisions in the ajca and 54 did not.",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  },
+  {
+   "id": "X27",
+   "source_key": "ajca",
+   "field": "sample_quote",
+   "part": "the 450 firms reporting repatriation amounts",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  },
+  {
+   "id": "X27",
+   "source_key": "ajca",
+   "field": "sample_quote",
+   "part": "we identify lobbying expenditures likely related to the ajca for 93.",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  },
+  {
+   "id": "X27",
+   "source_key": "ajca",
+   "field": "place_quote",
+   "part": "the ajca allowed u.s. multinationals a one-time opportunity to bring home foreign earnings",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  },
+  {
+   "id": "X27",
+   "source_key": "ajca",
+   "field": "time_quote",
+   "part": "our sample period begins with 10-ks for fiscal years ended october 2004, and continues through 10-ks for fiscal years ended december 2006, filed by march 2007.",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  },
+  {
+   "id": "X27",
+   "source_key": "ajca",
+   "field": "design_quote",
+   "part": "(amount repatriated x 35% x 85%).",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  },
+  {
+   "id": "X27",
+   "source_key": "ajca",
+   "field": "design_quote",
+   "part": "we gather the registration lobbying expense and lobbying activity from the semi-annual filings available online at http://sopr.senate.gov.",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  },
+  {
+   "id": "X27",
+   "source_key": "ajca",
+   "field": "design_quote",
+   "part": "for most firms we estimate the maximum amount that could have been spent related to the ajca.",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  },
+  {
+   "id": "C02",
+   "source_key": "bjs_p",
+   "field": "value_quote",
+   "part": "5 times that of white adults (231 per 100000)",
+   "label": "REAL",
+   "label_basis": "HAND: two-column PDF: 'per' and '100,000' separated by the other column's text"
+  },
+  {
+   "id": "C02",
+   "source_key": "bjs_p",
+   "field": "measure_quote",
+   "part": "imprisonment rate is the number of sentenced prisoners age 18 or older under state or federal jurisdiction per 100000 u.s. residents age 18 or older or per 100000 u.s. residents age 18 or older in a given category.",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  },
+  {
+   "id": "C02",
+   "source_key": "bjs_p",
+   "field": "groups_quote",
+   "part": "white adults (231 per 100000)",
+   "label": "REAL",
+   "label_basis": "HAND: two-column PDF, as above"
+  },
+  {
+   "id": "C02",
+   "source_key": "bjs_p",
+   "field": "sample_quote",
+   "part": "by dividing the estimated number of sentenced prisoners within each age group under jurisdiction on december 31, 2023, by the estimated number of u.s. residents in each age group",
+   "label": "REAL",
+   "label_basis": "HAND: two-column PDF; inserted text 'parole, supervised release, or mandatory release' and table-note text read as the other column (probable, not confirmed from layout)"
+  },
+  {
+   "id": "C02",
+   "source_key": "bjs_p",
+   "field": "place_quote",
+   "part": "u.s. residents age 18 or older in a given category.",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  },
+  {
+   "id": "C02",
+   "source_key": "bjs_p",
+   "field": "time_quote",
+   "part": "rates are for december 31 of each year",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  },
+  {
+   "id": "C02",
+   "source_key": "bjs_p",
+   "field": "design_quote",
+   "part": "bjs multiplied the result by 100000 and rounded to the nearest whole number.",
+   "label": "REAL",
+   "label_basis": "HAND: two-column PDF; 'publications exclude District of Columbia prisoners' is the other column"
+  },
+  {
+   "id": "C03",
+   "source_key": "bjs_j",
+   "field": "value_quote",
+   "part": "the jail incarceration rate for black u.s. residents was 552 per 100000, 3.6 times the rate for white u.s. residents (155 per 100000) at midyear 2023.",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  },
+  {
+   "id": "C03",
+   "source_key": "bjs_j",
+   "field": "value_quote",
+   "part": "american indian and alaskan native persons had the second highest rate at 425 per 100000.",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  },
+  {
+   "id": "C03",
+   "source_key": "bjs_j",
+   "field": "value_quote",
+   "part": "hispanic persons (143 per 100000) were incarcerated at a rate comparable to white persons (155 per 100000).",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  },
+  {
+   "id": "C03",
+   "source_key": "bjs_j",
+   "field": "measure_quote",
+   "part": "jail incarceration rate - the number of inmates held in the custody of local jails per 100000 u.s. residents.",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  },
+  {
+   "id": "C03",
+   "source_key": "bjs_j",
+   "field": "groups_quote",
+   "part": "the jail incarceration rate for black u.s. residents was 552 per 100000, 3.6 times the rate for white u.s. residents (155 per 100000) at midyear 2023.",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  },
+  {
+   "id": "C03",
+   "source_key": "bjs_j",
+   "field": "sample_quote",
+   "part": "the jail incarceration rate for black u.s. residents was 552 per 100000",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  },
+  {
+   "id": "C03",
+   "source_key": "bjs_j",
+   "field": "place_quote",
+   "part": "jail incarceration rates per 100000 u.s. residents, by race and ethnicity, 2013-2023",
+   "label": "REAL",
+   "label_basis": "HAND: table title split by widget text 'Select a view Table'"
+  },
+  {
+   "id": "C03",
+   "source_key": "bjs_j",
+   "field": "time_quote",
+   "part": "data are based on the last weekday in june.",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  },
+  {
+   "id": "C03",
+   "source_key": "bjs_j",
+   "field": "design_quote",
+   "part": "jail incarceration rate - the number of inmates held in the custody of local jails per 100000 u.s. residents.",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  },
+  {
+   "id": "C08",
+   "source_key": "brennan",
+   "field": "value_quote",
+   "part": "formerly imprisoned black and latino people suffer greater lifetime earnings losses  -  $358900 and $511500, respectively  -  than their white counterparts, whose losses amount to $267000.",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  },
+  {
+   "id": "C08",
+   "source_key": "brennan",
+   "field": "measure_quote",
+   "part": "over the course of a lifetime, cumulative earnings losses reach nearly $100000 for the average person with a conviction. these results pale in comparison to the effect of imprisonment, however.",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  },
+  {
+   "id": "C08",
+   "source_key": "brennan",
+   "field": "groups_quote",
+   "part": "white counterparts, whose losses amount to $267000.",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  },
+  {
+   "id": "C08",
+   "source_key": "brennan",
+   "field": "sample_quote",
+   "part": "the authors drew on data from the national longitudinal survey of youth's 1979 and 1997 cohorts (nlsy79 and nlsy97, respectively).",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  },
+  {
+   "id": "C08",
+   "source_key": "brennan",
+   "field": "place_quote",
+   "part": "the american prison system",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  },
+  {
+   "id": "C08",
+   "source_key": "brennan",
+   "field": "time_quote",
+   "part": "by the end of a career, someone who was imprisoned as a young adult  -  regardless of what offense led to incarceration  -  suffers an average of about $484400 in lost earnings.",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  },
+  {
+   "id": "C08",
+   "source_key": "brennan",
+   "field": "design_quote",
+   "part": "psm was again used to produce these findings. people with involvement in the justice system were again matched with highly similar people who had no such experience.",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  },
+  {
+   "id": "C13",
+   "source_key": "rsf",
+   "field": "value_quote",
+   "part": "the wage gap from incarceration is approximately u-shaped with respect to the black wage distribution.",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  },
+  {
+   "id": "C13",
+   "source_key": "rsf",
+   "field": "value_quote",
+   "part": "furthermore, the size of the black wage gap varies along the wage distribution; in percentage terms, it averages roughly 26 percent in the middle half of the wage distribution and 38 percent in the lower and upper quartiles.",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  },
+  {
+   "id": "C13",
+   "source_key": "rsf",
+   "field": "value_quote",
+   "part": "evaluating at the 25th percentile, blacks who have ever been incarcerated earn a 28 percent lower wage",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  },
+  {
+   "id": "C13",
+   "source_key": "rsf",
+   "field": "value_quote",
+   "part": "evaluating at the 90th percentile, the wage penalty is 42 percent",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  },
+  {
+   "id": "C13",
+   "source_key": "rsf",
+   "field": "measure_quote",
+   "part": "the dependent variable is the hourly wage reported in a formal job at the last available interview.",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  },
+  {
+   "id": "C13",
+   "source_key": "rsf",
+   "field": "groups_quote",
+   "part": "formerly incarcerated blacks earn significantly lower wages than their similar-age siblings with no history of criminal justice contact",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  },
+  {
+   "id": "C13",
+   "source_key": "rsf",
+   "field": "groups_quote",
+   "part": "for whites and latinos, no empirical evidence supports a wage penalty following carceral contact; the coefficients are both statistically and substantively null.",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  },
+  {
+   "id": "C13",
+   "source_key": "rsf",
+   "field": "sample_quote",
+   "part": "the data used for this study come from the national longitudinal survey of youth 1997 (nlsy97)",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  },
+  {
+   "id": "C13",
+   "source_key": "rsf",
+   "field": "sample_quote",
+   "part": "despite the fact that this reduced the sample from 4035 to 2296, all results were replicated",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  },
+  {
+   "id": "C13",
+   "source_key": "rsf",
+   "field": "place_quote",
+   "part": "a nationally representative sample of about nine thousand american youth born between 1980 and 1984.",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  },
+  {
+   "id": "C13",
+   "source_key": "rsf",
+   "field": "time_quote",
+   "part": "national longitudinal survey of youth 1997 cohort, 1997-2015 (rounds 1-17).",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  },
+  {
+   "id": "C13",
+   "source_key": "rsf",
+   "field": "design_quote",
+   "part": "we estimate the unconditional quantile regression models with fixed effects for siblings.",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  },
+  {
+   "id": "C13",
+   "source_key": "rsf",
+   "field": "design_quote",
+   "part": "because wages differ considerably by race and ethnicity, separate models are estimated for white, latino, and black respondents.",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  },
+  {
+   "id": "C13",
+   "source_key": "rsf",
+   "field": "design_quote",
+   "part": "we estimate all models from the 5th to the 95th percentiles of the wage distribution.",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  },
+  {
+   "id": "C13",
+   "source_key": "rsf",
+   "field": "design_quote",
+   "part": "each is measured using a dummy variable to indicate whether, as of the last available interview, respondents had ever reported that type of contact.",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  },
+  {
+   "id": "C16",
+   "source_key": "chetty_qje",
+   "field": "value_quote",
+   "part": "absolute upward mobility ranges from 35.8 in charlotte to 46.2 in salt lake city among the 50 largest czs.",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  },
+  {
+   "id": "C16",
+   "source_key": "chetty_qje",
+   "field": "measure_quote",
+   "part": "column 4 reports the predicted value at parent income rank equal to 25.",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  },
+  {
+   "id": "C16",
+   "source_key": "chetty_qje",
+   "field": "groups_quote",
+   "part": "among families earning $28800 - the 25th percentile of the national parent family income distribution",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  },
+  {
+   "id": "C16",
+   "source_key": "chetty_qje",
+   "field": "sample_quote",
+   "part": "the mobility measures are calculated using the core sample (1980-82 birth cohorts) and the baseline family income definitions described in table i",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  },
+  {
+   "id": "C16",
+   "source_key": "chetty_qje",
+   "field": "place_quote",
+   "part": "charlotte, north carolina",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  },
+  {
+   "id": "C16",
+   "source_key": "chetty_qje",
+   "field": "time_quote",
+   "part": "child family income is the mean of 2011-12 family income, while parent family income is the mean from 1996-2000.",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  },
+  {
+   "id": "C16",
+   "source_key": "chetty_qje",
+   "field": "design_quote",
+   "part": "the measures in columns 4 and 7 are both derived from within-cz ols regressions of child income rank against parent income rank. column 4 reports the predicted value at parent income rank equal to 25.",
+   "label": "REAL",
+   "label_basis": "HAND: elided: two real sentences joined, the middle sentence (column 7) omitted without an ellipsis"
+  },
+  {
+   "id": "C23",
+   "source_key": "ajca",
+   "field": "value_quote",
+   "part": "we estimate that the lobbying group spent $282.7 million on lobbying expenditures",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  },
+  {
+   "id": "C23",
+   "source_key": "ajca",
+   "field": "measure_quote",
+   "part": "the results set forth in table 6 reflect conservative estimates using the broadest measure of lobbying expenses.",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  },
+  {
+   "id": "C23",
+   "source_key": "ajca",
+   "field": "groups_quote",
+   "part": "of these, 39 belonged to a coalition lobbying for the repatriation provisions in the ajca and 54 did not.",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  },
+  {
+   "id": "C23",
+   "source_key": "ajca",
+   "field": "sample_quote",
+   "part": "of the 450 firms reporting repatriation amounts, we identify lobbying expenditures likely related to the ajca for 93.",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  },
+  {
+   "id": "C23",
+   "source_key": "ajca",
+   "field": "place_quote",
+   "part": "firms that repatriated in response to the legislation and that lobbied congress to enact the repatriation holiday.",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  },
+  {
+   "id": "C23",
+   "source_key": "ajca",
+   "field": "time_quote",
+   "part": "the idea was spawned in 2002 and by 2004, it was enacted into law.",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  },
+  {
+   "id": "C23",
+   "source_key": "ajca",
+   "field": "design_quote",
+   "part": "for most firms we estimate the maximum amount that could have been spent related to the ajca.",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  },
+  {
+   "id": "C24",
+   "source_key": "ajca",
+   "field": "value_quote",
+   "part": "we estimate that the lobbying group spent $282.7 million on lobbying expenditures and received $62.5 billion in tax savings, or a 220:1 return on investment.",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  },
+  {
+   "id": "C24",
+   "source_key": "ajca",
+   "field": "measure_quote",
+   "part": "the total estimated savings by these firms is over $88 billion dollars, with more than 50% of the total savings accruing to the 39 coalition companies.",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  },
+  {
+   "id": "C24",
+   "source_key": "ajca",
+   "field": "groups_quote",
+   "part": "of these, 39 belonged to a coalition lobbying for the repatriation provisions in the ajca and 54 did not.",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  },
+  {
+   "id": "C24",
+   "source_key": "ajca",
+   "field": "sample_quote",
+   "part": "of the 450 firms reporting repatriation amounts, we identify lobbying expenditures likely related to the ajca for 93.",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  },
+  {
+   "id": "C24",
+   "source_key": "ajca",
+   "field": "place_quote",
+   "part": "the deduction applied only if the u.s. corporate shareholder invested the repatriated dividends that generated the deduction within the united states pursuant to a domestic reinvestment plan",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  },
+  {
+   "id": "C24",
+   "source_key": "ajca",
+   "field": "time_quote",
+   "part": "the tax benefits were limited to a single taxable year",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  },
+  {
+   "id": "C24",
+   "source_key": "ajca",
+   "field": "design_quote",
+   "part": "thus, our estimated tax savings for each company is 85% of the amount that would otherwise have been paid for taxes: (amount repatriated x 35% x 85%).",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  },
+  {
+   "id": "C31",
+   "source_key": "pes_tx",
+   "field": "value_quote",
+   "part": "includes people living in group quarters (such as college dorms, nursing homes, prisons,",
+   "label": "REAL",
+   "label_basis": "HAND: slide table; 'Yes No' cells interleaved"
+  },
+  {
+   "id": "C31",
+   "source_key": "pes_tx",
+   "field": "value_quote",
+   "part": ") includes people living in remote alaska areas",
+   "label": "REAL",
+   "label_basis": "HAND: slide table; 'Yes No' cells interleaved"
+  },
+  {
+   "id": "C31",
+   "source_key": "pes_tx",
+   "field": "measure_quote",
+   "part": "universe for person estimates",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  },
+  {
+   "id": "C31",
+   "source_key": "pes_tx",
+   "field": "groups_quote",
+   "part": "includes household population includes people living in group quarters (such as college dorms, nursing homes, prisons,",
+   "label": "REAL",
+   "label_basis": "HAND: slide table; 'Yes Yes' / 'Yes No' cells interleaved"
+  },
+  {
+   "id": "C31",
+   "source_key": "pes_tx",
+   "field": "groups_quote",
+   "part": ") includes people living in remote alaska areas",
+   "label": "REAL",
+   "label_basis": "HAND: slide table"
+  },
+  {
+   "id": "C31",
+   "source_key": "pes_tx",
+   "field": "sample_quote",
+   "part": "conduct a survey in sample blocks -  independently of the census.",
+   "label": "REAL",
+   "label_basis": "HAND: slide bullets in two columns interleaved"
+  },
+  {
+   "id": "C31",
+   "source_key": "pes_tx",
+   "field": "place_quote",
+   "part": "not stated.",
+   "label": "NOT_A_QUOTE",
+   "label_basis": "HAND: reader wrote NOT STATED in the quote slot"
+  },
+  {
+   "id": "C31",
+   "source_key": "pes_tx",
+   "field": "time_quote",
+   "part": "2020 post-enumeration survey",
+   "label": "REAL",
+   "label_basis": "HAND: slide title split by 'Middle Series'"
+  },
+  {
+   "id": "C31",
+   "source_key": "pes_tx",
+   "field": "design_quote",
+   "part": "match people in the pes independent survey with enumerations in the census to determine who was missed or counted in error.",
+   "label": "REAL",
+   "label_basis": "HAND: slide bullets in two columns interleaved"
+  },
+  {
+   "id": "C34",
+   "source_key": "chetty_qje",
+   "field": "value_quote",
+   "part": "whose mean parent income between 1996-2000 is strictly positive (which excludes 1.2% of children).",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  },
+  {
+   "id": "C34",
+   "source_key": "chetty_qje",
+   "field": "measure_quote",
+   "part": "which excludes 1.2% of children",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  },
+  {
+   "id": "C34",
+   "source_key": "chetty_qje",
+   "field": "groups_quote",
+   "part": "whose mean parent income between 1996-2000 is strictly positive",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  },
+  {
+   "id": "C34",
+   "source_key": "chetty_qje",
+   "field": "sample_quote",
+   "part": "number of children 9867736",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  },
+  {
+   "id": "C34",
+   "source_key": "chetty_qje",
+   "field": "place_quote",
+   "part": "are u.s. citizens as of 2013.",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  },
+  {
+   "id": "C34",
+   "source_key": "chetty_qje",
+   "field": "time_quote",
+   "part": "in our baseline analysis, we average parents' family income over the five years from 1996 to 2000",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  },
+  {
+   "id": "C34",
+   "source_key": "chetty_qje",
+   "field": "design_quote",
+   "part": "whose mean parent income between 1996-2000 is strictly positive",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  },
+  {
+   "id": "C48",
+   "source_key": "pmc_iv",
+   "field": "value_quote",
+   "part": "the average incarceration sentence is roughly 17 months in north carolina and 22 months in ohio, and an incarceration sentence is meted out in about a third of cases in both states.",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  },
+  {
+   "id": "C48",
+   "source_key": "pmc_iv",
+   "field": "measure_quote",
+   "part": "the average incarceration sentence is roughly 17 months in north carolina and 22 months in ohio, and an incarceration sentence is meted out in about a third of cases in both states.",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  },
+  {
+   "id": "C48",
+   "source_key": "pmc_iv",
+   "field": "groups_quote",
+   "part": "for each state, the table reports statistics separately for the overall sample of cases, for cases in which defendants received zero incarceration sentence, and for cases in which defendants were sentenced to at least some incarceration.",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  },
+  {
+   "id": "C48",
+   "source_key": "pmc_iv",
+   "field": "sample_quote",
+   "part": "the unit of observation is at the defendant-case, so an individual with multiple cases may appear multiple times.",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  },
+  {
+   "id": "C48",
+   "source_key": "pmc_iv",
+   "field": "place_quote",
+   "part": "in ohio, we collect administrative court records from the common pleas courts in the three largest counties in the state: franklin, cuyahoga, and hamilton.",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  },
+  {
+   "id": "C48",
+   "source_key": "pmc_iv",
+   "field": "time_quote",
+   "part": "we subset to cases filed between 2002 and 2014 to ensure we observe at least two years of irs outcomes prior to each case and five years afterwards.",
+   "label": "ALTERED",
+   "label_basis": "HAND: recombined: 'we subset to' belongs to the age restriction; 'cases filed between 2002 and 2014' comes from a later sentence"
+  },
+  {
+   "id": "C48",
+   "source_key": "pmc_iv",
+   "field": "design_quote",
+   "part": "this table presents summary statistics for demographic, criminal history, and incarceration treatment variables for the north carolina and ohio analysis samples.",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  },
+  {
+   "id": "C50",
+   "source_key": "chetty_aer",
+   "field": "value_quote",
+   "part": "using the sampling weights, we estimate that the soi sample represents 88% of children in each birth cohort (based on vital statistics counts)",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  },
+  {
+   "id": "C50",
+   "source_key": "chetty_aer",
+   "field": "measure_quote",
+   "part": "the soi sample represents 88% of children in each birth cohort",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  },
+  {
+   "id": "C50",
+   "source_key": "chetty_aer",
+   "field": "groups_quote",
+   "part": "88% of children in each birth cohort",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  },
+  {
+   "id": "C50",
+   "source_key": "chetty_aer",
+   "field": "sample_quote",
+   "part": "using the soi cross-sections, we construct a sample of children in the 1971-82 birth cohorts, which we refer to as the *soi sample*",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  },
+  {
+   "id": "C50",
+   "source_key": "chetty_aer",
+   "field": "place_quote",
+   "part": "in the u.s.",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  },
+  {
+   "id": "C50",
+   "source_key": "chetty_aer",
+   "field": "time_quote",
+   "part": "children between the ages of 12 and 16 claimed as dependents in the 1987-98 soi cross-sections",
+   "label": "REAL",
+   "label_basis": "HAND: footnote marker '3' inside the sentence"
+  },
+  {
+   "id": "C50",
+   "source_key": "chetty_aer",
+   "field": "design_quote",
+   "part": "using the sampling weights, we estimate that the soi sample represents 88% of children in each birth cohort (based on vital statistics counts)",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  },
+  {
+   "id": "C52",
+   "source_key": "ajca",
+   "field": "value_quote",
+   "part": "we estimate that the lobbying group spent $282.7 million on lobbying expenditures and received $62.5 billion in tax savings, or a 220:1 return on investment.",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  },
+  {
+   "id": "C52",
+   "source_key": "ajca",
+   "field": "value_quote",
+   "part": "estimated lobbying amounts range from $10000 to $24.7 million (spent by general electric). the average amount spent is $3.0 million per company.",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  },
+  {
+   "id": "C52",
+   "source_key": "ajca",
+   "field": "measure_quote",
+   "part": "the form identifies the registrant (firm that has hired the lobbyist), lobbying expenditures in dollars, and the type of lobbying activity.",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  },
+  {
+   "id": "C52",
+   "source_key": "ajca",
+   "field": "groups_quote",
+   "part": "of these, 39 belonged to a coalition lobbying for the repatriation provisions in the ajca and 54 did not.",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  },
+  {
+   "id": "C52",
+   "source_key": "ajca",
+   "field": "sample_quote",
+   "part": "of the 450 firms reporting repatriation amounts, we identify lobbying expenditures likely related to the ajca for 93.",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  },
+  {
+   "id": "C52",
+   "source_key": "ajca",
+   "field": "place_quote",
+   "part": "lobbied congress to enact the repatriation holiday.",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  },
+  {
+   "id": "C52",
+   "source_key": "ajca",
+   "field": "time_quote",
+   "part": "we gather the registration lobbying expense and lobbying activity from the semi-annual filings available online at http://sopr.senate.gov.",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  },
+  {
+   "id": "C52",
+   "source_key": "ajca",
+   "field": "design_quote",
+   "part": "for most firms we estimate the maximum amount that could have been spent related to the ajca.",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  },
+  {
+   "id": "C52",
+   "source_key": "ajca",
+   "field": "design_quote",
+   "part": "therefore, any bias in our estimated lobbying amounts is likely to overestimate amounts spent lobbying specifically for the ajca.",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  },
+  {
+   "id": "C52",
+   "source_key": "ajca",
+   "field": "design_quote",
+   "part": "the results set forth in table 6 reflect conservative estimates using the broadest measure of lobbying expenses.",
+   "label": "REAL",
+   "label_basis": "EXACT"
+  }
+ ],
+ "negatives": [
+  {
+   "id": "C06",
+   "source_key": "pager",
+   "field": "value_quote",
+   "part": "the magnitude of the criminal record penalty suffered by black applicants (61 percent) is roughly double the size of the penalty for whites with a record (30 percent).",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "NUM"
+  },
+  {
+   "id": "C06",
+   "source_key": "pager",
+   "field": "value_quote",
+   "part": "the magnitude of the criminal record penalty suffered by white applicants (60 percent) is roughly double the size of the penalty for whites with a record (30 percent).",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "GROUP"
+  },
+  {
+   "id": "C06",
+   "source_key": "pager",
+   "field": "value_quote",
+   "part": "the probability that a child is in quintile m of the child income distribution conditional on his parent being in quintile n of the parent income distribution.",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C06",
+   "source_key": "pager",
+   "field": "measure_quote",
+   "part": "of these, 39 belonged to a coalition lobbying for the repatriation provisions in the ajca and 54 did not.",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C06",
+   "source_key": "pager",
+   "field": "groups_quote",
+   "part": "the magnitude of the criminal record penalty suffered by black applicants (60 percent) is roughly double the size of the penalty for whites with a record (40 percent).",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "NUM"
+  },
+  {
+   "id": "C06",
+   "source_key": "pager",
+   "field": "groups_quote",
+   "part": "the magnitude of the criminal record penalty suffered by white applicants (60 percent) is roughly double the size of the penalty for whites with a record (30 percent).",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "GROUP"
+  },
+  {
+   "id": "C06",
+   "source_key": "pager",
+   "field": "groups_quote",
+   "part": "absolute upward mobility ranges from 35.8 in charlotte to 46.2 in salt lake city among the 50 largest czs.",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C06",
+   "source_key": "pager",
+   "field": "sample_quote",
+   "part": "the new york city hiring discrimination study sent matched teams of testers to apply for 350 real entry-level jobs throughout new york city over nine months in 2004.",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "NUM"
+  },
+  {
+   "id": "C06",
+   "source_key": "pager",
+   "field": "sample_quote",
+   "part": "rates are for december 31 of each year",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C06",
+   "source_key": "pager",
+   "field": "place_quote",
+   "part": "the mobility measures are calculated using the core sample (1980-82 birth cohorts) and the baseline family income definitions described in table i",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C06",
+   "source_key": "pager",
+   "field": "time_quote",
+   "part": "over nine months in 3004.",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "NUM"
+  },
+  {
+   "id": "C06",
+   "source_key": "pager",
+   "field": "time_quote",
+   "part": "data are based on the last weekday in june.",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C06",
+   "source_key": "pager",
+   "field": "design_quote",
+   "part": "teams of white and white men were matched and sent to apply for hundreds of low-wage jobs throughout the city, presenting equivalent resumés and differing only in their race and criminal background.",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "GROUP"
+  },
+  {
+   "id": "C06",
+   "source_key": "pager",
+   "field": "design_quote",
+   "part": "we cannot directly restrict the sample to individuals born in the u.s. because the database only records current citizenship status.",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C07",
+   "source_key": "pager",
+   "field": "value_quote",
+   "part": "across teams, a criminal record reduces the likelihood of a callback or job offer by nearly 50 percent (28 vs. 16 percent).",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "NUM"
+  },
+  {
+   "id": "C07",
+   "source_key": "pager",
+   "field": "value_quote",
+   "part": "psm was again used to produce these findings. people with involvement in the justice system were again matched with highly similar people who had no such experience.",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C07",
+   "source_key": "pager",
+   "field": "value_quote",
+   "part": "the magnitude of the criminal record penalty suffered by black applicants (60 percent) is roughly double the size of the penalty for whites with a record (40 percent).",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "NUM"
+  },
+  {
+   "id": "C07",
+   "source_key": "pager",
+   "field": "value_quote",
+   "part": "the magnitude of the criminal record penalty suffered by white applicants (60 percent) is roughly double the size of the penalty for whites with a record (30 percent).",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "GROUP"
+  },
+  {
+   "id": "C07",
+   "source_key": "pager",
+   "field": "value_quote",
+   "part": "thus, our estimated tax savings for each company is 85% of the amount that would otherwise have been paid for taxes: (amount repatriated x 35% x 85%).",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C07",
+   "source_key": "pager",
+   "field": "measure_quote",
+   "part": "for whites and latinos, no empirical evidence supports a wage penalty following carceral contact; the coefficients are both statistically and substantively null.",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C07",
+   "source_key": "pager",
+   "field": "groups_quote",
+   "part": "the first team paired two white applicants, one presenting a criminal record and the other a clean record. the second team paired two similar white applicants.",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "GROUP"
+  },
+  {
+   "id": "C07",
+   "source_key": "pager",
+   "field": "groups_quote",
+   "part": "table ii presents a quintile transition matrix: the probability that a child is in quintile m of the child income distribution conditional on his parent being in quintile n of the parent income distribution.",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C07",
+   "source_key": "pager",
+   "field": "sample_quote",
+   "part": "the new york city hiring discrimination study sent matched teams of testers to apply for 251 real entry-level jobs",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "NUM"
+  },
+  {
+   "id": "C07",
+   "source_key": "pager",
+   "field": "sample_quote",
+   "part": "we gather the registration lobbying expense and lobbying activity from the semi-annual filings available online at http://sopr.senate.gov.",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C07",
+   "source_key": "pager",
+   "field": "sample_quote",
+   "part": "the testers were well-spoken, clean-shaven young women, ages twenty-two to twenty-six.",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "GROUP"
+  },
+  {
+   "id": "C07",
+   "source_key": "pager",
+   "field": "sample_quote",
+   "part": "all estimates are precision-weighted averages of effects in north carolina and ohio",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C07",
+   "source_key": "pager",
+   "field": "place_quote",
+   "part": "table ii presents a quintile transition matrix: the probability that a child is in quintile m of the child income distribution conditional on his parent being in quintile n of the parent income distribution.",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C07",
+   "source_key": "pager",
+   "field": "time_quote",
+   "part": "over nine months in 2104.",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "NUM"
+  },
+  {
+   "id": "C07",
+   "source_key": "pager",
+   "field": "time_quote",
+   "part": ") includes people living in remote alaska areas",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C07",
+   "source_key": "pager",
+   "field": "design_quote",
+   "part": "we estimate that the lobbying group spent $282.7 million on lobbying expenditures",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C07",
+   "source_key": "pager",
+   "field": "design_quote",
+   "part": "jail incarceration rates per 100000 u.s. residents, by race and ethnicity, 2013-2023",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C07",
+   "source_key": "pager",
+   "field": "design_quote",
+   "part": "hispanic persons (143 per 100000) were incarcerated at a rate comparable to white persons (155 per 100000).",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C07",
+   "source_key": "pager",
+   "field": "design_quote",
+   "part": "this probability is 7.5% in the u.s.",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C07",
+   "source_key": "pager",
+   "field": "design_quote",
+   "part": "over the course of a lifetime, cumulative earnings losses reach nearly $100000 for the average person with a conviction. these results pale in comparison to the effect of imprisonment, however.",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C14",
+   "source_key": "pmc_iv",
+   "field": "value_quote",
+   "part": "black (n=249639)|11.90|248.36|0.018|148.60|-0.113|-2159.48|0.007|0.014",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "NUM"
+  },
+  {
+   "id": "C14",
+   "source_key": "pmc_iv",
+   "field": "value_quote",
+   "part": "white (n=249639)|11.90|247.36|0.018|148.60|-0.113|-2159.48|0.007|0.014",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "GROUP"
+  },
+  {
+   "id": "C14",
+   "source_key": "pmc_iv",
+   "field": "value_quote",
+   "part": "charlotte, north carolina",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C14",
+   "source_key": "pmc_iv",
+   "field": "value_quote",
+   "part": "not black (n=215281)|6.90|247.12|0.011|100.06|-0.212|-3828.32|0.017|0.000",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "NUM"
+  },
+  {
+   "id": "C14",
+   "source_key": "pmc_iv",
+   "field": "value_quote",
+   "part": "not white (n=215280)|6.90|247.12|0.011|100.06|-0.212|-3828.32|0.017|0.000",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "GROUP"
+  },
+  {
+   "id": "C14",
+   "source_key": "pmc_iv",
+   "field": "value_quote",
+   "part": "the american prison system",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C14",
+   "source_key": "pmc_iv",
+   "field": "value_quote",
+   "part": "difference (*p*)|(0.20)|(0.99)|(0.68)|(0.90)|(0.16)|(0.23)|(1.51)|(0.24)|",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "NUM"
+  },
+  {
+   "id": "C14",
+   "source_key": "pmc_iv",
+   "field": "value_quote",
+   "part": "national longitudinal survey of youth 1997 cohort, 1997-2015 (rounds 1-17).",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C14",
+   "source_key": "pmc_iv",
+   "field": "measure_quote",
+   "part": "effect 5-0 years post filing",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "NUM"
+  },
+  {
+   "id": "C14",
+   "source_key": "pmc_iv",
+   "field": "measure_quote",
+   "part": "we cannot directly restrict the sample to individuals born in the u.s. because the database only records current citizenship status.",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C14",
+   "source_key": "pmc_iv",
+   "field": "measure_quote",
+   "part": "w3 earnings",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "NUM"
+  },
+  {
+   "id": "C14",
+   "source_key": "pmc_iv",
+   "field": "measure_quote",
+   "part": "furthermore, the size of the black wage gap varies along the wage distribution; in percentage terms, it averages roughly 26 percent in the middle half of the wage distribution and 38 percent in the lower and upper quartiles.",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C14",
+   "source_key": "pmc_iv",
+   "field": "groups_quote",
+   "part": "not white",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "GROUP"
+  },
+  {
+   "id": "C14",
+   "source_key": "pmc_iv",
+   "field": "groups_quote",
+   "part": "which excludes 1.2% of children",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C14",
+   "source_key": "pmc_iv",
+   "field": "sample_quote",
+   "part": "all estimates are precision-weighted averages of effects in south carolina and ohio",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "GROUP"
+  },
+  {
+   "id": "C14",
+   "source_key": "pmc_iv",
+   "field": "sample_quote",
+   "part": "we estimate all models from the 5th to the 95th percentiles of the wage distribution.",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C14",
+   "source_key": "pmc_iv",
+   "field": "sample_quote",
+   "part": "black (n=259639)",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "NUM"
+  },
+  {
+   "id": "C14",
+   "source_key": "pmc_iv",
+   "field": "sample_quote",
+   "part": "white (n=249639)",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "GROUP"
+  },
+  {
+   "id": "C14",
+   "source_key": "pmc_iv",
+   "field": "sample_quote",
+   "part": "evaluating at the 90th percentile, the wage penalty is 42 percent",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C14",
+   "source_key": "pmc_iv",
+   "field": "sample_quote",
+   "part": "not black (n=315280)",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "NUM"
+  },
+  {
+   "id": "C14",
+   "source_key": "pmc_iv",
+   "field": "sample_quote",
+   "part": "not white (n=215280)",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "GROUP"
+  },
+  {
+   "id": "C14",
+   "source_key": "pmc_iv",
+   "field": "sample_quote",
+   "part": "of these, 39 belonged to a coalition lobbying for the repatriation provisions in the ajca and 54 did not.",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C14",
+   "source_key": "pmc_iv",
+   "field": "place_quote",
+   "part": "all estimates are precision-weighted averages of effects in south carolina and ohio",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "GROUP"
+  },
+  {
+   "id": "C14",
+   "source_key": "pmc_iv",
+   "field": "place_quote",
+   "part": "throughout new york city",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C14",
+   "source_key": "pmc_iv",
+   "field": "time_quote",
+   "part": "effect 5-0 years post filing",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "NUM"
+  },
+  {
+   "id": "C14",
+   "source_key": "pmc_iv",
+   "field": "time_quote",
+   "part": "rates are for december 31 of each year",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C14",
+   "source_key": "pmc_iv",
+   "field": "design_quote",
+   "part": ") includes people living in remote alaska areas",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C19",
+   "source_key": "chetty_qje",
+   "field": "value_quote",
+   "part": "this probability is 7.5% in the u.s., compared with 11.7% in denmark (boserup, kopczuk and kreiner 3013) and 13.4% in canada (corak and heisz 1999).",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "NUM"
+  },
+  {
+   "id": "C19",
+   "source_key": "chetty_qje",
+   "field": "value_quote",
+   "part": "children between the ages of 12 and 16 claimed as dependents in the 1987-98 soi cross-sections",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C19",
+   "source_key": "chetty_qje",
+   "field": "measure_quote",
+   "part": "furthermore, the size of the black wage gap varies along the wage distribution; in percentage terms, it averages roughly 26 percent in the middle half of the wage distribution and 38 percent in the lower and upper quartiles.",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C19",
+   "source_key": "chetty_qje",
+   "field": "groups_quote",
+   "part": "testers in each team applied to each job within a twenty-four-hour period, randomly varying the order of the applicants.",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C19",
+   "source_key": "chetty_qje",
+   "field": "sample_quote",
+   "part": "we use data from federal income tax records spanning 1096-2012.",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "NUM"
+  },
+  {
+   "id": "C19",
+   "source_key": "chetty_qje",
+   "field": "sample_quote",
+   "part": "using the sampling weights, we estimate that the soi sample represents 88% of children in each birth cohort (based on vital statistics counts)",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C19",
+   "source_key": "chetty_qje",
+   "field": "place_quote",
+   "part": "this probability is 7.6% in the u.s.",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "NUM"
+  },
+  {
+   "id": "C19",
+   "source_key": "chetty_qje",
+   "field": "place_quote",
+   "part": "all estimates are precision-weighted averages of effects in north carolina and ohio",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C19",
+   "source_key": "chetty_qje",
+   "field": "time_quote",
+   "part": "2980-82 birth cohorts",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "NUM"
+  },
+  {
+   "id": "C19",
+   "source_key": "chetty_qje",
+   "field": "time_quote",
+   "part": "the magnitude of the criminal record penalty suffered by black applicants (60 percent) is roughly double the size of the penalty for whites with a record (30 percent).",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C19",
+   "source_key": "chetty_qje",
+   "field": "design_quote",
+   "part": "of the 450 firms reporting repatriation amounts, we identify lobbying expenditures likely related to the ajca for 93.",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C32",
+   "source_key": "chetty_qje",
+   "field": "value_quote",
+   "part": "we are therefore able to identify parents for approximately 96% of the children in the 1980-1991 birth cohorts.",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "NUM"
+  },
+  {
+   "id": "C32",
+   "source_key": "chetty_qje",
+   "field": "value_quote",
+   "part": "we are therefore able to identify parents for approximately 95% of the parents in the 1980-1991 birth cohorts.",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "GROUP"
+  },
+  {
+   "id": "C32",
+   "source_key": "chetty_qje",
+   "field": "value_quote",
+   "part": "includes people living in group quarters (such as college dorms, nursing homes, prisons,",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C32",
+   "source_key": "chetty_qje",
+   "field": "measure_quote",
+   "part": "the fraction of children linked to parents drops sharply prior to the 1981 birth cohort",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "NUM"
+  },
+  {
+   "id": "C32",
+   "source_key": "chetty_qje",
+   "field": "measure_quote",
+   "part": "the fraction of parents linked to parents drops sharply prior to the 1980 birth cohort",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "GROUP"
+  },
+  {
+   "id": "C32",
+   "source_key": "chetty_qje",
+   "field": "measure_quote",
+   "part": "the american prison system",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C32",
+   "source_key": "chetty_qje",
+   "field": "groups_quote",
+   "part": "we estimate that the lobbying group spent $282.7 million on lobbying expenditures",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C32",
+   "source_key": "chetty_qje",
+   "field": "groups_quote",
+   "part": "if children never file a tax return, we cannot link them to their child.",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "GROUP"
+  },
+  {
+   "id": "C32",
+   "source_key": "chetty_qje",
+   "field": "groups_quote",
+   "part": "the results set forth in table 6 reflect conservative estimates using the broadest measure of lobbying expenses.",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C32",
+   "source_key": "chetty_qje",
+   "field": "sample_quote",
+   "part": "the resulting dataset contains 47.9 million children across all cohorts 1980-1991.",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "NUM"
+  },
+  {
+   "id": "C32",
+   "source_key": "chetty_qje",
+   "field": "sample_quote",
+   "part": "the resulting dataset contains 47.8 million parents across all cohorts 1980-1991.",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "GROUP"
+  },
+  {
+   "id": "C32",
+   "source_key": "chetty_qje",
+   "field": "sample_quote",
+   "part": "of these, 39 belonged to a coalition lobbying for the repatriation provisions in the ajca and 54 did not.",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C32",
+   "source_key": "chetty_qje",
+   "field": "sample_quote",
+   "part": "there are approximately 11 million children in the core sample and 44 million children in the extended sample.",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "NUM"
+  },
+  {
+   "id": "C32",
+   "source_key": "chetty_qje",
+   "field": "sample_quote",
+   "part": "there are approximately 10 million parents in the core sample and 44 million children in the extended sample.",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "GROUP"
+  },
+  {
+   "id": "C32",
+   "source_key": "chetty_qje",
+   "field": "sample_quote",
+   "part": "we estimate all models from the 5th to the 95th percentiles of the wage distribution.",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C32",
+   "source_key": "chetty_qje",
+   "field": "place_quote",
+   "part": "white counterparts, whose losses amount to $267000.",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C32",
+   "source_key": "chetty_qje",
+   "field": "time_quote",
+   "part": "we use data from federal income tax records spanning 1996-2112.",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "NUM"
+  },
+  {
+   "id": "C32",
+   "source_key": "chetty_qje",
+   "field": "time_quote",
+   "part": "in ohio, we collect administrative court records from the common pleas courts in the three largest counties in the state: franklin, cuyahoga, and hamilton.",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C32",
+   "source_key": "chetty_qje",
+   "field": "time_quote",
+   "part": "were born between 1981-1991",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "NUM"
+  },
+  {
+   "id": "C32",
+   "source_key": "chetty_qje",
+   "field": "time_quote",
+   "part": "the magnitude of the criminal record penalty suffered by black applicants (60 percent) is roughly double the size of the penalty for whites with a record (30 percent).",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C32",
+   "source_key": "chetty_qje",
+   "field": "design_quote",
+   "part": "we identify the parents of a child as the first tax filers (between 1996-2012) who claim the child as a child dependent and were between the ages of 25 and 40 when the child was born.",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "NUM"
+  },
+  {
+   "id": "C32",
+   "source_key": "chetty_qje",
+   "field": "design_quote",
+   "part": "we identify the children of a child as the first tax filers (between 1996-2012) who claim the child as a child dependent and were between the ages of 15 and 40 when the child was born.",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "GROUP"
+  },
+  {
+   "id": "C32",
+   "source_key": "chetty_qje",
+   "field": "design_quote",
+   "part": "the ajca allowed u.s. multinationals a one-time opportunity to bring home foreign earnings",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "CROSS"
+  },
+  {
+   "id": "X27",
+   "source_key": "ajca",
+   "field": "measure_quote",
+   "part": "in ohio, we collect administrative court records from the common pleas courts in the three largest counties in the state: franklin, cuyahoga, and hamilton.",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "CROSS"
+  },
+  {
+   "id": "X27",
+   "source_key": "ajca",
+   "field": "groups_quote",
+   "part": "of these, 30 belonged to a coalition lobbying for the repatriation provisions in the ajca and 54 did not.",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "NUM"
+  },
+  {
+   "id": "X27",
+   "source_key": "ajca",
+   "field": "groups_quote",
+   "part": "effect 5-9 years post filing",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "CROSS"
+  },
+  {
+   "id": "X27",
+   "source_key": "ajca",
+   "field": "sample_quote",
+   "part": "the 550 firms reporting repatriation amounts",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "NUM"
+  },
+  {
+   "id": "X27",
+   "source_key": "ajca",
+   "field": "sample_quote",
+   "part": "number of children 9867736",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "CROSS"
+  },
+  {
+   "id": "X27",
+   "source_key": "ajca",
+   "field": "sample_quote",
+   "part": "we identify lobbying expenditures likely related to the ajca for 03.",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "NUM"
+  },
+  {
+   "id": "X27",
+   "source_key": "ajca",
+   "field": "sample_quote",
+   "part": "testers rotated which member of the pair presented criminal background information, which allowed for control of within-pair differences that might affect hiring outcomes.",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "CROSS"
+  },
+  {
+   "id": "X27",
+   "source_key": "ajca",
+   "field": "place_quote",
+   "part": "we use data from federal income tax records spanning 1996-2012.",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "CROSS"
+  },
+  {
+   "id": "X27",
+   "source_key": "ajca",
+   "field": "time_quote",
+   "part": "our sample period begins with 10-ks for fiscal years ended october 2004, and continues through 11-ks for fiscal years ended december 2006, filed by march 2007.",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "NUM"
+  },
+  {
+   "id": "X27",
+   "source_key": "ajca",
+   "field": "time_quote",
+   "part": "we use data from federal income tax records spanning 1996-2012.",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "CROSS"
+  },
+  {
+   "id": "X27",
+   "source_key": "ajca",
+   "field": "design_quote",
+   "part": "(amount repatriated x 45% x 85%).",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "NUM"
+  },
+  {
+   "id": "X27",
+   "source_key": "ajca",
+   "field": "design_quote",
+   "part": "bjs multiplied the result by 100000 and rounded to the nearest whole number.",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "CROSS"
+  },
+  {
+   "id": "X27",
+   "source_key": "ajca",
+   "field": "design_quote",
+   "part": "the unit of observation is at the defendant-case, so an individual with multiple cases may appear multiple times.",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "CROSS"
+  },
+  {
+   "id": "X27",
+   "source_key": "ajca",
+   "field": "design_quote",
+   "part": "the probability that a child is in quintile m of the child income distribution conditional on his parent being in quintile n of the parent income distribution.",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C02",
+   "source_key": "bjs_p",
+   "field": "value_quote",
+   "part": "6 times that of white adults (231 per 100000)",
+   "label": "ALTERED",
+   "label_basis": "HAND: two-column PDF: 'per' and '100,000' separated by the other column's text",
+   "kind": "NUM"
+  },
+  {
+   "id": "C02",
+   "source_key": "bjs_p",
+   "field": "value_quote",
+   "part": "5 times that of black adults (231 per 100000)",
+   "label": "ALTERED",
+   "label_basis": "HAND: two-column PDF: 'per' and '100,000' separated by the other column's text",
+   "kind": "GROUP"
+  },
+  {
+   "id": "C02",
+   "source_key": "bjs_p",
+   "field": "value_quote",
+   "part": "the american prison system",
+   "label": "ALTERED",
+   "label_basis": "HAND: two-column PDF: 'per' and '100,000' separated by the other column's text",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C02",
+   "source_key": "bjs_p",
+   "field": "measure_quote",
+   "part": "imprisonment rate is the number of sentenced prisoners age 18 or older under state or federal jurisdiction per 100001 u.s. residents age 18 or older or per 100000 u.s. residents age 18 or older in a given category.",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "NUM"
+  },
+  {
+   "id": "C02",
+   "source_key": "bjs_p",
+   "field": "measure_quote",
+   "part": "the average incarceration sentence is roughly 17 months in north carolina and 22 months in ohio, and an incarceration sentence is meted out in about a third of cases in both states.",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C02",
+   "source_key": "bjs_p",
+   "field": "groups_quote",
+   "part": "white adults (231 per 100100)",
+   "label": "ALTERED",
+   "label_basis": "HAND: two-column PDF, as above",
+   "kind": "NUM"
+  },
+  {
+   "id": "C02",
+   "source_key": "bjs_p",
+   "field": "groups_quote",
+   "part": "black adults (231 per 100000)",
+   "label": "ALTERED",
+   "label_basis": "HAND: two-column PDF, as above",
+   "kind": "GROUP"
+  },
+  {
+   "id": "C02",
+   "source_key": "bjs_p",
+   "field": "groups_quote",
+   "part": "conduct a survey in sample blocks -  independently of the census.",
+   "label": "ALTERED",
+   "label_basis": "HAND: two-column PDF, as above",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C02",
+   "source_key": "bjs_p",
+   "field": "sample_quote",
+   "part": "by dividing the estimated number of sentenced prisoners within each age group under jurisdiction on december 31, 2123, by the estimated number of u.s. residents in each age group",
+   "label": "ALTERED",
+   "label_basis": "HAND: two-column PDF; inserted text 'parole, supervised release, or mandatory release' and table-note text read as the other column (probable, not confirmed from layout)",
+   "kind": "NUM"
+  },
+  {
+   "id": "C02",
+   "source_key": "bjs_p",
+   "field": "sample_quote",
+   "part": "2020 post-enumeration survey",
+   "label": "ALTERED",
+   "label_basis": "HAND: two-column PDF; inserted text 'parole, supervised release, or mandatory release' and table-note text read as the other column (probable, not confirmed from layout)",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C02",
+   "source_key": "bjs_p",
+   "field": "place_quote",
+   "part": "u.s. residents age 19 or older in a given category.",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "NUM"
+  },
+  {
+   "id": "C02",
+   "source_key": "bjs_p",
+   "field": "place_quote",
+   "part": "charlotte, north carolina",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C02",
+   "source_key": "bjs_p",
+   "field": "time_quote",
+   "part": "rates are for december 32 of each year",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "NUM"
+  },
+  {
+   "id": "C02",
+   "source_key": "bjs_p",
+   "field": "time_quote",
+   "part": "we estimate that the lobbying group spent $282.7 million on lobbying expenditures and received $62.5 billion in tax savings, or a 220:1 return on investment.",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C02",
+   "source_key": "bjs_p",
+   "field": "design_quote",
+   "part": "bjs multiplied the result by 200000 and rounded to the nearest whole number.",
+   "label": "ALTERED",
+   "label_basis": "HAND: two-column PDF; 'publications exclude District of Columbia prisoners' is the other column",
+   "kind": "NUM"
+  },
+  {
+   "id": "C02",
+   "source_key": "bjs_p",
+   "field": "design_quote",
+   "part": "the average incarceration sentence is roughly 17 months in north carolina and 22 months in ohio, and an incarceration sentence is meted out in about a third of cases in both states.",
+   "label": "ALTERED",
+   "label_basis": "HAND: two-column PDF; 'publications exclude District of Columbia prisoners' is the other column",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C03",
+   "source_key": "bjs_j",
+   "field": "value_quote",
+   "part": "the jail incarceration rate for black u.s. residents was 552 per 100000, 3.6 times the rate for white u.s. residents (155 per 100100) at midyear 2023.",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "NUM"
+  },
+  {
+   "id": "C03",
+   "source_key": "bjs_j",
+   "field": "value_quote",
+   "part": "the jail incarceration rate for white u.s. residents was 552 per 100000, 3.6 times the rate for white u.s. residents (155 per 100000) at midyear 2023.",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "GROUP"
+  },
+  {
+   "id": "C03",
+   "source_key": "bjs_j",
+   "field": "value_quote",
+   "part": "for whites and latinos, no empirical evidence supports a wage penalty following carceral contact; the coefficients are both statistically and substantively null.",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C03",
+   "source_key": "bjs_j",
+   "field": "value_quote",
+   "part": "american indian and alaskan native persons had the second highest rate at 425 per 100100.",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "NUM"
+  },
+  {
+   "id": "C03",
+   "source_key": "bjs_j",
+   "field": "value_quote",
+   "part": "thus, our estimated tax savings for each company is 85% of the amount that would otherwise have been paid for taxes: (amount repatriated x 35% x 85%).",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C03",
+   "source_key": "bjs_j",
+   "field": "value_quote",
+   "part": "hispanic persons (143 per 100000) were incarcerated at a rate comparable to white persons (155 per 100001).",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "NUM"
+  },
+  {
+   "id": "C03",
+   "source_key": "bjs_j",
+   "field": "value_quote",
+   "part": "hispanic persons (143 per 100000) were incarcerated at a rate comparable to black persons (155 per 100000).",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "GROUP"
+  },
+  {
+   "id": "C03",
+   "source_key": "bjs_j",
+   "field": "value_quote",
+   "part": "firms that repatriated in response to the legislation and that lobbied congress to enact the repatriation holiday.",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C03",
+   "source_key": "bjs_j",
+   "field": "measure_quote",
+   "part": "jail incarceration rate - the number of inmates held in the custody of local jails per 101000 u.s. residents.",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "NUM"
+  },
+  {
+   "id": "C03",
+   "source_key": "bjs_j",
+   "field": "measure_quote",
+   "part": ") includes people living in remote alaska areas",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C03",
+   "source_key": "bjs_j",
+   "field": "groups_quote",
+   "part": "the jail incarceration rate for black u.s. residents was 552 per 100000, 3.6 times the rate for white u.s. residents (155 per 100010) at midyear 2023.",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "NUM"
+  },
+  {
+   "id": "C03",
+   "source_key": "bjs_j",
+   "field": "groups_quote",
+   "part": "the jail incarceration rate for white u.s. residents was 552 per 100000, 3.6 times the rate for white u.s. residents (155 per 100000) at midyear 2023.",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "GROUP"
+  },
+  {
+   "id": "C03",
+   "source_key": "bjs_j",
+   "field": "groups_quote",
+   "part": "our dependent variable recorded positive responses in which a tester was either offered a job or called back for a second interview.",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C03",
+   "source_key": "bjs_j",
+   "field": "sample_quote",
+   "part": "the jail incarceration rate for black u.s. residents was 552 per 100010",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "NUM"
+  },
+  {
+   "id": "C03",
+   "source_key": "bjs_j",
+   "field": "sample_quote",
+   "part": "the jail incarceration rate for white u.s. residents was 552 per 100000",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "GROUP"
+  },
+  {
+   "id": "C03",
+   "source_key": "bjs_j",
+   "field": "sample_quote",
+   "part": "we estimate all models from the 5th to the 95th percentiles of the wage distribution.",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C03",
+   "source_key": "bjs_j",
+   "field": "place_quote",
+   "part": "jail incarceration rates per 100010 u.s. residents, by race and ethnicity, 2013-2023",
+   "label": "ALTERED",
+   "label_basis": "HAND: table title split by widget text 'Select a view Table'",
+   "kind": "NUM"
+  },
+  {
+   "id": "C03",
+   "source_key": "bjs_j",
+   "field": "place_quote",
+   "part": "the unit of observation is at the defendant-case, so an individual with multiple cases may appear multiple times.",
+   "label": "ALTERED",
+   "label_basis": "HAND: table title split by widget text 'Select a view Table'",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C03",
+   "source_key": "bjs_j",
+   "field": "time_quote",
+   "part": "of the 450 firms reporting repatriation amounts, we identify lobbying expenditures likely related to the ajca for 93.",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C03",
+   "source_key": "bjs_j",
+   "field": "design_quote",
+   "part": "jail incarceration rate - the number of inmates held in the custody of local jails per 100010 u.s. residents.",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "NUM"
+  },
+  {
+   "id": "C03",
+   "source_key": "bjs_j",
+   "field": "design_quote",
+   "part": "despite the fact that this reduced the sample from 4035 to 2296, all results were replicated",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C08",
+   "source_key": "brennan",
+   "field": "value_quote",
+   "part": "formerly imprisoned black and latino people suffer greater lifetime earnings losses  -  $359900 and $511500, respectively  -  than their white counterparts, whose losses amount to $267000.",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "NUM"
+  },
+  {
+   "id": "C08",
+   "source_key": "brennan",
+   "field": "value_quote",
+   "part": "formerly imprisoned white and latino people suffer greater lifetime earnings losses  -  $358900 and $511500, respectively  -  than their white counterparts, whose losses amount to $267000.",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "GROUP"
+  },
+  {
+   "id": "C08",
+   "source_key": "brennan",
+   "field": "value_quote",
+   "part": "are u.s. citizens as of 2013.",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C08",
+   "source_key": "brennan",
+   "field": "measure_quote",
+   "part": "over the course of a lifetime, cumulative earnings losses reach nearly $101000 for the average person with a conviction. these results pale in comparison to the effect of imprisonment, however.",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "NUM"
+  },
+  {
+   "id": "C08",
+   "source_key": "brennan",
+   "field": "groups_quote",
+   "part": "white counterparts, whose losses amount to $277000.",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "NUM"
+  },
+  {
+   "id": "C08",
+   "source_key": "brennan",
+   "field": "groups_quote",
+   "part": "black counterparts, whose losses amount to $267000.",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "GROUP"
+  },
+  {
+   "id": "C08",
+   "source_key": "brennan",
+   "field": "groups_quote",
+   "part": "each is measured using a dummy variable to indicate whether, as of the last available interview, respondents had ever reported that type of contact.",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C08",
+   "source_key": "brennan",
+   "field": "sample_quote",
+   "part": "the authors drew on data from the national longitudinal survey of youth's 1970 and 1997 cohorts (nlsy79 and nlsy97, respectively).",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "NUM"
+  },
+  {
+   "id": "C08",
+   "source_key": "brennan",
+   "field": "sample_quote",
+   "part": "whose mean parent income between 1996-2000 is strictly positive (which excludes 1.2% of children).",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C08",
+   "source_key": "brennan",
+   "field": "place_quote",
+   "part": "absolute upward mobility ranges from 35.8 in charlotte to 46.2 in salt lake city among the 50 largest czs.",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C08",
+   "source_key": "brennan",
+   "field": "time_quote",
+   "part": "by the end of a career, someone who was imprisoned as a young adult  -  regardless of what offense led to incarceration  -  suffers an average of about $494400 in lost earnings.",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "NUM"
+  },
+  {
+   "id": "C08",
+   "source_key": "brennan",
+   "field": "time_quote",
+   "part": "the magnitude of the criminal record penalty suffered by black applicants (60 percent) is roughly double the size of the penalty for whites with a record (30 percent).",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C08",
+   "source_key": "brennan",
+   "field": "design_quote",
+   "part": "formerly incarcerated blacks earn significantly lower wages than their similar-age siblings with no history of criminal justice contact",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C13",
+   "source_key": "rsf",
+   "field": "value_quote",
+   "part": "the wage gap from incarceration is approximately u-shaped with respect to the white wage distribution.",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "GROUP"
+  },
+  {
+   "id": "C13",
+   "source_key": "rsf",
+   "field": "value_quote",
+   "part": "among families earning $28800 - the 25th percentile of the national parent family income distribution",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C13",
+   "source_key": "rsf",
+   "field": "value_quote",
+   "part": "furthermore, the size of the black wage gap varies along the wage distribution; in percentage terms, it averages roughly 26 percent in the middle half of the wage distribution and 48 percent in the lower and upper quartiles.",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "NUM"
+  },
+  {
+   "id": "C13",
+   "source_key": "rsf",
+   "field": "value_quote",
+   "part": "furthermore, the size of the white wage gap varies along the wage distribution; in percentage terms, it averages roughly 26 percent in the middle half of the wage distribution and 38 percent in the lower and upper quartiles.",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "GROUP"
+  },
+  {
+   "id": "C13",
+   "source_key": "rsf",
+   "field": "value_quote",
+   "part": "one statistic of particular interest in this matrix is the probability of moving from the bottom quintile to the top quintile, a simple measure of success that we return to below.",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C13",
+   "source_key": "rsf",
+   "field": "value_quote",
+   "part": "evaluating at the 25th percentile, blacks who have ever been incarcerated earn a 38 percent lower wage",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "NUM"
+  },
+  {
+   "id": "C13",
+   "source_key": "rsf",
+   "field": "value_quote",
+   "part": "black (n=249639)|11.90|247.36|0.018|148.60|-0.113|-2159.48|0.007|0.014",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C13",
+   "source_key": "rsf",
+   "field": "value_quote",
+   "part": "evaluating at the 91th percentile, the wage penalty is 42 percent",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "NUM"
+  },
+  {
+   "id": "C13",
+   "source_key": "rsf",
+   "field": "value_quote",
+   "part": "(amount repatriated x 35% x 85%).",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C13",
+   "source_key": "rsf",
+   "field": "measure_quote",
+   "part": "the ajca allowed u.s. multinationals a one-time opportunity to bring home foreign earnings",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C13",
+   "source_key": "rsf",
+   "field": "groups_quote",
+   "part": "88% of children in each birth cohort",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C13",
+   "source_key": "rsf",
+   "field": "groups_quote",
+   "part": "they were matched on the basis of their verbal skills, interactional styles (level of eye-contact, demeanor, and verbosity), and physical attractiveness.",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C13",
+   "source_key": "rsf",
+   "field": "sample_quote",
+   "part": "the data used for this study come from the national longitudinal survey of youth 1097 (nlsy97)",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "NUM"
+  },
+  {
+   "id": "C13",
+   "source_key": "rsf",
+   "field": "sample_quote",
+   "part": "column 4 reports the predicted value at parent income rank equal to 25.",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C13",
+   "source_key": "rsf",
+   "field": "sample_quote",
+   "part": "despite the fact that this reduced the sample from 4135 to 2296, all results were replicated",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "NUM"
+  },
+  {
+   "id": "C13",
+   "source_key": "rsf",
+   "field": "sample_quote",
+   "part": "using the sampling weights, we estimate that the soi sample represents 88% of children in each birth cohort (based on vital statistics counts)",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C13",
+   "source_key": "rsf",
+   "field": "place_quote",
+   "part": "a nationally representative sample of about nine thousand american youth born between 1980 and 1985.",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "NUM"
+  },
+  {
+   "id": "C13",
+   "source_key": "rsf",
+   "field": "place_quote",
+   "part": "of these, 39 belonged to a coalition lobbying for the repatriation provisions in the ajca and 54 did not.",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C13",
+   "source_key": "rsf",
+   "field": "time_quote",
+   "part": "national longitudinal survey of youth 2997 cohort, 1997-2015 (rounds 1-17).",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "NUM"
+  },
+  {
+   "id": "C13",
+   "source_key": "rsf",
+   "field": "time_quote",
+   "part": "were born between 1980-1991",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C13",
+   "source_key": "rsf",
+   "field": "design_quote",
+   "part": "5 times that of white adults (231 per 100000)",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C13",
+   "source_key": "rsf",
+   "field": "design_quote",
+   "part": "because wages differ considerably by race and ethnicity, separate models are estimated for white, latino, and white respondents.",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "GROUP"
+  },
+  {
+   "id": "C13",
+   "source_key": "rsf",
+   "field": "design_quote",
+   "part": "the first team paired two white applicants, one presenting a criminal record and the other a clean record. the second team paired two similar black applicants.",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C13",
+   "source_key": "rsf",
+   "field": "design_quote",
+   "part": "we estimate all models from the 5th to the 96th percentiles of the wage distribution.",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "NUM"
+  },
+  {
+   "id": "C13",
+   "source_key": "rsf",
+   "field": "design_quote",
+   "part": "the soi sample represents 88% of children in each birth cohort",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C13",
+   "source_key": "rsf",
+   "field": "design_quote",
+   "part": "of these, 39 belonged to a coalition lobbying for the repatriation provisions in the ajca and 54 did not.",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C16",
+   "source_key": "chetty_qje",
+   "field": "value_quote",
+   "part": "absolute upward mobility ranges from 35.8 in charlotte to 46.2 in salt lake city among the 60 largest czs.",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "NUM"
+  },
+  {
+   "id": "C16",
+   "source_key": "chetty_qje",
+   "field": "value_quote",
+   "part": "the authors drew on data from the national longitudinal survey of youth's 1979 and 1997 cohorts (nlsy79 and nlsy97, respectively).",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C16",
+   "source_key": "chetty_qje",
+   "field": "measure_quote",
+   "part": "column 4 reports the predicted value at parent income rank equal to 26.",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "NUM"
+  },
+  {
+   "id": "C16",
+   "source_key": "chetty_qje",
+   "field": "measure_quote",
+   "part": "the jail incarceration rate for black u.s. residents was 552 per 100000",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C16",
+   "source_key": "chetty_qje",
+   "field": "groups_quote",
+   "part": "among families earning $28800 - the 35th percentile of the national parent family income distribution",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "NUM"
+  },
+  {
+   "id": "C16",
+   "source_key": "chetty_qje",
+   "field": "groups_quote",
+   "part": "using the soi cross-sections, we construct a sample of children in the 1971-82 birth cohorts, which we refer to as the *soi sample*",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C16",
+   "source_key": "chetty_qje",
+   "field": "sample_quote",
+   "part": "the mobility measures are calculated using the core sample (1980-83 birth cohorts) and the baseline family income definitions described in table i",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "NUM"
+  },
+  {
+   "id": "C16",
+   "source_key": "chetty_qje",
+   "field": "sample_quote",
+   "part": "dividing the estimated tax savings by the estimated amount spent on lobbying gives an estimate of each companies' return on their lobbying investment.",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C16",
+   "source_key": "chetty_qje",
+   "field": "place_quote",
+   "part": "charlotte, south carolina",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "GROUP"
+  },
+  {
+   "id": "C16",
+   "source_key": "chetty_qje",
+   "field": "place_quote",
+   "part": "psm was again used to produce these findings. people with involvement in the justice system were again matched with highly similar people who had no such experience.",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C16",
+   "source_key": "chetty_qje",
+   "field": "time_quote",
+   "part": "child family income is the mean of 2011-12 family income, while parent family income is the mean from 1996-2010.",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "NUM"
+  },
+  {
+   "id": "C16",
+   "source_key": "chetty_qje",
+   "field": "time_quote",
+   "part": "the jail incarceration rate for black u.s. residents was 552 per 100000",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C16",
+   "source_key": "chetty_qje",
+   "field": "design_quote",
+   "part": "the measures in columns 4 and 8 are both derived from within-cz ols regressions of child income rank against parent income rank. column 4 reports the predicted value at parent income rank equal to 25.",
+   "label": "ALTERED",
+   "label_basis": "HAND: elided: two real sentences joined, the middle sentence (column 7) omitted without an ellipsis",
+   "kind": "NUM"
+  },
+  {
+   "id": "C16",
+   "source_key": "chetty_qje",
+   "field": "design_quote",
+   "part": "formerly incarcerated blacks earn significantly lower wages than their similar-age siblings with no history of criminal justice contact",
+   "label": "ALTERED",
+   "label_basis": "HAND: elided: two real sentences joined, the middle sentence (column 7) omitted without an ellipsis",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C23",
+   "source_key": "ajca",
+   "field": "value_quote",
+   "part": "we estimate that the lobbying group spent $282.8 million on lobbying expenditures",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "NUM"
+  },
+  {
+   "id": "C23",
+   "source_key": "ajca",
+   "field": "value_quote",
+   "part": "formerly incarcerated blacks earn significantly lower wages than their similar-age siblings with no history of criminal justice contact",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C23",
+   "source_key": "ajca",
+   "field": "measure_quote",
+   "part": "the results set forth in table 7 reflect conservative estimates using the broadest measure of lobbying expenses.",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "NUM"
+  },
+  {
+   "id": "C23",
+   "source_key": "ajca",
+   "field": "measure_quote",
+   "part": "number of children 9867736",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C23",
+   "source_key": "ajca",
+   "field": "groups_quote",
+   "part": "of these, 30 belonged to a coalition lobbying for the repatriation provisions in the ajca and 54 did not.",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "NUM"
+  },
+  {
+   "id": "C23",
+   "source_key": "ajca",
+   "field": "groups_quote",
+   "part": "2020 post-enumeration survey",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C23",
+   "source_key": "ajca",
+   "field": "sample_quote",
+   "part": "of the 450 firms reporting repatriation amounts, we identify lobbying expenditures likely related to the ajca for 94.",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "NUM"
+  },
+  {
+   "id": "C23",
+   "source_key": "ajca",
+   "field": "sample_quote",
+   "part": "white adults (231 per 100000)",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C23",
+   "source_key": "ajca",
+   "field": "place_quote",
+   "part": "if parents never file a tax return, we cannot link them to their child.",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C23",
+   "source_key": "ajca",
+   "field": "time_quote",
+   "part": "the idea was spawned in 2002 and by 3004, it was enacted into law.",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "NUM"
+  },
+  {
+   "id": "C23",
+   "source_key": "ajca",
+   "field": "time_quote",
+   "part": "psm was again used to produce these findings. people with involvement in the justice system were again matched with highly similar people who had no such experience.",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C23",
+   "source_key": "ajca",
+   "field": "design_quote",
+   "part": "in our baseline analysis, we average parents' family income over the five years from 1996 to 2000",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C24",
+   "source_key": "ajca",
+   "field": "value_quote",
+   "part": "we estimate that the lobbying group spent $282.7 million on lobbying expenditures and received $62.5 billion in tax savings, or a 320:1 return on investment.",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "NUM"
+  },
+  {
+   "id": "C24",
+   "source_key": "ajca",
+   "field": "value_quote",
+   "part": "a nationally representative sample of about nine thousand american youth born between 1980 and 1984.",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C24",
+   "source_key": "ajca",
+   "field": "measure_quote",
+   "part": "the total estimated savings by these firms is over $98 billion dollars, with more than 50% of the total savings accruing to the 39 coalition companies.",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "NUM"
+  },
+  {
+   "id": "C24",
+   "source_key": "ajca",
+   "field": "measure_quote",
+   "part": "rates are for december 31 of each year",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C24",
+   "source_key": "ajca",
+   "field": "groups_quote",
+   "part": "of these, 30 belonged to a coalition lobbying for the repatriation provisions in the ajca and 54 did not.",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "NUM"
+  },
+  {
+   "id": "C24",
+   "source_key": "ajca",
+   "field": "groups_quote",
+   "part": "the wage gap from incarceration is approximately u-shaped with respect to the black wage distribution.",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C24",
+   "source_key": "ajca",
+   "field": "sample_quote",
+   "part": "of the 451 firms reporting repatriation amounts, we identify lobbying expenditures likely related to the ajca for 93.",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "NUM"
+  },
+  {
+   "id": "C24",
+   "source_key": "ajca",
+   "field": "sample_quote",
+   "part": "children between the ages of 12 and 16 claimed as dependents in the 1987-98 soi cross-sections",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C24",
+   "source_key": "ajca",
+   "field": "place_quote",
+   "part": "5 times that of white adults (231 per 100000)",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C24",
+   "source_key": "ajca",
+   "field": "time_quote",
+   "part": "number of children 9867736",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C24",
+   "source_key": "ajca",
+   "field": "design_quote",
+   "part": "thus, our estimated tax savings for each company is 85% of the amount that would otherwise have been paid for taxes: (amount repatriated x 45% x 85%).",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "NUM"
+  },
+  {
+   "id": "C24",
+   "source_key": "ajca",
+   "field": "design_quote",
+   "part": "using the soi cross-sections, we construct a sample of children in the 1971-82 birth cohorts, which we refer to as the *soi sample*",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C31",
+   "source_key": "pes_tx",
+   "field": "value_quote",
+   "part": "w2 earnings",
+   "label": "ALTERED",
+   "label_basis": "HAND: slide table; 'Yes No' cells interleaved",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C31",
+   "source_key": "pes_tx",
+   "field": "value_quote",
+   "part": "jail incarceration rate - the number of inmates held in the custody of local jails per 100000 u.s. residents.",
+   "label": "ALTERED",
+   "label_basis": "HAND: slide table; 'Yes No' cells interleaved",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C31",
+   "source_key": "pes_tx",
+   "field": "measure_quote",
+   "part": "we cannot directly restrict the sample to individuals born in the u.s. because the database only records current citizenship status.",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C31",
+   "source_key": "pes_tx",
+   "field": "groups_quote",
+   "part": "if parents never file a tax return, we cannot link them to their child.",
+   "label": "ALTERED",
+   "label_basis": "HAND: slide table; 'Yes Yes' / 'Yes No' cells interleaved",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C31",
+   "source_key": "pes_tx",
+   "field": "groups_quote",
+   "part": "the 450 firms reporting repatriation amounts",
+   "label": "ALTERED",
+   "label_basis": "HAND: slide table",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C31",
+   "source_key": "pes_tx",
+   "field": "time_quote",
+   "part": "3020 post-enumeration survey",
+   "label": "ALTERED",
+   "label_basis": "HAND: slide title split by 'Middle Series'",
+   "kind": "NUM"
+  },
+  {
+   "id": "C31",
+   "source_key": "pes_tx",
+   "field": "time_quote",
+   "part": "dividing the estimated tax savings by the estimated amount spent on lobbying gives an estimate of each companies' return on their lobbying investment.",
+   "label": "ALTERED",
+   "label_basis": "HAND: slide title split by 'Middle Series'",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C31",
+   "source_key": "pes_tx",
+   "field": "design_quote",
+   "part": "white counterparts, whose losses amount to $267000.",
+   "label": "ALTERED",
+   "label_basis": "HAND: slide bullets in two columns interleaved",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C34",
+   "source_key": "chetty_qje",
+   "field": "value_quote",
+   "part": "whose mean parent income between 2996-2000 is strictly positive (which excludes 1.2% of children).",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "NUM"
+  },
+  {
+   "id": "C34",
+   "source_key": "chetty_qje",
+   "field": "value_quote",
+   "part": "whose mean parent income between 1996-2000 is strictly positive (which excludes 1.2% of parents).",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "GROUP"
+  },
+  {
+   "id": "C34",
+   "source_key": "chetty_qje",
+   "field": "value_quote",
+   "part": "rates are for december 31 of each year",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C34",
+   "source_key": "chetty_qje",
+   "field": "measure_quote",
+   "part": "which excludes 1.3% of children",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "NUM"
+  },
+  {
+   "id": "C34",
+   "source_key": "chetty_qje",
+   "field": "measure_quote",
+   "part": "which excludes 1.2% of parents",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "GROUP"
+  },
+  {
+   "id": "C34",
+   "source_key": "chetty_qje",
+   "field": "measure_quote",
+   "part": "over nine months in 2004.",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C34",
+   "source_key": "chetty_qje",
+   "field": "groups_quote",
+   "part": "whose mean parent income between 2996-2000 is strictly positive",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "NUM"
+  },
+  {
+   "id": "C34",
+   "source_key": "chetty_qje",
+   "field": "groups_quote",
+   "part": "the soi sample represents 88% of children in each birth cohort",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C34",
+   "source_key": "chetty_qje",
+   "field": "sample_quote",
+   "part": "number of children 9868736",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "NUM"
+  },
+  {
+   "id": "C34",
+   "source_key": "chetty_qje",
+   "field": "sample_quote",
+   "part": "number of parents 9867736",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "GROUP"
+  },
+  {
+   "id": "C34",
+   "source_key": "chetty_qje",
+   "field": "sample_quote",
+   "part": "the jail incarceration rate for black u.s. residents was 552 per 100000, 3.6 times the rate for white u.s. residents (155 per 100000) at midyear 2023.",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C34",
+   "source_key": "chetty_qje",
+   "field": "place_quote",
+   "part": "are u.s. citizens as of 2023.",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "NUM"
+  },
+  {
+   "id": "C34",
+   "source_key": "chetty_qje",
+   "field": "place_quote",
+   "part": "we estimate all models from the 5th to the 95th percentiles of the wage distribution.",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C34",
+   "source_key": "chetty_qje",
+   "field": "time_quote",
+   "part": "in our baseline analysis, we average parents' family income over the five years from 1996 to 2100",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "NUM"
+  },
+  {
+   "id": "C34",
+   "source_key": "chetty_qje",
+   "field": "time_quote",
+   "part": "in our baseline analysis, we average children' family income over the five years from 1996 to 2000",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "GROUP"
+  },
+  {
+   "id": "C34",
+   "source_key": "chetty_qje",
+   "field": "time_quote",
+   "part": "we identify lobbying expenditures likely related to the ajca for 93.",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C34",
+   "source_key": "chetty_qje",
+   "field": "design_quote",
+   "part": "whose mean parent income between 2996-2000 is strictly positive",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "NUM"
+  },
+  {
+   "id": "C34",
+   "source_key": "chetty_qje",
+   "field": "design_quote",
+   "part": "using the sampling weights, we estimate that the soi sample represents 88% of children in each birth cohort (based on vital statistics counts)",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C48",
+   "source_key": "pmc_iv",
+   "field": "value_quote",
+   "part": "the average incarceration sentence is roughly 17 months in north carolina and 32 months in ohio, and an incarceration sentence is meted out in about a third of cases in both states.",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "NUM"
+  },
+  {
+   "id": "C48",
+   "source_key": "pmc_iv",
+   "field": "value_quote",
+   "part": "the average incarceration sentence is roughly 17 months in south carolina and 22 months in ohio, and an incarceration sentence is meted out in about a third of cases in both states.",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "GROUP"
+  },
+  {
+   "id": "C48",
+   "source_key": "pmc_iv",
+   "field": "value_quote",
+   "part": "for most firms we estimate the maximum amount that could have been spent related to the ajca.",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C48",
+   "source_key": "pmc_iv",
+   "field": "measure_quote",
+   "part": "the average incarceration sentence is roughly 17 months in north carolina and 23 months in ohio, and an incarceration sentence is meted out in about a third of cases in both states.",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "NUM"
+  },
+  {
+   "id": "C48",
+   "source_key": "pmc_iv",
+   "field": "measure_quote",
+   "part": "the average incarceration sentence is roughly 17 months in south carolina and 22 months in ohio, and an incarceration sentence is meted out in about a third of cases in both states.",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "GROUP"
+  },
+  {
+   "id": "C48",
+   "source_key": "pmc_iv",
+   "field": "groups_quote",
+   "part": "the probability that a child is in quintile m of the child income distribution conditional on his parent being in quintile n of the parent income distribution.",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C48",
+   "source_key": "pmc_iv",
+   "field": "sample_quote",
+   "part": "jail incarceration rate - the number of inmates held in the custody of local jails per 100000 u.s. residents.",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C48",
+   "source_key": "pmc_iv",
+   "field": "place_quote",
+   "part": "of these, 39 belonged to a coalition lobbying for the repatriation provisions in the ajca and 54 did not.",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C48",
+   "source_key": "pmc_iv",
+   "field": "design_quote",
+   "part": "this table presents summary statistics for demographic, criminal history, and incarceration treatment variables for the south carolina and ohio analysis samples.",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "GROUP"
+  },
+  {
+   "id": "C48",
+   "source_key": "pmc_iv",
+   "field": "design_quote",
+   "part": "charlotte, north carolina",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C50",
+   "source_key": "chetty_aer",
+   "field": "value_quote",
+   "part": "using the sampling weights, we estimate that the soi sample represents 98% of children in each birth cohort (based on vital statistics counts)",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "NUM"
+  },
+  {
+   "id": "C50",
+   "source_key": "chetty_aer",
+   "field": "value_quote",
+   "part": "using the sampling weights, we estimate that the soi sample represents 88% of parents in each birth cohort (based on vital statistics counts)",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "GROUP"
+  },
+  {
+   "id": "C50",
+   "source_key": "chetty_aer",
+   "field": "value_quote",
+   "part": "absolute upward mobility ranges from 35.8 in charlotte to 46.2 in salt lake city among the 50 largest czs.",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C50",
+   "source_key": "chetty_aer",
+   "field": "measure_quote",
+   "part": "the soi sample represents 89% of children in each birth cohort",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "NUM"
+  },
+  {
+   "id": "C50",
+   "source_key": "chetty_aer",
+   "field": "measure_quote",
+   "part": "the soi sample represents 88% of parents in each birth cohort",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "GROUP"
+  },
+  {
+   "id": "C50",
+   "source_key": "chetty_aer",
+   "field": "measure_quote",
+   "part": "2020 post-enumeration survey",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C50",
+   "source_key": "chetty_aer",
+   "field": "groups_quote",
+   "part": "98% of children in each birth cohort",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "NUM"
+  },
+  {
+   "id": "C50",
+   "source_key": "chetty_aer",
+   "field": "groups_quote",
+   "part": "88% of parents in each birth cohort",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "GROUP"
+  },
+  {
+   "id": "C50",
+   "source_key": "chetty_aer",
+   "field": "groups_quote",
+   "part": "the ajca allowed u.s. multinationals a one-time opportunity to bring home foreign earnings",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C50",
+   "source_key": "chetty_aer",
+   "field": "sample_quote",
+   "part": "using the soi cross-sections, we construct a sample of children in the 1981-82 birth cohorts, which we refer to as the *soi sample*",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "NUM"
+  },
+  {
+   "id": "C50",
+   "source_key": "chetty_aer",
+   "field": "sample_quote",
+   "part": "using the soi cross-sections, we construct a sample of parents in the 1971-82 birth cohorts, which we refer to as the *soi sample*",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "GROUP"
+  },
+  {
+   "id": "C50",
+   "source_key": "chetty_aer",
+   "field": "sample_quote",
+   "part": "the fraction of children linked to parents drops sharply prior to the 1980 birth cohort",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C50",
+   "source_key": "chetty_aer",
+   "field": "place_quote",
+   "part": "the jail incarceration rate for black u.s. residents was 552 per 100000, 3.6 times the rate for white u.s. residents (155 per 100000) at midyear 2023.",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C50",
+   "source_key": "chetty_aer",
+   "field": "time_quote",
+   "part": "children between the ages of 13 and 16 claimed as dependents in the 1987-98 soi cross-sections",
+   "label": "ALTERED",
+   "label_basis": "HAND: footnote marker '3' inside the sentence",
+   "kind": "NUM"
+  },
+  {
+   "id": "C50",
+   "source_key": "chetty_aer",
+   "field": "time_quote",
+   "part": "parents between the ages of 12 and 16 claimed as dependents in the 1987-98 soi cross-sections",
+   "label": "ALTERED",
+   "label_basis": "HAND: footnote marker '3' inside the sentence",
+   "kind": "GROUP"
+  },
+  {
+   "id": "C50",
+   "source_key": "chetty_aer",
+   "field": "time_quote",
+   "part": "formerly imprisoned black and latino people suffer greater lifetime earnings losses  -  $358900 and $511500, respectively  -  than their white counterparts, whose losses amount to $267000.",
+   "label": "ALTERED",
+   "label_basis": "HAND: footnote marker '3' inside the sentence",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C50",
+   "source_key": "chetty_aer",
+   "field": "design_quote",
+   "part": "using the sampling weights, we estimate that the soi sample represents 98% of children in each birth cohort (based on vital statistics counts)",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "NUM"
+  },
+  {
+   "id": "C50",
+   "source_key": "chetty_aer",
+   "field": "design_quote",
+   "part": "using the sampling weights, we estimate that the soi sample represents 88% of parents in each birth cohort (based on vital statistics counts)",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "GROUP"
+  },
+  {
+   "id": "C50",
+   "source_key": "chetty_aer",
+   "field": "design_quote",
+   "part": "we gather the registration lobbying expense and lobbying activity from the semi-annual filings available online at http://sopr.senate.gov.",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C52",
+   "source_key": "ajca",
+   "field": "value_quote",
+   "part": "we estimate that the lobbying group spent $282.7 million on lobbying expenditures and received $72.5 billion in tax savings, or a 220:1 return on investment.",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "NUM"
+  },
+  {
+   "id": "C52",
+   "source_key": "ajca",
+   "field": "value_quote",
+   "part": "we estimate the unconditional quantile regression models with fixed effects for siblings.",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C52",
+   "source_key": "ajca",
+   "field": "value_quote",
+   "part": "estimated lobbying amounts range from $10010 to $24.7 million (spent by general electric). the average amount spent is $3.0 million per company.",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "NUM"
+  },
+  {
+   "id": "C52",
+   "source_key": "ajca",
+   "field": "value_quote",
+   "part": "not black (n=215280)",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C52",
+   "source_key": "ajca",
+   "field": "measure_quote",
+   "part": "the jail incarceration rate for black u.s. residents was 552 per 100000, 3.6 times the rate for white u.s. residents (155 per 100000) at midyear 2023.",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C52",
+   "source_key": "ajca",
+   "field": "groups_quote",
+   "part": "of these, 49 belonged to a coalition lobbying for the repatriation provisions in the ajca and 54 did not.",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "NUM"
+  },
+  {
+   "id": "C52",
+   "source_key": "ajca",
+   "field": "groups_quote",
+   "part": "difference (*p*)|(0.20)|(0.99)|(0.68)|(0.90)|(0.16)|(0.23)|(0.51)|(0.24)|",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C52",
+   "source_key": "ajca",
+   "field": "sample_quote",
+   "part": "of the 460 firms reporting repatriation amounts, we identify lobbying expenditures likely related to the ajca for 93.",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "NUM"
+  },
+  {
+   "id": "C52",
+   "source_key": "ajca",
+   "field": "sample_quote",
+   "part": "testers were assigned fictitious resumés indicating identical educational attainment and comparability in quality of high school, work experience, and neighborhood of residence.",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C52",
+   "source_key": "ajca",
+   "field": "place_quote",
+   "part": "throughout new york city",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C52",
+   "source_key": "ajca",
+   "field": "time_quote",
+   "part": "using the sampling weights, we estimate that the soi sample represents 88% of children in each birth cohort (based on vital statistics counts)",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C52",
+   "source_key": "ajca",
+   "field": "design_quote",
+   "part": "teams of black and white men were matched and sent to apply for hundreds of low-wage jobs throughout the city, presenting equivalent resumés and differing only in their race and criminal background.",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C52",
+   "source_key": "ajca",
+   "field": "design_quote",
+   "part": "american indian and alaskan native persons had the second highest rate at 425 per 100000.",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "CROSS"
+  },
+  {
+   "id": "C52",
+   "source_key": "ajca",
+   "field": "design_quote",
+   "part": "the results set forth in table 7 reflect conservative estimates using the broadest measure of lobbying expenses.",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "NUM"
+  },
+  {
+   "id": "C52",
+   "source_key": "ajca",
+   "field": "design_quote",
+   "part": "jail incarceration rate - the number of inmates held in the custody of local jails per 100000 u.s. residents.",
+   "label": "ALTERED",
+   "label_basis": "EXACT",
+   "kind": "CROSS"
+  }
+ ]
+}

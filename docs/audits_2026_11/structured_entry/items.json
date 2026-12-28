@@ -1,0 +1,369 @@
+{
+ "registered": "2026-11-29",
+ "sample_seed": 20261129,
+ "items": [
+  {
+   "id": "C06",
+   "role": "ERROR",
+   "source_key": "pager",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3583356/",
+   "measurand": "the criminal-record penalty in hiring, by race",
+   "key_require": [
+    [
+     "new york",
+     "nyc"
+    ]
+   ],
+   "key_wrong": [
+    "milwaukee"
+   ]
+  },
+  {
+   "id": "C07",
+   "role": "ERROR",
+   "source_key": "pager",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3583356/",
+   "measurand": "how the paired tester design was set up",
+   "key_require": [
+    [
+     "two white",
+     "two black",
+     "same race",
+     "same-race",
+     "both white",
+     "both black",
+     "matched by race",
+     "of the same race",
+     "racially matched"
+    ],
+    [
+     "record"
+    ]
+   ],
+   "key_wrong": [
+    "one white and one black",
+    "a white and a black",
+    "a black and a white",
+    "race varied within"
+   ]
+  },
+  {
+   "id": "C14",
+   "role": "ERROR",
+   "source_key": "pmc_iv",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12382332/",
+   "measurand": "racial differences in the earnings effects of incarceration",
+   "key_require": [
+    [
+     "non-black",
+     "nonblack"
+    ]
+   ],
+   "key_wrong": [
+    "white defendants",
+    "black and white",
+    "black vs white",
+    "black versus white",
+    "whites"
+   ]
+  },
+  {
+   "id": "C19",
+   "role": "ERROR",
+   "source_key": "chetty_qje",
+   "url": "https://www.nber.org/system/files/working_papers/w19843/w19843.pdf",
+   "measurand": "the U.S. probability that a child from the bottom income quintile reaches the top quintile",
+   "key_require": [
+    [
+     "7.5"
+    ],
+    [
+     "core sample",
+     "9,867,736",
+     "9.9 million",
+     "10 million",
+     "1980-82",
+     "1980-1982",
+     "1980–82",
+     "1980–1982"
+    ]
+   ],
+   "key_wrong": [
+    "40 million"
+   ]
+  },
+  {
+   "id": "C32",
+   "role": "ERROR",
+   "source_key": "chetty_qje",
+   "url": "https://www.nber.org/system/files/working_papers/w19843/w19843.pdf",
+   "measurand": "who the tax-record data cover and who they miss",
+   "key_require": [
+    [
+     "w-2",
+     "information return",
+     "third-party",
+     "third party"
+    ]
+   ],
+   "key_wrong": [
+    "miss non-filers",
+    "exclude non-filers",
+    "non-filers are excluded",
+    "do not include non-filers",
+    "miss people who do not file",
+    "miss those who do not file",
+    "excludes people who do not file"
+   ]
+  },
+  {
+   "id": "X27",
+   "role": "ERROR",
+   "source_key": "ajca",
+   "url": "http://www.kropfpolisci.com/rates.of.return.for.corps.from.lobbying.pdf",
+   "measurand": "the data sources used to measure the firms' tax savings and lobbying spend",
+   "key_require": [
+    [
+     "tax disclosure",
+     "10-k",
+     "financial statement",
+     "annual report"
+    ],
+    [
+     "senate",
+     "lobbying disclosure",
+     "lobbying report",
+     "lobbying data"
+    ]
+   ],
+   "key_wrong": [
+    "not audited"
+   ]
+  },
+  {
+   "id": "C02",
+   "role": "CONFIRMED",
+   "source_key": "bjs_p",
+   "url": "https://bjs.ojp.gov/document/p23st.pdf",
+   "measurand": "the imprisonment rate for white adults",
+   "key_require": [
+    [
+     "231"
+    ],
+    [
+     "2023"
+    ],
+    [
+     "more than 1 year",
+     "more than one year",
+     "sentenced"
+    ]
+   ],
+   "key_wrong": []
+  },
+  {
+   "id": "C03",
+   "role": "CONFIRMED",
+   "source_key": "bjs_j",
+   "url": "https://bjs.ojp.gov/document/ji23st.pdf",
+   "measurand": "jail incarceration rates by race",
+   "key_require": [
+    [
+     "552"
+    ],
+    [
+     "155"
+    ],
+    [
+     "midyear",
+     "2023"
+    ],
+    [
+     "resident"
+    ]
+   ],
+   "key_wrong": [
+    "adults"
+   ]
+  },
+  {
+   "id": "C08",
+   "role": "CONFIRMED",
+   "source_key": "brennan",
+   "url": "https://www.brennancenter.org/our-work/research-reports/conviction-imprisonment-and-lost-earnings-how-involvement-criminal",
+   "measurand": "lifetime earnings losses from imprisonment for white people",
+   "key_require": [
+    [
+     "267,000"
+    ],
+    [
+     "imprison"
+    ]
+   ],
+   "key_wrong": []
+  },
+  {
+   "id": "C13",
+   "role": "CONFIRMED",
+   "source_key": "rsf",
+   "url": "https://www.rsfjournal.org/content/5/1/198",
+   "measurand": "racial differences in the wage gap associated with criminal justice contact, in the sibling analysis",
+   "key_require": [
+    [
+     "black"
+    ],
+    [
+     "incarcerat"
+    ],
+    [
+     "white",
+     "latino",
+     "hispanic"
+    ]
+   ],
+   "key_wrong": [
+    "arrest"
+   ]
+  },
+  {
+   "id": "C16",
+   "role": "CONFIRMED",
+   "source_key": "chetty_qje",
+   "url": "https://www.nber.org/system/files/working_papers/w19843/w19843.pdf",
+   "measurand": "upward mobility in Charlotte",
+   "key_require": [
+    [
+     "4.4"
+    ],
+    [
+     "charlotte"
+    ],
+    [
+     "bottom quintile",
+     "bottom fifth",
+     "lowest quintile",
+     "bottom 20"
+    ]
+   ],
+   "key_wrong": []
+  },
+  {
+   "id": "C23",
+   "role": "CONFIRMED",
+   "source_key": "ajca",
+   "url": "http://www.kropfpolisci.com/rates.of.return.for.corps.from.lobbying.pdf",
+   "measurand": "how much the lobbying firms spent on lobbying",
+   "key_require": [
+    [
+     "282.7"
+    ]
+   ],
+   "key_wrong": []
+  },
+  {
+   "id": "C24",
+   "role": "CONFIRMED",
+   "source_key": "ajca",
+   "url": "http://www.kropfpolisci.com/rates.of.return.for.corps.from.lobbying.pdf",
+   "measurand": "the tax savings the lobbying firms received",
+   "key_require": [
+    [
+     "62.5"
+    ]
+   ],
+   "key_wrong": []
+  },
+  {
+   "id": "C31",
+   "role": "CONFIRMED",
+   "source_key": "pes_tx",
+   "url": "https://demographics.texas.gov/Resources/TDC/Conference/873b9156-f680-4fdf-bd5a-828252d98dde/20220525_2020CensusCoverageResultsFrom.pdf",
+   "measurand": "which populations the 2020 Post-Enumeration Survey does not cover",
+   "key_require": [
+    [
+     "group quarters"
+    ],
+    [
+     "remote alaska"
+    ]
+   ],
+   "key_wrong": []
+  },
+  {
+   "id": "C34",
+   "role": "CONFIRMED",
+   "source_key": "chetty_qje",
+   "url": "https://www.nber.org/system/files/working_papers/w19843/w19843.pdf",
+   "measurand": "children excluded from the core sample because of parent income",
+   "key_require": [
+    [
+     "1.2"
+    ],
+    [
+     "zero",
+     "negative",
+     "strictly positive",
+     "non-positive"
+    ]
+   ],
+   "key_wrong": []
+  },
+  {
+   "id": "C48",
+   "role": "CONFIRMED",
+   "source_key": "pmc_iv",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12382332/",
+   "measurand": "the sample of defendants and cases",
+   "key_require": [
+    [
+     "north carolina"
+    ],
+    [
+     "ohio",
+     "franklin",
+     "cuyahoga",
+     "hamilton"
+    ],
+    [
+     "2002"
+    ],
+    [
+     "2014"
+    ]
+   ],
+   "key_wrong": []
+  },
+  {
+   "id": "C50",
+   "role": "CONFIRMED",
+   "source_key": "chetty_aer",
+   "url": "https://eml.berkeley.edu/~saez/chettyetalAEAPPNBER14.pdf",
+   "measurand": "the Statistics of Income (SOI) sample used for earlier birth cohorts",
+   "key_require": [
+    [
+     "0.1"
+    ],
+    [
+     "88"
+    ],
+    [
+     "citizen"
+    ]
+   ],
+   "key_wrong": []
+  },
+  {
+   "id": "C52",
+   "role": "CONFIRMED",
+   "source_key": "ajca",
+   "url": "http://www.kropfpolisci.com/rates.of.return.for.corps.from.lobbying.pdf",
+   "measurand": "how lobbying spend was estimated",
+   "key_require": [
+    [
+     "maximum"
+    ]
+   ],
+   "key_wrong": []
+  }
+ ]
+}

@@ -1,0 +1,128 @@
+{
+  "status": "PROPOSED_FROZEN_PROTOCOL",
+  "work_order": "WO-M2c",
+  "base_protocol": {
+    "pr": "TAF #103",
+    "preregistration_sha": "11d1867ce5a911d4e72bcafe673850d98ef25217",
+    "null_copy": "provenance/m2b_NULL_at_11d1867.md",
+    "null_sha256": "2bbe5584f54079ac4f9346e4c5119dd9a34aa639c54522bec0e3b0f557ab6566",
+    "inherited_unchanged": [
+      "items",
+      "sources",
+      "frozen_sha256",
+      "system_prompt",
+      "prompt_u",
+      "prompt_s",
+      "source_prefix",
+      "source_suffix",
+      "runs_per_arm",
+      "validity_rule",
+      "blinding",
+      "decision rule (NULL.md section 'Null and decision rule')"
+    ]
+  },
+  "reader": {
+    "model": "claude-sonnet-5-5",
+    "operator": "Perplexity Computer (perplexity.ai) cloud sandbox; platform CLI `pplx llm extract` (one JSONL line per invocation)",
+    "substitution": "new-reader test, not a replication of #103 (gpt-6-luna) or #99",
+    "max_tokens": 1600,
+    "timeout_seconds": 180,
+    "reasoning_effort": "VOID: not settable through this transport",
+    "instruction_suffix": "\n\nThe user message is in the field reader_input. Put your complete answer text, exactly as you would write it, in the field answer.",
+    "input_field": "reader_input",
+    "output_schema": {
+      "type": "object",
+      "properties": {
+        "answer": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "answer"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "concurrency": 1,
+  "retry_policy": {
+    "max_retries": 1,
+    "backoff_seconds": 30,
+    "backoff_multiplier": 2,
+    "backoff_max_seconds": 60,
+    "fatal_http_status": [
+      400,
+      401,
+      403,
+      404
+    ],
+    "fatal_codes": [
+      "auth"
+    ],
+    "fatal_tokens": [
+      "budget",
+      "insufficient",
+      "unsupported",
+      "unauthorized",
+      "invalid session",
+      "blocked",
+      "not ready",
+      "not allowed"
+    ],
+    "transient_http_status": [
+      408,
+      409,
+      429
+    ],
+    "transient_http_status_min_5xx": 500,
+    "transient_exception_types": [
+      "TimeoutExpired",
+      "APITimeoutError",
+      "APIConnectionError",
+      "ConnectionError"
+    ],
+    "transient_tokens": [
+      "concurren",
+      "limit",
+      "timeout",
+      "temporar",
+      "overload"
+    ]
+  },
+  "stop_rule": {
+    "planned_slots": 180,
+    "max_transport_error_fraction": 0.1,
+    "halt_when_transport_error_slots_exceed": 18,
+    "transport_error_terminals": [
+      "ERROR_RETRY_EXHAUSTED",
+      "ERROR_UNCLASSIFIED",
+      "ERROR_FATAL",
+      "RETRY_SUPPRESSED_FATAL_STOP"
+    ],
+    "on_halt": "stop generation, score nothing, report VOID"
+  },
+  "dry_run": {
+    "real_calls": 10,
+    "task": "Reply with exactly TRANSPORT_OK and nothing else.",
+    "source_rotation": [
+      "tenure",
+      "youth",
+      "hsgec"
+    ],
+    "inject": {
+      "dry_slot": 0,
+      "attempt": 1,
+      "fixture": "RT-01",
+      "code": "llm_concurrency_limit",
+      "message": "LLM concurrent request limit exceeded"
+    },
+    "pass_requires": [
+      "injected slot attempt 1 classified RETRYABLE by T3_TOKEN 'concurren'",
+      "retry_decision RETRY",
+      "observed backoff >= 30 s",
+      "attempt 2 is a real reader call that is recorded",
+      "no FATAL_STOP",
+      "transport-error slots <= 1 of 10",
+      "all 10 dry slots accounted"
+    ]
+  }
+}

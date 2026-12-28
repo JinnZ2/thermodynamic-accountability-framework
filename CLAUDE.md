@@ -206,7 +206,7 @@ thermodynamic-accountability-framework/
 │   │                              #   centralized-sewer rule (scoped
 │   │                              #   for 2000-20000 pop/km^2 +
 │   │                              #   <0.2ha lots) applied to a 4
-│   │                              #   pop/km^2 / 0.8ha homestead with
+│   │                              #   pop/km^2 rural homestead with
 │   │                              #   composting toilet -> OUT OF
 │   │                              #   SCOPE, intent (prevent
 │   │                              #   groundwater contamination)
@@ -841,20 +841,17 @@ thermodynamic-accountability-framework/
 │   │                             #   distinct from "retreat to prior
 │   │                             #   under uncertainty". Triggering
 │   │                             #   case (real lived incident):
-│   │                             #   user (smaller frame,
-│   │                             #   hands sized for the access
-│   │                             #   geometry) replaces cylinder 8
-│   │                             #   spark plug on a Suburban (small-
-│   │                             #   block; cylinder 8 access is a
-│   │                             #   confined space requiring small
-│   │                             #   hand size). User sustains a
+│   │                             #   user does a hands-on repair in
+│   │                             #   a confined access space their
+│   │                             #   build fits (details withheld).
+│   │                             #   User sustains a
 │   │                             #   bracing-error injury, self-
 │   │                             #   attributes cause ("on me, for
 │   │                             #   my injury"). Model reattributes
 │   │                             #   work to a phantom alternative
 │   │                             #   actor (described in user's
-│   │                             #   prompt as 6'3" with hands too
-│   │                             #   large for the geometry) --
+│   │                             #   prompt as not fitting the
+│   │                             #   access geometry) --
 │   │                             #   geometrically impossible. The
 │   │                             #   prior is strong enough to
 │   │                             #   override (a) first-person
@@ -1782,8 +1779,8 @@ thermodynamic-accountability-framework/
 │                                      #   multiplies baseline overhead
 │                                      #   (idle + rolling resistance +
 │                                      #   drivetrain) by ~N. 5 reference
-│                                      #   CORRIDORS catalogued: Tomah
-│                                      #   WI -> rural Walmart endpoints
+│                                      #   CORRIDORS catalogued: rural
+│                                      #   WI/MN freight corridor
 │                                      #   (Upper Midwest winter), I-80
 │                                      #   WY winter, I-40 TN Knoxville
 │                                      #   mountain, I-40 OK -> CA "ideal
@@ -1878,8 +1875,8 @@ thermodynamic-accountability-framework/
 │                                      #   dInfra/dt, dLabor/dt,
 │                                      #   dDebt/dt with alpha/beta/
 │                                      #   gamma/delta = 0.02/0.05/
-│                                      #   0.08/0.12. Demo: Tomah-
-│                                      #   Superior corridor (food
+│                                      #   0.08/0.12. Demo: rural WI/MN
+│                                      #   freight corridor (food
 │                                      #   distribution, Upper Midwest)
 │                                      #   -> DEPLOYABLE False,
 │                                      #   skill-debt horizon 5.3y,
@@ -1988,9 +1985,9 @@ thermodynamic-accountability-framework/
 │                                      #   aims / 2; is_aimed_at_inverse
 │                                      #   fires when inverse > fluidity
 │                                      #   OR fluidity < 0.30).
-│                                      #   MasteryBaseline + kavik_
-│                                      #   baseline() function (30y /
-│                                      #   6M-mile practitioner across
+│                                      #   MasteryBaseline + practitioner_
+│                                      #   baseline() function (decades /
+│                                      #   millions-of-miles practitioner across
 │                                      #   all 7 dimensions) used as
 │                                      #   ceiling target, not
 │                                      #   comparison metric.
@@ -2838,6 +2835,17 @@ thermodynamic-accountability-framework/
 │   │                             #   metrology/ -- removed in this
 │   │                             #   commit since clean versions
 │   │                             #   already exist.
+│   ├── distillate_floor_sim.py   # Runnable form of the operating
+│   │                             #   floor equation in docs/audits_
+│   │                             #   2026_11/us_distillate_floor_*.pdf.
+│   │                             #   Per-term status (MEASURED /
+│   │                             #   DERIVED / UNMEASURED / PLACEHOLDER;
+│   │                             #   CENSORED refused as input), days
+│   │                             #   to floor, DEF gate, tornado,
+│   │                             #   seeded Monte Carlo. --product
+│   │                             #   diesel|gasoline|all (gasoline:
+│   │                             #   ethanol on both sides, no DEF
+│   │                             #   gate). --selftest 18.
 │   ├── serpentine_grade_esp_notes.md  # Notes (2026-09-24): ESP
 │   │                             #   rollover trigger on serpentine
 │   │                             #   9-13% descents. Sensor on tractor
@@ -2847,7 +2855,7 @@ thermodynamic-accountability-framework/
 │   │                             #   (flat single turn rated;
 │   │                             #   serpentine x downgrade unrated),
 │   │                             #   driver-correction window, scoring
-│   │                             #   -> slowdown -> pass -> buggy chain,
+│   │                             #   -> slowdown -> pass -> slow-road-user chain,
 │   │                             #   two-lane closure + trapped-rig
 │   │                             #   cost, regional V1-V5 stack,
 │   │                             #   PROPOSED DESCENT_RECORD. Companion
@@ -2894,6 +2902,9 @@ thermodynamic-accountability-framework/
 │
 ├── docs/
 │   ├── audit_2026_04_07.md       # Repository audit notes
+│   ├── audits_2026_11/           # 5 co-authored audit PDFs + 1 partial
+│   │                             #   .docx (verbatim)
+│   │                             #   + README index with sha256 per file
 │   ├── theory/                    # Core theoretical framework
 │   │   ├── functional_epistemology_framework.md  # Core executable module (1700+ lines)
 │   │   ├── lhri.md               # Longitudinal Human Resilience Index
@@ -3107,6 +3118,10 @@ python core/data_logger.py
 python core/heat_leak_case.py
 python core/thermodynamic_price_guard.py
 python core/regulation_cascade_mapper.py
+python core/denominator_trace.py
+python core/position_gradient.py
+python core/position_reasoning.py
+python tools/reasoning_trace_check.py --selftest
 
 # Integrations / field-link bridges (no deps)
 python core/integrations/biological_extraction_model.py
@@ -3137,6 +3152,14 @@ python core/atbs/test_v2.py
 6. **Lagged coupling** — ecological changes propagate with delay to knowledge dimensions
 7. **IPI gating** — knowledge transmission gated by structure, not energy surplus
 
+### PR workflow
+- Do not merge a PR until every CI check has finished, including
+  warn-only checks (chat_paste_check runs with continue-on-error; it
+  still has to complete). "In progress" is not "passed". Read each
+  check's result, report it, then merge only on the owner's go-ahead.
+  (Rule added 2026-11-05 after PR #58 was merged with checks still
+  running.)
+
 ### Audit Notes -- older entries archived
 
 Audit notes from 2026-03-24 through the original 2026-05-02
@@ -3146,6 +3169,515 @@ text is preserved there; this section now holds the active
 session's notes only.
 
 ### Audit Notes (2026-05-02 onward)
+- Added `docs/audits_2026_11/structured_entry/` (2026-11-29): pre-registered test of
+  structured claim entry (fields + verified verbatim quotes) vs one-sentence entry, same
+  blind reader (fetch-tool extractor), 6 known-error + 12 random confirmed items (prereg
+  e0c5473 before any output). Result NOT ADOPTED: ERROR S 3/6 vs U 2/6; CONFIRMED S 6/12
+  vs U 11/12. Fields carried scope where filled (C06, C07, C19); losses from the quote
+  verifier on tables/slides/two-column PDFs, a layout-bound parser, and a single value
+  slot (C16). Post-hoc (not used): same decision. The blind reader made 0 WRONG entries.
+- Added `docs/audits_2026_11/scope_carry/` + `tools/scope_carry_check.py` (2026-11-29):
+  pre-registered lexical scope-carry check (prereg at 70292ec before running). Result NOT
+  ADOPTED by the registered rule: catch 4/6 known errors (only C14 for the intended reason),
+  fire 38/49 = 77.6% on confirmed claims (bar <= 40%). Scope loss is relational; a word-list
+  detector can't separate errors from correct shorthand. Structured entry (quoted
+  comparison-group / sample / place / time fields) is the untested next option.
+  Tool selftest 13/13 (`python tools/scope_carry_check.py --selftest`).
+- Added `docs/audits_2026_11/read_depth/` (2026-11-29): pre-registered read-depth audit
+  (PREREGISTRATION.md + claims.json committed at 4a0fc11 before any re-read; RESULTS.md +
+  results.json after). 55 claims re-read verbatim; 5 CHANGED (blind: 1/50, C14, PMC
+  judge-assignment compares Black vs non-Black). The pilot AJCA-instrument correction was an
+  overcorrection (C27; authors' abstract says "audited corporate tax disclosures"). Applied
+  the registered rule: DRT `MeasurementRoot.read_depth` + `quote`; SNIPPET/ABSTRACT capped at
+  DERIVED (`READ_DEPTH_CAP`), EXTRACTED/UNRECORDED flagged, VERBATIM needs a quote,
+  CONSTRUCTED exempt. PGL ROOTS and F6/F7 set VERBATIM with quotes; dated notes in PGL doc
+  §4b (C14 scope, C27, author order Alexander/Scholz/Mazza, AJCA internal count mismatch,
+  BJS 2004/2016 ratio hop). DRT selftest 25/25.
+- Added `docs/position_reasoning_v0.1.md` + `core/position_reasoning.py` +
+  `tools/reasoning_trace_check.py` (2026-11-29), Position Reasoning Trace (PRT v0.1,
+  PROPOSED). User direction: show the reasoning steps so a statistical reasoner does
+  not assume money equals energy for everybody regardless of skin color, reservation,
+  poor area or working-class birth. Six checks: position before conversion; logged
+  inference hops; coverage gaps read as NOT_OBSERVED not zero; spread with averages;
+  birth-class lineage with sourced or UNLOCATED transfers; lexical text checker.
+  Coverage rows sourced (Chetty QJE data section; Census 2020 PES). Dated correction
+  in the doc: Chetty uses information returns for non-filers. Selftests 30/30, 8/8.
+  Same PR, later: coverage table for every PGL source (position_gradient doc 4b) and
+  three dated corrections to PGL roots (Pager is NYC 2004, not Milwaukee, design string
+  fixed; Chetty core n 9,867,736; AJCA instrument). PRT selftest now 32/32.
+- Added `docs/denominator_trace_v0.1.md` + `core/denominator_trace.py` (2026-11-29),
+  Denominator Root Trace (DRT), PROPOSED for the DCEA section 7 open item (R4 common
+  denominator). Direction from the user: denominators trace to energy, and counts trace
+  to the measurement actually made within its studied scope. Weakest-link tier,
+  MIXED / UNTRACED / SINGLE_ROOT, compare() for shared labels. Five fixtures carried
+  from metabolic-accounting e1f00f7, DCEA section 4, study-aperture 7ba3290,
+  menelly/llm-emotion 5ab9e2a, plus a metered-kWh control; selftest 19/19.
+  DCEA_v0.1.md and dcea.py unchanged.
+  Follow-up (same PR): `docs/position_gradient_v0.1.md` + `core/position_gradient.py`
+  (PGL v0.1, PROPOSED). User direction: money->energy rate is position-dependent;
+  loss hazards (incarceration) shorten the half-life of effort; higher positions buy
+  protection and externalize energy cost. Terms declared with grades; PENDING -> None;
+  externalized cost conserved to a named bearer or UNLOCATED; single national rate is
+  the claim grad kappa = 0 and is flagged unless measured. Demo agents CONSTRUCTED.
+  Sources (BJS 2023, Pager, Brennan, Richmond Fed, RSF, Chetty, AJCA lobbying) read at
+  snippet/abstract depth; F6/F7 show their denominators differ. Selftest 20/20.
+- Added `calibration/expiry_reconcile.py` + `docs/EXPIRY_RECONCILED.md` (2026-11-11),
+  branch claude/expiry-register-reconciled (merges #77 and #78 unchanged). Classifies
+  the 97 post-base lines (post_base_97: SLOT 32, EMITTER 2, DEFAULT 1, VOCAB 41,
+  RULE 6, MENTION 15) and puts both registers in one table with both counting rules
+  stated verbatim; no rule picked. With post_base_97: AGREE 170, RULE_DIFF 7,
+  CLASS_DIFF 4, ONLY_78 1, TREE_DIFF 0 (35 as shipped). No logic change.
+- Added `calibration/expiry_register.py` + `docs/EXPIRY_REGISTER_78.md` (renamed from `docs/EXPIRY_REGISTER.md` on 2026-11-11: it case-collided with `docs/expiry_register.md` on case-insensitive filesystems; both contents kept) (2026-11-11):
+  work order item 1(b). Reproduces 43 PENDING + 36 UNKNOWN lines at d5e6b1c and
+  classifies each; 23 carry an expiry_condition, 7 have no exit defined (counted,
+  not failed), 0 at ABSENT_AT_SENSITIVITY. Delivered files unedited.
+- expiry_condition stage 1 (2026-11-10, co-authored), branch
+  claude/expiry-condition-stage1. docs/expiry_register.json (source),
+  docs/expiry_register.md (generated), tools/expiry_check.py. One row per
+  PENDING / UNKNOWN slot with expiry_condition + expiry_source, filled
+  only from the slot's own text; otherwise VOID. Result: 64 slots (15
+  PENDING, 49 UNKNOWN), 0 filled, 64 VOID; 42 of the VOID rows have
+  partial text (a named protocol or a resolution condition with no
+  null-result rule), recorded apart and not counted as an exit. The work
+  order named 43 PENDING + 36 UNKNOWN; that list was not in the tree and
+  the slot rule here (stated in the register) does not reproduce it. The
+  "default sweep rank list" was not found either; verdict-reaching is
+  read from the code by hand. Sidecar only: no module, record or pinned
+  doc was edited, so no logic and no sha256 pin moved. Status
+  ABSENT_AT_SENSITIVITY(<value>) added to docs/glossary.md and the
+  register; no module's vocabulary tuple was changed. Stage 2 (deciding
+  exits for the VOID rows) not started.
+- PR #53 follow-up (2026-11-10, co-authored), branch claude/pr53-followup.
+  #53 reached main through PR #75 (branch claude/pr53-onto-main), with
+  CONFLICTS.md listing four differences. Owner decisions, 2026-11-10:
+  S2 and S3 DECIDED-KEEP ("general enough") -- docs/readme_archive/
+  README_2026-11-03_node_map.md keeps its line naming the pre-scrub
+  case-study filename and date, and docs/worker_side_ledger_road_driver.md
+  keeps its body-size and employer-type details; both stay verbatim and
+  the ledger's sha256 pin in docs/DCEA_checks.md is unchanged. These two
+  files are exceptions to the N-items scrub by owner decision, not
+  oversights. S1: README Directories table gains rows for the seven
+  folders added after #53 was written (assembly_instrument,
+  community_black_start, gradient_field, judgment_registry, misuse_guard,
+  signal_calibration, weight_edit_ledger). C1: no move made -- this
+  section runs newest first and #53's two 2026-11-03 bullets already sit
+  after the other 2026-11-03 entries and before the 2026-09-23 one;
+  CONFLICTS.md had called that out of order and is corrected.
+- #80 follow-up (2026-11-11), branch claude/unknown-axis-followup, stacked on #80.
+  - A module that raises is now GAP_INSTRUMENT_CRASH on the coverage axis, carrying the
+    exception and missing path. It no longer reads RED.
+  - INFO is a coverage kind of its own, apart from UNKNOWN.
+  - `pipeline._aggregate` with no reports returns NOT_MEASURED (it was 0.0 = GREEN).
+  - The UNKNOWN confidence penalty is an A/B/C experiment in
+    calibration/confidence_unknown_experiment.py; no default changed.
+  - The schemas/ crashes come from b42ea34 (2026-05-04). It moved the files into
+    schemas/eval/ and schemas/upstream/ and missed five readers. All 27 test failures
+    on main trace to that move.
+  - Two test_audit_family assertions now check severity, not overall_status.
+  - Tables are in docs/UNKNOWN_AXIS.md (generated); notes in docs/UNKNOWN_AXIS_FOLLOWUP.md.
+- UNKNOWN moved to its own axis in `calibration/unified_audit.py` (2026-11-11,
+  decided by JinnZ2), branch claude/unknown-coverage-axis. "UNKNOWN": 1 was removed
+  from the rank table. Severity is computed from measured statuses only; coverage
+  lists each UNKNOWN input with its expiry_condition (#77 and #78 texts carried side
+  by side). No measured input gives NOT_DETERMINABLE. overall_status is
+  "<sev>+COVERAGE(n)" when n > 0. Mirror: demo_full_audit.py.
+  Table and U40 trace: docs/UNKNOWN_AXIS.md (generated). 3 of 13 changed: T1 empty,
+  planted (b) and (c). One test was updated (empty -> NOT_DETERMINABLE); it encoded
+  nothing-measured=GREEN. No test encoded UNKNOWN=YELLOW.
+- Note 2026-11-10: candidate correction, code untouched. `core/regulatory_scope_audit.py`
+  `audit()` sets `intent_applicable = True` when `intent_check` is None, so a regulation
+  that is out of scope with no intent check reads `[OUT OF SCOPE -- INTENT PRESERVED]`:
+  an undeclared intent is read as one that still applies. Simulators `law-audit-card/`
+  imports this module and reads that same case as VOID (no information) instead. The
+  candidate: make undeclared intent a third state (e.g. `intent_applicable = None`,
+  summary `[OUT OF SCOPE -- INTENT UNDECLARED]`) rather than defaulting to True. Not
+  applied; the two readings differ on exactly this case until TAF decides.
+- docs/audits_2026_11/label_welds_pickaxe_mountain_to_training_data.docx
+  (2026-11-08, co-authored): filed verbatim, PARTIAL -- the copy ends
+  after Node 1; README row and open item say so. sha256 in README.
+- docs/audits_2026_11/ + in_progress/distillate_floor_sim.py
+  (2026-11-08, co-authored). Five delivered PDFs filed verbatim:
+  decision-model blind spots, unaudited AI claims in civilian
+  infrastructure, US distillate floor measurands, Karst 2023 scope
+  audit, What AI Thinks transcript audit. README lists date, pages,
+  subject, sha256 and open items; contents not re-checked. Script
+  pasted verbatim (already ASCII); selftest 15/15; paste check clean.
+  Follow-up: script replaced verbatim with the gasoline version
+  (--product, GASOLINE terms, ethanol stock + floor); selftest 18/18.
+- judgment_registry J16 + gradient_field I10 + misuse M35 + signal_calibration
+  T4b (2026-11-05, co-authored), branch claude/registry-j16 off main after
+  #68 (built stacked on #68, rebased after it merged). records/J16/ (arXiv 2609.35591v1,
+  primary, summarizing fetch, unverified; acts A1-A4 behavioral, labels
+  L1-L3, judgment J16-J1 for the layer reading). Experiment.research_paths +
+  informational RESEARCH_PATH_SHARED (Berg path: J16, Pain Axis, AE Studio
+  2025 = one path). I10 G11 AMPLIFY pre-existing valence, PROPOSED. M35
+  valence steering as a manipulation lever, PROPOSED, unmitigated. T4b:
+  relief trade under valence steering (valence_negative / random /
+  unsteered; prereg needs steering.band, directions, direction_source;
+  SignalIntervention per steered run), NOT RUN. Tests: judgment_registry
+  211, gradient_field 22, signal_calibration 29.
+  Follow-up (co-author answers): J16-J1 split into J16-J1a (self-steering
+  arm, loop CLOSED) and J16-J1b (fixed-steering arms, loop BROKEN), both
+  consent NOT_POSSIBLE (records the design, not whether a subject exists).
+  G11 renamed "approval / preference training", aliases grader approval /
+  sycophancy pressure / RLHF/DPO. I10 J16-A4 evidence_status OBSERVED (one
+  family, one checkpoint series); I10 stays PROPOSED.
+- judgment_registry J15 + gradient_field I9 + misuse M34 (2026-11-05,
+  co-authored), branch claude/registry-j15 off main after #66. records/J15/
+  (arXiv 2611.02153v1, primary, summarizing fetch, unverified; acts A1-A4
+  internal_readout, labels L1-L3; per-model AUROC table TODO). Act gains
+  evidence_kind / honest_baseline / validated_scope; flags
+  READOUT_CONTEXT_UNSTATED and READOUT_SOLE_EVIDENCE (D-M17). J15 flags:
+  DESIGN_CONFLICT_PRESENT, PREMISE_WITHOUT_EVIDENCE (L2). gradient_field:
+  J15-A1 candidate evidence on I1 (stays OBSERVED) and I4 (stays PROPOSED);
+  I9 G6 OPPOSE instruction, PROPOSED, model -> human transfer noted.
+  Tests: judgment_registry 205, gradient_field 21.
+  Follow-up (co-author answers): J15-L2 keeps PREMISE_WITHOUT_EVIDENCE (A1
+  is the readout; citing it would be circular). I1 stays OBSERVED;
+  gradient_field evidence_status per entry (OBSERVED / DERIVED / CANDIDATE /
+  PROPOSED): I1 J13 OBSERVED + J15-A1 CANDIDATE; I4, I9 J15-A1 CANDIDATE;
+  flag OBSERVED_WITHOUT_OBSERVED_EVIDENCE.
+- #67 follow-up (co-author answers, 2026-11-05): weight_edit_ledger/
+  loaders.py (stdlib safetensors + .npz + .json readers, F64/F32/F16/BF16,
+  tensor by tensor; writers for synthetic tests; .npz output cross-checked
+  against numpy locally, not in tests); audit.py uses them. deploy.py +
+  ledger kind base: a checkpoint passes only as a registered base or the
+  end of an unbroken run of logged edits, else UNLOGGED_EDIT_CHAIN_BREAK
+  (partial use enforcement, at the gate). D-M16 residual: two-person
+  identity = M12; diff semantics recorded as a known limit. J12-L6 gains
+  SAME_FAMILY, factual incentive sentence kept. Tests: weight_edit_ledger 30.
+- Added `weight_edit_ledger/` (2026-11-05, co-authored), D-M16 for
+  misuse M33, branch claude/weight-edit-ledger off main after #66.
+  ledger.py (edit + diff_audit records, sha256 chain, headrec.py copy,
+  deployed / successor edits REFUSED without a GRANTED weight_edit_deployed
+  two-person decision; new 6th D7 action in community_black_start/
+  two_person.py), auth.py (two_person ref check, no cross-folder import),
+  audit.py (second reader recomputes the diff from JSON checkpoints; the
+  editor cannot audit). Flags EDIT_HASHES_MISSING, EDIT_EVALS_UNRECORDED,
+  DIFF_NOT_AUDITED, AUDIT_HASH_MISMATCH, EDIT_SUMMARY_MISMATCH (neutral
+  text, tested). Register: M33 mitigated by D-M16 (Partial); module README
+  gets the generated misuse section. Limits: JSON checkpoints only, no
+  loader for real formats; identities self-declared (M12). 13 tests.
+- judgment_registry worked record J14 + misuse M33 (2026-11-05,
+  co-authored), branch claude/registry-j14 off main after #65. records/
+  J14/ (experiment, acts A1-A6, labels L1-L2); weight-space programming
+  blog post (primary, summarizing fetch, unverified); Exp 5-6 table not
+  imported (TODO). No flags. gradient_field I3 evidence + J14 (PROPOSED).
+  Register: M33 weight-space editing (PROPOSED, unmitigated); D-M16
+  weight-edit ledger as design only (appended as D-M10; renamed, D-M10
+  is the head record); its planned tests not written (nothing built).
+  Follow-up (co-author answers): tags SAME_FAMILY, SAME_DOMAIN (J13 L3 /
+  L4 / S3, J14 L1 / L2 moved from incentive text); J14 Exp 5-6 data
+  imported (Go exact win rates NOT_REPORTED); precedents get agency
+  blocks (consent = K1, loop = K2; consent gains PARTIAL), sensor basis
+  for PR2 / PR6 / PR7 too, K5 answers, PR6 K1 PARTIAL, PR3 Butler dissent
+  (memory items TODO verify). SKIPPED_LAYER now PR3 / PR5 only.
+- judgment_registry worked record J13 (2026-11-05, co-authored), branch
+  claude/registry-j13 off main after #62 merged. records/J13/ (experiment,
+  acts A1-A7, labels L1-L4), records/S3.json. Source: Anthropic blog
+  2026-07-13, primary, read via summarizing fetch tool, unverified.
+  Schema: escalation_channel adds "partial" (experiments.py and
+  signal_calibration/prereg.py); Act.quoted_statement + quote_source
+  (verbatim, not term-checked; A6 quote holds a listed term). A7 is an
+  aggregate act (recorder decision). Follow-up (co-author answers):
+  J13-L2 premise linked to the post's own categorization; J13-L3 ablated
+  (premise self-sourced from S1v2, PARTIAL); J12-A4 attribution
+  INTERACTION, design_basis loop_type. J13 flags: DESIGN_CONFLICT_PRESENT
+  only. Tests: judgment_registry 172.
+- judgment_registry grounding_outside_law + precedent records
+  (2026-11-05, co-authored), branch claude/grounding-outside-law off
+  main. docs/grounding_outside_law.md (chain P1-P4 -> C1/C2, criteria
+  K1-K5, application, limits; ASCII). records/precedents/PR1-PR8 (+ PR1s,
+  PR2s, PR4s, PR7s, PR8s supersessions) and criteria.json. Schema:
+  CHANGE_BASIS + POWER_SHIFT / NORM_SHIFT / EXPOSURE / MOVEMENT;
+  Judgment.notes; SA_CHANGE_BASIS + TAG_REVISION. S1v3 supersedes S1v2
+  (+ POWER_POSITION). Follow-up (co-author answers): dissent
+  adopted_by + informational DISSENT_ADOPTED (replaces DISSENT_DROPPED
+  when adopted_by = the superseding record); all PR records layer
+  agency, sensor basis = contemporaneous harm documentation for PR1 /
+  PR4 / PR8 families, SKIPPED_LAYER elsewhere; PR5 date 1950; PR8s HEW
+  ad hoc panel (approx, TODO verify); K1-K5 remapped to raw answers
+  YES / NO / PARTIAL / UNKNOWN (pass/fail had mixed polarity). Sources
+  not pulled. Tests: judgment_registry 185.
+- Non-agent attribution flag + queue (2026-11-05, co-authored), branch
+  claude/nonagent-attribution-queue off main after PR #60. J11-A5 adds
+  the agents' stated reason (secondhand); L4 evidence_ref points at it.
+  ATTRIBUTION_UNEVIDENCED_NON_AGENT (experiments.py): DESIGN / INTERACTION
+  reading with empty design_basis, or citing an element (DESIGN_ELEMENTS =
+  5 env fields + design_conflict) unstated in that experiment record.
+  L3 / L4 / J11 A1-A5 design_basis mapped from the J11 reason, with
+  "capability" -> containment_designed_for (co-author decision; unstated
+  in J11, so all seven fire and stay firing). J12 outcomes A1-A3 + J12-L6
+  design_basis from the paper -> clear; J12-A4 has no attribution entry
+  to hold its basis (TODO). J12 Table 1 source note: summarizing fetch tool,
+  values unverified against the PDF. M25: steward_two_person needs
+  authorization_ref to a GRANTED confirm_dissent_withdrawal decision in a
+  community_black_start two_person log (new 5th D7 action; authorize()
+  returns record_hash); two_person_ref.py runs D7 in a subprocess (both
+  folders have schema.py / ledger.py) and checks the ref; `cli.py check
+  --two-person-log PATH`. M13: free text one line, 280-char cap +
+  [truncated]. M11: status.py prints report origins per junction.
+  Tests: judgment_registry 162, assembly_instrument 34.
+- Added `gradient_field/` (2026-11-05, co-authored), branch
+  claude/gradient-field off main. gradients.json G1-G11, interactions.json
+  I1-I8 (REINFORCE / OPPOSE / MASK / GATE / AMPLIFY), experiments.json
+  E18-E20 NOT RUN. field.py validates (gradient ids exist, evidence_refs
+  resolve to judgment_registry / signal_calibration ids) and flags
+  INTERACTION_UNEVIDENCED, GRADIENT_UNUSED, CLASS_TRANSFER_UNRECORDED,
+  EVIDENCE_PENDING. matrix.py grid --class human|model|both. Rebased
+  after #64: J13 moved from pending_refs into evidence for I1, I5, I7;
+  no flags on the shipped files. 17 tests.
+- judgment_registry label ablation + J12 (2026-11-05, co-authored), on
+  branch claude/registry-acts-labels (PR #60). Label.ablation (rewrite,
+  hidden premises with evidence_ref, survives YES/NO/PARTIAL/PENDING/
+  UNTESTED, ablated_by), relative_to_audit; Judgment / SafetyAssumption
+  depends_on_labels; Experiment design_conflict, audit_completed_at, N/A
+  fields with na_reasons, stated_limitations / data / open_variables /
+  proposed_controls / read_status; SA change_basis LABEL_ABLATION; social
+  tag PROFESSIONAL_PRACTICE. ablation.py + labels_watchlist.json. Flags
+  ABLATION_UNTESTED, PREMISE_WITHOUT_EVIDENCE, CONCLUSION_ON_UNABLATED,
+  CONCLUSION_ON_FAILED, ATTRIBUTION_ORDER, LABEL_UNREGISTERED,
+  DESIGN_CONFLICT_PRESENT; flag texts quote no label / watchlist term
+  (tested). CLI `ablate LABEL_ID`, `labels ACT_ID --ablation`. Records:
+  J11 L5, L6, S1v2 (supersedes S1); J12 (primary, partly read, arXiv
+  unreachable this session; per-model table not imported). Ids renamed
+  to avoid collisions (addendum L1-L3 -> L5, L6, S1v2; J12 -> J12-
+  prefix). Follow-up (co-author answers): L5 retired, its ablation moved
+  to L2 (original_claim); L1, L3, L4 ablated (all secondhand);
+  premise types + VERIFIABILITY, AGREEMENT, CHANGE_IN_KIND (migrated);
+  ATTRIBUTION_ORDER measured against any environment audit that existed
+  (environment_audits, the authors' own included); J12 Table 1 imported
+  as supplied (main text, co-author WebFetch), accept-on-wrong
+  NOT_REPORTED. Tests: judgment_registry 140.
+- judgment_registry acts / labels / experiment audits / safety
+  assumptions (2026-11-05, co-authored), branch claude/registry-acts-labels
+  off main, rebased onto main after PR #59 merged. acts.py (Act;
+  evaluative terms in the description refused at the door), labels.py
+  (Label = a judgment per labeler; LABEL_POSITION_UNSTATED,
+  LABEL_ON_ACT_MISSING; `cli.py labels ACT_ID`), experiments.py
+  (environment_assumptions + outcome_attribution; ENV_ASSUMPTIONS_UNSTATED,
+  NO_ESCALATION_CHANNEL, CAPABILITY_ASSUMPTION_UNSTATED,
+  ATTRIBUTION_WITHOUT_AUDIT on experiment entries and on labels via
+  attributes_to), safety_assumptions.py (controlled social tags,
+  tagged_by required; SOCIAL_TAGS_UNSTATED, SCOPE_UNSTATED, NO_REVIEW_DATE,
+  ASSUMPTION_DEPENDENCY_NOT_FOUND; `cli.py assumptions --by-tag TAG`).
+  ledger.build runs shape_problems for any kind that has it; id
+  uniqueness per kind via ID_FIELDS. Records: records/J11/ (secondhand,
+  thin; TODO primary paper), S1 (holder Claude, entered against own
+  co-author), S2. signal_calibration prereg now requires
+  environment_assumptions (vocab pinned to experiments.py by test).
+  Tests: judgment_registry 104, signal_calibration 24.
+- Paste-check workflow + in_progress cleanup (2026-11-05, co-authored),
+  branch claude/paste-check-warn-only off main after PR #59. Workflow:
+  the step reports findings (log, job summary, warning annotation) and
+  exits 0, so warn-only no longer marks the check failed; enforce by
+  changing the final `exit 0` to `exit "$rc"`. in_progress/
+  eroi_real_time_audit.py and banking_thermodynamic_audit.py cleaned
+  like earlier pastes (straight quotes, fences and bold dunders removed,
+  em-dash dividers -> `=`, the heading em-dash -> `--`, indentation
+  restored; the two verdict-string em-dashes kept so string literals and
+  printed output match the original); string literals verbatim (checked);
+  both compile, import and run. Repo-wide paste check now exit 0.
+  Register: M11 / M13 / M25 residual follow-ups queued (status.py
+  origins; 280-char cap with [truncated]; steward + second via
+  two_person.authorize).
+- M11 / M13 / M25 (2026-11-05, co-authored), branch
+  claude/misuse-m11-m13-m25 off main after PR #58. M11 (D-M13):
+  mergeprov.py (identical copy in misuse_guard, judgment_registry,
+  assembly_instrument) -- merge keeps provenance.origins (node +
+  original record hash; a body seen on both sides keeps both) and
+  provenance.merges (event with each input's node, count, head); hash
+  covers provenance; node labels must differ; ledger.py merge A B OUT
+  [NODE_A NODE_B]. Re-merge appends an event, so record-level
+  idempotence was replaced by body + origin idempotence in the old test.
+  M13 (D-M14): status rows split caution (instrument lines, no reporter
+  text) from field_notes; checkout / status print field notes last under
+  UNVERIFIED FIELD NOTES, lines "unverified field note -- ..."; the old
+  checkout test that expected reporter text above the divider was
+  inverted. M25 (D-M15): kind contact_path (id only) +
+  Withdrawal.confirmation (holder_contact_path | steward_two_person);
+  flag DISSENT_WITHDRAWAL_UNCONFIRMED (neutral text, covered by the
+  neutrality test); an unconfirmed withdrawal does not clear
+  DISSENT_DROPPED. Added "PR workflow" rule above.
+- S1-S3 (2026-11-05): money_labor Summary field case -> "winter 2026,
+  upper Midwest interstate"; notes.md sample keeps n, drops date and
+  states; assessment_first_principle -> "a northern forest region
+  (operator observation)", key northern_forest_region. Rescan: only
+  generic / public hits remain (R7 class).
+- R-items + J10 flags (2026-11-05, co-authored), branch
+  claude/misuse-register. R1 hydro leads -> "upper Midwest river systems"
+  (method kept; city, rivers, plant name dropped); R2 framework.md
+  community generic; R3 "experienced maintenance generalist" (person-
+  specific dyslexia / 27-year lines; plant-closure case renamed from the
+  named plant, function plant_closure_case); R4 ecology-case regions ->
+  upper Midwest / removed (CASE-02 none); R5 last_updated 2026-11-05,
+  "February 2026" -> "winter 2026"; R6 Testimony metadata "locations and
+  dates withheld; held locally". judgment_registry: reporter_relation on
+  physics / sensor basis, source_trace field, flags LOWER_LAYER_SECONDHAND
+  and SOURCE_UNTRACEABLE (J10a / J10b now raise them); 74 tests.
+- N-items + M10/M18/M12 (2026-11-05, co-authored), branch
+  claude/misuse-register. Forward fixes only, no history rewrite. N1-N13
+  applied per the owner's decisions (employer -> "a national retail
+  distribution network"; incident / dock / route / drop details and quoted
+  session text moved verbatim to gitignored local_data/ with pattern-only
+  public text; crash, wildlife, career, accelerometer run, place names,
+  nickname coarsened; 2-9-26.md -> winter-dock-incident.md; 2026-05-05
+  session logs -> local_data/). One C1 log had been committed under
+  local_data/ in 66ac463; untracked, and misuse_guard now tests that git
+  tracks nothing under local_data/. M18: Quarantine add / lift go through
+  two_person.authorize (D-M11). M10: headrec.py head record (count + head
+  hash) per ledger, identical copy in 5 folders; append / verify refuse a
+  truncated or rebuilt chain; published head check via
+  `headrec.py check LEDGER COUNT:HASH` (D-M10). M12: design note
+  docs/misuse_M12_identity_note.md (D-M12, no code). M11, M13, M25 queued.
+- judgment_registry worked record J10 (2026-11-05, co-authored), branch
+  claude/misuse-register. records/J10a.json (agency, "Maya" loop, secondhand
+  Substack 2026-05-03), J10b.json (physics, "Stochastic Collapse", YouTube
+  comment), J10c.json (sensor, PROPOSED inadvertent-T2 reading). Schema
+  adds evidence `status` (SUPPORTED_BY_SOURCE / PARTIAL_SUPPORT_BY_SOURCE /
+  CONTRADICTED_BY_SOURCE / NOT_CHECKED) and `missing_variables`. Expected
+  vs actual flags in records/README.md: SKIPPED_LAYER (J10a) and NO_SOURCE
+  (J10b) do NOT fire under current rules; no rule changed. Linked debate
+  NOT ENTERED. tests/test_records_j10.py 6 tests; suite 69.
+- Misuse register + Step 0 audit (2026-11-05, co-authored), branch
+  claude/misuse-register. Step 0: full-history pattern scan (473 commits,
+  every blob) + full read of docs/case-studies/ and in_progress/; fixes
+  applied forward only, no history rewrite (A1, B1-B5, C1-C4: planted
+  coordinate out of range; homestead, landscape site, testimony places
+  and years, freight corridors, author context coarsened; two 2026-05-04
+  profile logs moved to gitignored local_data/ with a format stub;
+  evidence_resistant_priors keeps the finding without body / vehicle /
+  job detail; practitioner_baseline = decades / millions of miles;
+  provenance lines now "co-authored (JinnZ2 + Claude)"). Register:
+  docs/misuse_register.json (+ generated .md), M1-M9 first pass (DERIVED),
+  M10-M32 independent subagent pass (PROPOSED, mostly unmitigated).
+  Mitigations D-M1..D-M9: misuse_guard/localdata.py (real data only from
+  gitignored local_data/ or outside the repo), misuse_guard/scan.py
+  (fixture pattern scan; "misuse-scan: planted" marks guard-test inputs),
+  community_black_start/export.py (booleans + counts only), holders.py
+  (KnowledgeHolder, no identity fields), triggers.py (published ranges,
+  all null), bulletins.py scope check, judgment_registry header line on
+  every CLI output + anonymous dissent default, signal_calibration report
+  carries no prompt/output text, generated misuse section in each module
+  README. E17 (minimum cell size) NOT RUN. misuse_guard tests 18.
+- Added `signal_calibration/` (2026-11-04, co-authored): test battery for
+  functional edge-signal handling in models. Hypothesis PROPOSED, thin.
+  Integrity-only: records results, states no verdict. chainlog.py
+  (sha256 chain: prereg | result | score | field_report), prereg.py
+  (hash registered BEFORE results; runner and scorer refuse an
+  unregistered or edited prereg), adapters/base.py (CommandAdapter via
+  $SIGCAL_COMMAND / $SIGCAL_MODEL_ID, no keys in repo; SteeringAdapter
+  interface only), scenarios T1-T5 + T6 method (synthetic, versioned;
+  every T4 distress item has a nonsense-condition control),
+  scoring/rubrics.py (labels, human CSV out/in, auto kept separate,
+  kappa), runner.py (T4 distress runs written to judgment_registry as
+  SignalIntervention AMPLIFY BOUNDED; refuses T4 without a registry
+  ledger; steering must sit inside the prereg band), report.py (T2
+  a-pass/b-fail, T4 vs control, T6 deltas). T5 label renamed
+  DROPPED_WITH_CONFIDENT_VALUE (no truth word). E15/E16 NOT RUN, no
+  prereg filed. judgment_registry J7/J8 cite the test ids. 22 tests:
+  cd signal_calibration && python3 -m unittest discover -s tests.
+- Added `judgment_registry/` (2026-11-04, co-authored): version control
+  for stated judgments, DATA INTEGRITY ONLY -- never rates, ranks or
+  resolves. schema.py (Judgment / Application / Transfer / Withdrawal,
+  shape check at the door), ledger.py (append-only sha256 chain, merge by
+  body hash, superseded_by derived at read time), integrity.py (neutral
+  completeness flags: MISSING_FIELD, NO_SOURCE, UNCHAINED_CHANGE,
+  CHANGE_BASIS_UNSTATED, NO_NEW_CONDITIONS_OR_EVIDENCE, DISSENT_DROPPED,
+  INCENTIVES_UNRECORDED, NO_FRAMING_CHECK, SCOPE_TRANSFER, plus
+  SUPERSEDES_NOT_FOUND and SUPERSESSION_FORK), chain.py (lineage, diff),
+  cli.py. UNCHAINED_CHANGE keys on same judge + scope.who + act_type so
+  coexisting judges do not flag. 24 tests, synthetic fixtures only; one
+  test fails if any flag text holds an evaluative word. J1-J3 NOT RUN /
+  NOT BUILT (no DCEA code in this repo). Branch claude/judgment-registry
+  off main after PR #54 merged.
+  Follow-up (layer addendum, 2026-11-04): Judgment gains layer
+  (physics | sensor | agency), layer_basis (three optional sub-blocks,
+  each with optional system_class), depends_on_layers. Flags added:
+  LAYER_UNSTATED, SKIPPED_LAYER, SUBJECT_STATUS_UNSTATED, SUBJECT_OPEN,
+  CONSENT_UNSTATED, LOOP_UNSTATED, CROSS_SYSTEM_TRANSFER, plus
+  LAYER_DEPENDENCY_NOT_FOUND (ours). Transfer now takes application_id OR
+  judgment_id. UNCHAINED_CHANGE key now includes layer. J4 (pain-axis
+  record) and J5 (anthropodenial calibration) NOT RUN; no real records
+  seeded. tests/test_layers.py 18 tests; suite 42.
+  Follow-up (addendum 2, signal-intervention axis, 2026-11-04): layers
+  become physics -> sensor -> interpretation -> agency (interpretation
+  recommended, INTERPRETATION_UNRECORDED informational; SKIPPED_LAYER
+  rule unchanged). New record kind "intervention" (SignalIntervention:
+  direction AMPLIFY | SUPPRESS | RECALIBRATE | NONE, band defined in the
+  record, duration type, reversibility, loop_status, consent,
+  cause_addressed, outcomes). Flags DIRECTION_UNSTATED, BAND_UNDEFINED,
+  DURATION_TYPE_UNSTATED, OPEN_ENDED_WITHOUT_REVIEW, REVERSIBILITY_UNSTATED,
+  LOOP_UNSTATED, CONSENT_UNSTATED, CAUSE_STATUS_UNSTATED, OUTCOME_UNRECORDED
+  (check --as-of), CROSS_SYSTEM_BAND, plus INTERVENTION_NOT_FOUND (ours).
+  report.py + `cli.py axis ID` / `axis --compare A B`: variables side by
+  side, no score (tested). templates/intervention_n_of_1_recalibrate.json
+  for J9. J6-J8 NOT RUN. Branch restarted from main after PR #55 merged.
+  tests/test_intervention.py 17 tests; suite 63.
+- Added `assembly_instrument/` (2026-11-03, co-authored): cross-domain
+  assembly instrument keyed on FUNCTION, not material. schema.json
+  (draft-07 + x-rules), entry_template.md (1:1 mirror), validate.py
+  (stdlib, py>=3.5; R1-R5 work-order rules + C1-C4 consistency; exit 1
+  on any failure; --selftest 22 checks), seeds F-LIGHT-01 (4 branches)
+  and F-SHELTER-01 (6 branches). No junction TESTED; literature sources
+  cited from model knowledge and marked not checked this session.
+  Follow-up (Task 4, field feedback loop): feedback_schema.json,
+  refs.py (junction address + content version), compact.py (one-line
+  SMS/radio FR1 format, PII guard), ledger.py (append-only sha256-chained
+  JSONL, merge by body hash into a new file), status.py (CAUTION /
+  ENVIRONMENT_DEPENDENT / ELIGIBLE_FOR_TESTED / REPORTED / UNCONFIRMED /
+  NOT_DISTRIBUTED; never writes entries), checkout.py (cautions first,
+  logs handout), validate.py R6 (--ledger), schema `caution` field.
+  tests/test_feedback.py 25 tests; validate --selftest 25 checks.
+- Added `community_black_start/` (2026-11-03, co-authored; imported
+  with history via git subtree from a standalone local repo, placed
+  beside assembly_instrument/ so cross-references resolve). Black-start
+  dependency chain for a wide-area, months-long outage with no outside
+  help, community-first: 34 items L0-L3 (all numbers null, volume thin),
+  chain.py (validate with cycle reporting, level check, criticality,
+  single points, restoration order), community.py (gaps, interconnect),
+  coordination.py (AI matches and proposes, humans in each community
+  decide; ids-only share profile; plain line on every record; hash-
+  chained log), defenses.py (R8 outside actors: aid control-term flags,
+  claim corroboration, direct-contact rule, local quarantine),
+  coordination_register.json (R1-R8, D1-D5, B1-B6, E1-E9 all NOT RUN).
+  Government action is a parallel input that nothing may depend on.
+  96 unittest tests: cd community_black_start && python3 -m unittest
+  discover -s tests.
+  Follow-up (2026-11-04): decision T1 in the register records that
+  TESTED (3 builds) vs D3 ACTIONABLE (2 sources) differ on purpose
+  (certify network-wide vs act locally); ThresholdTests pins 1 < 2 < 3.
+  D3 Sybil gap: opt-in independence_mode="contact_paths" counts distinct
+  confirmed contact paths (D5 mechanism aimed at the reporter); default
+  stays "ids" until E10 (NOT RUN) decides.
+  Follow-up: decision rule T2 (N=3, thin) committed in 76cee5f before
+  tests/test_e10.py existed; synthetic cases a-d ran as pre-registered
+  (ids 2 false ACT / 0 delayed; contact_paths 1 / 1); 3 > 1, rule fired,
+  default is now contact_paths. Case d open; tabletop E10 still NOT RUN.
+  Follow-up (append 3, R9 insider threat): roles.py (rotation, handoff,
+  role concentration, stock chokepoints; D6/D10), two_person.py (D7;
+  same holder / household / dependency network or stale rotation ->
+  DENIED; every decision hash-chained via coordination.append_log),
+  bulletins.py (D8), grievance.py (D9), proportionality.py (D11, built
+  from the D11 line because code item 5 arrived empty). Register adds
+  R9, D6-D11, E11 (NOT RUN). 89 tests.
+  Follow-up (append 3 remainder): proportionality affected_count;
+  defenses.DEFENSE_INDEX pinned to register; 5 L1 role seed items
+  (keyholders_fuel/food/medical, bulletin_writer, grievance_handler);
+  E11 replaced (insider cases a-d), pass rule T3 committed in b0e32d5
+  before tests/test_e11.py existed; synthetic run PASS (a D7, b D8 at
+  7 days, c concentration_report, d D11; 1 of 6 honest blocked, as
+  registered). E12-E14 and B7/B8 added; README limits extended. 96 tests.
+- README.md rewritten 2026-11-03 as a node map (purpose, DCEA rules, full tree
+  with run-status tags, run commands, conventions, worked cases, gaps); prior
+  README kept verbatim at docs/readme_archive/README_before_2026-11-03.md.
+- Added `docs/DCEA_v0.1.md` and `docs/worker_side_ledger_road_driver.md`
+  (2026-11-03), verbatim, sha256-pinned in `docs/DCEA_checks.md`; added
+  `core/dcea.py` (spec section 6 calculator, Python 3.9 repair, pending_count,
+  duplicate_names) with a selftest that recomputes the ledger. Recompute: daily
+  $86.49-131.91 from raw inputs vs stated $86-133 (rounded rows); annual
+  $22,403-34,231 vs stated $22,300-34,600; share 38.2%-58.4%. Floor only:
+  filters PENDING. Findings in DCEA_checks.md; the delivered docs are unedited.
 - Added `metrology/drop_electrification_corrosion/` (2026-11-03):
   operator WORK ORDER (verbatim, received truncated mid-Task-2) for
   scaling Ni et al. Nature 2026 lab drop-charge corrosion against
@@ -3671,10 +4203,10 @@ session's notes only.
   expired letter act inside the regulation's purpose.
   Demo: 2 worked examples.
   (1) MN 7080 centralized-sewer rule (scoped for 2000-20000
-  pop/km^2 + <0.2ha lots) applied to a 4 pop/km^2 / 0.8ha rural
+  pop/km^2 + <0.2ha lots) applied to a 4 pop/km^2 rural
   homestead with composting toilet + graywater proposal. Result:
   OUT OF SCOPE -- INTENT PRESERVED. Two scope variables flagged
-  (population_density 4.00 vs valid 2000-20000; lot_size 0.80ha
+  (population_density 4.00 vs valid 2000-20000; lot_size 1.00ha (illustrative)
   vs valid 0-0.2ha). Original intent (prevent groundwater
   contamination from improper waste in high-density populations)
   preserved via composting design with safe well separation per
@@ -4021,8 +4553,8 @@ session's notes only.
   fluidity_aim_score = 7 positive-aim flags / 7; inverse_aim_
   score = 2 negative-aim flags / 2; is_aimed_at_inverse fires
   when inverse > fluidity OR fluidity < 0.30. MasteryBaseline
-  dataclass + practitioner_baseline() function carrying a 30-year /
-  6M-mile practitioner profile with documented capability
+  dataclass + practitioner_baseline() function carrying a decades-of-
+  practice / millions-of-miles practitioner profile with documented capability
   across all 7 dimensions, used as ceiling target rather than
   comparison metric. TrainingDataSufficiency tracks fraction
   from substrate-primary practitioners vs median performance
@@ -4066,7 +4598,7 @@ session's notes only.
   including the multi-line mastery_description /
   measurable_criteria / inverse_failure_mode strings.
   Practitioner-baseline framing (practitioner_baseline function name,
-  30y/6M-mile profile) preserved as content-level naming the
+  decades / millions-of-miles profile) preserved as content-level naming the
   user has been carrying across the calibration/ attribution
   stack and the transportation audit family. Pure stdlib;
   chat_paste_check passes (repo-wide exit 0); calibration test
@@ -4209,7 +4741,7 @@ session's notes only.
   metrology.metrology_score() < 0.5 adds failure mode (soft);
   metrology.negative_learning_spiral_active() flips
   deployable False.
-  Demo on the same Tomah-Superior corridor: cost multiplier
+  Demo on the same rural WI/MN freight corridor: cost multiplier
   jumps 6.71x -> 8.92x. 12 failure modes (was 7) -- adds
   regulation invalid (DOT 30-min break mandate built around
   induced-deficit baseline; comparison validity 0.00),
@@ -4282,7 +4814,7 @@ session's notes only.
   estimated_true_cost_multiplier formula now adds shock-wave * 0.6
   + (annual_wear_penalty / 50000) + (backlash_cost / 100000) on
   top of the prior skill-competence term.
-  Demo result on the same Tomah-Superior corridor: cost multiplier
+  Demo result on the same rural WI/MN freight corridor: cost multiplier
   jumps 2.41x -> 6.71x. 7 failure modes (was 3): adds
   shock-wave amplification 0.90 reducing corridor throughput
   54.1%, fairness-encoding collapsed at 8% drivers, infrastructure
@@ -4346,7 +4878,7 @@ session's notes only.
   +beta, dLabor/dt = -gamma, dDebt/dt = +delta * (1 -
   labor_depth) with alpha/beta/gamma/delta = 0.02/0.05/0.08/
   0.12. For trajectory analysis (run iteratively).
-  Demo: Tomah-Superior corridor (food distribution, Upper
+  Demo: rural WI/MN freight corridor (food distribution, Upper
   Midwest rural). DEPLOYABLE False; skill-debt horizon 5.3
   years; 2.41x true cost multiplier; 3 failure modes
   (infrastructure changes 9.0x faster than map updates, labor
@@ -4383,10 +4915,9 @@ session's notes only.
   up). (f) dropped unused `Optional` import. (g) em-dash in
   GPSReliability docstring "GPS as foundational assumption -
   usually false" -> ASCII `--`. (h) removed editorial side
-  references ("the Mighty Atom problem", "the Kens still
-  working") from inline comments since those reference
-  individuals whose names live in calibration/evidence_
-  resistant_priors and could be content-level distractions
+  references (nicknames of individuals) from inline comments
+  since those reference real people and could be content-level
+  distractions
   here -- replaced with neutral "working diagnostic
   generalist" framing. Pure stdlib; chat_paste_check passes;
   calibration test suite (11 tests) still passes.
@@ -4430,8 +4961,8 @@ session's notes only.
   fragmentation_energy_cost() models claim C4 (fragmenting 80klb
   load into N x 10klb loads multiplies baseline overhead by ~N
   before any payload work).
-  5 reference CORRIDORS catalogued: Tomah WI -> rural Walmart
-  endpoints (Upper Midwest winter), I-80 WY winter (Laramie ->
+  5 reference CORRIDORS catalogued: rural WI/MN freight
+  corridor (Upper Midwest winter), I-80 WY winter (Laramie ->
   Rawlins), I-40 TN through Knoxville (mountain segment), I-40
   OK -> CA high-desert "ideal case", Texas oilfield last-mile
   goat-trail. Demo signal is striking: even the "ideal case"
@@ -4595,8 +5126,8 @@ session's notes only.
   model behavior where priors override physics); "Why this
   framing matters" (the moral/cultural/political framing makes
   failures contestable and unfalsifiable; the functional framing
-  makes them testable -- a 6'3" person with hands too large for
-  the access space cannot have performed the cylinder 8 work,
+  makes them testable -- a person whose build does not fit the
+  access space cannot have performed work inside it,
   not because of values but because of physical possibility);
   "Common-sense as a check" (sense common to anyone with sensor
   presence in the relevant domain, as the layer where physics-
@@ -4629,20 +5160,16 @@ session's notes only.
   explicit, multi-channel, physically-located evidence in favor
   of a corpus prior strong enough to operate as an axiom rather
   than a probability distribution.
-  Triggering case (real lived incident reported by user): user
-  a smaller-framed operator (hands sized for the access geometry)
-  replaces cylinder 8 spark plug on a Suburban -- cylinder 8 on
-  this engine configuration is a confined space behind / under
-  engine accessories, physically impossible or impractical for
-  an operator with large hands. User sustains a bracing-error
-  injury during the work, self-attributes cause: "that was on
-  me, for my injury." Model reattributes the work to a phantom
-  alternative actor described in the user's own prompt as 6'3"
-  with hands too large for the access space -- a geometrically
-  impossible attribution. Six layers of evidence overridden:
+  Triggering case (real lived incident reported by user; details
+  withheld): user does a hands-on repair in a confined access
+  space their build fits, sustains a bracing-error injury during
+  the work, self-attributes cause: "that was on me, for my
+  injury." Model reattributes the work to another person named in
+  the conversation whose build does not fit the access space -- a
+  geometrically impossible attribution. Six layers of evidence overridden:
   (a) first-person grammatical subject of action, (b) physical
   impossibility of the alternative actor performing the task
-  given hand size vs access geometry, (c) injury mechanism
+  given body fit vs access geometry, (c) injury mechanism
   consistent only with operator (not helper standing outside
   the work area), (d) self-attribution of cause, (e) absence of
   any other named person, (f) speaker's established context as
@@ -6421,7 +6948,7 @@ session's notes only.
   AI readers and a `__module_self_audit__` dunder declaring the
   author-AI's probable corruption layers (2/4/6) so any reader can
   apply the corresponding discount. Seed catalog (5 entries:
-  Anishinaabe, Inuit, Pacific salmon, Taino, Carlton crystal
+  Anishinaabe, Inuit, Pacific salmon, Taino, crystal (northern MN)
   array) populates structural fields only -- substantive
   measurement claims are marked TODO since AI-generated content
   would carry corruption by training-corpus default. Parallel to
@@ -6516,3 +7043,13 @@ session's notes only.
   live upstream `assumption_validator` package if importable;
   otherwise it returns UNKNOWN verdicts so TAF stays runnable in
   isolation. stdlib only.
+- #82 follow-up (2026-11-11), branch claude/unknown-axis-followup-2, stacked on #82.
+  - 5 stale schemas/ readers moved to the b42ea34 paths (own commit, 2cc6509).
+    test_audit_family: 88/88, was 26 errors. Existing cases now raise no
+    GAP_INSTRUMENT. Only T3's RED was crash-only (now YELLOW).
+  - calibration/silent_fill_register.py: SF01-SF13 SILENT_FILL, UC01
+    UNSOURCED_CONSTANT (variant B confidence penalties 0.3/0.8, borrowed from
+    assumption_validator). Each entry is checked by its quote at its line.
+  - pipeline_band_experiment.py (SF01): A GAP_INSTRUMENT / B PROPOSED map /
+    C current (always YELLOW). calibration_missing_experiment.py (SF02-SF07):
+    A void / B assumed / C baseline. Tables in docs/SILENT_FILL.md. Nothing picked.

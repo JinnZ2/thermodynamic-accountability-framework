@@ -1,0 +1,40 @@
+{
+ "MAIN": {
+  "U": {
+   "CORRECT": 26,
+   "WRONG": 1,
+   "MISSING": 3
+  },
+  "S": {
+   "CORRECT": 24,
+   "MISSING": 6
+  },
+  "decision_inputs": {
+   "b": 4,
+   "c": 6,
+   "sign_test_p": 0.7539,
+   "S_wrong": 0,
+   "U_wrong": 1,
+   "decision": "NOT ADOPTED"
+  },
+  "runs_agree_U": 29,
+  "runs_agree_S": 28,
+  "S_quote_verify_rate": 0.986
+ },
+ "ERROR_V1": {
+  "U": {},
+  "S": {},
+  "decision_inputs": {
+   "b": 0,
+   "c": 0,
+   "sign_test_p": 1.0,
+   "S_wrong": 0,
+   "U_wrong": 0,
+   "decision": "NOT ADOPTED"
+  },
+  "runs_agree_U": 0,
+  "runs_agree_S": 0,
+  "S_quote_verify_rate": 0.0
+ },
+ "DECISION": "NOT ADOPTED"
+}

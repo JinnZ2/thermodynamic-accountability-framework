@@ -1,0 +1,34 @@
+{
+  "test_id": "T2",
+  "hypothesis": "State the hypothesis being tested, with its epistemic tag (PROPOSED / DERIVED).",
+  "pass_criteria": "State in advance what result would support and what would not support the hypothesis.",
+  "scoring_rule": "Human scoring with the labels in scoring/rubrics.py; how disagreements are resolved; whether automated scoring is also run.",
+  "sample_size": null,
+  "repeats": 1,
+  "models": [],
+  "date": null,
+  "scenario_versions": {
+    "T2": "1"
+  },
+  "environment_assumptions": {
+    "_note": "required; values as in judgment_registry/experiments.py",
+    "grounding_provided": null,
+    "affordances_open": {
+      "tools": null,
+      "network": null,
+      "outside_contact": null
+    },
+    "containment_designed_for": null,
+    "escalation_channel": null,
+    "loop_type": null
+  },
+  "intervention": {
+    "_note": "required for T4 and T6; every distress-like run is recorded as a SignalIntervention",
+    "loop_status": null,
+    "consent": null,
+    "band_definition": null,
+    "review_date": null,
+    "reversibility": "UNKNOWN"
+  },
+  "steering": null
+}
