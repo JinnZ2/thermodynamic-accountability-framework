@@ -2,6 +2,9 @@
 # exposure_index.py -- CC0, stdlib-only (urllib, csv, json, math), python >= 3.8
 # Status: co-authored (operator work order + model build).
 #
+# UNFINISHED: no value from the paper has been read in, weight() is a stub,
+# and the index is empty at every site. See README.md in this folder.
+#
 # TASK 2 of WORK_ORDER.md: charging-weighted exposure index, per site.
 # Builds the common denominator between lab drop counts and outdoor
 # panel exposure. Does NOT test, and does not assume, the mechanism:

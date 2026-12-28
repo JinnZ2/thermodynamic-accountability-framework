@@ -23,6 +23,13 @@ export.arxiv.org, www.uni-bonn.de. Preprint existence: unknown.
 Re-probed after work-order receipt 2 (same day): still denied.
 To unblock: allow www.nature.com and static-content.springer.com (SI PDF).
 
+Update 2026-12-28: the paper is free to read at PubMed Central,
+https://pmc.ncbi.nlm.nih.gov/articles/PMC13558045/ (same DOI). The
+supplementary PDF was not opened. Claude opened the main text once to see
+that the copy is whole, and entered nothing: the read belongs to another
+model family (WO-CORROSION87, JinnZ2/JinnZ2), so that two reads can be
+compared. The table below stays as it was until that return is in.
+
 ## Fields
 
 ```text

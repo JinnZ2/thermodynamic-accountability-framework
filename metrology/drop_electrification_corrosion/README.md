@@ -1,5 +1,19 @@
 # metrology/drop_electrification_corrosion/
 
+> **UNFINISHED. Don't use this tool for a result yet.** The index is empty at
+> all 14 sites, because no value from the paper has been read into the tool.
+> The code runs and its own 36 checks pass. That shows the code does what it
+> says, not that the index means anything.
+
+```text
+MISSING    the paper's values (methods_extract.md: 0 of 20 fields filled), so weight(RH, T) is a stub
+ALSO       13 of 14 sites have no coordinates; no site has both a damage rate and an index
+UNCHECKED  numbers marked "work order states" (35 uL, 4 cm, ~3000 drops, 0.2-2 nC) came second-hand
+NEXT       order WO-CORROSION87 in JinnZ2/JinnZ2 (dispatch/orders/): another model family reads the
+           paper, brings back each value with its place in the paper, and reviews this tool against it
+MERGED     unfinished, on the owner's word, 2026-12-28
+```
+
 Status: co-authored.
 
 Common denominator between a lab drop-electrification corrosion result
@@ -10,7 +24,7 @@ relevance is INFERRED.
 
 ```text
 WORK_ORDER.md          operator order, verbatim (receipt 2, complete) + step status
-methods_extract.md     Task 1   BLOCKED: paper hosts denied by egress; 0 values entered
+methods_extract.md     Task 1   OPEN: 0 values entered; a free copy exists (PMC13558045), read ordered
 panel_datasets.md      Task 3   15 datasets, sorted by sheltered controls; all (snippet)
 sites.csv              Task 3 -> Task 2 handoff: 14 sites, 1 with coordinates
 exposure_index.py      Task 2   pipeline; stdlib; --selftest = 36 checks
