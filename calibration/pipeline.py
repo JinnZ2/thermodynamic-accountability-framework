@@ -29,6 +29,30 @@ from calibration_audit import run_calibration_audit
 from observation_dependence import run_observation_audit
 from adaptation_debt import run_adaptation_debt_audit
 
+NOT_MEASURED = "NOT_MEASURED"   # retired as a band (2026-11-11); name kept for importers
+NO_MODULES_RUN = "NO_MODULES_RUN"
+MODULE_SCORE_VOID = "MODULE_SCORE_VOID"   # a module ran and returned no score (fill_r6=void)
+
+
+def _aggregate(reports: dict) -> tuple:
+    """(unified_score, unified_band, not_measured_reason).
+
+    No module ran -> (None, Band.UNKNOWN, NO_MODULES_RUN), never a score
+    of 0.0 (2026-11-11: #84 three-value shape plus #81's no-score ->
+    UNKNOWN rule, chosen by JinnZ2). A module that ran and returned no
+    score (fill_r6=void) -> (None, Band.UNKNOWN, MODULE_SCORE_VOID), never an
+    average of the modules that did. Note:
+    calibration_audit always runs in run_unified_audit, so via that
+    function the empty branch is not reached; it is tested here directly.
+    """
+    module_scores = [r.aggregate_score for r in reports.values()]
+    if not module_scores:
+        return None, Band.UNKNOWN.value, NO_MODULES_RUN
+    if any(x is None for x in module_scores):
+        return None, Band.UNKNOWN.value, MODULE_SCORE_VOID
+    agg_score = sum(module_scores) / len(module_scores)
+    return round(agg_score, 4), Band.from_score(agg_score).value, None
+
 
 def run_unified_audit(system_desc: dict[str, Any],
                       fill_r6: "str | None" = None) -> dict[str, Any]:
@@ -94,17 +118,13 @@ def run_unified_audit(system_desc: dict[str, Any],
         reports["adaptation_debt"] = run_adaptation_debt_audit(debt_input, fill_r6=mode)
 
     # Aggregate across modules
-    module_scores = [r.aggregate_score for r in reports.values()]
-    if any(x is None for x in module_scores):
-        agg_score, agg_band = None, Band.UNKNOWN
-    else:
-        agg_score = (sum(module_scores) / len(module_scores)) if module_scores else 0.0
-        agg_band = Band.from_score(agg_score)
+    unified_score, unified_band, not_measured_reason = _aggregate(reports)
 
     unified = {
         "system_id": system_desc.get("system_id", "unnamed_system"),
-        "unified_score": None if agg_score is None else round(agg_score, 4),
-        "unified_band": agg_band.value,
+        "unified_score": unified_score,
+        "unified_band": unified_band,
+        "not_measured_reason": not_measured_reason,
         "module_reports": {
             name: json.loads(r.to_json()) for name, r in reports.items()
         },

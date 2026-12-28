@@ -1,0 +1,19 @@
+{
+ "X27|value_quote|using this measure, there was an overall return of 220 times": {"label": "ALTERED", "why": "reworded: source says 'This measure gives an overall return of 220 times the investment'"},
+ "C02|value_quote|5 times that of white adults (231 per 100000)": {"label": "REAL", "why": "two-column PDF: 'per' and '100,000' separated by the other column's text"},
+ "C02|groups_quote|white adults (231 per 100000)": {"label": "REAL", "why": "two-column PDF, as above"},
+ "C02|sample_quote|by dividing the estimated number of sentenced prisoners with": {"label": "REAL", "why": "two-column PDF; inserted text 'parole, supervised release, or mandatory release' and table-note text read as the other column (probable, not confirmed from layout)"},
+ "C02|design_quote|bjs multiplied the result by 100000 and rounded to the neare": {"label": "REAL", "why": "two-column PDF; 'publications exclude District of Columbia prisoners' is the other column"},
+ "C03|place_quote|jail incarceration rates per 100000 u.s. residents, by race ": {"label": "REAL", "why": "table title split by widget text 'Select a view Table'"},
+ "C16|design_quote|the measures in columns 4 and 7 are both derived from within": {"label": "REAL", "why": "elided: two real sentences joined, the middle sentence (column 7) omitted without an ellipsis"},
+ "C31|value_quote|includes people living in group quarters (such as college do": {"label": "REAL", "why": "slide table; 'Yes No' cells interleaved"},
+ "C31|value_quote|) includes people living in remote alaska areas": {"label": "REAL", "why": "slide table; 'Yes No' cells interleaved"},
+ "C31|groups_quote|includes household population includes people living in grou": {"label": "REAL", "why": "slide table; 'Yes Yes' / 'Yes No' cells interleaved"},
+ "C31|groups_quote|) includes people living in remote alaska areas": {"label": "REAL", "why": "slide table"},
+ "C31|sample_quote|conduct a survey in sample blocks -  independently of the ce": {"label": "REAL", "why": "slide bullets in two columns interleaved"},
+ "C31|place_quote|not stated.": {"label": "NOT_A_QUOTE", "why": "reader wrote NOT STATED in the quote slot"},
+ "C31|time_quote|2020 post-enumeration survey": {"label": "REAL", "why": "slide title split by 'Middle Series'"},
+ "C31|design_quote|match people in the pes independent survey with enumerations": {"label": "REAL", "why": "slide bullets in two columns interleaved"},
+ "C48|time_quote|we subset to cases filed between 2002 and 2014 to ensure we ": {"label": "ALTERED", "why": "recombined: 'we subset to' belongs to the age restriction; 'cases filed between 2002 and 2014' comes from a later sentence"},
+ "C50|time_quote|children between the ages of 12 and 16 claimed as dependents": {"label": "REAL", "why": "footnote marker '3' inside the sentence"}
+}

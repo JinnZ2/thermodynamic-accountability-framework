@@ -3118,6 +3118,10 @@ python core/data_logger.py
 python core/heat_leak_case.py
 python core/thermodynamic_price_guard.py
 python core/regulation_cascade_mapper.py
+python core/denominator_trace.py
+python core/position_gradient.py
+python core/position_reasoning.py
+python tools/reasoning_trace_check.py --selftest
 
 # Integrations / field-link bridges (no deps)
 python core/integrations/biological_extraction_model.py
@@ -3165,6 +3169,58 @@ text is preserved there; this section now holds the active
 session's notes only.
 
 ### Audit Notes (2026-05-02 onward)
+- Added `docs/audits_2026_11/structured_entry/` (2026-11-29): pre-registered test of
+  structured claim entry (fields + verified verbatim quotes) vs one-sentence entry, same
+  blind reader (fetch-tool extractor), 6 known-error + 12 random confirmed items (prereg
+  e0c5473 before any output). Result NOT ADOPTED: ERROR S 3/6 vs U 2/6; CONFIRMED S 6/12
+  vs U 11/12. Fields carried scope where filled (C06, C07, C19); losses from the quote
+  verifier on tables/slides/two-column PDFs, a layout-bound parser, and a single value
+  slot (C16). Post-hoc (not used): same decision. The blind reader made 0 WRONG entries.
+- Added `docs/audits_2026_11/scope_carry/` + `tools/scope_carry_check.py` (2026-11-29):
+  pre-registered lexical scope-carry check (prereg at 70292ec before running). Result NOT
+  ADOPTED by the registered rule: catch 4/6 known errors (only C14 for the intended reason),
+  fire 38/49 = 77.6% on confirmed claims (bar <= 40%). Scope loss is relational; a word-list
+  detector can't separate errors from correct shorthand. Structured entry (quoted
+  comparison-group / sample / place / time fields) is the untested next option.
+  Tool selftest 13/13 (`python tools/scope_carry_check.py --selftest`).
+- Added `docs/audits_2026_11/read_depth/` (2026-11-29): pre-registered read-depth audit
+  (PREREGISTRATION.md + claims.json committed at 4a0fc11 before any re-read; RESULTS.md +
+  results.json after). 55 claims re-read verbatim; 5 CHANGED (blind: 1/50, C14, PMC
+  judge-assignment compares Black vs non-Black). The pilot AJCA-instrument correction was an
+  overcorrection (C27; authors' abstract says "audited corporate tax disclosures"). Applied
+  the registered rule: DRT `MeasurementRoot.read_depth` + `quote`; SNIPPET/ABSTRACT capped at
+  DERIVED (`READ_DEPTH_CAP`), EXTRACTED/UNRECORDED flagged, VERBATIM needs a quote,
+  CONSTRUCTED exempt. PGL ROOTS and F6/F7 set VERBATIM with quotes; dated notes in PGL doc
+  §4b (C14 scope, C27, author order Alexander/Scholz/Mazza, AJCA internal count mismatch,
+  BJS 2004/2016 ratio hop). DRT selftest 25/25.
+- Added `docs/position_reasoning_v0.1.md` + `core/position_reasoning.py` +
+  `tools/reasoning_trace_check.py` (2026-11-29), Position Reasoning Trace (PRT v0.1,
+  PROPOSED). User direction: show the reasoning steps so a statistical reasoner does
+  not assume money equals energy for everybody regardless of skin color, reservation,
+  poor area or working-class birth. Six checks: position before conversion; logged
+  inference hops; coverage gaps read as NOT_OBSERVED not zero; spread with averages;
+  birth-class lineage with sourced or UNLOCATED transfers; lexical text checker.
+  Coverage rows sourced (Chetty QJE data section; Census 2020 PES). Dated correction
+  in the doc: Chetty uses information returns for non-filers. Selftests 30/30, 8/8.
+  Same PR, later: coverage table for every PGL source (position_gradient doc 4b) and
+  three dated corrections to PGL roots (Pager is NYC 2004, not Milwaukee, design string
+  fixed; Chetty core n 9,867,736; AJCA instrument). PRT selftest now 32/32.
+- Added `docs/denominator_trace_v0.1.md` + `core/denominator_trace.py` (2026-11-29),
+  Denominator Root Trace (DRT), PROPOSED for the DCEA section 7 open item (R4 common
+  denominator). Direction from the user: denominators trace to energy, and counts trace
+  to the measurement actually made within its studied scope. Weakest-link tier,
+  MIXED / UNTRACED / SINGLE_ROOT, compare() for shared labels. Five fixtures carried
+  from metabolic-accounting e1f00f7, DCEA section 4, study-aperture 7ba3290,
+  menelly/llm-emotion 5ab9e2a, plus a metered-kWh control; selftest 19/19.
+  DCEA_v0.1.md and dcea.py unchanged.
+  Follow-up (same PR): `docs/position_gradient_v0.1.md` + `core/position_gradient.py`
+  (PGL v0.1, PROPOSED). User direction: money->energy rate is position-dependent;
+  loss hazards (incarceration) shorten the half-life of effort; higher positions buy
+  protection and externalize energy cost. Terms declared with grades; PENDING -> None;
+  externalized cost conserved to a named bearer or UNLOCATED; single national rate is
+  the claim grad kappa = 0 and is flagged unless measured. Demo agents CONSTRUCTED.
+  Sources (BJS 2023, Pager, Brennan, Richmond Fed, RSF, Chetty, AJCA lobbying) read at
+  snippet/abstract depth; F6/F7 show their denominators differ. Selftest 20/20.
 - Added `calibration/expiry_reconcile.py` + `docs/EXPIRY_RECONCILED.md` (2026-11-11),
   branch claude/expiry-register-reconciled (merges #77 and #78 unchanged). Classifies
   the 97 post-base lines (post_base_97: SLOT 32, EMITTER 2, DEFAULT 1, VOCAB 41,
@@ -3217,6 +3273,27 @@ session's notes only.
   section runs newest first and #53's two 2026-11-03 bullets already sit
   after the other 2026-11-03 entries and before the 2026-09-23 one;
   CONFLICTS.md had called that out of order and is corrected.
+- #80 follow-up (2026-11-11), branch claude/unknown-axis-followup, stacked on #80.
+  - A module that raises is now GAP_INSTRUMENT_CRASH on the coverage axis, carrying the
+    exception and missing path. It no longer reads RED.
+  - INFO is a coverage kind of its own, apart from UNKNOWN.
+  - `pipeline._aggregate` with no reports returns NOT_MEASURED (it was 0.0 = GREEN).
+  - The UNKNOWN confidence penalty is an A/B/C experiment in
+    calibration/confidence_unknown_experiment.py; no default changed.
+  - The schemas/ crashes come from b42ea34 (2026-05-04). It moved the files into
+    schemas/eval/ and schemas/upstream/ and missed five readers. All 27 test failures
+    on main trace to that move.
+  - Two test_audit_family assertions now check severity, not overall_status.
+  - Tables are in docs/UNKNOWN_AXIS.md (generated); notes in docs/UNKNOWN_AXIS_FOLLOWUP.md.
+- UNKNOWN moved to its own axis in `calibration/unified_audit.py` (2026-11-11,
+  decided by JinnZ2), branch claude/unknown-coverage-axis. "UNKNOWN": 1 was removed
+  from the rank table. Severity is computed from measured statuses only; coverage
+  lists each UNKNOWN input with its expiry_condition (#77 and #78 texts carried side
+  by side). No measured input gives NOT_DETERMINABLE. overall_status is
+  "<sev>+COVERAGE(n)" when n > 0. Mirror: demo_full_audit.py.
+  Table and U40 trace: docs/UNKNOWN_AXIS.md (generated). 3 of 13 changed: T1 empty,
+  planted (b) and (c). One test was updated (empty -> NOT_DETERMINABLE); it encoded
+  nothing-measured=GREEN. No test encoded UNKNOWN=YELLOW.
 - Note 2026-11-10: candidate correction, code untouched. `core/regulatory_scope_audit.py`
   `audit()` sets `intent_applicable = True` when `intent_check` is None, so a regulation
   that is out of scope with no intent check reads `[OUT OF SCOPE -- INTENT PRESERVED]`:
@@ -6957,3 +7034,13 @@ session's notes only.
   live upstream `assumption_validator` package if importable;
   otherwise it returns UNKNOWN verdicts so TAF stays runnable in
   isolation. stdlib only.
+- #82 follow-up (2026-11-11), branch claude/unknown-axis-followup-2, stacked on #82.
+  - 5 stale schemas/ readers moved to the b42ea34 paths (own commit, 2cc6509).
+    test_audit_family: 88/88, was 26 errors. Existing cases now raise no
+    GAP_INSTRUMENT. Only T3's RED was crash-only (now YELLOW).
+  - calibration/silent_fill_register.py: SF01-SF13 SILENT_FILL, UC01
+    UNSOURCED_CONSTANT (variant B confidence penalties 0.3/0.8, borrowed from
+    assumption_validator). Each entry is checked by its quote at its line.
+  - pipeline_band_experiment.py (SF01): A GAP_INSTRUMENT / B PROPOSED map /
+    C current (always YELLOW). calibration_missing_experiment.py (SF02-SF07):
+    A void / B assumed / C baseline. Tables in docs/SILENT_FILL.md. Nothing picked.
