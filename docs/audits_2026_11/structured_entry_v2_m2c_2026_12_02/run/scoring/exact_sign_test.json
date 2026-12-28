@@ -1,0 +1,7 @@
+{
+  "status": "DERIVED",
+  "b": 4,
+  "c": 6,
+  "exact_two_sided_p": 0.75390625,
+  "calculation": "unchanged frozen score.sign_p"
+}

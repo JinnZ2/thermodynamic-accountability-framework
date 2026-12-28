@@ -1,0 +1,104 @@
+{
+  "status": "OBSERVED",
+  "mode": "run",
+  "runner_commit_sha": "c66bb324810a82c97084636644b3dbe261aaf428",
+  "prereg_file_sha256": {
+    "PREREGISTRATION.md": "35114982c6526896cd652b1ae50b67a4a865ad53dff0321d6cce98ac35190b51",
+    "config.json": "512e4a22dbfce4ea5d280ff68bdc3d68297083e4c9d4aa3f962ae817a0646143",
+    "retry_policy.py": "9f5c477420cbb86e2bf4ed6df52c4512ca8febbceefd3d9fd9f864860ebbbfc3",
+    "run_experiment.py": "a5809e46af6595cb9840625862620068421f4b5c65006f6df37a087a95e54f30",
+    "tests/test_retry_fixtures.py": "cdafb365af41be9fd4202dea46f82b5f896d48377aaf72fbd1d9141ab0b8b3fc"
+  },
+  "started_utc": "2026-12-02T21:10:45.641831+00:00",
+  "python": "3.14.8",
+  "reader": {
+    "model": "claude-sonnet-5-5",
+    "operator": "Perplexity Computer (perplexity.ai) cloud sandbox; platform CLI `pplx llm extract` (one JSONL line per invocation)",
+    "substitution": "new-reader test, not a replication of #103 (gpt-6-luna) or #99",
+    "max_tokens": 1600,
+    "timeout_seconds": 180,
+    "reasoning_effort": "VOID: not settable through this transport",
+    "instruction_suffix": "\n\nThe user message is in the field reader_input. Put your complete answer text, exactly as you would write it, in the field answer.",
+    "input_field": "reader_input",
+    "output_schema": {
+      "type": "object",
+      "properties": {
+        "answer": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "answer"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "concurrency": 1,
+  "retry_policy": {
+    "max_retries": 1,
+    "backoff_seconds": 30,
+    "backoff_multiplier": 2,
+    "backoff_max_seconds": 60,
+    "fatal_http_status": [
+      400,
+      401,
+      403,
+      404
+    ],
+    "fatal_codes": [
+      "auth"
+    ],
+    "fatal_tokens": [
+      "budget",
+      "insufficient",
+      "unsupported",
+      "unauthorized",
+      "invalid session",
+      "blocked",
+      "not ready",
+      "not allowed"
+    ],
+    "transient_http_status": [
+      408,
+      409,
+      429
+    ],
+    "transient_http_status_min_5xx": 500,
+    "transient_exception_types": [
+      "TimeoutExpired",
+      "APITimeoutError",
+      "APIConnectionError",
+      "ConnectionError"
+    ],
+    "transient_tokens": [
+      "concurren",
+      "limit",
+      "timeout",
+      "temporar",
+      "overload"
+    ]
+  },
+  "input_checks": {
+    "status": "OBSERVED",
+    "hashes_match": true,
+    "entries": 30,
+    "planned_slots": 180,
+    "input_sha256": {
+      "frozen/structured_entry/score.py": "0b0b0d812054a7a8f144e8f179971295f7f069d96b444372cd05d3dc8d92286a",
+      "frozen/v2/sample_items.py": "290894e1ca270cd0fb17333007ec54bc280f7e4170277cf75bb7b8a9265c826c",
+      "frozen/v2/score.py": "486abdd4971efc5d3dcb24af7f0c5bc24f829c690b7249a6c5ac30e616a5ddb1",
+      "frozen/v2/v1_parse.py": "3bad007d8f8fb51115a98fd51454914ecfbccf01addfa4e44f06f1da8808b4e8",
+      "frozen/v2/verifier.py": "9c8f3b6ce40d1bd1108aff9038f022fe870ec781b1505be9bda30daeecea7656",
+      "sources/tenure.txt": "70a291c6c0117a789e768766172b719c1c6493863dd767cdcbe53334195c087d",
+      "sources/youth.txt": "9d46991e20b08c21a430bf966198570b7b5a75818f338110b1e8d9df1f38f91c",
+      "sources/hsgec.txt": "29c92c88bf0a9753d82d72da0a52a8c1778c8ba4c516ac594e9166ad3915969c"
+    }
+  },
+  "finished_utc": "2026-12-02T21:23:41.284627+00:00",
+  "valid": false,
+  "halted": false,
+  "scored": true,
+  "outputs_sha256": "47e2d6bd762ab6e73925aa8e80bcf73b75efe573e0bf49327d0e1ce2007418f1",
+  "call_log_sha256": "a85082a358c38b29109672a75d8a6bb314c75efd4c2681b61dc59cf8141a37ac",
+  "literal_decision": "NOT ADOPTED"
+}

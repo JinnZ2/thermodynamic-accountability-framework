@@ -1,0 +1,26 @@
+{
+  "tenure": {
+    "status": "OBSERVED",
+    "url": "https://www.bls.gov/news.release/tenure.nr0.htm",
+    "path": "sources/tenure.txt",
+    "sha256": "70a291c6c0117a789e768766172b719c1c6493863dd767cdcbe53334195c087d",
+    "acquired_utc": "2026-12-02T20:09:02Z",
+    "acquisition": "Manus fetch; narrative block transcribed with indentation removed; no tables/navigation; content frozen"
+  },
+  "youth": {
+    "status": "OBSERVED",
+    "url": "https://www.bls.gov/news.release/youth.nr0.htm",
+    "path": "sources/youth.txt",
+    "sha256": "9d46991e20b08c21a430bf966198570b7b5a75818f338110b1e8d9df1f38f91c",
+    "acquired_utc": "2026-12-02T20:09:02Z",
+    "acquisition": "Manus fetch; narrative block transcribed with indentation removed; no tables/navigation; content frozen"
+  },
+  "hsgec": {
+    "status": "OBSERVED",
+    "url": "https://www.bls.gov/news.release/hsgec.nr0.htm",
+    "path": "sources/hsgec.txt",
+    "sha256": "29c92c88bf0a9753d82d72da0a52a8c1778c8ba4c516ac594e9166ad3915969c",
+    "acquired_utc": "2026-12-02T20:09:02Z",
+    "acquisition": "Manus fetch; narrative block transcribed with indentation removed; no tables/navigation; content frozen"
+  }
+}

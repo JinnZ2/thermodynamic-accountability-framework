@@ -106,6 +106,9 @@ Alphabetized. Every term is given as **symbol -> role or equation -> file of def
 | `LHRI` | Longitudinal Human Resilience Index | `docs/theory/lhri.md` |
 | `Logic-Ferret` | Rhetorical camouflage detector (external repo bridge) | `core/integrations/ferret_fieldlink.py` |
 | `TAF` | Thermodynamic Accountability Framework (this repo) | `README.md` |
+| `PRT` | Position Reasoning Trace: position before conversion, hop log, coverage, spread, lineage, text checker | `core/position_reasoning.py`, `tools/reasoning_trace_check.py` |
+| `PGL` | Position-Gradient money/energy Ledger: kappa private vs full, externalization ratio X, loss hazards, half-life of effort | `core/position_gradient.py` |
+| `DRT` | Denominator Root Trace: ENERGY / MEASUREMENT roots, weakest-link tier, MIXED and COMMENSURABLE checks | `core/denominator_trace.py` |
 
 ## Inverted variables (low = good)
 
@@ -118,3 +121,26 @@ These register backwards from the usual "higher is better" direction. Watch the 
 - `practice_attachment`
 - `rotation_gaming`
 - `witness_dependence` (high = skill only appears under observation = fragile)
+
+## Open-slot statuses and their exits
+
+| Term | Role | Defined in |
+|---|---|---|
+| `read_depth` | How deeply the source behind a DRT `MeasurementRoot` was read: SNIPPET, ABSTRACT, EXTRACTED, VERBATIM, UNRECORDED (default), CONSTRUCTED. SNIPPET and ABSTRACT roots are capped at DERIVED (`READ_DEPTH_CAP`). EXTRACTED and UNRECORDED are flagged (`READ_DEPTH_BELOW_VERBATIM`). VERBATIM needs a quote. Rule from `docs/audits_2026_11/read_depth/RESULTS.md`. | `core/denominator_trace.py` |
+| `PENDING` / `UNKNOWN` | A slot whose value is not yet known. Never read as zero or as absent. | per module; listed in `docs/expiry_register.json` |
+| `expiry_condition` | Instrument class, sensitivity or protocol whose null result would downgrade a PENDING / UNKNOWN slot. Filled only from the slot's own text; otherwise `VOID -- no exit defined`. | `docs/expiry_register.json` |
+| `expiry_source` | `file:line` or citation where that exit is already stated; `VOID` when none is. | `docs/expiry_register.json` |
+| `ABSENT_AT_SENSITIVITY(<value>)` | Scoped absence: looked for with a stated instrument / sensitivity / protocol and not found at that sensitivity. Never written as bare "absent". No slot holds it yet. | `docs/expiry_register.json` |
+
+## Audit coverage terms (`calibration/unified_audit.py`)
+
+One name, `GAP_INSTRUMENT`, was used in two senses on two branches. Both
+senses are kept under split names (2026-11-11). The bare name is retired.
+
+| Term | Meaning | Defined in |
+|---|---|---|
+| `GAP_INSTRUMENT_CRASH` | A module raised; nothing was measured. Coverage, not severity (#82 sense) | `calibration/unified_audit.py` |
+| `GAP_INSTRUMENT_UNRECOGNIZED_LABEL` | A module returned a status outside `_STATUS_RANK`; it emitted no severity that can be ranked (#84 sense) | `calibration/unified_audit.py` |
+| `ALL_MODULES_GAP_INSTRUMENT_CRASH` | `not_determinable_reason`: every non-measured status is a crash | `calibration/unified_audit.py` |
+| `ALL_MODULES_GAP_INSTRUMENT_UNRECOGNIZED_LABEL` | `not_determinable_reason`: every non-measured status is an unrecognized label | `calibration/unified_audit.py` |
+| `MIXED_UNKNOWN_AND_GAP_INSTRUMENT` | `not_determinable_reason`: UNKNOWN and gap-instrument statuses both present | `calibration/unified_audit.py` |
