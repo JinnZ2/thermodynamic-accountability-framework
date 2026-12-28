@@ -1,6 +1,6 @@
 # thermodynamic-accountability-framework: what holds up the open pull requests
 
-Read 2026-12-28 22:41 UTC. **Out of date as soon as anything merges.**
+Read 2026-12-28 23:10 UTC. **Out of date as soon as anything merges.**
 
 To rerun it, in the folder that holds `pr_map.py` and `holds.jsonl` ([one copy, in JinnZ2/JinnZ2](https://github.com/JinnZ2/JinnZ2/tree/main/pr-map)):
 
@@ -14,11 +14,13 @@ Then reread any line marked `RECHECK` or `VOID`, change it in `holds.jsonl`, not
 All repos on one page: [ALL.md](https://github.com/JinnZ2/JinnZ2/blob/main/pr-map/ALL.md).
 
 ```text
-6 OPEN
+5 OPEN
 
 WAITING ON, HERE OR UP THE CHAIN
 REVIEW    ████████████   5
-MERGE     ██             1
+
+OPEN GAPS ███████        3
+          named in their own text, counted apart
 ```
 
 ## The narrow points
@@ -38,15 +40,19 @@ MERGE     ██             1
 
 `MERGE` = nothing was found missing: it goes in on the evidence, by any agent that holds the [merge gates](https://github.com/JinnZ2/JinnZ2/blob/main/AGENT_ROUTINE.md). `DECISION` = a yes or no from the one named.
 
-Knowledge and gap holds point at the [gap map](https://github.com/JinnZ2/JinnZ2/blob/main/dispatch/GAP_MAP_2026-12-10.md) by id; `VOID` there means the gap has no entry yet.
+`GAP` on a row = a question the pull request's own text leaves open, with the family asked and the order. These are counted apart from the bars, because no order says a gap stops the merge.
+
+Knowledge holds point at the [gap map](https://github.com/JinnZ2/JinnZ2/blob/main/dispatch/GAP_MAP_2026-12-10.md) by id; `VOID` there means the gap has no entry yet.
 
 ## Every open pull request
 
 | PR | What it is | Held by | Lacks | From | GitHub shows | Basis |
 |---|---|---|---|---|---|---|
-| [83](https://github.com/JinnZ2/thermodynamic-accountability-framework/pull/83) | silent fill switches | · | MERGE: nothing missing; conflict cleared, checks green | whoever holds the merge gates | checks green | DERIVED, evidence sort 2026-12-28 |
 | [88](https://github.com/JinnZ2/thermodynamic-accountability-framework/pull/88) | clone and push note | 101 | PR: the same note sits there |  | conflict, checks green | OBSERVED, PR body of 101 |
 | [99](https://github.com/JinnZ2/thermodynamic-accountability-framework/pull/99) | structured entry test | · | REVIEW: a look by a named family, not the author (WO-REVIEWS1228) | Grok | checks green | OBSERVED, OWED.md |
+| then |  | · | GAP: a new registration and one run under it (WO-GAPS1228 G2) | Manus |  | OBSERVED, bus order |
 | [101](https://github.com/JinnZ2/thermodynamic-accountability-framework/pull/101) | clone note, both sides kept | · | REVIEW: a look by a named family (WO-REVIEWS1228) | Kimi and Grok | checks none | OBSERVED, OWED.md |
 | [102](https://github.com/JinnZ2/thermodynamic-accountability-framework/pull/102) | scorer rerun 1 | · | REVIEW: a look by a named family (WO-REVIEWS1228) | Kimi and Grok | checks green | OBSERVED, OWED.md |
+| then |  | · | GAP: a new registration and one run under it (WO-GAPS1228 G2) | Manus |  | OBSERVED, bus order |
 | [103](https://github.com/JinnZ2/thermodynamic-accountability-framework/pull/103) | scorer rerun 2 | · | REVIEW: a look at the current head (WO-MISSING1228 M5) | Luna | checks green | OBSERVED, OWED.md |
+| then |  | · | GAP: a new registration and one run under it (WO-GAPS1228 G2) | Manus |  | OBSERVED, bus order |
