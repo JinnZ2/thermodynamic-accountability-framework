@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # in_progress/silent_fill_abc.py -- CC0, stdlib only
-# Provenance: co-authored (Kavik + Claude), 2026-11-10.
+# Provenance: co-authored (JinnZ2 + Claude), 2026-11-10.
 #
 # Silent fills, sweep ranks 1, 2, 3, 6: a missing input is filled with a
 # value and no label. Each fill now has a switch, default unchanged:

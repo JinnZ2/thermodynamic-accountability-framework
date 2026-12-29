@@ -10,9 +10,9 @@ merge base                                   5ff5de7 (main has 38 commits since)
 
 Rule followed: no side picked. Where git stopped, both versions were kept.
 Where git did not stop but the two sides still disagree in content, nothing
-was edited; the disagreement is listed below. Decisions stay with Kavik.
+was edited; the disagreement is listed below. Decisions stay with the owner.
 
-## Decisions (Kavik, 2026-11-10) -- added after merge
+## Decisions (the owner, 2026-11-10) -- added after merge
 
 Branch (b) reached main as PR #75 on 2026-11-10. The text below this
 section is the record as written before that; only the C1 downstream
@@ -126,7 +126,7 @@ main did not change README.md after the base, so git took #53's rewrite.
   of all seven #53 files for the tokens main removed from CLAUDE.md (place
   names, nickname, vehicle, height) returns 0 hits; the items above are
   body-size and employer-type details, not those tokens. Whether they need
-  the same treatment is Kavik's call.
+  the same treatment is the owner's call.
 
 ## Checks run on (b)
 
