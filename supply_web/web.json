@@ -1,0 +1,426 @@
+{
+ "note": "Experimental. Every number has a source; null = VOID (not measured or not found, never zero). Read depth: SECTION_TOOL = passages of the document read through a text-extraction tool, not a person's reading of the page.",
+ "sources": {
+  "S1": {
+   "cite": "Passmore R (1967) Energy balances in man. Proc Nutr Soc 26:97-101, Table 1, reproducing Atwater & Benedict (1899)",
+   "at": "doi:10.1079/PNS19670017",
+   "depth": "SECTION_TOOL",
+   "read": "2026-12-29",
+   "warning": "A reprint, not the 1899 original. The scan's text layer scrambles the table: three machine reads agreed on every number and on both totals, and disagreed on which row the 142 belongs to (faeces or tissue). Which side each number sits on is settled by the two printed totals; the label on 142 is not."
+  },
+  "S2": {
+   "cite": "Webb P, Annis JF, Troutman SJ (1980) Energy balance in man measured by direct and indirect calorimetry",
+   "at": "scilit.com record of the abstract",
+   "depth": "ABSTRACT",
+   "read": "2026-12-29"
+  },
+  "S3": {
+   "cite": "Cook BD et al. (2004) Carbon exchange and venting anomalies in an upland deciduous forest in northern Wisconsin, USA. Agric For Meteorol 126:271-295, sections 3.3.4, 3.4, 3.8",
+   "at": "cheas.psu.edu/publication/webpaper/Cook2004.pdf",
+   "depth": "SECTION_TOOL",
+   "read": "2026-12-29"
+  },
+  "S4": {
+   "cite": "Willow Creek biological measurement summary (ChEAS), citing Bolstad et al. 2004, Martin et al. 2005, Curtis et al. 2002",
+   "at": "co2.aos.wisc.edu/data/cheas/wcreek/ancillary/willowcreeksummary.html",
+   "depth": "SECTION_TOOL",
+   "read": "2026-12-29"
+  },
+  "S5": {
+   "cite": "ICCT (May 2018) Fuel consumption testing of tractor-trailers in the EU and the US, briefing, Table 3 p. 13",
+   "at": "theicct.org EU_HDV_Testing_BriefingPaper_20180515a.pdf",
+   "depth": "SECTION_TOOL",
+   "read": "2026-12-29"
+  },
+  "S6": {
+   "cite": "WVU CAFEE for ICCT (15 May 2018) final report, Tables 2.6, 2.13, 2.14, sections 2.3.2, 2.3.3, 3.1",
+   "at": "theicct.org ICCT_CST_US_EU_HDV_FinalReport_20180515.pdf",
+   "depth": "SECTION_TOOL",
+   "read": "2026-12-29"
+  },
+  "S7": {
+   "cite": "NTSB/HAR-08/03, Collapse of I-35W Highway Bridge, Minneapolis, pp. 6, 9, 23",
+   "at": "dot.mn.gov/i35wbridge/pdf/ntsb-report.pdf",
+   "depth": "SECTION_TOOL",
+   "read": "2026-12-29"
+  },
+  "S8": {
+   "cite": "BCS Inc. for US DOE, Energy and Environmental Profile of the US Mining Industry, ch. 4 Iron, Tables 4-2 to 4-4",
+   "at": "energy.gov/sites/prod/files/2013/11/f4/iron.pdf",
+   "depth": "SECTION_TOOL",
+   "read": "2026-12-29",
+   "warning": "A hypothetical mine worked out with cost software. Not a measurement, so not used as an anchor value"
+  },
+  "S9": {
+   "cite": "Franzese O, Davidson D (2011) Effect of Weight and Roadway Grade on the Fuel Economy of Class-8 Freight Trucks, ORNL/TM-2011/471, Table 7 p. 29",
+   "at": "info.ornl.gov/sites/publications/Files/Pub33386.pdf",
+   "depth": "SECTION_TOOL",
+   "read": "2026-12-29"
+  }
+ },
+ "cells": [
+  {
+   "id": "C001",
+   "name": "one person, one day, sitting, inside a calorimeter chamber",
+   "layer": 2,
+   "place": "respiration calorimeter; place not stated in the reprint",
+   "time": "4 days in the 1890s, reported per 24 h",
+   "quantity": "energy",
+   "unit": "kcal",
+   "to_joule": 4184,
+   "edge": "the skin, the mouth and the outlets; the chamber wall is the meter",
+   "flows": [
+    {
+     "id": "food",
+     "way": "in",
+     "value": 2717,
+     "tag": "OBSERVED",
+     "route": "heat of combustion of the food",
+     "source": "S1",
+     "other": "C-FARM",
+     "kind": "chemical"
+    },
+    {
+     "id": "food_warmth",
+     "way": "in",
+     "value": 53,
+     "tag": "OBSERVED",
+     "route": "heat due to the temperature of the food",
+     "source": "S1",
+     "other": "C-KITCHEN",
+     "kind": "heat"
+    },
+    {
+     "id": "heat",
+     "way": "out",
+     "value": 1817,
+     "tag": "OBSERVED",
+     "route": "heat output measured by the chamber",
+     "source": "S1",
+     "other": "surroundings",
+     "kind": "heat"
+    },
+    {
+     "id": "water_vapour",
+     "way": "out",
+     "value": 544,
+     "tag": "OBSERVED",
+     "route": "heat equivalent of the water vaporised",
+     "source": "S1",
+     "other": "surroundings",
+     "kind": "latent"
+    },
+    {
+     "id": "urine",
+     "way": "out",
+     "value": 149,
+     "tag": "OBSERVED",
+     "route": "heat of combustion",
+     "source": "S1",
+     "other": "C-SOIL",
+     "kind": "chemical"
+    },
+    {
+     "id": "faeces",
+     "way": "out",
+     "value": 142,
+     "tag": "OBSERVED",
+     "route": "heat of combustion",
+     "source": "S1",
+     "other": "C-SOIL",
+     "kind": "chemical",
+     "warning": "label read two ways, see S1"
+    }
+   ],
+   "store": {
+    "change": 150,
+    "parts": {
+     "fat gained": 171,
+     "protein lost": -21
+    },
+    "tag": "OBSERVED",
+    "route": "carbon and nitrogen balance",
+    "independent": true,
+    "source": "S1"
+   },
+   "tolerance": {
+    "fraction": 0.03,
+    "why": "S2: six 24-h human runs, direct against indirect calorimetry, agreed within 3%",
+    "tag": "OBSERVED for S2's runs, PROPOSED for this one"
+   },
+   "lower_cells": [
+    "fat store by carbon balance",
+    "water collected",
+    "heat of combustion of food samples"
+   ]
+  },
+  {
+   "id": "C002",
+   "name": "forest stand, heat and water exchange, Willow Creek, northern Wisconsin",
+   "layer": 3,
+   "place": "45.8068 N, 90.0808 W; maple-basswood-ash, 60-80 years old",
+   "time": "1999-2000 record; S3 gives no narrower range",
+   "quantity": "energy",
+   "unit": "share of available energy",
+   "to_joule": null,
+   "edge": "ground surface at the heat-flux plates up to the tower instruments",
+   "flows": [
+    {
+     "id": "available",
+     "way": "in",
+     "value": 1.0,
+     "tag": "OBSERVED",
+     "route": "radiometers, net of ground heat and air-column storage",
+     "source": "S3",
+     "other": "sun and sky",
+     "kind": "radiation"
+    },
+    {
+     "id": "sensible_plus_latent",
+     "way": "out",
+     "value": 0.72,
+     "tag": "OBSERVED",
+     "route": "eddy covariance on the tower",
+     "source": "S3",
+     "other": "atmosphere",
+     "kind": "heat"
+    }
+   ],
+   "store": {
+    "change": 0.0,
+    "parts": {
+     "air column and soil": 0.0,
+     "standing wood": null
+    },
+    "tag": "OBSERVED for air and soil, already taken out of the way in; VOID for standing wood",
+    "route": "temperature and humidity profiles",
+    "independent": true,
+    "source": "S3"
+   },
+   "tolerance": {
+    "fraction": 0.03,
+    "why": "borrowed from C001 so that both cells meet the same line; S3 gives none",
+    "tag": "PROPOSED"
+   },
+   "lower_cells": [
+    "heat stored in standing wood (S3: not enough data)",
+    "eddy covariance error (S3: at least partly responsible)",
+    "error in the available-energy instruments (S3: equally possible)"
+   ],
+   "warning": "S3's 72% is the slope of a line fitted through many short readings, not a yearly sum of joules in and out. It is used here as a share, and the yearly sum is VOID"
+  },
+  {
+   "id": "C003",
+   "name": "soil plots under the same stand, carbon",
+   "layer": 2,
+   "place": "Willow Creek, same stand as C002",
+   "time": "1999-2002 mean (CO2); 4-year mean (litter)",
+   "quantity": "mass of carbon",
+   "unit": "g C/m2/yr",
+   "to_joule": null,
+   "edge": "litter surface down to the sampled depth",
+   "flows": [
+    {
+     "id": "litterfall",
+     "way": "in",
+     "value": null,
+     "tag": "VOID",
+     "route": "litter traps",
+     "source": "S4",
+     "other": "C002",
+     "kind": "chemical",
+     "warning": "S4 gives 280.31 g/m2/yr of dry litter. Its carbon share at this site was not found"
+    },
+    {
+     "id": "roots",
+     "way": "in",
+     "value": null,
+     "tag": "VOID",
+     "route": "",
+     "source": null,
+     "other": "C002",
+     "kind": "chemical"
+    },
+    {
+     "id": "soil_co2",
+     "way": "out",
+     "value": 887.25,
+     "tag": "OBSERVED",
+     "route": "chambers on the soil, scaled up",
+     "source": "S4",
+     "other": "C002",
+     "kind": "chemical"
+    },
+    {
+     "id": "carbon_in_water",
+     "way": "out",
+     "value": null,
+     "tag": "VOID",
+     "route": "",
+     "source": null,
+     "other": "C-STREAM",
+     "kind": "chemical"
+    }
+   ],
+   "store": {
+    "change": null,
+    "tag": "VOID",
+    "route": "",
+    "independent": false,
+    "source": null
+   },
+   "tolerance": {
+    "fraction": null,
+    "why": "VOID until the flows are filled",
+    "tag": "VOID"
+   },
+   "lower_cells": [
+    "root input",
+    "carbon share of litter",
+    "soil store measured twice, years apart"
+   ]
+  },
+  {
+   "id": "C004",
+   "name": "one loaded truck, one km, flat, 55 mph test cycle, chassis dynamometer",
+   "layer": 3,
+   "place": "CARB heavy-duty dynamometer, Sacramento, CA",
+   "time": "20 km run, 925 s, three repeats; report May 2018, test date not stated",
+   "quantity": "energy",
+   "unit": "MJ/km",
+   "to_joule": 1000000,
+   "edge": "fuel tank to tyre contact patch; 34.4 t test mass, 17.2 t payload, 2015 US tractor and trailer",
+   "flows": [
+    {
+     "id": "diesel",
+     "way": "in",
+     "value": 8.7013465,
+     "tag": "DERIVED",
+     "route": "24.5 L/100 km weighed fuel x 0.830 kg/L x 42.79 MJ/kg",
+     "source": "S5+S6",
+     "other": "C-REFINERY",
+     "kind": "chemical"
+    },
+    {
+     "id": "wheel_work",
+     "way": "out",
+     "value": 3.672,
+     "tag": "DERIVED",
+     "route": "1.02 kWh/km from the VECTO simulation of the same cycle",
+     "source": "S6",
+     "other": "C-ROAD",
+     "kind": "work"
+    },
+    {
+     "id": "exhaust_coolant_and_case_heat",
+     "way": "out",
+     "value": null,
+     "tag": "VOID",
+     "route": "",
+     "source": null,
+     "other": "surroundings",
+     "kind": "heat"
+    }
+   ],
+   "store": {
+    "change": 0.0,
+    "tag": "DERIVED",
+    "route": "starts and ends at the same speed and height on a dynamometer; warm engine assumed",
+    "independent": true,
+    "source": "S6"
+   },
+   "tolerance": {
+    "fraction": 0.03,
+    "why": "borrowed from C001; the fuel scale's accuracy is not stated in S6",
+    "tag": "PROPOSED"
+   },
+   "lower_cells": [
+    "engine heat to exhaust, coolant and charge cooler, measured on this engine",
+    "gearbox and axle loss",
+    "tyre rolling loss",
+    "air drag"
+   ]
+  }
+ ],
+ "seams": [
+  {
+   "id": "X001",
+   "between": [
+    "C002",
+    "C003"
+   ],
+   "what": "carbon dioxide leaving the ground, compared with everything the whole stand breathes out",
+   "unit": "g C/m2/yr",
+   "rule": "a part cannot exceed the whole",
+   "a": {
+    "cell": "C003",
+    "value": 887.25,
+    "route": "soil chambers",
+    "time": "1999-2002 mean",
+    "source": "S4"
+   },
+   "b": {
+    "cell": "C002",
+    "value": 817,
+    "route": "tower",
+    "time": "2000",
+    "source": "S3"
+   },
+   "relation": "a<=b",
+   "tolerance_fraction": 0.03,
+   "lead": "S3 says it could not explain why component estimates and tower fluxes disagree. The years differ too: one year against a four-year mean",
+   "same_window": false
+  },
+  {
+   "id": "X002",
+   "between": [
+    "C004",
+    "C-ROAD"
+   ],
+   "what": "work passed from tyre and air to road and air",
+   "unit": "MJ/km",
+   "rule": "both sides give the same number",
+   "a": {
+    "cell": "C004",
+    "value": 3.672,
+    "route": "VECTO simulation",
+    "time": "same cycle",
+    "source": "S6"
+   },
+   "b": {
+    "cell": "C-ROAD",
+    "value": null,
+    "route": "",
+    "time": "",
+    "source": null
+   },
+   "relation": "a==b",
+   "tolerance_fraction": 0.03,
+   "lead": "road-side heat and pavement loss: nobody has filled this side",
+   "same_window": true
+  }
+ ],
+ "waiting_cells": [
+  "C-FARM",
+  "C-KITCHEN",
+  "C-SOIL",
+  "C-STREAM",
+  "C-REFINERY",
+  "C-ROAD",
+  "C-MINE",
+  "C-BRIDGE"
+ ],
+ "leans_on": {
+  "C004": [
+   "C-REFINERY",
+   "C-ROAD"
+  ],
+  "C001": [
+   "C-FARM"
+  ],
+  "C003": [
+   "C002"
+  ],
+  "C002": []
+ }
+}

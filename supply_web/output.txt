@@ -1,0 +1,55 @@
+SUPPLY WEB, experimental
+
+C001  CLOSES   one person, one day, sitting, inside a calorimeter chamber
+      unit kcal, layer 2
+      in        2717  food                           OBSERVED  heat of combustion of the food
+      in          53  food_warmth                    OBSERVED  heat due to the temperature of the food
+      out       1817  heat                           OBSERVED  heat output measured by the chamber
+      out        544  water_vapour                   OBSERVED  heat equivalent of the water vaporised
+      out        149  urine                          OBSERVED  heat of combustion
+      out        142  faeces                         OBSERVED  heat of combustion
+      store     +150  change in what is held         OBSERVED  carbon and nitrogen balance
+      note: label read two ways, see S1
+      gap -32 = -1.14% of turnover 2802, line 3%
+
+C002  OPEN     forest stand, heat and water exchange, Willow Creek, northern Wisconsin
+      unit share of available energy, layer 3
+      in           1  available                      OBSERVED  radiometers, net of ground heat and air-column storage
+      out       0.72  sensible_plus_latent           OBSERVED  eddy covariance on the tower
+      store       +0  change in what is held         OBSERVED  temperature and humidity profiles
+      note: S3's 72% is the slope of a line fitted through many short readings, not a yearly sum of joules in and out. It is used here as a share, and the yearly sum is VOID
+      no verdict: VOID at store: standing wood; not placed so far 0.28
+
+C003  OPEN     soil plots under the same stand, carbon
+      unit g C/m2/yr, layer 2
+      in        VOID  litterfall                     VOID      litter traps
+      in        VOID  roots                          VOID      
+      out      887.2  soil_co2                       OBSERVED  chambers on the soil, scaled up
+      out       VOID  carbon_in_water                VOID      
+      store     VOID  change in what is held         VOID      
+      note: S4 gives 280.31 g/m2/yr of dry litter. Its carbon share at this site was not found
+      no verdict: VOID at litterfall, roots, carbon_in_water, store, tolerance; not placed so far -887.2
+
+C004  OPEN     one loaded truck, one km, flat, 55 mph test cycle, chassis dynamometer
+      unit MJ/km, layer 3
+      in       8.701  diesel                         DERIVED   24.5 L/100 km weighed fuel x 0.830 kg/L x 42.79 MJ/kg
+      out      3.672  wheel_work                     DERIVED   1.02 kWh/km from the VECTO simulation of the same cycle
+      out       VOID  exhaust_coolant_and_case_heat  VOID      
+      store       +0  change in what is held         DERIVED   starts and ends at the same speed and height on a dynamometer; warm engine assumed
+      no verdict: VOID at exhaust_coolant_and_case_heat; not placed so far 5.029
+
+X001  DISAGREES  C002 / C003
+      a 887.25  b 817  g C/m2/yr   (different years: a lead, not a finding)
+X002  ONE_SIDED  C004 / C-ROAD
+      a 3.672  b VOID  MJ/km
+
+FLAG C002 (seam X001)
+      leaning on it, kept in place: C003
+      look down at: heat stored in standing wood (S3: not enough data)
+      look down at: eddy covariance error (S3: at least partly responsible)
+      look down at: error in the available-energy instruments (S3: equally possible)
+FLAG C003 (seam X001)
+      leaning on it, kept in place: none
+      look down at: root input
+      look down at: carbon share of litter
+      look down at: soil store measured twice, years apart
