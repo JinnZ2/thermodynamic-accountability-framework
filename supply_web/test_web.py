@@ -13,7 +13,7 @@ def cell(cid="T1", ins=(10,), outs=(4,), store=6, independent=True, tol=0.03, pa
     flows = [{"id": "i%d" % n, "way": "in", "value": v, "source": "T"} for n, v in enumerate(ins)]
     flows += [{"id": "o%d" % n, "way": "out", "value": v, "source": "T"} for n, v in enumerate(outs)]
     return {"id": cid, "name": cid, "unit": "J", "layer": 0, "flows": flows, "lower_cells": ["below " + cid],
-            "store": {"change": store, "independent": independent, "tag": "T", "route": "T", "parts": parts or {}},
+            "store": {"change": store, "independent": independent, "tag": "T", "route": "T", "source": "T", "parts": parts or {}},
             "tolerance": {"fraction": tol}}
 
 
@@ -54,6 +54,17 @@ class CellRules(unittest.TestCase):
         c["flows"][0]["source"] = None
         with self.assertRaises(ValueError):
             web.close_cell(c)
+
+    def test_store_without_a_source_and_a_line_wider_than_everything_are_refused(self):
+        c = cell()
+        c["store"]["source"] = None
+        for bad in (c, cell(tol=1), cell(tol=-0.1)):
+            with self.assertRaises(ValueError):
+                web.close_cell(bad)
+
+    def test_two_errors_that_cancel_still_close(self):
+        # Known limit, kept visible: closing can't see 2 J of unlisted in balanced by 2 J of unlisted out.
+        self.assertEqual(web.close_cell(cell(ins=(8,), outs=(2,)))["state"], web.CLOSES)
 
     def test_drawdown_counts_toward_turnover(self):
         r = web.close_cell(cell(ins=(1,), outs=(100,), store=-99))

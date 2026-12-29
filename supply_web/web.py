@@ -55,10 +55,14 @@ def close_cell(cell):
     change = number(store["change"])
     if change is None:
         void.append("store")
+    elif not store.get("source"):
+        raise ValueError("store without a source: %s" % cell["id"])
     void += ["store: " + k for k, v in store.get("parts", {}).items() if number(v) is None]
     tol = number(cell["tolerance"]["fraction"])
     if tol is None:
         void.append("tolerance")
+    elif not 0 <= tol < 1:
+        raise ValueError("tolerance must be a fraction from 0 to under 1: %s" % cell["id"])
     turnover = max(ins + max(-(change or 0.0), 0.0), outs + max(change or 0.0, 0.0))
     unlocated = ins - outs - (change or 0.0)
     r = {"id": cell["id"], "name": cell["name"], "unit": cell["unit"], "in": ins, "out": outs,
