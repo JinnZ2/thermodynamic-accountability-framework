@@ -102,6 +102,18 @@ def report(gaps, res):
                                                                    for k, v in g["split"].items())))
             out += ["      searched " + s for s in g["split_searched"]]
             out.append("      elsewhere " + g["elsewhere"])
+        if g.get("owner_reading"):
+            out.append("      owner    " + g["owner_reading"])
+        for e in g.get("evidence", []):
+            out.append("      known    [%s] %s. %s" % (e["source"], e["what"], e["tag"]))
+        if "cutover_cases" in g:
+            c = g["cutover_cases"]
+            out += ["      cases    asked: " + c["asked"], "               found: " + c["found"],
+                    "               owner: %s. %s" % (c["owner_observation"]["what"], c["owner_observation"]["tag"])]
+            for n in c["nearest"]:
+                out.append("               near:  [%s] %s; %s. Measured: %s. Changed: %s. Limit: %s. %s" % (
+                    n["source"], n["place"], n["years"], n["measured"], n["changed"], n["limit"], n["tag"]))
+            out += ["               searched: " + s for s in c["searched"]]
         if g.get("note"):
             out.append("      note     " + g["note"])
         out.append("")

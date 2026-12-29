@@ -555,6 +555,173 @@
    ],
    "drivers_not_known": "which flows, and every value",
    "frozen": null
+  },
+  {
+   "id": "G18",
+   "symbol": "q_c(t)",
+   "name": "forest floor signal network: share of broken links at which paths stop",
+   "fills": [
+    "C-FLOOR"
+   ],
+   "unit": "share, 0 to 1",
+   "equation": "paths stop when q(t) >= q_c.  q(t) = share of links whose signal can't be read;  link i-j reads when C_j(x,t) stands out from the background C_b(x,t);  e_a * dC/dt = div( D_e(w) * grad C ) + S(x,t) - k * C;  dq/dt = b * (1 - q) - h * q",
+   "form": "gradient spreading: standard diffusion form. Threshold: percolation theory, where 1 - q_c is the percolation threshold p_c. Using it for a forest floor, and the line for dq/dt: PROPOSED, NOT TESTED",
+   "drivers": [
+    {
+     "name": "C, S",
+     "what": "carbon dioxide and other root and microbe signals, and where they come from: season, root and microbe activity",
+     "value_here": null
+    },
+    {
+     "name": "D_e, w",
+     "what": "how fast a signal spreads: soil water, pore space, packing, frost",
+     "value_here": null
+    },
+    {
+     "name": "C_b",
+     "what": "background the signal has to stand out from: too many sources at once raise it",
+     "value_here": null
+    },
+    {
+     "name": "b",
+     "what": "links broken per year: cutting, drying, fire, packing by cattle or machines, worms, isolation",
+     "value_here": null
+    },
+    {
+     "name": "h",
+     "what": "links rebuilt per year: hyphal growth, spores arriving, distance to the next stand",
+     "value_here": null
+    },
+    {
+     "name": "layout",
+     "what": "who links to whom, and how many routes run through a few old trees",
+     "value_here": null
+    }
+   ],
+   "drivers_not_known": "q_c for any forest floor; whether the end comes as a sharp drop or a slow thinning; b and h",
+   "frozen": null,
+   "owner_reading": "The owner, by voice, 2026-12-29: 'I think there is a threshold when you end up with too many partners, not able, too many signals not being able to be found, too many partners. There is a threshold where it just it crashes.' and 'the way through the network has reached some ending point that it can't get through the network anymore.' Two ways in: signals lost, and so many at once that none can be picked out",
+   "evidence": [
+    {
+     "what": "Corn rootworm larvae follow a plant's carbon dioxide from up to 32 cm; under 9 cm they find roots without it",
+     "tag": "OBSERVED, soil and lab arenas",
+     "source": "S12"
+    },
+    {
+     "what": "Too much of the signal hides it: with soil carbon dioxide raised to 15.8-18.5 mmol/mol against 1.7-2.6, the larvae could not find corn roots",
+     "tag": "OBSERVED, soil tubs",
+     "source": "S13"
+    },
+    {
+     "what": "Several root-feeding and insect-killing nematodes move toward carbon dioxide; a few move away from it",
+     "tag": "OBSERVED, review",
+     "source": "S14"
+    },
+    {
+     "what": "Carbon dioxide together with root exudates speeds growth of a root fungus; either one alone does little or nothing",
+     "tag": "OBSERVED, lab culture",
+     "source": "S15"
+    },
+    {
+     "what": "A sharp limit measured for one soil fungus on lab plates: it spreads without end below about 10 mm (poor food) or 14 mm (rich food) between food sites, and stops above that. Over poppy seeds on sand the limit fell from 18 to 4 mm in 21 days as the food rotted",
+     "tag": "OBSERVED, lab. The limit is a spacing, not a share of links",
+     "source": "S16"
+    },
+    {
+     "what": "A signal crossing a one-cell-thick bacterial film: 0.43 of the cells take part, and the model puts the limit near 0.45",
+     "tag": "OBSERVED, lab, bacteria",
+     "source": "S17"
+    },
+    {
+     "what": "Against a sharp drop: on islands of pine in California, kinds of root fungi fell gradually with distance, about 29 at the forest edge, 19 at 100 m, 14 at 1,000 m. No limit reported",
+     "tag": "OBSERVED, field, 16 islands",
+     "source": "S18"
+    },
+    {
+     "what": "Mapped tree and fungus networks in Douglas-fir are described as able to stand random losses but weak to losing big trees. Nobody removed any to check",
+     "tag": "PROPOSED by its authors",
+     "source": "S19"
+    },
+    {
+     "what": "Soil carbon dioxide near Rhinelander, Wisconsin, rose from about 7,000 to 24,000 ppm from May to July, so the background moves threefold in a season",
+     "tag": "OBSERVED, field",
+     "source": "S20"
+    },
+    {
+     "what": "Soil carbon dioxide also makes carbonic acid that dissolves minerals. With 55% more in the air above a North Carolina forest, dissolved cations at 2 m rose 271% and alkalinity 162%. Calcium, magnesium and potassium one by one: VOID here",
+     "tag": "OBSERVED, field, abstract only",
+     "source": "S21"
+    }
+   ],
+   "cutover_cases": {
+    "asked": "documented stands or clumps left uncut by the Wisconsin and Upper Great Lakes cutover, with soil or forest floor measured afterwards",
+    "found": "VOID: no source opened measured the soil of an uncut clump before and after it was cut off. What was found stands next to the question, not on it",
+    "owner_observation": {
+     "what": "Clumps left standing in yards after the Wisconsin cutover had their soil degrade too, not only the cut land",
+     "tag": "OBSERVED (owner), not a documented case"
+    },
+    "nearest": [
+     {
+      "place": "northern Wisconsin and nearby upper Michigan, 62 stands; 38 showed no sign of extensive logging in 1950",
+      "years": "1950 to 2000",
+      "measured": "understory plants twice; the loss was set against soil pH and nitrogen",
+      "changed": "native species per 20 m2 fell 18.5%. The loss didn't follow soil pH or nitrogen",
+      "limit": "stands in unbroken forest, not cut-off clumps; no soil before and after",
+      "tag": "OBSERVED",
+      "source": "S22"
+     },
+     {
+      "place": "southern Wisconsin, 94 stands in a broken-up landscape",
+      "years": "1950 to 2002-2004",
+      "measured": "understory plants twice, soil once (2004)",
+      "changed": "native species per 20 m2 fell 23%, from 37.8 to 29.1. Whether and how hard a stand had been logged made no significant difference",
+      "limit": "soil never measured twice; grazed stands left out",
+      "tag": "OBSERVED",
+      "source": "S23"
+     },
+     {
+      "place": "southern Wisconsin, 82 stands",
+      "years": "early 1950s to 2005",
+      "measured": "296 understory plants",
+      "changed": "by 2005 the surroundings of a stand had overtaken its own site conditions in explaining what lived there; the authors call it a debt paid late",
+      "limit": "plants only",
+      "tag": "OBSERVED, abstract only",
+      "source": "S24"
+     },
+     {
+      "place": "Kickapoo valley, Wisconsin: 11 grazed farm woodlots and 5 not grazed for 30 years or more",
+      "years": "published 2018",
+      "measured": "soil packing, litter, seedlings",
+      "changed": "grazed woodlots had denser soil, thinner litter and fewer seedlings",
+      "limit": "cattle, not isolation; whether the woods were ever cut isn't stated",
+      "tag": "OBSERVED, abstract only",
+      "source": "S25"
+     },
+     {
+      "place": "Madison, Wisconsin, a university wood",
+      "years": "July to October 2014",
+      "measured": "litter and soil nutrients",
+      "changed": "litter fell 95% under Asian jumping worms, a second way a standing wood loses its floor",
+      "limit": "whether the wood is an uncut remnant isn't stated",
+      "tag": "OBSERVED, news release only",
+      "source": "S26"
+     },
+     {
+      "place": "farm woodlands, southern Wisconsin",
+      "years": "1951",
+      "measured": "plants and soil, grazed against not grazed",
+      "changed": "VOID: only the title page could be opened",
+      "limit": "the closest title found. Next to open",
+      "tag": "BLOCKED",
+      "source": "S27"
+     }
+    ],
+    "searched": [
+     "web searches: Wisconsin and Lake States uncut remnants with soil, woodlot islands, slash fires against virgin stands, hemlock remnants, worms in old growth, fungi in fragments",
+     "Kingston Plains, Michigan (Upper Country journal): cut and burned land still bare a century later, but it names no uncut stand beside it",
+     "could not be opened: a 1931 Lake States slash bulletin, the Cadiz Township woodlot study (ORNL/TM-7759), a two-decade study of soils in remnant forests (treesearch 68356), a study of root fungi against forest connection (doi 10.1002/ecy.1472), a study of forest edges and soil fungi (doi 10.1073/pnas.2307519120)"
+    ]
+   }
   }
  ]
 }

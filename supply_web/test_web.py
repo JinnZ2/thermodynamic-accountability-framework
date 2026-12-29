@@ -162,7 +162,7 @@ class Gaps(unittest.TestCase):
 
     def test_every_gap_in_the_web_has_exactly_one_symbol(self):
         gaps.check(self.data, self.res, self.gaps)
-        self.assertEqual(len(gaps.needed(self.data, self.res)), 19)
+        self.assertEqual(len(gaps.needed(self.data, self.res)), 20)
 
     def test_a_new_void_without_a_symbol_is_refused(self):
         self.data["cells"][0]["flows"][0]["value"] = None
@@ -209,6 +209,15 @@ class Gaps(unittest.TestCase):
         for g in self.gaps:
             self.assertTrue(g["equation"] and g["form"] and g["drivers"] and g["drivers_not_known"], g["id"])
             self.assertEqual("frozen" in g, True)
+
+    def test_forest_floor_threshold_is_void_and_its_sources_are_listed(self):
+        g = self.by["G18"]
+        self.assertIsNone(gaps.read(g, {}, self.res))
+        for e in g["evidence"] + g["cutover_cases"]["nearest"]:
+            self.assertIn(e["source"], self.data["sources"])
+            self.assertTrue(e["tag"])
+        self.assertTrue(g["cutover_cases"]["found"].startswith("VOID"))
+        self.assertIn("not a documented case", g["cutover_cases"]["owner_observation"]["tag"])
 
     def test_numbers_repeated_from_the_web_still_match_it(self):
         f = {(c["id"], x["id"]): x["value"] for c in self.data["cells"] for x in c["flows"]}

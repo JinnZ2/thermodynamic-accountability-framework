@@ -8,8 +8,9 @@ CLOSES   one person, one day: 2,791 kcal in, 2,823 kcal out and stored. Gap 32 k
 OPEN     a Wisconsin forest stand: 28% of the measured energy is not placed        Res(t)
          the soil under it: 1 of 4 flows known                                     F_lit, F_root, F_w, dC_s/dt
          a loaded truck, 1 km: 8.70 MJ of diesel in, 3.67 to the wheels, 5.03 not placed   dQ_loss/dx
-GAPS     17 symbols, each a rate that follows its surroundings, not a constant. See section 6a
+GAPS     18 symbols, each a rate that follows its surroundings, not a constant. See section 6a
 SEASON   the forest's 28% split by season: VOID. No published split for Willow Creek was found
+FLOOR    the forest floor's signal network: the share of broken links at which paths stop, q_c, is VOID. See section 6b
 LEAD     the soil chambers read more carbon out (887 g/m2/yr) than the tower reads for the whole forest (817)
 ```
 
@@ -128,10 +129,11 @@ G10  dF_C(t)     soil CO2 above the forest's = F_CO2 - R_eco, can't be above zer
 G11  M_b(t)      bridge weight               dM_b/dt = added - removed - rust              salt, wetness, temperature, overlays
 G12  dE_m/dm     mine energy per tonne       = (dE_m/dt) / (dm/dt)                         ore hardness, grade, grind size, pit depth
 G13-G17          farm, kitchen, waste land, stream, refinery: balance only, no flows listed yet
+G18  q_c(t)      forest floor signals        paths stop when q(t) >= q_c                    soil water, packing, isolation, too many signals at once
 ```
 
 - **A frozen number carries where and when.** `gaps.read()` returns it only for the surroundings it was measured in. Asked for the forest gap in winter, or the truck's at an air temperature nobody recorded, it raises `ScopeMismatchError`. Three gaps have one: G01, G08, G10.
-- **No number, no guess.** The other 14 read VOID. The tests refuse a new VOID that has no symbol.
+- **No number, no guess.** The other 15 read VOID. The tests refuse a new VOID that has no symbol.
 - **OBSERVED / PROPOSED.** Balances and definitions are standard forms. The root line (G04), the forest gap's three-way split (G01) and the freezing term (G02) are PROPOSED. Each entry says which.
 - Same convention as `physical_symbol.py` in explorative-math pull request 44: a named symbol with its equation, and a frozen value that fails loudly elsewhere.
 
@@ -139,6 +141,43 @@ G13-G17          farm, kitchen, waste land, stream, refinery: balance only, no f
 prints no value for it alone [S11], and two papers and a thesis couldn't be opened; `gaps.json` lists each place. At 22 *other* sites the slope averages 0.66 in January-February and
 0.80 in July-August [S10], so the gap does move with season there. That isn't this forest's number. The raw record (1998-2023, AmeriFlux) could settle it.
 Heat in the wood should nearly cancel over a full year [S10], so it can shift the gap between seasons but can't fill a yearly one.
+
+## 6b. The forest floor's signal network, G18
+
+Roots, fungi, nematodes and larvae find each other by gradients in the soil, carbon dioxide among them. The owner's reading, by voice, 2026-12-29:
+"I think there is a threshold when you end up with too many partners, not able, too many signals not being able to be found, too many
+partners. There is a threshold where it just it crashes." And: "the way through the network has reached some ending point that it can't
+get through the network anymore."
+
+```text
+IN STANDARD TERMS   a percolation threshold. q = share of links that can't be read. Paths across the floor stop at q_c
+TWO WAYS TO IT      a signal is lost  ·  so many signals at once that none stands out
+VALUE OF q_c        VOID for any forest floor. Not measured in anything found
+STATE               PROPOSED, NOT TESTED
+```
+
+| Known | Where | Bears on it how |
+|---|---|---|
+| With extra carbon dioxide in the soil (15.8-18.5 against 1.7-2.6 mmol/mol), rootworm larvae couldn't find corn roots [S13] | soil tubs | for "too many signals": the same signal, too strong everywhere, hides the partner |
+| One soil fungus stops spreading when food sites are over about 10 to 14 mm apart [S16] | lab plates | for a sharp limit. It is a spacing, not a share of links |
+| A bacterial film passes a signal with 0.43 of its cells taking part; the model's limit is near 0.45 [S17] | lab | for a sharp limit in a living network. Not soil |
+| Kinds of root fungi on pine islands: about 29 at the forest edge, 19 at 100 m, 14 at 1,000 m [S18] | California, field | against a sharp limit: a slow thinning |
+| Soil carbon dioxide went from about 7,000 to 24,000 ppm between May and July [S20] | Rhinelander, Wisconsin | the background itself moves threefold in a season |
+| More carbon dioxide in the soil dissolved more minerals: cations at 2 m up 271% [S21] | North Carolina, field | the same gas also moves calcium, magnesium and potassium. Each one by itself: VOID |
+
+**The Wisconsin cutover, as a test.** The owner's observation: clumps left standing in yards had their soil degrade too, not only the cut land.
+OBSERVED (owner), not a documented case. **No documented case was found** where the soil of an uncut clump was measured before and after it was
+cut off, so that slot is VOID. The nearest records:
+
+| Record | What was measured | What it can't say |
+|---|---|---|
+| 62 stands, northern Wisconsin and upper Michigan, 1950 to 2000; 38 with no sign of extensive logging [S22] | native plants per 20 m2 fell 18.5%, and the loss didn't follow soil pH or nitrogen | the stands sit in unbroken forest; no soil before and after |
+| 94 stands, southern Wisconsin, 1950 to 2004 [S23] | native plants fell 23%. Logged or not made no significant difference | soil measured once; plants, not soil, are what declined |
+| 82 stands, southern Wisconsin, 1950s to 2005 [S24] | the land around a stand came to matter more than the stand's own ground | plants only |
+| 16 farm woodlots, Kickapoo valley [S25] | grazed ones had denser soil and thinner litter | cattle, not isolation |
+| Farm woodlands, southern Wisconsin, 1951 [S27] | soil and plants. Couldn't be opened | the closest title found, so it's the next one to open |
+
+Where it was looked for, and what couldn't be opened, is in [gaps.json](gaps.json) under G18.
 
 ## 7. One week's piece
 

@@ -68,6 +68,103 @@
    "at": "ucc.ie/en/media/research/hydromet/StoyPaper.2013.pdf",
    "depth": "SECTION_TOOL",
    "read": "2026-12-29"
+  },
+  "S12": {
+   "cite": "Arce CCM et al. (2021) Plant-associated CO2 mediates long-distance host location and foraging behaviour of a root herbivore. eLife 10:e65575",
+   "at": "doi:10.7554/eLife.65575",
+   "depth": "SECTION_TOOL",
+   "read": "2026-12-29"
+  },
+  "S13": {
+   "cite": "Bernklau EJ, Fromm EA, Bjostad LB (2004) Disruption of host location of western corn rootworm larvae with carbon dioxide. J Econ Entomol 97(2):330-339",
+   "at": "agris.fao.org record of the abstract",
+   "depth": "ABSTRACT",
+   "read": "2026-12-29"
+  },
+  "S14": {
+   "cite": "Banerjee N, Hallem EA (2020) The role of carbon dioxide in nematode behaviour and physiology. Parasitology 147:841-854, pp. 844-845",
+   "at": "doi:10.1017/S0031182019001422",
+   "depth": "SECTION_TOOL",
+   "read": "2026-12-29"
+  },
+  "S15": {
+   "cite": "Becard G, Piche Y (1989) Fungal growth stimulation by CO2 and root exudates in vesicular-arbuscular mycorrhizal symbiosis. Appl Environ Microbiol 55(9):2320-2325",
+   "at": "doi:10.1128/aem.55.9.2320-2325.1989",
+   "depth": "ABSTRACT",
+   "read": "2026-12-29"
+  },
+  "S16": {
+   "cite": "Bailey DJ, Otten W, Gilligan CA (2000) Saprotrophic invasion by the soil-borne fungal plant pathogen Rhizoctonia solani and percolation thresholds. New Phytologist",
+   "at": "Cambridge page of the abstract; volume and pages not shown there",
+   "depth": "ABSTRACT",
+   "read": "2026-12-29"
+  },
+  "S17": {
+   "cite": "Larkin JW et al. (2018) Signal percolation within a bacterial community. Cell Systems 7(2):137-145",
+   "at": "PMC6214369",
+   "depth": "SECTION_TOOL",
+   "read": "2026-12-29"
+  },
+  "S18": {
+   "cite": "Peay KG, Garbelotto M, Bruns TD (2010) Ecology 91(12):3631-3640, pp. 3635-3638, tree islands at Point Reyes",
+   "at": "web.stanford.edu/~kpeay/papers/Peay_2010_Ecology.pdf",
+   "depth": "SECTION_TOOL",
+   "read": "2026-12-29"
+  },
+  "S19": {
+   "cite": "Beiler KJ et al. (2015) Topology of tree-mycorrhizal fungus interaction networks in xeric and mesic Douglas-fir forests. J Ecol 103, pp. 616, 620-624",
+   "at": "doi:10.1111/1365-2745.12387",
+   "depth": "SECTION_TOOL",
+   "read": "2026-12-29"
+  },
+  "S20": {
+   "cite": "Karberg NJ et al. (2005) Soil carbon dioxide partial pressure and dissolved inorganic carbonate chemistry under elevated carbon dioxide and ozone. Oecologia 142:296-306",
+   "at": "aspenface.mtu.edu/pdfs/Karberg et al Oecologia.pdf",
+   "depth": "SECTION_TOOL",
+   "read": "2026-12-29",
+   "warning": "Its abstract and its table disagree on some percentages; only the seasonal soil CO2 range in the untreated plots is used"
+  },
+  "S21": {
+   "cite": "Andrews JA, Schlesinger WH (2001) Soil CO2 dynamics, acidification, and chemical weathering in a temperate forest with experimental CO2 enrichment. Global Biogeochem Cycles 15(1):149-162",
+   "at": "library record of the abstract",
+   "depth": "ABSTRACT",
+   "read": "2026-12-29"
+  },
+  "S22": {
+   "cite": "Rooney TP, Wiegmann SM, Rogers DA, Waller DM (2004) Biotic impoverishment and homogenization in unfragmented forest understory communities. Conserv Biol 18(3):787-798",
+   "at": "fidos.org/reports/cons_biology.pdf",
+   "depth": "SECTION_TOOL",
+   "read": "2026-12-29"
+  },
+  "S23": {
+   "cite": "Rogers DA, Rooney TP, Olson D, Waller DM (2008) Shifts in southern Wisconsin forest canopy and understory richness, composition, and heterogeneity. Ecology 89(9):2482-2492",
+   "at": "core.ac.uk/download/36742652.pdf",
+   "depth": "SECTION_TOOL",
+   "read": "2026-12-29"
+  },
+  "S24": {
+   "cite": "Rogers DA et al. (2009) Paying the extinction debt in southern Wisconsin forest understories. Conserv Biol 23(6):1497-1506",
+   "at": "doi:10.1111/j.1523-1739.2009.01256.x",
+   "depth": "ABSTRACT",
+   "read": "2026-12-29"
+  },
+  "S25": {
+   "cite": "Galleguillos N, Keeley K, Ventura S (2018) Assessment of woodland grazing in southwest Wisconsin. Agric Ecosyst Environ 260:1-10",
+   "at": "doi:10.1016/j.agee.2018.03.012",
+   "depth": "ABSTRACT",
+   "read": "2026-12-29"
+  },
+  "S26": {
+   "cite": "University of Wisconsin news release (2016) on Qiu J, Turner MG, Biological Invasions",
+   "at": "news.wisc.edu",
+   "depth": "SNIPPET",
+   "read": "2026-12-29"
+  },
+  "S27": {
+   "cite": "Steinbrenner EC (1951) Effect of grazing on floristic composition and soil properties of farm woodlands in southern Wisconsin. J Forestry 49(12):906-910",
+   "at": "doi:10.1093/jof/49.12.906",
+   "depth": "TITLE_ONLY",
+   "read": "2026-12-29"
   }
  },
  "cells": [
@@ -420,7 +517,8 @@
   "C-REFINERY",
   "C-ROAD",
   "C-MINE",
-  "C-BRIDGE"
+  "C-BRIDGE",
+  "C-FLOOR"
  ],
  "leans_on": {
   "C004": [
@@ -431,7 +529,8 @@
    "C-FARM"
   ],
   "C003": [
-   "C002"
+   "C002",
+   "C-FLOOR"
   ],
   "C002": []
  }
