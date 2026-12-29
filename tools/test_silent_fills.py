@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # tools/test_silent_fills.py -- CC0, stdlib only, python >= 3.7
-# Provenance: co-authored (Kavik + Claude), 2026-11-11.
+# Provenance: co-authored (JinnZ2 + Claude), 2026-11-11.
 #
 # Missing-input test family for docs/expiry_register.json silent_fills.
 # One case per SILENT_FILL row. Each case omits the input that row names,
