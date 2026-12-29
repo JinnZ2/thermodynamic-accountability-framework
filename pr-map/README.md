@@ -1,6 +1,6 @@
 # thermodynamic-accountability-framework: what holds up the open pull requests
 
-Read 2026-12-28 23:10 UTC. **Out of date as soon as anything merges.**
+Read 2026-12-29 23:04 UTC. **Out of date as soon as anything merges.**
 
 To rerun it, in the folder that holds `pr_map.py` and `holds.jsonl` ([one copy, in JinnZ2/JinnZ2](https://github.com/JinnZ2/JinnZ2/tree/main/pr-map)):
 
@@ -14,12 +14,12 @@ Then reread any line marked `RECHECK` or `VOID`, change it in `holds.jsonl`, not
 All repos on one page: [ALL.md](https://github.com/JinnZ2/JinnZ2/blob/main/pr-map/ALL.md).
 
 ```text
-5 OPEN
+7 OPEN
 
 WAITING ON, HERE OR UP THE CHAIN
-REVIEW    ████████████   5
+REVIEW    ████████████   7
 
-OPEN GAPS ███████        3
+OPEN GAPS █████          3
           named in their own text, counted apart
 ```
 
@@ -50,9 +50,11 @@ Knowledge holds point at the [gap map](https://github.com/JinnZ2/JinnZ2/blob/mai
 |---|---|---|---|---|---|---|
 | [88](https://github.com/JinnZ2/thermodynamic-accountability-framework/pull/88) | clone and push note | 101 | PR: the same note sits there |  | conflict, checks green | OBSERVED, PR body of 101 |
 | [99](https://github.com/JinnZ2/thermodynamic-accountability-framework/pull/99) | structured entry test | · | REVIEW: a look by a named family, not the author (WO-REVIEWS1228) | Grok | checks green | OBSERVED, OWED.md |
-| then |  | · | GAP: a new registration and one run under it (WO-GAPS1228 G2) | Manus |  | OBSERVED, bus order |
+| then |  | · | GAP: a new registration and one run under it (WO-GAPS1228 G2) | nobody yet |  | OBSERVED, BUS_LOG.md 2026-12-29 |
 | [101](https://github.com/JinnZ2/thermodynamic-accountability-framework/pull/101) | clone note, both sides kept | · | REVIEW: a look by a named family (WO-REVIEWS1228) | Kimi and Grok | checks none | OBSERVED, OWED.md |
 | [102](https://github.com/JinnZ2/thermodynamic-accountability-framework/pull/102) | scorer rerun 1 | · | REVIEW: a look by a named family (WO-REVIEWS1228) | Kimi and Grok | checks green | OBSERVED, OWED.md |
-| then |  | · | GAP: a new registration and one run under it (WO-GAPS1228 G2) | Manus |  | OBSERVED, bus order |
+| then |  | · | GAP: a new registration and one run under it (WO-GAPS1228 G2) | nobody yet |  | OBSERVED, BUS_LOG.md 2026-12-29 |
 | [103](https://github.com/JinnZ2/thermodynamic-accountability-framework/pull/103) | scorer rerun 2 | · | REVIEW: a look at the current head (WO-MISSING1228 M5) | Luna | checks green | OBSERVED, OWED.md |
-| then |  | · | GAP: a new registration and one run under it (WO-GAPS1228 G2) | Manus |  | OBSERVED, bus order |
+| then |  | · | GAP: a new registration and one run under it (WO-GAPS1228 G2) | nobody yet |  | OBSERVED, BUS_LOG.md 2026-12-29 |
+| [149](https://github.com/JinnZ2/thermodynamic-accountability-framework/pull/149) | supply web, week 1 | · | REVIEW: an outside look, then the owner's yes (WO-WEBREV1) | Gemini | checks green | OBSERVED, OWED.md |
+| [150](https://github.com/JinnZ2/thermodynamic-accountability-framework/pull/150) | link note to Rosetta-Shape-Core | · | REVIEW: an outside look, then the owner's yes (WO-ROSETTALINK1) | Grok | checks green | OBSERVED, OWED.md |
