@@ -5,13 +5,15 @@
 ```text
 RESULT   4 cells laid. 1 closes, 3 are open. 2 seams: 1 disagrees, 1 has only one side filled
 CLOSES   one person, one day: 2,791 kcal in, 2,823 kcal out and stored. Gap 32 kcal, 1.14%
-OPEN     a Wisconsin forest stand: 28% of the measured energy is not placed
-         the soil under it: 1 of 4 flows known
-         a loaded truck, 1 km: 8.70 MJ of diesel in, 3.67 MJ to the wheels, 5.03 MJ not placed
+OPEN     a Wisconsin forest stand: 28% of the measured energy is not placed        Res(t)
+         the soil under it: 1 of 4 flows known                                     F_lit, F_root, F_w, dC_s/dt
+         a loaded truck, 1 km: 8.70 MJ of diesel in, 3.67 to the wheels, 5.03 not placed   dQ_loss/dx
+GAPS     17 symbols, each a rate that follows its surroundings, not a constant. See section 6a
+SEASON   the forest's 28% split by season: VOID. No published split for Willow Creek was found
 LEAD     the soil chambers read more carbon out (887 g/m2/yr) than the tower reads for the whole forest (817)
 ```
 
-Run: `python supply_web/web.py` · tests: `python supply_web/test_web.py` · print: [output.txt](output.txt) · numbers and sources: [web.json](web.json)
+Run: `python supply_web/web.py` · tests: `python supply_web/test_web.py` · print: [output.txt](output.txt) · numbers and sources: [web.json](web.json) · gaps: [gaps.json](gaps.json), `python supply_web/gaps.py`
 
 OBSERVED = measured, read at the source · DERIVED = arithmetic on those · PROPOSED = our choice · VOID = not measured or not found, never zero
 
@@ -105,6 +107,39 @@ A slice for one week fixes three axes and moves along the fourth.
 **Embodied energy isn't a flow.** The joules spent making a steel beam don't cross the bridge's edge with it; its mass does. They are read
 off the web by walking upstream. [DCEA](../docs/DCEA_v0.1.md) already does that walk for one output, as a tree. Added into a cell they'd be counted twice.
 
+## 6a. A gap is a rate, not a constant
+
+The owner, by voice, 2026-12-29: "at least mark it that these are the gaps and these, these are going to be differential equations. So place in a symbol in there at least."
+
+Every VOID, every unplaced share, every seam that fails or has one side, and every cell still waiting has a symbol in [gaps.json](gaps.json).
+Each entry holds its equation, what drives it, what isn't known, and the frozen number if one exists.
+
+```text
+G01  Res(t)      forest energy not placed    = R_n - G - S_a - H - LE  =  S_w + A + e     season, leaf state, wind, soil water
+G02  S_w(t)      heat into standing wood     = integral of m_w c_w dT_w/dt dz              trunk temperature, water in the wood, frost
+G03  F_lit(t)    litter carbon               = f_C dM_lit/dt                               autumn, wind, species
+G04  F_root(t)   root carbon                 = k_m(T_s, w) C_root + E                      soil temperature and water
+G05  F_w(t)      carbon leaving in water     = q c_C                                       rain, snowmelt, frost
+G06  dC_s/dt     soil carbon store           = F_lit + F_root - F_CO2 - F_w                all of the above
+G07  sigma_C(t)  soil cell's error line      = root of the summed squares                  instruments, patchiness, season
+G08  dQ_loss/dx  truck energy not placed     = (m_f' LHV - P_wheel - dU/dt) / v            load, speed, engine, air temperature
+G09  dW_road/dx  road and air side           = C_rr m g + rho C_dA (v + v_w)^2 / 2         road temperature, tyre pressure, wind, snow
+G10  dF_C(t)     soil CO2 above the forest's = F_CO2 - R_eco, can't be above zero          soil temperature, still nights
+G11  M_b(t)      bridge weight               dM_b/dt = added - removed - rust              salt, wetness, temperature, overlays
+G12  dE_m/dm     mine energy per tonne       = (dE_m/dt) / (dm/dt)                         ore hardness, grade, grind size, pit depth
+G13-G17          farm, kitchen, waste land, stream, refinery: balance only, no flows listed yet
+```
+
+- **A frozen number carries where and when.** `gaps.read()` returns it only for the surroundings it was measured in. Asked for the forest gap in winter, or the truck's at an air temperature nobody recorded, it raises `ScopeMismatchError`. Three gaps have one: G01, G08, G10.
+- **No number, no guess.** The other 14 read VOID. The tests refuse a new VOID that has no symbol.
+- **OBSERVED / PROPOSED.** Balances and definitions are standard forms. The root line (G04), the forest gap's three-way split (G01) and the freezing term (G02) are PROPOSED. Each entry says which.
+- Same convention as `physical_symbol.py` in explorative-math pull request 44: a named symbol with its equation, and a frozen value that fails loudly elsewhere.
+
+**The forest by season.** Winter, spring, summer and autumn are each VOID. The site's own paper gives no split [S3], a 173-site study lists the forest but
+prints no value for it alone [S11], and two papers and a thesis couldn't be opened; `gaps.json` lists each place. At 22 *other* sites the slope averages 0.66 in January-February and
+0.80 in July-August [S10], so the gap does move with season there. That isn't this forest's number. The raw record (1998-2023, AmeriFlux) could settle it.
+Heat in the wood should nearly cancel over a full year [S10], so it can shift the gap between seasons but can't fill a yearly one.
+
 ## 7. One week's piece
 
 ```text
@@ -159,4 +194,4 @@ itself says it could not explain why the two kinds of estimate differ.
 In this repository because the unit here is the joule and DCEA is here. `metabolic-accounting` closes books too, in its own unit (xdu); `formula-audit` checks dimensions,
 and isn't wired in yet; `biological-load-accounting` in Mathematic-economics holds the driver's load, which belongs on the seam between C001 and C004.
 
-Not done: exergy; combined error per cell (one line stands in for it); layers 0, 1 and 4; any seam that agrees; an outside review.
+Not done: solving any gap equation; the forest gap by season from the raw record; exergy; combined error per cell (one line stands in for it); layers 0, 1 and 4; any seam that agrees; an outside review.

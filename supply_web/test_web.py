@@ -6,6 +6,7 @@ import sys
 import unittest
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import gaps  # noqa: E402
 import web  # noqa: E402
 
 
@@ -149,6 +150,72 @@ class RealData(unittest.TestCase):
             for item in c["flows"] + [c["store"]]:
                 for s in (item["source"] or "").split("+"):
                     self.assertTrue(s == "" or s in self.data["sources"], s)
+
+
+class Gaps(unittest.TestCase):
+    """Every gap carries a symbol, and a frozen number is refused outside where it was measured."""
+
+    def setUp(self):
+        self.data, self.gaps = web.load(), gaps.load()
+        self.res = web.run(self.data)
+        self.by = {g["id"]: g for g in self.gaps}
+
+    def test_every_gap_in_the_web_has_exactly_one_symbol(self):
+        gaps.check(self.data, self.res, self.gaps)
+        self.assertEqual(len(gaps.needed(self.data, self.res)), 19)
+
+    def test_a_new_void_without_a_symbol_is_refused(self):
+        self.data["cells"][0]["flows"][0]["value"] = None
+        with self.assertRaisesRegex(ValueError, "gap without a symbol: C001:food"):
+            gaps.check(self.data, web.run(self.data), self.gaps)
+
+    def test_a_symbol_on_nothing_or_marked_twice_is_refused(self):
+        self.by["G05"]["fills"].append("C009:x")
+        with self.assertRaisesRegex(ValueError, "symbol on nothing"):
+            gaps.check(self.data, self.res, self.gaps)
+        self.by["G05"]["fills"] = ["C003:carbon_in_water", "C003:roots"]
+        with self.assertRaisesRegex(ValueError, "marked twice"):
+            gaps.check(self.data, self.res, self.gaps)
+
+    def test_frozen_numbers_read_inside_their_scope(self):
+        for gid, want in (("G01", 0.28), ("G08", 5.0293465), ("G10", 70.25)):
+            g = self.by[gid]
+            self.assertAlmostEqual(gaps.read(g, g["frozen"]["scope"], self.res), want, places=6)
+
+    def test_frozen_numbers_fail_loudly_elsewhere(self):
+        for gid in ("G01", "G08", "G10"):
+            scope = self.by[gid]["frozen"]["scope"]
+            for key in scope:
+                with self.assertRaises(gaps.ScopeMismatchError):                       # wrong
+                    gaps.read(self.by[gid], dict(scope, **{key: "other"}), self.res)
+                with self.assertRaises(gaps.ScopeMismatchError):                       # not said
+                    gaps.read(self.by[gid], {k: v for k, v in scope.items() if k != key}, self.res)
+
+    def test_forest_gap_in_winter_is_refused_and_every_season_is_void(self):
+        g = self.by["G01"]
+        with self.assertRaisesRegex(gaps.ScopeMismatchError, "winter"):
+            gaps.read(g, dict(g["frozen"]["scope"], season="winter"), self.res)
+        self.assertEqual(set(g["split"].values()), {None})
+
+    def test_a_condition_the_record_never_stated_is_refused(self):
+        g = self.by["G08"]
+        with self.assertRaisesRegex(gaps.ScopeMismatchError, "air_temperature"):
+            gaps.read(g, dict(g["frozen"]["scope"], air_temperature=-20), self.res)
+
+    def test_a_gap_with_nothing_frozen_reads_void_not_zero(self):
+        self.assertIsNone(gaps.read(self.by["G02"], {}, self.res))
+
+    def test_every_gap_has_an_equation_and_drivers(self):
+        for g in self.gaps:
+            self.assertTrue(g["equation"] and g["form"] and g["drivers"] and g["drivers_not_known"], g["id"])
+            self.assertEqual("frozen" in g, True)
+
+    def test_numbers_repeated_from_the_web_still_match_it(self):
+        f = {(c["id"], x["id"]): x["value"] for c in self.data["cells"] for x in c["flows"]}
+        d = {(g["id"], x["name"]): x["value_here"] for g in self.gaps for x in g["drivers"]}
+        self.assertEqual(d["G06", "F_CO2"], f["C003", "soil_co2"])
+        self.assertEqual(d["G08", "m_f' * LHV / v"], f["C004", "diesel"])
+        self.assertEqual(d["G08", "P_wheel / v"], f["C004", "wheel_work"])
 
 
 if __name__ == "__main__":

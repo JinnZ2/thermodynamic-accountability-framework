@@ -1,0 +1,560 @@
+{
+ "note": "Each gap in web.json is a rate or a state that follows its surroundings, not a constant (the owner, 2026-12-29). null = VOID: not measured or not found, never zero. A frozen value holds only inside its scope; read anywhere else it raises ScopeMismatchError. A frozen value is taken from the web when it is read, so it can't drift from it.",
+ "gaps": [
+  {
+   "id": "G01",
+   "symbol": "Res(t)",
+   "name": "forest energy not placed",
+   "fills": [
+    "C002:not_placed"
+   ],
+   "unit": "W/m2",
+   "equation": "Res(t) = R_n(t) - G(t) - S_a(t) - H(t) - LE(t)  =  S_w(t) + A(t) + e(t);   as a share, Res / (R_n - G - S_a)",
+   "form": "left side: definition used by S3 and S10. Right side, how it splits: PROPOSED",
+   "drivers": [
+    {
+     "name": "R_n",
+     "what": "net radiation: season, cloud, leaf cover",
+     "value_here": null
+    },
+    {
+     "name": "G, S_a",
+     "what": "heat into the ground and the air column",
+     "value_here": null
+    },
+    {
+     "name": "H, LE",
+     "what": "heat and water vapour leaving: leaf state, wind, soil water",
+     "value_here": null
+    },
+    {
+     "name": "S_w",
+     "what": "heat going into the wood, G02",
+     "value_here": null
+    },
+    {
+     "name": "A",
+     "what": "heat carried sideways or in slow eddies the tower misses: wind, slope",
+     "value_here": null
+    },
+    {
+     "name": "e",
+     "what": "instrument error, all sensors",
+     "value_here": null
+    }
+   ],
+   "drivers_not_known": "how the 28% splits between S_w, A and e",
+   "frozen": {
+    "value_from": "C002:not_placed",
+    "unit": "share of available energy",
+    "where": "Willow Creek, 45.8068 N 90.0808 W",
+    "when": "1999-2000 record, day and night, all seasons lumped. A fitted slope, not a yearly sum",
+    "scope": {
+     "site": "Willow Creek",
+     "years": "1999-2000",
+     "season": "all lumped"
+    }
+   },
+   "split_by": "season",
+   "split": {
+    "winter": null,
+    "spring": null,
+    "summer": null,
+    "autumn": null,
+    "whole_year_sum": null
+   },
+   "split_searched": [
+    "S3: no split by season; says only that the gap was similar by day and by night",
+    "AmeriFlux and FLUXNET pages for US-WCr: no closure value of any kind (raw records 1998-2023 exist, not worked through here)",
+    "S10 (22 sites): Willow Creek isn't among them",
+    "S11 (173 sites): Willow Creek is in Table A1, but no value is printed for a single site, and none by season",
+    "Reed et al. 2018, doi 10.1016/j.agrformet.2017.08.008, and Mackay et al. 2007, doi 10.1029/2006WR005149: could not be opened",
+    "one university thesis on this forest: could not be opened"
+   ],
+   "elsewhere": "S10, 22 other sites: the fitted slope averages 0.66 in January-February and 0.80 in July-August. So the gap does move with season there. Not used as a value for this forest"
+  },
+  {
+   "id": "G02",
+   "symbol": "S_w(t)",
+   "name": "heat going into and out of standing wood",
+   "fills": [
+    "C002:store: standing wood"
+   ],
+   "unit": "W/m2",
+   "equation": "S_w(t) = integral over height z of  m_w(z) * c_w(T_w, u) * dT_w/dt dz   (+ L_f * dm_ice/dt while sap water freezes or thaws)",
+   "form": "heat storage in a solid, textbook form; the freezing term is PROPOSED as big enough to matter here",
+   "drivers": [
+    {
+     "name": "T_w",
+     "what": "trunk temperature at each height and depth: air temperature, sun, season",
+     "value_here": null
+    },
+    {
+     "name": "m_w",
+     "what": "mass of wood and water per m2 of ground per m of height",
+     "value_here": null
+    },
+    {
+     "name": "u",
+     "what": "water content of the wood: species, season",
+     "value_here": null
+    },
+    {
+     "name": "m_ice",
+     "what": "water frozen in the wood",
+     "value_here": null
+    }
+   ],
+   "drivers_not_known": "none named beyond these",
+   "frozen": null,
+   "note": "Heat in a day and out at night. Over a whole year it should nearly cancel (S10, section 4.3), so it can move the gap by hour and season but can't fill a yearly one"
+  },
+  {
+   "id": "G03",
+   "symbol": "F_lit(t)",
+   "name": "carbon falling as litter",
+   "fills": [
+    "C003:litterfall"
+   ],
+   "unit": "g C/m2/yr",
+   "equation": "F_lit(t) = f_C * dM_lit/dt",
+   "form": "definition",
+   "drivers": [
+    {
+     "name": "dM_lit/dt",
+     "what": "dry litter falling: autumn, wind, species, age. S4's 4-year mean is 280.31 g/m2/yr",
+     "value_here": 280.31
+    },
+    {
+     "name": "f_C",
+     "what": "carbon share of the dry litter: species, leaf against twig",
+     "value_here": null
+    }
+   ],
+   "drivers_not_known": "none named beyond these",
+   "frozen": null
+  },
+  {
+   "id": "G04",
+   "symbol": "F_root(t)",
+   "name": "carbon entering the soil from roots",
+   "fills": [
+    "C003:roots"
+   ],
+   "unit": "g C/m2/yr",
+   "equation": "F_root(t) = k_m(T_s, w) * C_root(t) + E(t)",
+   "form": "PROPOSED: first-order root death plus leakage from live roots",
+   "drivers": [
+    {
+     "name": "T_s",
+     "what": "soil temperature",
+     "value_here": null
+    },
+    {
+     "name": "w",
+     "what": "soil water",
+     "value_here": null
+    },
+    {
+     "name": "C_root",
+     "what": "living root carbon: species, age, season",
+     "value_here": null
+    },
+    {
+     "name": "E",
+     "what": "carbon leaking from live roots and fungi: photosynthesis, season",
+     "value_here": null
+    }
+   ],
+   "drivers_not_known": "how k_m depends on T_s and w at this site",
+   "frozen": null
+  },
+  {
+   "id": "G05",
+   "symbol": "F_w(t)",
+   "name": "carbon leaving in water",
+   "fills": [
+    "C003:carbon_in_water"
+   ],
+   "unit": "g C/m2/yr",
+   "equation": "F_w(t) = q(t) * c_C(t)",
+   "form": "definition",
+   "drivers": [
+    {
+     "name": "q",
+     "what": "water draining below the sampled depth: rain, snowmelt, frost",
+     "value_here": null
+    },
+    {
+     "name": "c_C",
+     "what": "dissolved carbon in that water: soil temperature, litter, pH",
+     "value_here": null
+    }
+   ],
+   "drivers_not_known": "none named beyond these",
+   "frozen": null
+  },
+  {
+   "id": "G06",
+   "symbol": "dC_s/dt",
+   "name": "change in the carbon the soil holds",
+   "fills": [
+    "C003:store"
+   ],
+   "unit": "g C/m2/yr",
+   "equation": "dC_s/dt = F_lit(t) + F_root(t) - F_CO2(t) - F_w(t)",
+   "form": "mass balance",
+   "drivers": [
+    {
+     "name": "F_CO2",
+     "what": "carbon dioxide leaving the ground: soil temperature and water. S4's 1999-2002 mean",
+     "value_here": 887.25
+    },
+    {
+     "name": "F_lit, F_root, F_w",
+     "what": "G03, G04, G05",
+     "value_here": null
+    }
+   ],
+   "drivers_not_known": "none named beyond these",
+   "frozen": null,
+   "note": "Worked out from this line it proves nothing (state EMPTY). It has to be measured: soil sampled twice, years apart"
+  },
+  {
+   "id": "G07",
+   "symbol": "sigma_C(t)",
+   "name": "error line for the soil cell",
+   "fills": [
+    "C003:tolerance"
+   ],
+   "unit": "fraction of turnover",
+   "equation": "sigma_C^2 = sum over flows i of sigma_i(t)^2, for independent errors",
+   "form": "error propagation. Not a balance; it moves because the flows and the instruments do",
+   "drivers": [
+    {
+     "name": "sigma_i",
+     "what": "error of each flow: number of chambers and traps, patchiness of the ground, season",
+     "value_here": null
+    }
+   ],
+   "drivers_not_known": "whether the errors are independent",
+   "frozen": null
+  },
+  {
+   "id": "G08",
+   "symbol": "dQ_loss/dx",
+   "name": "truck energy that didn't reach the wheels",
+   "fills": [
+    "C004:not_placed",
+    "C004:exhaust_coolant_and_case_heat"
+   ],
+   "unit": "MJ/km",
+   "equation": "dQ_loss/dx = ( m_f' * LHV - P_wheel - dU/dt ) / v",
+   "form": "energy balance on the truck, divided by speed v",
+   "drivers": [
+    {
+     "name": "m_f' * LHV / v",
+     "what": "fuel burned, MJ/km: engine load, engine speed, engine map",
+     "value_here": 8.7013465
+    },
+    {
+     "name": "P_wheel / v",
+     "what": "work at the wheels, MJ/km: speed, mass, tyres, air density, slope",
+     "value_here": 3.672
+    },
+    {
+     "name": "dU/dt",
+     "what": "heat still going into the engine block: cold start, air temperature",
+     "value_here": null
+    },
+    {
+     "name": "LHV",
+     "what": "heat of combustion of the fuel, MJ/kg: the blend, winter or summer",
+     "value_here": 42.79
+    }
+   ],
+   "drivers_not_known": "how it splits: exhaust, coolant, charge cooler, gearbox, axle, fan and alternator, unburned fuel",
+   "frozen": {
+    "value_from": "C004:not_placed",
+    "unit": "MJ/km",
+    "where": "chassis dynamometer, Sacramento",
+    "when": "2018 report, test date not stated; warm engine assumed",
+    "scope": {
+     "truck": "2015 US tractor and trailer",
+     "cycle": "55 mph flat",
+     "mass_t": 34.4,
+     "engine": "warm"
+    }
+   },
+   "note": "Hills, cold, wind, traffic and load all move it. The road figure in S9 is a different truck at a different speed"
+  },
+  {
+   "id": "G09",
+   "symbol": "dW_road/dx",
+   "name": "work taken up by road and air, measured from their side",
+   "fills": [
+    "X002:C-ROAD",
+    "C-ROAD"
+   ],
+   "unit": "MJ/km",
+   "equation": "dW_road/dx = C_rr(T_r, p, surface) * m * g + 0.5 * rho(T_a, P_a) * C_dA * (v + v_w)^2",
+   "form": "standard drag and rolling form, flat road, steady speed, headwind v_w",
+   "drivers": [
+    {
+     "name": "C_rr",
+     "what": "rolling loss: road temperature and stiffness, tyre pressure, wet or snow",
+     "value_here": null
+    },
+    {
+     "name": "rho",
+     "what": "air density: air temperature and pressure",
+     "value_here": null
+    },
+    {
+     "name": "v_w",
+     "what": "wind along the road",
+     "value_here": null
+    },
+    {
+     "name": "C_dA",
+     "what": "drag area of the truck, m2 (used in README section 9)",
+     "value_here": 5.031
+    }
+   ],
+   "drivers_not_known": "how much stays in the pavement as bending loss and wear",
+   "frozen": null
+  },
+  {
+   "id": "G10",
+   "symbol": "dF_C(t)",
+   "name": "soil carbon dioxide above the whole forest's",
+   "fills": [
+    "X001:difference"
+   ],
+   "unit": "g C/m2/yr",
+   "equation": "dF_C(t) = F_CO2(t) - R_eco(t),  with  R_eco = F_CO2 + F_leaf + F_stem,  so it can't be above zero",
+   "form": "mass balance: a part can't exceed its whole",
+   "drivers": [
+    {
+     "name": "F_CO2",
+     "what": "soil temperature, soil water, season, which spots the chambers sit on",
+     "value_here": null
+    },
+    {
+     "name": "R_eco",
+     "what": "what the tower sees at night: wind, still nights when CO2 drains or pools",
+     "value_here": null
+    }
+   ],
+   "drivers_not_known": "how much is the years not matching and how much is the instruments",
+   "frozen": {
+    "value_from": "X001:difference",
+    "unit": "g C/m2/yr",
+    "where": "Willow Creek",
+    "when": "soil 1999-2002 mean, tower 2000: not the same window",
+    "scope": {
+     "site": "Willow Creek",
+     "soil_years": "1999-2002",
+     "tower_year": "2000"
+    }
+   }
+  },
+  {
+   "id": "G11",
+   "symbol": "M_b(t)",
+   "name": "weight of the bridge",
+   "fills": [
+    "C-BRIDGE"
+   ],
+   "unit": "kg",
+   "equation": "dM_b/dt = m_added'(t) - m_removed'(t) - integral over steel area of  rho_s * r(RH, Cl, T, t) dA",
+   "form": "mass balance with rust loss",
+   "drivers": [
+    {
+     "name": "m_added', m_removed'",
+     "what": "deck overlays, barriers, repairs: steps, not a smooth rate",
+     "value_here": null
+    },
+    {
+     "name": "r",
+     "what": "rust depth lost per year: wetness, road salt, temperature, paint",
+     "value_here": null
+    },
+    {
+     "name": "RH, Cl, T",
+     "what": "dampness, salt and temperature at the steel",
+     "value_here": null
+    }
+   ],
+   "drivers_not_known": "the starting weight M_b(0): the report's two percentages can't share one base (README section 8)",
+   "frozen": null,
+   "note": "No frozen value until the drawings settle M_b(0)"
+  },
+  {
+   "id": "G12",
+   "symbol": "dE_m/dm",
+   "name": "energy per tonne at a named iron mine",
+   "fills": [
+    "C-MINE"
+   ],
+   "unit": "J/t",
+   "equation": "dE_m/dm = (dE_m/dt) / (dm/dt);  for the grinding part  dE = -K * dx / x^n",
+   "form": "ratio of two rates; the grinding line is the general size-reduction law (Walker), with n and K set by the ore",
+   "drivers": [
+    {
+     "name": "x",
+     "what": "grain size: how fine the ore has to be ground",
+     "value_here": null
+    },
+    {
+     "name": "K, n",
+     "what": "ore hardness and how it breaks",
+     "value_here": null
+    },
+    {
+     "name": "ore grade",
+     "what": "tonnes of rock moved per tonne kept",
+     "value_here": null
+    },
+    {
+     "name": "pit depth, haul distance",
+     "what": "lift and rolling work, growing as the pit ages",
+     "value_here": null
+    },
+    {
+     "name": "season",
+     "what": "frozen ground, drying, heating",
+     "value_here": null
+    }
+   ],
+   "drivers_not_known": "a measured value at any named mine",
+   "frozen": null,
+   "note": "The federal profile's 94,400 Btu per ton is for a hypothetical mine (S8), so it isn't a frozen value"
+  },
+  {
+   "id": "G13",
+   "symbol": "dB_farm/dt",
+   "name": "food energy held on a farm",
+   "fills": [
+    "C-FARM"
+   ],
+   "unit": "J/s",
+   "equation": "dB_farm/dt = sum of F_in(t) - sum of F_out(t)",
+   "form": "balance only; the flows aren't listed yet",
+   "drivers": [
+    {
+     "name": "light, rain, soil water, temperature, nitrogen",
+     "what": "set the way in",
+     "value_here": null
+    },
+    {
+     "name": "harvest",
+     "what": "a step, once or a few times a year",
+     "value_here": null
+    }
+   ],
+   "drivers_not_known": "which flows, and every value",
+   "frozen": null
+  },
+  {
+   "id": "G14",
+   "symbol": "dU_kit/dt",
+   "name": "energy held in a kitchen",
+   "fills": [
+    "C-KITCHEN"
+   ],
+   "unit": "J/s",
+   "equation": "dU_kit/dt = sum of F_in(t) - sum of F_out(t)",
+   "form": "balance only; the flows aren't listed yet",
+   "drivers": [
+    {
+     "name": "fuel or current used",
+     "what": "cooking method, amount, starting temperature of the food",
+     "value_here": null
+    },
+    {
+     "name": "heat to the room",
+     "what": "pot, lid, time",
+     "value_here": null
+    }
+   ],
+   "drivers_not_known": "which flows, and every value",
+   "frozen": null
+  },
+  {
+   "id": "G15",
+   "symbol": "dC_land/dt",
+   "name": "carbon held in the land that takes back waste",
+   "fills": [
+    "C-SOIL"
+   ],
+   "unit": "g C/s",
+   "equation": "dC_land/dt = sum of F_in(t) - sum of F_out(t)",
+   "form": "balance only; the flows aren't listed yet",
+   "drivers": [
+    {
+     "name": "what is returned",
+     "what": "amount and carbon share",
+     "value_here": null
+    },
+    {
+     "name": "decay",
+     "what": "soil temperature, water, air",
+     "value_here": null
+    }
+   ],
+   "drivers_not_known": "which flows, and every value",
+   "frozen": null
+  },
+  {
+   "id": "G16",
+   "symbol": "dC_str/dt",
+   "name": "carbon held in the stream",
+   "fills": [
+    "C-STREAM"
+   ],
+   "unit": "g C/s",
+   "equation": "dC_str/dt = sum of F_in(t) - sum of F_out(t)",
+   "form": "balance only; the flows aren't listed yet",
+   "drivers": [
+    {
+     "name": "water flow",
+     "what": "rain, snowmelt, ice cover",
+     "value_here": null
+    },
+    {
+     "name": "dissolved and floating carbon",
+     "what": "season, land upstream",
+     "value_here": null
+    }
+   ],
+   "drivers_not_known": "which flows, and every value",
+   "frozen": null
+  },
+  {
+   "id": "G17",
+   "symbol": "dE_ref/dt",
+   "name": "energy held in a refinery",
+   "fills": [
+    "C-REFINERY"
+   ],
+   "unit": "J/s",
+   "equation": "dE_ref/dt = sum of F_in(t) - sum of F_out(t)",
+   "form": "balance only; the flows aren't listed yet",
+   "drivers": [
+    {
+     "name": "crude in, products out",
+     "what": "crude type, product mix",
+     "value_here": null
+    },
+    {
+     "name": "fuel burned on site",
+     "what": "throughput, outside temperature, upkeep",
+     "value_here": null
+    }
+   ],
+   "drivers_not_known": "which flows, and every value",
+   "frozen": null
+  }
+ ]
+}

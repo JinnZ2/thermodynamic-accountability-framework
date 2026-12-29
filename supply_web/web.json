@@ -56,6 +56,18 @@
    "at": "info.ornl.gov/sites/publications/Files/Pub33386.pdf",
    "depth": "SECTION_TOOL",
    "read": "2026-12-29"
+  },
+  "S10": {
+   "cite": "Wilson K et al. (2002) Energy balance closure at FLUXNET sites. Agric For Meteorol 113:223-243, sections 3.6 and 4.3, Fig. 7",
+   "at": "ahg.nature.berkeley.edu/wp-content/pubs/Energy.pdf",
+   "depth": "SECTION_TOOL",
+   "read": "2026-12-29"
+  },
+  "S11": {
+   "cite": "Stoy PC et al. (2013) A data-driven analysis of energy balance closure across FLUXNET research sites. Agric For Meteorol 171-172:137-152, Tables 1, 2, A1",
+   "at": "ucc.ie/en/media/research/hydromet/StoyPaper.2013.pdf",
+   "depth": "SECTION_TOOL",
+   "read": "2026-12-29"
   }
  },
  "cells": [

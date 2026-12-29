@@ -18,30 +18,30 @@ C002  OPEN     forest stand, heat and water exchange, Willow Creek, northern Wis
       out       0.72  sensible_plus_latent           OBSERVED  eddy covariance on the tower
       store       +0  change in what is held         OBSERVED  temperature and humidity profiles
       note: S3's 72% is the slope of a line fitted through many short readings, not a yearly sum of joules in and out. It is used here as a share, and the yearly sum is VOID
-      no verdict: VOID at store: standing wood; not placed so far 0.28
+      no verdict: VOID at store: standing wood = G02 S_w(t); not placed so far 0.28  <- G01 Res(t)
 
 C003  OPEN     soil plots under the same stand, carbon
       unit g C/m2/yr, layer 2
-      in        VOID  litterfall                     VOID      litter traps
-      in        VOID  roots                          VOID      
+      in        VOID  litterfall                     VOID      litter traps  <- G03 F_lit(t)
+      in        VOID  roots                          VOID  <- G04 F_root(t)
       out      887.2  soil_co2                       OBSERVED  chambers on the soil, scaled up
-      out       VOID  carbon_in_water                VOID      
-      store     VOID  change in what is held         VOID      
+      out       VOID  carbon_in_water                VOID  <- G05 F_w(t)
+      store     VOID  change in what is held         VOID        <- G06 dC_s/dt
       note: S4 gives 280.31 g/m2/yr of dry litter. Its carbon share at this site was not found
-      no verdict: VOID at litterfall, roots, carbon_in_water, store, tolerance; not placed so far -887.2
+      no verdict: VOID at litterfall = G03 F_lit(t), roots = G04 F_root(t), carbon_in_water = G05 F_w(t), store = G06 dC_s/dt, tolerance = G07 sigma_C(t); not placed so far -887.2
 
 C004  OPEN     one loaded truck, one km, flat, 55 mph test cycle, chassis dynamometer
       unit MJ/km, layer 3
       in       8.701  diesel                         DERIVED   24.5 L/100 km weighed fuel x 0.830 kg/L x 42.79 MJ/kg
       out      3.672  wheel_work                     DERIVED   1.02 kWh/km from the VECTO simulation of the same cycle
-      out       VOID  exhaust_coolant_and_case_heat  VOID      
+      out       VOID  exhaust_coolant_and_case_heat  VOID  <- G08 dQ_loss/dx
       store       +0  change in what is held         DERIVED   starts and ends at the same speed and height on a dynamometer; warm engine assumed
-      no verdict: VOID at exhaust_coolant_and_case_heat; not placed so far 5.029
+      no verdict: VOID at exhaust_coolant_and_case_heat = G08 dQ_loss/dx; not placed so far 5.029  <- G08 dQ_loss/dx
 
 X001  DISAGREES  C002 / C003
-      a 887.25  b 817  g C/m2/yr   (different years: a lead, not a finding)
+      a 887.25  b 817  g C/m2/yr   (different years: a lead, not a finding)  <- G10 dF_C(t)
 X002  ONE_SIDED  C004 / C-ROAD
-      a 3.672  b VOID  MJ/km
+      a 3.672  b VOID  MJ/km  <- G09 dW_road/dx
 
 FLAG C002 (seam X001)
       leaning on it, kept in place: C003
@@ -53,3 +53,169 @@ FLAG C003 (seam X001)
       look down at: root input
       look down at: carbon share of litter
       look down at: soil store measured twice, years apart
+
+GAPS: each one is a rate that follows its surroundings, not a constant
+
+G01  Res(t)      forest energy not placed  [W/m2]
+      fills    C002:not_placed
+      equation Res(t) = R_n(t) - G(t) - S_a(t) - H(t) - LE(t)  =  S_w(t) + A(t) + e(t);   as a share, Res / (R_n - G - S_a)
+      driver   VOID    R_n: net radiation: season, cloud, leaf cover
+      driver   VOID    G, S_a: heat into the ground and the air column
+      driver   VOID    H, LE: heat and water vapour leaving: leaf state, wind, soil water
+      driver   VOID    S_w: heat going into the wood, G02
+      driver   VOID    A: heat carried sideways or in slow eddies the tower misses: wind, slope
+      driver   VOID    e: instrument error, all sensors
+      unknown  how the 28% splits between S_w, A and e
+      frozen   0.28 share of available energy, only at Willow Creek, 45.8068 N 90.0808 W; 1999-2000 record, day and night, all seasons lumped. A fitted slope, not a yearly sum
+      by season winter VOID, spring VOID, summer VOID, autumn VOID, whole_year_sum VOID
+      searched S3: no split by season; says only that the gap was similar by day and by night
+      searched AmeriFlux and FLUXNET pages for US-WCr: no closure value of any kind (raw records 1998-2023 exist, not worked through here)
+      searched S10 (22 sites): Willow Creek isn't among them
+      searched S11 (173 sites): Willow Creek is in Table A1, but no value is printed for a single site, and none by season
+      searched Reed et al. 2018, doi 10.1016/j.agrformet.2017.08.008, and Mackay et al. 2007, doi 10.1029/2006WR005149: could not be opened
+      searched one university thesis on this forest: could not be opened
+      elsewhere S10, 22 other sites: the fitted slope averages 0.66 in January-February and 0.80 in July-August. So the gap does move with season there. Not used as a value for this forest
+
+G02  S_w(t)      heat going into and out of standing wood  [W/m2]
+      fills    C002:store: standing wood
+      equation S_w(t) = integral over height z of  m_w(z) * c_w(T_w, u) * dT_w/dt dz   (+ L_f * dm_ice/dt while sap water freezes or thaws)
+      driver   VOID    T_w: trunk temperature at each height and depth: air temperature, sun, season
+      driver   VOID    m_w: mass of wood and water per m2 of ground per m of height
+      driver   VOID    u: water content of the wood: species, season
+      driver   VOID    m_ice: water frozen in the wood
+      unknown  none named beyond these
+      frozen   VOID
+      note     Heat in a day and out at night. Over a whole year it should nearly cancel (S10, section 4.3), so it can move the gap by hour and season but can't fill a yearly one
+
+G03  F_lit(t)    carbon falling as litter  [g C/m2/yr]
+      fills    C003:litterfall
+      equation F_lit(t) = f_C * dM_lit/dt
+      driver   280.31  dM_lit/dt: dry litter falling: autumn, wind, species, age. S4's 4-year mean is 280.31 g/m2/yr
+      driver   VOID    f_C: carbon share of the dry litter: species, leaf against twig
+      unknown  none named beyond these
+      frozen   VOID
+
+G04  F_root(t)   carbon entering the soil from roots  [g C/m2/yr]
+      fills    C003:roots
+      equation F_root(t) = k_m(T_s, w) * C_root(t) + E(t)
+      driver   VOID    T_s: soil temperature
+      driver   VOID    w: soil water
+      driver   VOID    C_root: living root carbon: species, age, season
+      driver   VOID    E: carbon leaking from live roots and fungi: photosynthesis, season
+      unknown  how k_m depends on T_s and w at this site
+      frozen   VOID
+
+G05  F_w(t)      carbon leaving in water  [g C/m2/yr]
+      fills    C003:carbon_in_water
+      equation F_w(t) = q(t) * c_C(t)
+      driver   VOID    q: water draining below the sampled depth: rain, snowmelt, frost
+      driver   VOID    c_C: dissolved carbon in that water: soil temperature, litter, pH
+      unknown  none named beyond these
+      frozen   VOID
+
+G06  dC_s/dt     change in the carbon the soil holds  [g C/m2/yr]
+      fills    C003:store
+      equation dC_s/dt = F_lit(t) + F_root(t) - F_CO2(t) - F_w(t)
+      driver   887.25  F_CO2: carbon dioxide leaving the ground: soil temperature and water. S4's 1999-2002 mean
+      driver   VOID    F_lit, F_root, F_w: G03, G04, G05
+      unknown  none named beyond these
+      frozen   VOID
+      note     Worked out from this line it proves nothing (state EMPTY). It has to be measured: soil sampled twice, years apart
+
+G07  sigma_C(t)  error line for the soil cell  [fraction of turnover]
+      fills    C003:tolerance
+      equation sigma_C^2 = sum over flows i of sigma_i(t)^2, for independent errors
+      driver   VOID    sigma_i: error of each flow: number of chambers and traps, patchiness of the ground, season
+      unknown  whether the errors are independent
+      frozen   VOID
+
+G08  dQ_loss/dx  truck energy that didn't reach the wheels  [MJ/km]
+      fills    C004:not_placed, C004:exhaust_coolant_and_case_heat
+      equation dQ_loss/dx = ( m_f' * LHV - P_wheel - dU/dt ) / v
+      driver   8.70135 m_f' * LHV / v: fuel burned, MJ/km: engine load, engine speed, engine map
+      driver   3.672   P_wheel / v: work at the wheels, MJ/km: speed, mass, tyres, air density, slope
+      driver   VOID    dU/dt: heat still going into the engine block: cold start, air temperature
+      driver   42.79   LHV: heat of combustion of the fuel, MJ/kg: the blend, winter or summer
+      unknown  how it splits: exhaust, coolant, charge cooler, gearbox, axle, fan and alternator, unburned fuel
+      frozen   5.029 MJ/km, only at chassis dynamometer, Sacramento; 2018 report, test date not stated; warm engine assumed
+      note     Hills, cold, wind, traffic and load all move it. The road figure in S9 is a different truck at a different speed
+
+G09  dW_road/dx  work taken up by road and air, measured from their side  [MJ/km]
+      fills    X002:C-ROAD, C-ROAD
+      equation dW_road/dx = C_rr(T_r, p, surface) * m * g + 0.5 * rho(T_a, P_a) * C_dA * (v + v_w)^2
+      driver   VOID    C_rr: rolling loss: road temperature and stiffness, tyre pressure, wet or snow
+      driver   VOID    rho: air density: air temperature and pressure
+      driver   VOID    v_w: wind along the road
+      driver   5.031   C_dA: drag area of the truck, m2 (used in README section 9)
+      unknown  how much stays in the pavement as bending loss and wear
+      frozen   VOID
+
+G10  dF_C(t)     soil carbon dioxide above the whole forest's  [g C/m2/yr]
+      fills    X001:difference
+      equation dF_C(t) = F_CO2(t) - R_eco(t),  with  R_eco = F_CO2 + F_leaf + F_stem,  so it can't be above zero
+      driver   VOID    F_CO2: soil temperature, soil water, season, which spots the chambers sit on
+      driver   VOID    R_eco: what the tower sees at night: wind, still nights when CO2 drains or pools
+      unknown  how much is the years not matching and how much is the instruments
+      frozen   70.25 g C/m2/yr, only at Willow Creek; soil 1999-2002 mean, tower 2000: not the same window
+
+G11  M_b(t)      weight of the bridge  [kg]
+      fills    C-BRIDGE
+      equation dM_b/dt = m_added'(t) - m_removed'(t) - integral over steel area of  rho_s * r(RH, Cl, T, t) dA
+      driver   VOID    m_added', m_removed': deck overlays, barriers, repairs: steps, not a smooth rate
+      driver   VOID    r: rust depth lost per year: wetness, road salt, temperature, paint
+      driver   VOID    RH, Cl, T: dampness, salt and temperature at the steel
+      unknown  the starting weight M_b(0): the report's two percentages can't share one base (README section 8)
+      frozen   VOID
+      note     No frozen value until the drawings settle M_b(0)
+
+G12  dE_m/dm     energy per tonne at a named iron mine  [J/t]
+      fills    C-MINE
+      equation dE_m/dm = (dE_m/dt) / (dm/dt);  for the grinding part  dE = -K * dx / x^n
+      driver   VOID    x: grain size: how fine the ore has to be ground
+      driver   VOID    K, n: ore hardness and how it breaks
+      driver   VOID    ore grade: tonnes of rock moved per tonne kept
+      driver   VOID    pit depth, haul distance: lift and rolling work, growing as the pit ages
+      driver   VOID    season: frozen ground, drying, heating
+      unknown  a measured value at any named mine
+      frozen   VOID
+      note     The federal profile's 94,400 Btu per ton is for a hypothetical mine (S8), so it isn't a frozen value
+
+G13  dB_farm/dt  food energy held on a farm  [J/s]
+      fills    C-FARM
+      equation dB_farm/dt = sum of F_in(t) - sum of F_out(t)
+      driver   VOID    light, rain, soil water, temperature, nitrogen: set the way in
+      driver   VOID    harvest: a step, once or a few times a year
+      unknown  which flows, and every value
+      frozen   VOID
+
+G14  dU_kit/dt   energy held in a kitchen  [J/s]
+      fills    C-KITCHEN
+      equation dU_kit/dt = sum of F_in(t) - sum of F_out(t)
+      driver   VOID    fuel or current used: cooking method, amount, starting temperature of the food
+      driver   VOID    heat to the room: pot, lid, time
+      unknown  which flows, and every value
+      frozen   VOID
+
+G15  dC_land/dt  carbon held in the land that takes back waste  [g C/s]
+      fills    C-SOIL
+      equation dC_land/dt = sum of F_in(t) - sum of F_out(t)
+      driver   VOID    what is returned: amount and carbon share
+      driver   VOID    decay: soil temperature, water, air
+      unknown  which flows, and every value
+      frozen   VOID
+
+G16  dC_str/dt   carbon held in the stream  [g C/s]
+      fills    C-STREAM
+      equation dC_str/dt = sum of F_in(t) - sum of F_out(t)
+      driver   VOID    water flow: rain, snowmelt, ice cover
+      driver   VOID    dissolved and floating carbon: season, land upstream
+      unknown  which flows, and every value
+      frozen   VOID
+
+G17  dE_ref/dt   energy held in a refinery  [J/s]
+      fills    C-REFINERY
+      equation dE_ref/dt = sum of F_in(t) - sum of F_out(t)
+      driver   VOID    crude in, products out: crude type, product mix
+      driver   VOID    fuel burned on site: throughput, outside temperature, upkeep
+      unknown  which flows, and every value
+      frozen   VOID

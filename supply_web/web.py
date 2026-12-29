@@ -4,6 +4,7 @@ Experimental. Co-authored. CC0. Standard library only. Frame: README.md. Data: w
 
   python supply_web/web.py            print every cell and seam
   python supply_web/web.py --json     the same, machine readable
+  python supply_web/gaps.py           the gaps alone, each with its equation
 
 gap = in - out - change in store. A gap says a flow or an error is unlisted or
 mismeasured; a closed cell does not prove that nothing is missing.
@@ -140,7 +141,9 @@ def run(web):
     return {"cells": cells, "seams": seams, "reattach": reattach(web, cells, seams)}
 
 
-def report(web, res):
+def report(web, res, gaps=()):
+    """With gaps (gaps.json) given, every VOID is printed with its symbol."""
+    sym = {f: "  <- %s %s" % (g["id"], g["symbol"]) for g in gaps for f in g["fills"]}
     raw = {c["id"]: c for c in web["cells"]}
     out = ["SUPPLY WEB, experimental", ""]
     for r in res["cells"]:
@@ -149,10 +152,11 @@ def report(web, res):
         out.append("      unit %s, layer %s" % (r["unit"], c["layer"]))
         for f in c["flows"]:
             v = "VOID" if f["value"] is None else "%.4g" % f["value"]
-            out.append("      %-3s %10s  %-30s %-9s %s" % (f["way"], v, f["id"], f["tag"], f["route"]))
+            line = "      %-3s %10s  %-30s %-9s %s" % (f["way"], v, f["id"], f["tag"], f["route"])
+            out.append(line.rstrip() + sym.get("%s:%s" % (r["id"], f["id"]), ""))
         s = r["store_change"]
         out.append("      store %8s  %-30s %-9s %s" % ("VOID" if s is None else "%+.4g" % s, "change in what is held",
-                                                     c["store"]["tag"].split()[0], c["store"]["route"]))
+                                                     c["store"]["tag"].split()[0], c["store"]["route"]) + sym.get(r["id"] + ":store", ""))
         for w in [c.get("warning")] + [f.get("warning") for f in c["flows"]]:
             if w:
                 out.append("      note: " + w)
@@ -160,13 +164,15 @@ def report(web, res):
             out.append("      gap %+.4g = %+.2f%% of turnover %.4g, line %.0f%%" % (
                 r["gap"], 100 * r["gap_fraction"], r["turnover"], 100 * r["tolerance"]))
         else:
-            out.append("      no verdict: VOID at %s; not placed so far %.4g" % (", ".join(r["void"]), r["not_placed"]))
+            named = [v + sym.get("%s:%s" % (r["id"], v), "").replace("  <- ", " = ") for v in r["void"]]
+            out.append("      no verdict: VOID at %s; not placed so far %.4g" % (", ".join(named), r["not_placed"]) + sym.get(r["id"] + ":not_placed", ""))
         out.append("")
     for s in res["seams"]:
         out.append("%s  %-10s %s" % (s["id"], s["state"], " / ".join(s["between"])))
         a, b = ["VOID" if x is None else "%.5g" % x for x in (s["a"], s["b"])]
+        mark = "".join(v for k, v in sym.items() if k.startswith(s["id"] + ":"))
         out.append("      a %s  b %s  %s%s" % (a, b, s["unit"],
-                   "   (different years: a lead, not a finding)" if s.get("same_window") is False else ""))
+                   "   (different years: a lead, not a finding)" if s.get("same_window") is False else "") + mark)
     out.append("")
     for t in res["reattach"]:
         out.append("FLAG %s (%s)" % (t["cell"], t["why"]))
@@ -182,6 +188,11 @@ def load(path=None):
 
 
 if __name__ == "__main__":
-    WEB = load()
+    import gaps as gaps_module             # here and not above: gaps.py reads this file
+    WEB, GAPS = load(), gaps_module.load()
     RES = run(WEB)
-    print(json.dumps(RES, indent=1) if "--json" in sys.argv[1:] else report(WEB, RES))
+    gaps_module.check(WEB, RES, GAPS)
+    if "--json" in sys.argv[1:]:
+        print(json.dumps(dict(RES, gaps=GAPS), indent=1))
+    else:
+        print(report(WEB, RES, GAPS) + "\n\n" + gaps_module.report(GAPS, RES))
