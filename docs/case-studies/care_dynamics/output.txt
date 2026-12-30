@@ -1,0 +1,69 @@
+1  MOTHER AT HOME, FATHER FULL TIME, CHILD UNDER 6
+   rest: mother 70 W, father 88 W
+   cleaning, laundry     1.49 h  0.18 h
+   cooking               1.68 h  0.29 h
+   yard                  0.08 h  0.15 h
+   other household       0.28 h  0.34 h
+   shopping              0.63 h  0.33 h
+   body care of child    1.43 h  0.36 h
+   play                  0.98 h  0.52 h
+   teaching, reading     0.36 h  0.09 h
+   other child care      0.73 h  0.20 h
+   driving for child     0.30 h  0.08 h
+   mother: home work 7.96 h, 2.88 MJ (1.96 to 4.50), $136.93; job 0.05 h, $1.23
+   father: home work 2.54 h, 1.22 MJ (0.76 to 1.89), $43.66; job 6.21 h, $152.21
+   ruler: home work at a hired wage    his side $46.63 low
+   ruler: the same, paychecks shared   her side $28.86 low
+   ruler: hours, home and job          her side 0.37 h low
+   ruler: joules, jobs at desk         his side 0.34 MJ low
+   ruler: joules, jobs at lifting      her side 1.43 MJ low
+   mother at home: bill $181, pay $153, bill/pay 118%
+   both full time: bill $145, pay $263, bill/pay 55%
+
+2  JOULES AS A PRICE
+   her home work, 2.88 MJ above rest = $0.14 of electricity
+   child care, reading    $222 for a megajoule above rest
+   child care, body care  $44 for a megajoule above rest
+   cleaning               $37 for a megajoule above rest
+   median job, desk       $154 for a megajoule above rest
+   median job, lifting    $33 for a megajoule above rest
+   electricity            $0.05 for a megajoule
+   night watch, awake 8 h: 673 kJ more than asleep = $0.034; at a child care wage $134.56
+
+3  AN ELDER IN THE HOME
+   her day before: 8.01 h of work, 6.42 h left for meals, rest and all else
+   first: the elder gives 0.83 h; her side $35.97 low; bill/pay 108%
+          before it was  her side $28.86 low
+   needs care, low           2.54 h on her: her side $6.96 low; left in her day +3.88 h; bill/pay 146%
+   needs care, high          4.17 h on her: his side $7.04 low; left in her day +2.25 h; bill/pay 164%
+   memory going, start       4.96 h on her: his side $13.86 low; left in her day +1.46 h; bill/pay 173%
+   memory going, 8 years on  9.30 h on her: his side $51.21 low; left in her day -2.88 h; bill/pay 222%
+   hours into the elder for each hour the elder gave: 3.1 to 5.0
+   good day 4.0 h, bad day 12.3 h, average 8.2 h; sized to the bad day $211, to the average $140
+   watching, share of severe care: 50%
+
+4  ONE MOTHER, NO SECOND ADULT
+   one mother        home work 4.17 h, job 3.37 h, together 7.53 h
+   partnered mother  home work 5.23 h, job 2.85 h, together 8.08 h
+   partnered father  home work 2.65 h, job 5.67 h, together 8.32 h
+   one mother        with a child, no partner there: 7.70 h/day
+   partnered mother  with a child, no partner there: 5.70 h/day
+   left behind: 2.03 to 3.72 h/day, $34 to $63
+   pay $83, home work at hired wages $71 = 86%
+   left in her day: 4.63 h, all her rest included
+   + child with special needs, autism, diaries            2.49 h: +2.14 h left; bill/pay 138%
+   + child with special needs, hands-on, asked            5.60 h: -0.97 h left; bill/pay 203%
+   + child with special needs, with the watching, asked  12.10 h: -7.47 h left; bill/pay 338%
+   one unpaid day: 9% of a two-earner week, 20% of hers
+   24 h of cover at a child care wage: $404 = 1.9 workdays of median pay
+
+5  THE LOOP: hours of job that buy one hour of care
+   all-jobs median, $24.51    aide's wage  0.70, and 1.40 while the child's benefit falls 50 cents a dollar
+   all-jobs median, $24.51    agency       1.43, and 2.86 while the child's benefit falls 50 cents a dollar
+   women full time, $27.23    aide's wage  0.63, and 1.26 while the child's benefit falls 50 cents a dollar
+   women full time, $27.23    agency       1.29, and 2.57 while the child's benefit falls 50 cents a dollar
+   the benefit falls from $2113 of wages a month and is gone at $4101
+
+6  AGAINST audit_gdp() IN metrology_audit_thermodynamic.py
+   mother at home: job 0 h/week, home work 56, with awake watch 82 (the demo: 45 and 85)
+   both full time: job 34 h/week, home work 35, with awake watch 60 (the demo: 45 and 85)
