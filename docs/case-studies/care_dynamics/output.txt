@@ -20,13 +20,23 @@
    mother at home: bill $181, pay $153, bill/pay 118%
    both full time: bill $145, pay $263, bill/pay 55%
 
-2  JOULES AS A PRICE
-   her home work, 2.88 MJ above rest = $0.14 of electricity
-   child care, reading    $222 for a megajoule above rest
-   child care, body care  $44 for a megajoule above rest
-   cleaning               $37 for a megajoule above rest
-   median job, desk       $154 for a megajoule above rest
-   median job, lifting    $33 for a megajoule above rest
+2  JOULES AS A PRICE, counted two ways
+   her home work: 2.88 MJ above rest = $0.14 of electricity, 4.89 MJ whole body = $0.24
+   job                     MET     $/h   above rest   whole body, $/MJ
+   receptionist            1.5   18.27     144.42        48.14
+   medical secretary       1.5   22.08     174.53        58.18
+   executive secretary     1.5   36.82     291.05        97.02
+   lawyer                  1.5   76.76     606.76       202.25
+   child care worker       2.0   16.82      66.48        33.24
+   home care aide          3.0   17.21      34.01        22.67
+   nursing assistant       3.0   20.32      40.16        26.77
+   construction laborer    4.0   22.66      29.85        22.39
+   carpenter               4.3   29.12      34.88        26.77
+   spread, hands-on jobs   2.23x above rest,  1.48x whole body,  1.73x by the hour
+   spread, desk jobs       4.20x above rest,  4.20x whole body,  4.20x by the hour
+   spread, all nine       20.32x above rest,  9.03x whole body,  4.56x by the hour
+   whole body, desk against a home care aide: 2.1 to 8.9 times the pay per MJ
+   if the aide's task is the light one, 1.8 MET: $37.79 a megajoule, desk 1.3 to 5.4 times that, hands-on spread 1.69x
    electricity            $0.05 for a megajoule
    night watch, awake 8 h: 673 kJ more than asleep = $0.034; at a child care wage $134.56
 
@@ -48,7 +58,7 @@
    partnered father  home work 2.65 h, job 5.67 h, together 8.32 h
    one mother        with a child, no partner there: 7.70 h/day
    partnered mother  with a child, no partner there: 5.70 h/day
-   left behind: 2.03 to 3.72 h/day, $34 to $63
+   hours short of two parents: 2.03 to 3.72 h/day, $34 to $63
    pay $83, home work at hired wages $71 = 86%
    left in her day: 4.63 h, all her rest included
    + child with special needs, autism, diaries            2.49 h: +2.14 h left; bill/pay 138%
@@ -57,12 +67,18 @@
    one unpaid day: 9% of a two-earner week, 20% of hers
    24 h of cover at a child care wage: $404 = 1.9 workdays of median pay
 
-5  THE LOOP: hours of job that buy one hour of care
+5  BREAK-EVEN: hours of job that pay for one hour of care
    all-jobs median, $24.51    aide's wage  0.70, and 1.40 while the child's benefit falls 50 cents a dollar
    all-jobs median, $24.51    agency       1.43, and 2.86 while the child's benefit falls 50 cents a dollar
    women full time, $27.23    aide's wage  0.63, and 1.26 while the child's benefit falls 50 cents a dollar
    women full time, $27.23    agency       1.29, and 2.57 while the child's benefit falls 50 cents a dollar
    the benefit falls from $2113 of wages a month and is gone at $4101
+   tax share at which an aide's hour stops paying for itself: 30%
+   later pay an hour of job must keep for the agency price to pay: $10.49 untaxed, $15.39 at 20% tax
+
+   THE LOOP, ceiling of its gain (runs at 1 or more)
+   aide's wage  1.42, and 0.71 while the child's benefit falls
+   agency       0.70, and 0.35 while the child's benefit falls
 
 6  AGAINST audit_gdp() IN metrology_audit_thermodynamic.py
    mother at home: job 0 h/week, home work 56, with awake watch 82 (the demo: 45 and 85)

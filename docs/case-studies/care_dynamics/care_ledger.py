@@ -89,6 +89,19 @@ WEEK_PAY = {"women": 1089, "men": 1326}            # full time, 2025 [15]
 EXTRA_DIARY = 2.49             # autism, son or daughter 17 to 53 [16]
 EXTRA_ASKED = (3.6, 2.0, 6.5)  # hands-on, household, watching, 1992 [17]
 
+# Price test: job, MET of one matching task [3], median wage [4].
+# Picked by hand, not a sample. One body for all rows, so that only the
+# way of counting energy changes between the two columns.
+PRICE_TEST = (("receptionist", "desk", 1.5, 18.27),
+              ("medical secretary", "desk", 1.5, 22.08),
+              ("executive secretary", "desk", 1.5, 36.82),
+              ("lawyer", "desk", 1.5, 76.76),
+              ("child care worker", "hands", 2.0, 16.82),
+              ("home care aide", "hands", 3.0, 17.21),
+              ("nursing assistant", "hands", 3.0, 20.32),
+              ("construction laborer", "hands", 4.0, 22.66),
+              ("carpenter", "hands", 4.3, 29.12))
+
 NIGHT_KJ = 673                 # awake half sitting minus asleep, 8 h [18]
 
 
@@ -144,12 +157,36 @@ def child_benefit(wages_month):
     return max(0, 994 - counted)
 
 
+def per_mj(wage, met, count, who="mother"):
+    """$ for one megajoule. count: "above" rest, or "whole" body burn."""
+    return wage / ((met - (count == "above")) * REST[who] / 1000)
+
+
+def spread(rows, count):
+    p = [per_mj(w, met, count) for _, _, met, w in rows]
+    return max(p) / min(p)
+
+
 def cover_ratio(price_hour, pay_hour, kept=1.0):
-    """Hours of job needed to buy one hour of care.
-    Below 1 the job can carry the care. Above 1 every hour of care
-    handed over costs more than an hour of job, and hours move from the
-    job to the care. Reading it as the loop's switch is PROPOSED."""
+    """Hours of job that pay for one bought hour of care. kept = share of
+    an earned dollar that stays. A static break-even, not a loop."""
     return price_hour / (pay_hour * kept)
+
+
+def break_even(pay_hour, tax=0.0, leave=0.0, future=0.0):
+    """Highest price at which one bought hour pays for itself, $/h.
+    tax = share of the next dollar lost, leave = paid leave she would get
+    by staying home, future = later pay kept by working. From the first
+    outside review."""
+    return pay_hour * (1 - tax) - leave + future
+
+
+def loop_gain(price_hour, pay_hour, spent=1.0, dropped=1.0, kept=1.0):
+    """More care on her -> job hours drop (dropped, h per h) -> pay drops
+    -> less bought care (spent, share of the lost pay that had bought
+    care) -> more care on her. Below 1 it settles, at 1 or more it runs.
+    Linear, PROPOSED. spent and dropped: VOID, 1.0 is their ceiling."""
+    return spent * dropped * kept * pay_hour / price_hour
 
 
 # ---------------------------------------------------------------- PRINT
@@ -175,18 +212,37 @@ def household_1():
 
 
 def joules_as_price():
-    print("\n2  JOULES AS A PRICE")
+    print("\n2  JOULES AS A PRICE, counted two ways")
     m = mj("mother", HOME["mother"])
-    print("   her home work, %.2f MJ above rest = $%.2f of electricity" % (
-        m, m / 3.6 * KWH))
-    for name, wage, met, who in (
-            ("child care, reading", 16.82, 1.3, "mother"),
-            ("child care, body care", 16.82, 2.5, "mother"),
-            ("cleaning", 17.07, 2.8, "mother"),
-            ("median job, desk", 24.51, 1.5, "father"),
-            ("median job, lifting", 24.51, 3.3, "father")):
-        print("   %-22s $%.0f for a megajoule above rest" % (
-            name, wage / ((met - 1) * REST[who] / 1000)))
+    whole = m + sum(HOME["mother"][:-1]) * REST["mother"] / 1000
+    print("   her home work: %.2f MJ above rest = $%.2f of electricity, "
+          "%.2f MJ whole body = $%.2f" % (
+              m, m / 3.6 * KWH, whole, whole / 3.6 * KWH))
+    print("   %-22s %4s %7s   above rest   whole body, $/MJ" % (
+        "job", "MET", "$/h"))
+    for name, _, met, wage in PRICE_TEST:
+        print("   %-22s %4.1f %7.2f %10.2f %12.2f" % (
+            name, met, wage, per_mj(wage, met, "above"),
+            per_mj(wage, met, "whole")))
+    hands = [x for x in PRICE_TEST if x[1] == "hands"]
+    desk = [x for x in PRICE_TEST if x[1] == "desk"]
+    for name, rows in (("hands-on jobs", hands), ("desk jobs", desk),
+                       ("all nine", PRICE_TEST)):
+        print("   spread, %-14s %5.2fx above rest, %5.2fx whole body, "
+              "%5.2fx by the hour" % (
+                  name, spread(rows, "above"), spread(rows, "whole"),
+                  max(x[3] for x in rows) / min(x[3] for x in rows)))
+    aide = per_mj(17.21, 3.0, "whole")
+    print("   whole body, desk against a home care aide: %.1f to %.1f times "
+          "the pay per MJ" % (min(per_mj(w, m, "whole") for _, _, m, w in desk)
+                              / aide, max(per_mj(w, m, "whole")
+                                          for _, _, m, w in desk) / aide))
+    light = per_mj(17.21, 1.8, "whole")
+    print("   if the aide's task is the light one, 1.8 MET: $%.2f a "
+          "megajoule, desk %.1f to %.1f times that, hands-on spread %.2fx" % (
+              light, per_mj(18.27, 1.5, "whole") / light,
+              per_mj(76.76, 1.5, "whole") / light,
+              light / min(per_mj(w, m, "whole") for _, _, m, w in hands)))
     print("   electricity            $%.2f for a megajoule" % (KWH / 3.6))
     print("   night watch, awake 8 h: %d kJ more than asleep = $%.3f; "
           "at a child care wage $%.2f" % (
@@ -236,7 +292,8 @@ def household_3():
             k, (5 * wd + 2 * we) / 7))
     low, high = left_behind()
     price = [sum(h * w for h, w in zip(x, ONE_WAGE)) for x in (low, high)]
-    print("   left behind: %.2f to %.2f h/day, $%.0f to $%.0f" % (
+    print("   hours short of two parents: %.2f to %.2f h/day, "
+          "$%.0f to $%.0f" % (
         sum(low), sum(high), *price))
     one = ONE["one mother"]
     pay, home = one[4] * WAGE_ALL_JOBS, sum(
@@ -260,7 +317,7 @@ def household_3():
 
 
 def loop():
-    print("\n5  THE LOOP: hours of job that buy one hour of care")
+    print("\n5  BREAK-EVEN: hours of job that pay for one hour of care")
     hour = WEEK_PAY["women"] / 40
     for name, pay in (("all-jobs median, $%.2f" % WAGE_ALL_JOBS,
                        WAGE_ALL_JOBS),
@@ -272,6 +329,19 @@ def loop():
                       cover_ratio(price, pay, .5)))
     print("   the benefit falls from $%d of wages a month and is gone at "
           "$%d" % (2 * 1014 + 85, 2 * (994 + 1014) + 85))
+
+
+    print("   tax share at which an aide's hour stops paying for itself: "
+          "%.0f%%" % (100 * (1 - WAGE_AIDE / WAGE_ALL_JOBS)))
+    print("   later pay an hour of job must keep for the agency price to "
+          "pay: $%.2f untaxed, $%.2f at 20%% tax" % (
+              AGENCY - break_even(WAGE_ALL_JOBS),
+              AGENCY - break_even(WAGE_ALL_JOBS, tax=.2)))
+    print("\n   THE LOOP, ceiling of its gain (runs at 1 or more)")
+    for kind, price in (("aide's wage", WAGE_AIDE), ("agency", AGENCY)):
+        print("   %-12s %.2f, and %.2f while the child's benefit falls" % (
+            kind, loop_gain(price, WAGE_ALL_JOBS),
+            loop_gain(price, WAGE_ALL_JOBS, kept=.5)))
 
 
 def repo_check():
@@ -301,15 +371,33 @@ def selftest():
             * WAGE_ALL_JOBS),
         "a lone mother's total is NOT longer": (
             sum(ONE["one mother"]) < sum(ONE["partnered mother"])),
-        "something is left behind at both ends": 0 < sum(low) < sum(high),
+        "her home is short of hours at both ends": 0 < sum(low) < sum(high),
         "care 8 years into dementia overruns her day": (
             24 - SLEEP_WASH - sum(HOME["mother"]) < MEMORY[1]),
         "benefit matches the published 2026 break points": (
             child_benefit(2113) == 994 and child_benefit(4101) == 0
             and child_benefit(2115) < 994),
-        "loop switch sits between aide and agency price": (
+        "before tax, break-even sits between aide and agency": (
             cover_ratio(WAGE_AIDE, WAGE_ALL_JOBS) < 1
             < cover_ratio(AGENCY, WAGE_ALL_JOBS)),
+        "at 30% tax the aide's hour no longer pays": (
+            break_even(WAGE_ALL_JOBS, tax=.3) < WAGE_AIDE),
+        "the loop's ceiling is LOWER at the dearer price": (
+            loop_gain(AGENCY, WAGE_ALL_JOBS) < 1
+            < loop_gain(WAGE_AIDE, WAGE_ALL_JOBS)),
+        "whole-body joules fit hands-on jobs no worse than hours": (
+            spread(PRICE_TEST[4:], "whole")
+            <= max(x[3] for x in PRICE_TEST[4:])
+            / min(x[3] for x in PRICE_TEST[4:])),
+        "counting the resting body shrinks the spread": (
+            spread(PRICE_TEST, "whole") < spread(PRICE_TEST, "above")),
+        "same energy, unequal pay, on either count": (
+            abs(spread(PRICE_TEST[:4], "whole")
+                - spread(PRICE_TEST[:4], "above")) < 1e-9
+            and spread(PRICE_TEST[:4], "whole") > 2),
+        "a desk hour beats an aide's hour per MJ on both counts": all(
+            per_mj(18.27, 1.5, c) > per_mj(17.21, m, c)
+            for c in ("above", "whole") for m in (1.8, 3.0)),
     }
     for name, ok in gates.items():
         print("%-4s %s" % ("ok" if ok else "FAIL", name))
