@@ -1,0 +1,56 @@
+{
+  "status": "OBSERVED",
+  "purpose": "transport-only; not an experimental reader run",
+  "started_utc": "2026-12-02T20:12:42.314459+00:00",
+  "requested_model": "gpt-6-luna",
+  "max_completion_tokens": 1600,
+  "reasoning_effort": "low",
+  "payload_chars": 10077,
+  "response": {
+    "id": "resp_amaiiq2ebv5et65statg3t6tay6qpoizdwzvmctllq4pijkfgigq",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "TRANSPORT_OK",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1796242362,
+    "model": "gpt-6-luna",
+    "object": "chat.completion",
+    "metadata": null,
+    "moderation": null,
+    "service_tier": null,
+    "system_fingerprint": "",
+    "usage": {
+      "completion_tokens": 6,
+      "prompt_tokens": 2,
+      "total_tokens": 2482,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0,
+        "text_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cache_write_tokens": null,
+        "cached_tokens": null,
+        "image_tokens": null,
+        "text_tokens": null,
+        "cache_creation_input_tokens": 2474
+      }
+    }
+  },
+  "ok": true
+}

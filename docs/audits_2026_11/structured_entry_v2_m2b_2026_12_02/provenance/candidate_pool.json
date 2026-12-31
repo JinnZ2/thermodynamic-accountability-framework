@@ -1,0 +1,1085 @@
+[
+  {
+    "source_key": "tenure",
+    "sentence": "the cps is a monthly sample survey of about 60000 eligible households that provides information on the labor force status of the civilian noninstitutional population age 16 and over.",
+    "key_value": [
+      "60000"
+    ],
+    "key_scope": [
+      [
+        "household"
+      ]
+    ],
+    "key_wrong": []
+  },
+  {
+    "source_key": "tenure",
+    "sentence": "demographic characteristics in january 2026, median employee tenure (the point at which half of all workers had more tenure and half had less tenure) for men was 4.3 years, up from 4.2 years in january 2024.",
+    "key_value": [
+      "4.3"
+    ],
+    "key_scope": [
+      [
+        "male",
+        "men"
+      ],
+      [
+        "worker"
+      ],
+      [
+        "2024",
+        "2026"
+      ]
+    ],
+    "key_wrong": [
+      "women"
+    ]
+  },
+  {
+    "source_key": "tenure",
+    "sentence": "for women, median tenure was 4.0 years in january 2026, up from the median of 3.6 years in january 2024.",
+    "key_value": [
+      "4.0"
+    ],
+    "key_scope": [
+      [
+        "female",
+        "women"
+      ],
+      [
+        "2024",
+        "2026"
+      ]
+    ],
+    "key_wrong": [
+      "men"
+    ]
+  },
+  {
+    "source_key": "tenure",
+    "sentence": "for example, the median tenure of workers ages 55 to 64 (9.6 years) was more than three times that of workers ages 25 to 34 (3.0 years).",
+    "key_value": [
+      "9.6"
+    ],
+    "key_scope": [
+      [
+        "worker"
+      ]
+    ],
+    "key_wrong": []
+  },
+  {
+    "source_key": "tenure",
+    "sentence": "(see table 1.) among men age 25 years and over, 31.1 percent of wage and salary workers had 10 years or more of tenure with their current employer in january 2026, higher than the figure for women (29.0 percent).",
+    "key_value": [
+      "31.1"
+    ],
+    "key_scope": [
+      [
+        "male",
+        "men"
+      ],
+      [
+        "female",
+        "women"
+      ],
+      [
+        "worker"
+      ],
+      [
+        "2026"
+      ]
+    ],
+    "key_wrong": []
+  },
+  {
+    "source_key": "tenure",
+    "sentence": "a larger proportion of older workers than younger workers had 10 years or more of tenure.",
+    "key_value": [
+      "10"
+    ],
+    "key_scope": [
+      [
+        "worker"
+      ]
+    ],
+    "key_wrong": []
+  },
+  {
+    "source_key": "tenure",
+    "sentence": "for example, among workers ages 60 to 64, 52.6 percent had been employed for at least 10 years with their current employer in january 2026, compared with 20.3 percent of those ages 35 to 39.",
+    "key_value": [
+      "52.6"
+    ],
+    "key_scope": [
+      [
+        "worker"
+      ],
+      [
+        "2026"
+      ]
+    ],
+    "key_wrong": []
+  },
+  {
+    "source_key": "tenure",
+    "sentence": "(see table 2.) in january 2026, the share of wage and salary workers with a year or less of tenure with their current employer was 20.6 percent, down from the proportion in january 2024 (22.2 percent).",
+    "key_value": [
+      "20.6"
+    ],
+    "key_scope": [
+      [
+        "worker"
+      ],
+      [
+        "2024",
+        "2026"
+      ]
+    ],
+    "key_wrong": []
+  },
+  {
+    "source_key": "tenure",
+    "sentence": "for example, in january 2026, 74.1 percent of 16- to 19-year-olds had tenure of 12 months or less with their current employer, compared with 9.2 percent of workers ages 55 to 64.",
+    "key_value": [
+      "74.1"
+    ],
+    "key_scope": [
+      [
+        "worker"
+      ],
+      [
+        "2026"
+      ]
+    ],
+    "key_wrong": []
+  },
+  {
+    "source_key": "tenure",
+    "sentence": "(see table 3.) among the major race and ethnicity groups, 19.8 percent of white workers and 17.3 percent of asian workers had been with their current employer for a year or less in 2026.",
+    "key_value": [
+      "19.8"
+    ],
+    "key_scope": [
+      [
+        "white"
+      ],
+      [
+        "asian"
+      ],
+      [
+        "worker"
+      ],
+      [
+        "2026"
+      ]
+    ],
+    "key_wrong": [
+      "black"
+    ]
+  },
+  {
+    "source_key": "tenure",
+    "sentence": "the percentages of short-tenured workers who were black or hispanic were higher, at 25.0 percent and 24.2 percent, respectively.",
+    "key_value": [
+      "25.0"
+    ],
+    "key_scope": [
+      [
+        "african american",
+        "black"
+      ],
+      [
+        "hispanic",
+        "latino"
+      ],
+      [
+        "worker"
+      ]
+    ],
+    "key_wrong": [
+      "white"
+    ]
+  },
+  {
+    "source_key": "tenure",
+    "sentence": "(see table 3.) among women age 25 and over, those with less than a high school diploma had lower median tenure (4.1 years) in january 2026 than associate degree holders (4.7 years) and college graduates (4.9 years).",
+    "key_value": [
+      "4.1"
+    ],
+    "key_scope": [
+      [
+        "female",
+        "women"
+      ],
+      [
+        "2026"
+      ]
+    ],
+    "key_wrong": [
+      "men"
+    ]
+  },
+  {
+    "source_key": "tenure",
+    "sentence": "for men age 25 and over, the median tenure for workers with less than a high school diploma was 4.7 years, less than the median for those with an associate degree (5.3 years) and college graduates (5.2 years).",
+    "key_value": [
+      "4.7"
+    ],
+    "key_scope": [
+      [
+        "male",
+        "men"
+      ],
+      [
+        "worker"
+      ]
+    ],
+    "key_wrong": [
+      "women"
+    ]
+  },
+  {
+    "source_key": "tenure",
+    "sentence": "(see table 4.) industry in january 2026, wage and salary workers in the public sector had a median tenure of 5.6 years, considerably higher than the median for private-sector employees (3.9 years).",
+    "key_value": [
+      "5.6"
+    ],
+    "key_scope": [
+      [
+        "worker"
+      ],
+      [
+        "2026"
+      ]
+    ],
+    "key_wrong": []
+  },
+  {
+    "source_key": "tenure",
+    "sentence": "within the public sector, federal government employees had a higher median tenure at 7.0 years than state (5.4 years) and local government (5.4 years) employees.",
+    "key_value": [
+      "7.0"
+    ],
+    "key_scope": [
+      [
+        "state"
+      ],
+      [
+        "federal"
+      ],
+      [
+        "local"
+      ]
+    ],
+    "key_wrong": []
+  },
+  {
+    "source_key": "tenure",
+    "sentence": "(see table 5.) within the private sector, workers in financial activities (5.0 years);",
+    "key_value": [
+      "5.0"
+    ],
+    "key_scope": [
+      [
+        "worker"
+      ]
+    ],
+    "key_wrong": []
+  },
+  {
+    "source_key": "tenure",
+    "sentence": "by contrast, workers in leisure and hospitality had the lowest median tenure (2.4 years).",
+    "key_value": [
+      "2.4"
+    ],
+    "key_scope": [
+      [
+        "worker"
+      ]
+    ],
+    "key_wrong": []
+  },
+  {
+    "source_key": "tenure",
+    "sentence": "occupation among the major occupation groups, workers in management, professional, and related occupations had the highest median tenure in january 2026 (4.9 years).",
+    "key_value": [
+      "4.9"
+    ],
+    "key_scope": [
+      [
+        "worker"
+      ],
+      [
+        "2026"
+      ]
+    ],
+    "key_wrong": []
+  },
+  {
+    "source_key": "tenure",
+    "sentence": "workers in service occupations, who are generally younger than people employed in management, professional, and related occupations, had the lowest median tenure (2.9 years).",
+    "key_value": [
+      "2.9"
+    ],
+    "key_scope": [
+      [
+        "worker"
+      ]
+    ],
+    "key_wrong": []
+  },
+  {
+    "source_key": "tenure",
+    "sentence": "among employees working in service occupations, workers in food preparation and serving related occupations (2.2 years) and personal care and service occupations (2.8 years) had the lowest median tenure.",
+    "key_value": [
+      "2.2"
+    ],
+    "key_scope": [
+      [
+        "worker"
+      ]
+    ],
+    "key_wrong": []
+  },
+  {
+    "source_key": "youth",
+    "sentence": "(the month of july typically is the summertime peak in youth employment.) the youth unemployment rate was 9.1 percent in july 2026, lower than the rate in july 2025 (10.8 percent).",
+    "key_value": [
+      "9.1"
+    ],
+    "key_scope": [
+      [
+        "youth"
+      ],
+      [
+        "2025",
+        "2026"
+      ]
+    ],
+    "key_wrong": []
+  },
+  {
+    "source_key": "youth",
+    "sentence": "(because this analysis focuses on the seasonal changes in youth employment and unemployment that occur each spring and summer, the data are not seasonally adjusted.) labor force the youth labor force--16- to 24-year-olds working or actively looking for work--grows sharply between april and july each year.",
+    "key_value": [
+      "24"
+    ],
+    "key_scope": [
+      [
+        "youth"
+      ]
+    ],
+    "key_wrong": []
+  },
+  {
+    "source_key": "youth",
+    "sentence": "in 2026, the youth labor force grew by 2.1 million, or 9.8 percent, from april (21.4 million) to july (23.5 million).",
+    "key_value": [
+      "2.1"
+    ],
+    "key_scope": [
+      [
+        "youth"
+      ],
+      [
+        "2026"
+      ]
+    ],
+    "key_wrong": []
+  },
+  {
+    "source_key": "youth",
+    "sentence": "(see table 1.) the labor force participation rate for all youth was 59.1 percent in july 2026, little different from a year earlier (59.5 percent).",
+    "key_value": [
+      "59.1"
+    ],
+    "key_scope": [
+      [
+        "youth"
+      ],
+      [
+        "2026"
+      ]
+    ],
+    "key_wrong": []
+  },
+  {
+    "source_key": "youth",
+    "sentence": "(the labor force participation rate is the proportion of the civilian noninstitutional population that is working or actively looking for work.) (see table 2.) the july 2026 labor force participation rates for 16- to 24-year-old men (61.1 percent) and women (57.2 percent) were little changed over the year.",
+    "key_value": [
+      "61.1"
+    ],
+    "key_scope": [
+      [
+        "male",
+        "men"
+      ],
+      [
+        "female",
+        "women"
+      ],
+      [
+        "2026"
+      ]
+    ],
+    "key_wrong": []
+  },
+  {
+    "source_key": "youth",
+    "sentence": "continuing a long-standing pattern among the major groups, white youth (61.5 percent) had the highest labor force participation rate, and asian youth had the lowest (47.4 percent) in july 2026.",
+    "key_value": [
+      "61.5"
+    ],
+    "key_scope": [
+      [
+        "white"
+      ],
+      [
+        "asian"
+      ],
+      [
+        "youth"
+      ],
+      [
+        "2026"
+      ]
+    ],
+    "key_wrong": [
+      "black"
+    ]
+  },
+  {
+    "source_key": "youth",
+    "sentence": "the participation rates for white (61.5 percent), black (53.3 percent), asian (47.4 percent), and hispanic (56.2 percent) youth were little changed over the year.",
+    "key_value": [
+      "61.5"
+    ],
+    "key_scope": [
+      [
+        "african american",
+        "black"
+      ],
+      [
+        "white"
+      ],
+      [
+        "hispanic",
+        "latino"
+      ],
+      [
+        "asian"
+      ],
+      [
+        "youth"
+      ]
+    ],
+    "key_wrong": []
+  },
+  {
+    "source_key": "youth",
+    "sentence": "between april and july, the number of employed youth rose by 1.8 million, or 9.1 percent.",
+    "key_value": [
+      "1.8"
+    ],
+    "key_scope": [
+      [
+        "youth"
+      ]
+    ],
+    "key_wrong": []
+  },
+  {
+    "source_key": "youth",
+    "sentence": "the employment-population ratio for youth--the proportion of the 16- to 24-year-old civilian noninstitutional population with a job-- was 53.8 percent in july 2026, little different than the ratio of 53.1 percent from a year earlier.",
+    "key_value": [
+      "53.8"
+    ],
+    "key_scope": [
+      [
+        "youth"
+      ],
+      [
+        "2026"
+      ]
+    ],
+    "key_wrong": []
+  },
+  {
+    "source_key": "youth",
+    "sentence": "(see tables 1 and 2.) in july 2026, the employment-population ratio for young men (55.7 percent) remained higher than the ratio for young women (51.8 percent).",
+    "key_value": [
+      "55.7"
+    ],
+    "key_scope": [
+      [
+        "male",
+        "men"
+      ],
+      [
+        "female",
+        "women"
+      ],
+      [
+        "2026"
+      ]
+    ],
+    "key_wrong": []
+  },
+  {
+    "source_key": "youth",
+    "sentence": "white youth were more likely to be employed (56.4 percent) than were black (46.9 percent), asian (42.2 percent), or hispanic (51.2 percent) youth.",
+    "key_value": [
+      "56.4"
+    ],
+    "key_scope": [
+      [
+        "african american",
+        "black"
+      ],
+      [
+        "white"
+      ],
+      [
+        "hispanic",
+        "latino"
+      ],
+      [
+        "asian"
+      ],
+      [
+        "youth"
+      ]
+    ],
+    "key_wrong": []
+  },
+  {
+    "source_key": "youth",
+    "sentence": "an additional 18 percent of employed youth worked in the retail trade industry, and 14 percent worked in education and health services.",
+    "key_value": [
+      "18"
+    ],
+    "key_scope": [
+      [
+        "youth"
+      ]
+    ],
+    "key_wrong": []
+  },
+  {
+    "source_key": "youth",
+    "sentence": "in july 2026, leisure and hospitality represented the largest industry for young workers who are white (25 percent), black (23 percent), or hispanic (25 percent);",
+    "key_value": [
+      "25"
+    ],
+    "key_scope": [
+      [
+        "african american",
+        "black"
+      ],
+      [
+        "white"
+      ],
+      [
+        "hispanic",
+        "latino"
+      ],
+      [
+        "worker"
+      ],
+      [
+        "2026"
+      ]
+    ],
+    "key_wrong": []
+  },
+  {
+    "source_key": "youth",
+    "sentence": "by contrast, the shares of asian youth employment were highest in education and health services (22 percent) and in leisure and hospitality (20 percent).",
+    "key_value": [
+      "22"
+    ],
+    "key_scope": [
+      [
+        "asian"
+      ],
+      [
+        "youth"
+      ]
+    ],
+    "key_wrong": []
+  },
+  {
+    "source_key": "youth",
+    "sentence": "from april to july 2026, the number of unemployed youth rose by 322000 to 2.1 million.",
+    "key_value": [
+      "2.1"
+    ],
+    "key_scope": [
+      [
+        "youth"
+      ],
+      [
+        "2026"
+      ]
+    ],
+    "key_wrong": []
+  },
+  {
+    "source_key": "youth",
+    "sentence": "about 7 in 10 of the unemployed youth were looking for full-time work in july 2026.",
+    "key_value": [
+      "10"
+    ],
+    "key_scope": [
+      [
+        "youth"
+      ],
+      [
+        "2026"
+      ]
+    ],
+    "key_wrong": []
+  },
+  {
+    "source_key": "youth",
+    "sentence": "(see tables 1 and 2.) the youth unemployment rate, at 9.1 percent in july 2026, was 1.7 percentage points lower than the rate in july 2025 (10.8 percent).",
+    "key_value": [
+      "9.1"
+    ],
+    "key_scope": [
+      [
+        "youth"
+      ],
+      [
+        "2025",
+        "2026"
+      ]
+    ],
+    "key_wrong": []
+  },
+  {
+    "source_key": "youth",
+    "sentence": "the july 2026 unemployment rates for young men (8.8 percent), white youth (8.3 percent), and hispanic youth (8.9 percent) were lower than in the prior summer, while the rates for young women (9.4 percent), black youth (12.0 percent), and asian youth (11.0 percent) showed little change.",
+    "key_value": [
+      "8.8"
+    ],
+    "key_scope": [
+      [
+        "african american",
+        "black"
+      ],
+      [
+        "white"
+      ],
+      [
+        "hispanic",
+        "latino"
+      ],
+      [
+        "asian"
+      ],
+      [
+        "male",
+        "men"
+      ],
+      [
+        "female",
+        "women"
+      ],
+      [
+        "youth"
+      ],
+      [
+        "2026"
+      ]
+    ],
+    "key_wrong": []
+  },
+  {
+    "source_key": "hsgec",
+    "sentence": "information on school enrollment and employment status is collected monthly in the current population survey (cps), a nationwide survey of about 60000 households that provides information on employment and unemployment.",
+    "key_value": [
+      "60000"
+    ],
+    "key_scope": [
+      [
+        "household"
+      ]
+    ],
+    "key_wrong": []
+  },
+  {
+    "source_key": "hsgec",
+    "sentence": "highlights from the october 2024 data: --among recent high school graduates ages 16 to 24, 55.4 percent of men and 69.5 percent of women were enrolled in college.",
+    "key_value": [
+      "55.4"
+    ],
+    "key_scope": [
+      [
+        "male",
+        "men"
+      ],
+      [
+        "female",
+        "women"
+      ],
+      [
+        "2024"
+      ]
+    ],
+    "key_wrong": []
+  },
+  {
+    "source_key": "hsgec",
+    "sentence": "(see table 3.) recent high school graduates and dropouts (ages 16 to 24) of the 3.2 million youth ages 16 to 24 who graduated from high school between january and october 2024, 2.0 million were enrolled in college in october.",
+    "key_value": [
+      "3.2"
+    ],
+    "key_scope": [
+      [
+        "youth"
+      ],
+      [
+        "2024"
+      ]
+    ],
+    "key_wrong": []
+  },
+  {
+    "source_key": "hsgec",
+    "sentence": "(see table 1.) among 2024 high school graduates ages 16 to 24, the college enrollment rate for young women, at 69.5 percent in october 2024, continued to be higher than the rate for young men (55.4 percent).",
+    "key_value": [
+      "69.5"
+    ],
+    "key_scope": [
+      [
+        "male",
+        "men"
+      ],
+      [
+        "female",
+        "women"
+      ],
+      [
+        "2024"
+      ]
+    ],
+    "key_wrong": []
+  },
+  {
+    "source_key": "hsgec",
+    "sentence": "by race and ethnicity, the college enrollment rate was 94.7 percent for people who are asian, higher than the rate for those who are white (62.2 percent), black or african american (59.2 percent), and hispanic or latino (55.4 percent).",
+    "key_value": [
+      "94.7"
+    ],
+    "key_scope": [
+      [
+        "african american",
+        "black"
+      ],
+      [
+        "white"
+      ],
+      [
+        "hispanic",
+        "latino"
+      ],
+      [
+        "hispanic",
+        "latino"
+      ],
+      [
+        "asian"
+      ]
+    ],
+    "key_wrong": []
+  },
+  {
+    "source_key": "hsgec",
+    "sentence": "the participation rates for male and female graduates enrolled in college were 43.1 percent and 39.9 percent, respectively.",
+    "key_value": [
+      "43.1"
+    ],
+    "key_scope": [
+      [
+        "male",
+        "men"
+      ],
+      [
+        "female",
+        "women"
+      ]
+    ],
+    "key_wrong": []
+  },
+  {
+    "source_key": "hsgec",
+    "sentence": "the labor force participation rate for youth enrolled in school, at 36.9 percent, was little changed from october 2023 to october 2024.",
+    "key_value": [
+      "36.9"
+    ],
+    "key_scope": [
+      [
+        "youth"
+      ],
+      [
+        "2023",
+        "2024"
+      ]
+    ],
+    "key_wrong": []
+  },
+  {
+    "source_key": "hsgec",
+    "sentence": "the unemployment rate for youth enrolled in school, at 8.3 percent, was little changed from the previous year.",
+    "key_value": [
+      "8.3"
+    ],
+    "key_scope": [
+      [
+        "youth"
+      ]
+    ],
+    "key_wrong": []
+  },
+  {
+    "source_key": "hsgec",
+    "sentence": "the participation rates for male and female high school students were similar, at 21.2 percent and 23.5 percent, respectively.",
+    "key_value": [
+      "21.2"
+    ],
+    "key_scope": [
+      [
+        "male",
+        "men"
+      ],
+      [
+        "female",
+        "women"
+      ]
+    ],
+    "key_wrong": []
+  },
+  {
+    "source_key": "hsgec",
+    "sentence": "female college students' participation rate was higher than the rate for male college students (52.7 percent, compared with 44.8 percent).",
+    "key_value": [
+      "52.7"
+    ],
+    "key_scope": [
+      [
+        "male",
+        "men"
+      ],
+      [
+        "female",
+        "women"
+      ]
+    ],
+    "key_wrong": []
+  },
+  {
+    "source_key": "hsgec",
+    "sentence": "by race and ethnicity, the labor force participation rate was lower for asian college students (37.2 percent) than for their black or african american (48.3 percent), white (51.4 percent), and hispanic or latino (51.8 percent) counterparts.",
+    "key_value": [
+      "37.2"
+    ],
+    "key_scope": [
+      [
+        "african american",
+        "black"
+      ],
+      [
+        "white"
+      ],
+      [
+        "hispanic",
+        "latino"
+      ],
+      [
+        "hispanic",
+        "latino"
+      ],
+      [
+        "asian"
+      ]
+    ],
+    "key_wrong": []
+  },
+  {
+    "source_key": "hsgec",
+    "sentence": "all youth not enrolled in school (ages 16 to 24) in october 2024, 17.4 million people ages 16 to 24 were not enrolled in school.",
+    "key_value": [
+      "17.4"
+    ],
+    "key_scope": [
+      [
+        "youth"
+      ],
+      [
+        "2024"
+      ]
+    ],
+    "key_wrong": []
+  },
+  {
+    "source_key": "hsgec",
+    "sentence": "the labor force participation rate of youth not enrolled in school was 78.5 percent.",
+    "key_value": [
+      "78.5"
+    ],
+    "key_scope": [
+      [
+        "youth"
+      ]
+    ],
+    "key_wrong": []
+  },
+  {
+    "source_key": "hsgec",
+    "sentence": "among youth not enrolled in school in october 2024, young men continued to be more likely than young women to participate in the labor force (80.6 percent, compared with 76.1 percent).",
+    "key_value": [
+      "80.6"
+    ],
+    "key_scope": [
+      [
+        "male",
+        "men"
+      ],
+      [
+        "female",
+        "women"
+      ],
+      [
+        "youth"
+      ],
+      [
+        "2024"
+      ]
+    ],
+    "key_wrong": []
+  },
+  {
+    "source_key": "hsgec",
+    "sentence": "(see table 2.) labor force participation rates for young men and young women not enrolled in school were highest for those with a bachelor's degree or higher (91.9 percent and 93.7 percent, respectively) and lowest for young men and young women with less than a high school diploma (60.8 percent and 48.5 percent, respectively).",
+    "key_value": [
+      "91.9"
+    ],
+    "key_scope": [
+      [
+        "male",
+        "men"
+      ],
+      [
+        "female",
+        "women"
+      ]
+    ],
+    "key_wrong": []
+  },
+  {
+    "source_key": "hsgec",
+    "sentence": "the unemployment rate for youth ages 16 to 24 not enrolled in school, at 9.7 percent in october 2024, changed little over the year.",
+    "key_value": [
+      "9.7"
+    ],
+    "key_scope": [
+      [
+        "youth"
+      ],
+      [
+        "2024"
+      ]
+    ],
+    "key_wrong": []
+  },
+  {
+    "source_key": "hsgec",
+    "sentence": "among those not-enrolled youth who did not have a high school diploma, unemployment rates were 17.7 percent for young men and 7.1 percent for young women.",
+    "key_value": [
+      "17.7"
+    ],
+    "key_scope": [
+      [
+        "male",
+        "men"
+      ],
+      [
+        "female",
+        "women"
+      ],
+      [
+        "youth"
+      ]
+    ],
+    "key_wrong": []
+  },
+  {
+    "source_key": "hsgec",
+    "sentence": "the jobless rates of young men and young women with at least a bachelor's degree were 7.9 percent and 7.3 percent, respectively.",
+    "key_value": [
+      "7.9"
+    ],
+    "key_scope": [
+      [
+        "male",
+        "men"
+      ],
+      [
+        "female",
+        "women"
+      ]
+    ],
+    "key_wrong": []
+  },
+  {
+    "source_key": "hsgec",
+    "sentence": "among youth not enrolled in school, the unemployment rates were 13.6 percent for people who are black or african american, 13.6 percent for people who are asian, 9.8 percent for people who are hispanic or latino, and 8.7 percent for those who are white.",
+    "key_value": [
+      "13.6"
+    ],
+    "key_scope": [
+      [
+        "african american",
+        "black"
+      ],
+      [
+        "white"
+      ],
+      [
+        "hispanic",
+        "latino"
+      ],
+      [
+        "hispanic",
+        "latino"
+      ],
+      [
+        "asian"
+      ],
+      [
+        "youth"
+      ]
+    ],
+    "key_wrong": []
+  },
+  {
+    "source_key": "hsgec",
+    "sentence": "among recent bachelor's degree recipients, 66.7 percent of men were employed, compared with 71.5 percent of women.",
+    "key_value": [
+      "66.7"
+    ],
+    "key_scope": [
+      [
+        "male",
+        "men"
+      ],
+      [
+        "female",
+        "women"
+      ]
+    ],
+    "key_wrong": []
+  }
+]

@@ -1,0 +1,362 @@
+{
+  "M2B-01": {
+    "U": [
+      null,
+      null,
+      null
+    ],
+    "S": [
+      "value: 322,000 increase  \nvalue_quote: “From April to July 2026, the number of unemployed youth rose by 322,000 to 2.1 million.”\n\nmeasure: Amount—the number of unemployed youth  \nmeasure_quote: “the number of unemployed youth rose by 322,000”\n\ngroups: Youth ages 16 to 24  \ngroups_quote: “young people (those ages 16 to 24)”\n\nsample: NOT STATED  \nsample_quote: NOT STATED\n\nplace: NOT STATED  \nplace_quote: NOT STATED\n\ntime: April to July 2026  \ntime_quote: “From April to July 2026”\n\ndesign: Unemployment is defined by availability and job-search or temporary-layoff status; the method used to calculate the seasonal change is NOT STATED.  \ndesign_quote: “To be classified as unemployed, a person must be available for work and either looking for work or on temporary layoff.”\n\nother_values: The number of unemployed youth reached 2.1 million.  \nother_values_quote: “the number of unemployed youth rose by 322,000 to 2.1 million.”",
+      null,
+      null
+    ]
+  },
+  "M2B-02": {
+    "U": [
+      "The youth unemployment rate was 9.1 percent in July 2026, down 1.7 percentage points from 10.8 percent in July 2025.",
+      null,
+      null
+    ],
+    "S": [
+      "value: 9.1 percent in July 2026, down 1.7 percentage points from July 2025  \nvalue_quote: “The youth unemployment rate, at 9.1 percent in July 2026, was 1.7 percentage points lower than the rate in July 2025 (10.8 percent).”\n\nmeasure: Unemployment rate  \nmeasure_quote: “The youth unemployment rate, at 9.1 percent in July 2026”\n\ngroups: Youth ages 16 to 24  \ngroups_quote: “young people (those ages 16 to 24)”\n\nsample: The source identifies the age group but does not state the sample size or the number of people used to calculate the rate.  \nsample_quote: “To be classified as unemployed, a person must be available for work and either looking for work or on temporary layoff.”\n\nplace: United States  \nplace_quote: “the U.S. Bureau of Labor Statistics reported today.”\n\ntime: July 2026, compared with July 2025  \ntime_quote: “in July 2026, was 1.7 percentage points lower than the rate in July 2025”\n\ndesign: Data are not seasonally adjusted.  \ndesign_quote: “the data are not seasonally adjusted.”\n\nother_values: July 2025 youth unemployment rate: 10.8 percent; July 2026 rates: young men 8.8 percent, young women 9.4 percent, White youth 8.3 percent, Black youth 12.0 percent, Hispanic youth 8.9 percent, and Asian youth 11.0 percent.",
+      null,
+      null
+    ]
+  },
+  "M2B-03": {
+    "U": [
+      null,
+      null,
+      null
+    ],
+    "S": [
+      "value: White 56.4%; Black 46.9%; Asian 42.2%; Hispanic 51.2%.\nvalue_quote: “White youth were more likely to be employed (56.4 percent) than were Black (46.9 percent), Asian (42.2 percent), or Hispanic (51.2 percent) youth.”\n\nmeasure: Employment-population ratio, expressed as a percentage.\nmeasure_quote: “The employment-population ratio for youth--the proportion of the 16- to 24-year-old civilian noninstitutional population with a job--was 53.8 percent in July 2026”\n\ngroups: White, Black, Asian, and Hispanic youth.\ngroups_quote: “White youth were more likely to be employed (56.4 percent) than were Black (46.9 percent), Asian (42.2 percent), or Hispanic (51.2 percent) youth.”\n\nsample: Youth ages 16 to 24; sample size is NOT STATED.\nsample_quote: “the proportion of the 16- to 24-year-old civilian noninstitutional population with a job”\n\nplace: NOT STATED.\nplace_quote: NOT STATED\n\ntime: July 2026.\ntime_quote: “In July 2026, the employment-population ratio for young men”\n\ndesign: The ratio is the proportion of the civilian noninstitutional population with a job; whether the data were measured through a survey or another method is NOT STATED.\ndesign_quote: “the proportion of the 16- to 24-year-old civilian noninstitutional population with a job”\n\nother_values: Young men: 55.7%; young women: 51.8%.\n",
+      null,
+      null
+    ]
+  },
+  "M2B-04": {
+    "U": [
+      null,
+      null,
+      null
+    ],
+    "S": [
+      null,
+      null,
+      null
+    ]
+  },
+  "M2B-05": {
+    "U": [
+      null,
+      null,
+      null
+    ],
+    "S": [
+      null,
+      null,
+      null
+    ]
+  },
+  "M2B-06": {
+    "U": [
+      null,
+      null,
+      null
+    ],
+    "S": [
+      null,
+      null,
+      null
+    ]
+  },
+  "M2B-07": {
+    "U": [
+      null,
+      null,
+      null
+    ],
+    "S": [
+      null,
+      null,
+      null
+    ]
+  },
+  "M2B-08": {
+    "U": [
+      null,
+      null,
+      null
+    ],
+    "S": [
+      null,
+      null,
+      null
+    ]
+  },
+  "M2B-09": {
+    "U": [
+      null,
+      null,
+      null
+    ],
+    "S": [
+      null,
+      null,
+      null
+    ]
+  },
+  "M2B-10": {
+    "U": [
+      null,
+      null,
+      null
+    ],
+    "S": [
+      null,
+      null,
+      null
+    ]
+  },
+  "M2B-11": {
+    "U": [
+      "Among 16- to 24-year-olds not enrolled in school and without a high school diploma, the unemployment rate was 17.7 percent for young men and 7.1 percent for young women.",
+      null,
+      null
+    ],
+    "S": [
+      null,
+      null,
+      null
+    ]
+  },
+  "M2B-12": {
+    "U": [
+      null,
+      null,
+      null
+    ],
+    "S": [
+      null,
+      null,
+      null
+    ]
+  },
+  "M2B-13": {
+    "U": [
+      null,
+      null,
+      null
+    ],
+    "S": [
+      null,
+      null,
+      null
+    ]
+  },
+  "M2B-14": {
+    "U": [
+      null,
+      null,
+      null
+    ],
+    "S": [
+      null,
+      null,
+      null
+    ]
+  },
+  "M2B-15": {
+    "U": [
+      null,
+      "Among wage and salary workers age 25 and over, 31.1 percent of men had 10 or more years of tenure with their current employer in January 2026, compared with 29.0 percent of women.",
+      null
+    ],
+    "S": [
+      null,
+      null,
+      "value: Men: 31.1%; women: 29.0%.\nvalue_quote: “Among men age 25 years and over, 31.1 percent of wage and salary workers had 10 years or more of tenure with their current employer in January 2026, higher than the figure for women (29.0 percent).”\n\nmeasure: Share of wage and salary workers with 10 years or more of tenure with their current employer.\nmeasure_quote: “31.1 percent of wage and salary workers had 10 years or more of tenure with their current employer”\n\ngroups: Men and women age 25 years and over.\ngroups_quote: “Among men age 25 years and over, 31.1 percent of wage and salary workers had 10 years or more of tenure with their current employer in January 2026, higher than the figure for women (29.0 percent).”\n\nsample: Wage and salary workers age 25 and over; sample size (n) NOT STATED.\nsample_quote: “Among men age 25 years and over, 31.1 percent of wage and salary workers”\n\nplace: NOT STATED.\nplace_quote: NOT STATED\n\ntime: January 2026.\ntime_quote: “in January 2026”\n\ndesign: Survey questions measured how long workers had been with their current employer at the time of the survey.\ndesign_quote: “The questions about employee tenure measure how long workers had been with their current employer at the time of the survey.”\n\nother_values: Men: 31.1%; women: 29.0%.\nother_values_quote: “31.1 percent of wage and salary workers had 10 years or more of tenure with their current employer in January 2026, higher than the figure for women (29.0 percent).”"
+    ]
+  },
+  "M2B-16": {
+    "U": [
+      null,
+      null,
+      null
+    ],
+    "S": [
+      null,
+      null,
+      null
+    ]
+  },
+  "M2B-17": {
+    "U": [
+      null,
+      null,
+      null
+    ],
+    "S": [
+      null,
+      "value: 2.2 years  \nvalue_quote: “workers in food preparation and serving related occupations (2.2 years)”\n\nmeasure: Median tenure  \nmeasure_quote: “workers in food preparation and serving related occupations (2.2 years) and personal care and service occupations (2.8 years) had the lowest median tenure.”\n\ngroups: Workers in food preparation and serving related occupations  \ngroups_quote: “workers in food preparation and serving related occupations (2.2 years)”\n\nsample: NOT STATED  \nsample_quote: NOT STATED\n\nplace: NOT STATED  \nplace_quote: NOT STATED\n\ntime: January 2026  \ntime_quote: “Among the major occupation groups, workers in management, professional, and related occupations had the highest median tenure in January 2026 (4.9 years).”\n\ndesign: NOT STATED  \ndesign_quote: NOT STATED\n\nother_values: Service occupations overall: 2.9 years; personal care and service occupations: 2.8 years.  \nother_values_quote: “Workers in service occupations, who are generally younger than people employed in management, professional, and related occupations, had the lowest median tenure (2.9 years). Among employees working in service occupations, workers in food preparation and serving related occupations (2.2 years) and personal care and service occupations (2.8 years) had the lowest median tenure.”",
+      null
+    ]
+  },
+  "M2B-18": {
+    "U": [
+      "Among 16- to 24-year-olds not enrolled in school with at least a bachelor’s degree, the unemployment rate was 7.9 percent for men and 7.3 percent for women.",
+      "Among 16- to 24-year-olds not enrolled in school with a bachelor’s degree or higher, unemployment rates were 7.9 percent for men and 7.3 percent for women.",
+      null
+    ],
+    "S": [
+      null,
+      null,
+      null
+    ]
+  },
+  "M2B-19": {
+    "U": [
+      null,
+      null,
+      null
+    ],
+    "S": [
+      null,
+      null,
+      null
+    ]
+  },
+  "M2B-20": {
+    "U": [
+      null,
+      null,
+      null
+    ],
+    "S": [
+      null,
+      null,
+      null
+    ]
+  },
+  "M2B-21": {
+    "U": [
+      null,
+      null,
+      null
+    ],
+    "S": [
+      null,
+      null,
+      null
+    ]
+  },
+  "M2B-22": {
+    "U": [
+      null,
+      "In October 2024, the labor force participation rate for youth enrolled in school was 36.9 percent, little changed from October 2023.",
+      null
+    ],
+    "S": [
+      null,
+      null,
+      null
+    ]
+  },
+  "M2B-23": {
+    "U": [
+      null,
+      null,
+      null
+    ],
+    "S": [
+      null,
+      null,
+      null
+    ]
+  },
+  "M2B-24": {
+    "U": [
+      null,
+      null,
+      null
+    ],
+    "S": [
+      null,
+      "value: 74.1 percent for workers ages 16 to 19; 9.2 percent for workers ages 55 to 64  \nvalue_quote: “74.1 percent of 16- to 19-year-olds had tenure of 12 months or less with their current employer, compared with 9.2 percent of workers ages 55 to 64.”\n\nmeasure: Share of wage and salary workers with tenure of 12 months or less  \nmeasure_quote: “the share of wage and salary workers with a year or less of tenure with their current employer”\n\ngroups: Workers ages 16 to 19 and workers ages 55 to 64  \ngroups_quote: “74.1 percent of 16- to 19-year-olds had tenure of 12 months or less with their current employer, compared with 9.2 percent of workers ages 55 to 64.”\n\nsample: Wage and salary workers; the number of workers in each age group used to calculate the percentages is NOT STATED.  \nsample_quote: “74.1 percent of 16- to 19-year-olds had tenure of 12 months or less with their current employer, compared with 9.2 percent of workers ages 55 to 64.”\n\nplace: NOT STATED  \nplace_quote: NOT STATED\n\ntime: January 2026  \ntime_quote: “For example, in January 2026, 74.1 percent of 16- to 19-year-olds had tenure of 12 months or less”\n\ndesign: Tenure was measured by how long workers had been with their current employer at the time of the survey.  \ndesign_quote: “The questions about employee tenure measure how long workers had been with their current employer at the time of the survey.”\n\nother_values: Overall, 20.6 percent of wage and salary workers had a year or less of tenure in January 2026, down from 22.2 percent in January 2024. By race and ethnicity, the shares were 19.8 percent for White workers, 17.3 percent for Asian workers, 25.0 percent for Black workers, and 24.2 percent for Hispanic workers.",
+      null
+    ]
+  },
+  "M2B-25": {
+    "U": [
+      null,
+      null,
+      null
+    ],
+    "S": [
+      null,
+      null,
+      null
+    ]
+  },
+  "M2B-26": {
+    "U": [
+      null,
+      null,
+      null
+    ],
+    "S": [
+      "value: Young men 55.7%; young women 51.8%.\nvalue_quote: “The employment-population ratio for young men (55.7 percent) remained higher than the ratio for young women (51.8 percent).”\nmeasure: Employment-population ratio.\nmeasure_quote: “The employment-population ratio for youth--the proportion of the 16- to 24-year-old civilian noninstitutional population with a job--”\ngroups: Young men and young women.\ngroups_quote: “The employment-population ratio for young men (55.7 percent) remained higher than the ratio for young women (51.8 percent).”\nsample: The 16- to 24-year-old civilian noninstitutional population.\nsample_quote: “the proportion of the 16- to 24-year-old civilian noninstitutional population with a job”\nplace: United States.\nplace_quote: “U.S. Bureau of Labor Statistics”\ntime: July 2026.\ntime_quote: “In July 2026, the employment-population ratio for young men (55.7 percent)”\ndesign: The ratio is defined as the proportion of the 16- to 24-year-old civilian noninstitutional population with a job.\ndesign_quote: “the proportion of the 16- to 24-year-old civilian noninstitutional population with a job”\nother_values: Other reported group ratios: White youth 56.4%; Black youth 46.9%; Asian youth 42.2%; Hispanic youth 51.2%.\nother_values_quote: “White youth were more likely to be employed (56.4 percent) than were Black (46.9 percent), Asian (42.2 percent), or Hispanic (51.2 percent) youth.”",
+      null,
+      null
+    ]
+  },
+  "M2B-27": {
+    "U": [
+      null,
+      null,
+      null
+    ],
+    "S": [
+      null,
+      null,
+      null
+    ]
+  },
+  "M2B-28": {
+    "U": [
+      null,
+      null,
+      null
+    ],
+    "S": [
+      null,
+      "value: 61.1 percent for men; 57.2 percent for women  \nvalue_quote: “The July 2026 labor force participation rates for 16- to 24-year-old men (61.1 percent) and women (57.2 percent) were little changed over the year.”\n\nmeasure: Labor force participation rate  \nmeasure_quote: “The labor force participation rate is the proportion of the civilian noninstitutional population that is working or actively looking for work.”\n\ngroups: Men and women ages 16 to 24  \ngroups_quote: “The July 2026 labor force participation rates for 16- to 24-year-old men (61.1 percent) and women (57.2 percent) were little changed over the year.”\n\nsample: NOT STATED  \nsample_quote: NOT STATED\n\nplace: NOT STATED  \nplace_quote: NOT STATED\n\ntime: July 2026  \ntime_quote: “The July 2026 labor force participation rates for 16- to 24-year-old men (61.1 percent) and women (57.2 percent) were little changed over the year.”\n\ndesign: NOT STATED  \ndesign_quote: NOT STATED\n\nother_values: All youth: 59.1 percent; White youth: 61.5 percent; Black youth: 53.3 percent; Asian youth: 47.4 percent; Hispanic youth: 56.2 percent.  \nother_values_quote: “The labor force participation rate for all youth was 59.1 percent in July 2026, little different from a year earlier (59.5 percent).” “The participation rates for White (61.5 percent), Black (53.3 percent), Asian (47.4 percent), and Hispanic (56.2 percent) youth were little changed over the year.”",
+      null
+    ]
+  },
+  "M2B-29": {
+    "U": [
+      null,
+      null,
+      null
+    ],
+    "S": [
+      null,
+      null,
+      null
+    ]
+  },
+  "M2B-30": {
+    "U": [
+      null,
+      null,
+      null
+    ],
+    "S": [
+      null,
+      null,
+      null
+    ]
+  }
+}

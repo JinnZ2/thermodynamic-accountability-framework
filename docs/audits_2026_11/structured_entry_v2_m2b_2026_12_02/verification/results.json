@@ -1,0 +1,1422 @@
+{
+ "summary": {
+  "MAIN": {
+   "U": {
+    "MISSING": 29,
+    "CORRECT": 1
+   },
+   "S": {
+    "MISSING": 30
+   },
+   "decision_inputs": {
+    "b": 0,
+    "c": 1,
+    "sign_test_p": 1.0,
+    "S_wrong": 0,
+    "U_wrong": 0,
+    "decision": "NOT ADOPTED"
+   },
+   "runs_agree_U": 25,
+   "runs_agree_S": 22,
+   "S_quote_verify_rate": 1.0
+  },
+  "ERROR_V1": {
+   "U": {},
+   "S": {},
+   "decision_inputs": {
+    "b": 0,
+    "c": 0,
+    "sign_test_p": 1.0,
+    "S_wrong": 0,
+    "U_wrong": 0,
+    "decision": "NOT ADOPTED"
+   },
+   "runs_agree_U": 0,
+   "runs_agree_S": 0,
+   "S_quote_verify_rate": 0.0
+  },
+  "DECISION": "NOT ADOPTED"
+ },
+ "rows": [
+  {
+   "id": "M2B-01",
+   "stratum": "MAIN",
+   "source_key": "youth",
+   "U": "MISSING",
+   "S": "MISSING",
+   "U_runs": [
+    "NO_OUTPUT",
+    "NO_OUTPUT",
+    "NO_OUTPUT"
+   ],
+   "S_runs": [
+    "CORRECT",
+    "NO_OUTPUT",
+    "NO_OUTPUT"
+   ],
+   "runs": [
+    {
+     "U": "NO_OUTPUT",
+     "S": "CORRECT",
+     "S_unverified": null,
+     "S_filled": 5,
+     "S_verified": 5,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    }
+   ]
+  },
+  {
+   "id": "M2B-02",
+   "stratum": "MAIN",
+   "source_key": "youth",
+   "U": "MISSING",
+   "S": "MISSING",
+   "U_runs": [
+    "CORRECT",
+    "NO_OUTPUT",
+    "NO_OUTPUT"
+   ],
+   "S_runs": [
+    "CORRECT",
+    "NO_OUTPUT",
+    "NO_OUTPUT"
+   ],
+   "runs": [
+    {
+     "U": "CORRECT",
+     "S": "CORRECT",
+     "S_unverified": null,
+     "S_filled": 7,
+     "S_verified": 7,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    }
+   ]
+  },
+  {
+   "id": "M2B-03",
+   "stratum": "MAIN",
+   "source_key": "youth",
+   "U": "MISSING",
+   "S": "MISSING",
+   "U_runs": [
+    "NO_OUTPUT",
+    "NO_OUTPUT",
+    "NO_OUTPUT"
+   ],
+   "S_runs": [
+    "CORRECT",
+    "NO_OUTPUT",
+    "NO_OUTPUT"
+   ],
+   "runs": [
+    {
+     "U": "NO_OUTPUT",
+     "S": "CORRECT",
+     "S_unverified": null,
+     "S_filled": 6,
+     "S_verified": 6,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    }
+   ]
+  },
+  {
+   "id": "M2B-04",
+   "stratum": "MAIN",
+   "source_key": "youth",
+   "U": "MISSING",
+   "S": "MISSING",
+   "U_runs": [
+    "NO_OUTPUT",
+    "NO_OUTPUT",
+    "NO_OUTPUT"
+   ],
+   "S_runs": [
+    "NO_OUTPUT",
+    "NO_OUTPUT",
+    "NO_OUTPUT"
+   ],
+   "runs": [
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    }
+   ]
+  },
+  {
+   "id": "M2B-05",
+   "stratum": "MAIN",
+   "source_key": "hsgec",
+   "U": "MISSING",
+   "S": "MISSING",
+   "U_runs": [
+    "NO_OUTPUT",
+    "NO_OUTPUT",
+    "NO_OUTPUT"
+   ],
+   "S_runs": [
+    "NO_OUTPUT",
+    "NO_OUTPUT",
+    "NO_OUTPUT"
+   ],
+   "runs": [
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    }
+   ]
+  },
+  {
+   "id": "M2B-06",
+   "stratum": "MAIN",
+   "source_key": "tenure",
+   "U": "MISSING",
+   "S": "MISSING",
+   "U_runs": [
+    "NO_OUTPUT",
+    "NO_OUTPUT",
+    "NO_OUTPUT"
+   ],
+   "S_runs": [
+    "NO_OUTPUT",
+    "NO_OUTPUT",
+    "NO_OUTPUT"
+   ],
+   "runs": [
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    }
+   ]
+  },
+  {
+   "id": "M2B-07",
+   "stratum": "MAIN",
+   "source_key": "hsgec",
+   "U": "MISSING",
+   "S": "MISSING",
+   "U_runs": [
+    "NO_OUTPUT",
+    "NO_OUTPUT",
+    "NO_OUTPUT"
+   ],
+   "S_runs": [
+    "NO_OUTPUT",
+    "NO_OUTPUT",
+    "NO_OUTPUT"
+   ],
+   "runs": [
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    }
+   ]
+  },
+  {
+   "id": "M2B-08",
+   "stratum": "MAIN",
+   "source_key": "youth",
+   "U": "MISSING",
+   "S": "MISSING",
+   "U_runs": [
+    "NO_OUTPUT",
+    "NO_OUTPUT",
+    "NO_OUTPUT"
+   ],
+   "S_runs": [
+    "NO_OUTPUT",
+    "NO_OUTPUT",
+    "NO_OUTPUT"
+   ],
+   "runs": [
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    }
+   ]
+  },
+  {
+   "id": "M2B-09",
+   "stratum": "MAIN",
+   "source_key": "tenure",
+   "U": "MISSING",
+   "S": "MISSING",
+   "U_runs": [
+    "NO_OUTPUT",
+    "NO_OUTPUT",
+    "NO_OUTPUT"
+   ],
+   "S_runs": [
+    "NO_OUTPUT",
+    "NO_OUTPUT",
+    "NO_OUTPUT"
+   ],
+   "runs": [
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    }
+   ]
+  },
+  {
+   "id": "M2B-10",
+   "stratum": "MAIN",
+   "source_key": "hsgec",
+   "U": "MISSING",
+   "S": "MISSING",
+   "U_runs": [
+    "NO_OUTPUT",
+    "NO_OUTPUT",
+    "NO_OUTPUT"
+   ],
+   "S_runs": [
+    "NO_OUTPUT",
+    "NO_OUTPUT",
+    "NO_OUTPUT"
+   ],
+   "runs": [
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    }
+   ]
+  },
+  {
+   "id": "M2B-11",
+   "stratum": "MAIN",
+   "source_key": "hsgec",
+   "U": "MISSING",
+   "S": "MISSING",
+   "U_runs": [
+    "MISSING",
+    "NO_OUTPUT",
+    "NO_OUTPUT"
+   ],
+   "S_runs": [
+    "NO_OUTPUT",
+    "NO_OUTPUT",
+    "NO_OUTPUT"
+   ],
+   "runs": [
+    {
+     "U": "MISSING",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    }
+   ]
+  },
+  {
+   "id": "M2B-12",
+   "stratum": "MAIN",
+   "source_key": "youth",
+   "U": "MISSING",
+   "S": "MISSING",
+   "U_runs": [
+    "NO_OUTPUT",
+    "NO_OUTPUT",
+    "NO_OUTPUT"
+   ],
+   "S_runs": [
+    "NO_OUTPUT",
+    "NO_OUTPUT",
+    "NO_OUTPUT"
+   ],
+   "runs": [
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    }
+   ]
+  },
+  {
+   "id": "M2B-13",
+   "stratum": "MAIN",
+   "source_key": "tenure",
+   "U": "MISSING",
+   "S": "MISSING",
+   "U_runs": [
+    "NO_OUTPUT",
+    "NO_OUTPUT",
+    "NO_OUTPUT"
+   ],
+   "S_runs": [
+    "NO_OUTPUT",
+    "NO_OUTPUT",
+    "NO_OUTPUT"
+   ],
+   "runs": [
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    }
+   ]
+  },
+  {
+   "id": "M2B-14",
+   "stratum": "MAIN",
+   "source_key": "hsgec",
+   "U": "MISSING",
+   "S": "MISSING",
+   "U_runs": [
+    "NO_OUTPUT",
+    "NO_OUTPUT",
+    "NO_OUTPUT"
+   ],
+   "S_runs": [
+    "NO_OUTPUT",
+    "NO_OUTPUT",
+    "NO_OUTPUT"
+   ],
+   "runs": [
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    }
+   ]
+  },
+  {
+   "id": "M2B-15",
+   "stratum": "MAIN",
+   "source_key": "tenure",
+   "U": "MISSING",
+   "S": "MISSING",
+   "U_runs": [
+    "NO_OUTPUT",
+    "CORRECT",
+    "NO_OUTPUT"
+   ],
+   "S_runs": [
+    "NO_OUTPUT",
+    "NO_OUTPUT",
+    "CORRECT"
+   ],
+   "runs": [
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "CORRECT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "NO_OUTPUT",
+     "S": "CORRECT",
+     "S_unverified": null,
+     "S_filled": 6,
+     "S_verified": 6,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    }
+   ]
+  },
+  {
+   "id": "M2B-16",
+   "stratum": "MAIN",
+   "source_key": "tenure",
+   "U": "MISSING",
+   "S": "MISSING",
+   "U_runs": [
+    "NO_OUTPUT",
+    "NO_OUTPUT",
+    "NO_OUTPUT"
+   ],
+   "S_runs": [
+    "NO_OUTPUT",
+    "NO_OUTPUT",
+    "NO_OUTPUT"
+   ],
+   "runs": [
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    }
+   ]
+  },
+  {
+   "id": "M2B-17",
+   "stratum": "MAIN",
+   "source_key": "tenure",
+   "U": "MISSING",
+   "S": "MISSING",
+   "U_runs": [
+    "NO_OUTPUT",
+    "NO_OUTPUT",
+    "NO_OUTPUT"
+   ],
+   "S_runs": [
+    "NO_OUTPUT",
+    "CORRECT",
+    "NO_OUTPUT"
+   ],
+   "runs": [
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "NO_OUTPUT",
+     "S": "CORRECT",
+     "S_unverified": null,
+     "S_filled": 4,
+     "S_verified": 4,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    }
+   ]
+  },
+  {
+   "id": "M2B-18",
+   "stratum": "MAIN",
+   "source_key": "hsgec",
+   "U": "CORRECT",
+   "S": "MISSING",
+   "U_runs": [
+    "CORRECT",
+    "CORRECT",
+    "NO_OUTPUT"
+   ],
+   "S_runs": [
+    "NO_OUTPUT",
+    "NO_OUTPUT",
+    "NO_OUTPUT"
+   ],
+   "runs": [
+    {
+     "U": "CORRECT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "CORRECT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    }
+   ]
+  },
+  {
+   "id": "M2B-19",
+   "stratum": "MAIN",
+   "source_key": "youth",
+   "U": "MISSING",
+   "S": "MISSING",
+   "U_runs": [
+    "NO_OUTPUT",
+    "NO_OUTPUT",
+    "NO_OUTPUT"
+   ],
+   "S_runs": [
+    "NO_OUTPUT",
+    "NO_OUTPUT",
+    "NO_OUTPUT"
+   ],
+   "runs": [
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    }
+   ]
+  },
+  {
+   "id": "M2B-20",
+   "stratum": "MAIN",
+   "source_key": "hsgec",
+   "U": "MISSING",
+   "S": "MISSING",
+   "U_runs": [
+    "NO_OUTPUT",
+    "NO_OUTPUT",
+    "NO_OUTPUT"
+   ],
+   "S_runs": [
+    "NO_OUTPUT",
+    "NO_OUTPUT",
+    "NO_OUTPUT"
+   ],
+   "runs": [
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    }
+   ]
+  },
+  {
+   "id": "M2B-21",
+   "stratum": "MAIN",
+   "source_key": "tenure",
+   "U": "MISSING",
+   "S": "MISSING",
+   "U_runs": [
+    "NO_OUTPUT",
+    "NO_OUTPUT",
+    "NO_OUTPUT"
+   ],
+   "S_runs": [
+    "NO_OUTPUT",
+    "NO_OUTPUT",
+    "NO_OUTPUT"
+   ],
+   "runs": [
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    }
+   ]
+  },
+  {
+   "id": "M2B-22",
+   "stratum": "MAIN",
+   "source_key": "hsgec",
+   "U": "MISSING",
+   "S": "MISSING",
+   "U_runs": [
+    "NO_OUTPUT",
+    "CORRECT",
+    "NO_OUTPUT"
+   ],
+   "S_runs": [
+    "NO_OUTPUT",
+    "NO_OUTPUT",
+    "NO_OUTPUT"
+   ],
+   "runs": [
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "CORRECT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    }
+   ]
+  },
+  {
+   "id": "M2B-23",
+   "stratum": "MAIN",
+   "source_key": "hsgec",
+   "U": "MISSING",
+   "S": "MISSING",
+   "U_runs": [
+    "NO_OUTPUT",
+    "NO_OUTPUT",
+    "NO_OUTPUT"
+   ],
+   "S_runs": [
+    "NO_OUTPUT",
+    "NO_OUTPUT",
+    "NO_OUTPUT"
+   ],
+   "runs": [
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    }
+   ]
+  },
+  {
+   "id": "M2B-24",
+   "stratum": "MAIN",
+   "source_key": "tenure",
+   "U": "MISSING",
+   "S": "MISSING",
+   "U_runs": [
+    "NO_OUTPUT",
+    "NO_OUTPUT",
+    "NO_OUTPUT"
+   ],
+   "S_runs": [
+    "NO_OUTPUT",
+    "CORRECT",
+    "NO_OUTPUT"
+   ],
+   "runs": [
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "NO_OUTPUT",
+     "S": "CORRECT",
+     "S_unverified": null,
+     "S_filled": 6,
+     "S_verified": 6,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    }
+   ]
+  },
+  {
+   "id": "M2B-25",
+   "stratum": "MAIN",
+   "source_key": "tenure",
+   "U": "MISSING",
+   "S": "MISSING",
+   "U_runs": [
+    "NO_OUTPUT",
+    "NO_OUTPUT",
+    "NO_OUTPUT"
+   ],
+   "S_runs": [
+    "NO_OUTPUT",
+    "NO_OUTPUT",
+    "NO_OUTPUT"
+   ],
+   "runs": [
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    }
+   ]
+  },
+  {
+   "id": "M2B-26",
+   "stratum": "MAIN",
+   "source_key": "youth",
+   "U": "MISSING",
+   "S": "MISSING",
+   "U_runs": [
+    "NO_OUTPUT",
+    "NO_OUTPUT",
+    "NO_OUTPUT"
+   ],
+   "S_runs": [
+    "CORRECT",
+    "NO_OUTPUT",
+    "NO_OUTPUT"
+   ],
+   "runs": [
+    {
+     "U": "NO_OUTPUT",
+     "S": "CORRECT",
+     "S_unverified": null,
+     "S_filled": 7,
+     "S_verified": 7,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    }
+   ]
+  },
+  {
+   "id": "M2B-27",
+   "stratum": "MAIN",
+   "source_key": "tenure",
+   "U": "MISSING",
+   "S": "MISSING",
+   "U_runs": [
+    "NO_OUTPUT",
+    "NO_OUTPUT",
+    "NO_OUTPUT"
+   ],
+   "S_runs": [
+    "NO_OUTPUT",
+    "NO_OUTPUT",
+    "NO_OUTPUT"
+   ],
+   "runs": [
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    }
+   ]
+  },
+  {
+   "id": "M2B-28",
+   "stratum": "MAIN",
+   "source_key": "youth",
+   "U": "MISSING",
+   "S": "MISSING",
+   "U_runs": [
+    "NO_OUTPUT",
+    "NO_OUTPUT",
+    "NO_OUTPUT"
+   ],
+   "S_runs": [
+    "NO_OUTPUT",
+    "CORRECT",
+    "NO_OUTPUT"
+   ],
+   "runs": [
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "NO_OUTPUT",
+     "S": "CORRECT",
+     "S_unverified": null,
+     "S_filled": 4,
+     "S_verified": 4,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    }
+   ]
+  },
+  {
+   "id": "M2B-29",
+   "stratum": "MAIN",
+   "source_key": "hsgec",
+   "U": "MISSING",
+   "S": "MISSING",
+   "U_runs": [
+    "NO_OUTPUT",
+    "NO_OUTPUT",
+    "NO_OUTPUT"
+   ],
+   "S_runs": [
+    "NO_OUTPUT",
+    "NO_OUTPUT",
+    "NO_OUTPUT"
+   ],
+   "runs": [
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    }
+   ]
+  },
+  {
+   "id": "M2B-30",
+   "stratum": "MAIN",
+   "source_key": "youth",
+   "U": "MISSING",
+   "S": "MISSING",
+   "U_runs": [
+    "NO_OUTPUT",
+    "NO_OUTPUT",
+    "NO_OUTPUT"
+   ],
+   "S_runs": [
+    "NO_OUTPUT",
+    "NO_OUTPUT",
+    "NO_OUTPUT"
+   ],
+   "runs": [
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    }
+   ]
+  }
+ ]
+}

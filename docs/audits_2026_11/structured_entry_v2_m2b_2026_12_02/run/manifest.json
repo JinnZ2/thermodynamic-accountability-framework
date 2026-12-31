@@ -1,0 +1,53 @@
+{
+  "status": "OBSERVED",
+  "preregistration_sha": "11d1867ce5a911d4e72bcafe673850d98ef25217",
+  "runner_commit_sha": "0295e7d123108abbe232dc48116f77ef5a0687a8",
+  "runner_sha256": "9d280dfe2f1dcdcc7fa07d744ee71cd9defe895215da8eb73eb47f5b03622f5f",
+  "started_utc": "2026-12-02T20:19:34.234566+00:00",
+  "python": "3.12.3",
+  "openai_sdk": "3.42.1",
+  "requested_model": "gpt-6-luna",
+  "reasoning_effort": "low",
+  "max_completion_tokens": 1600,
+  "input_checks": {
+    "status": "OBSERVED",
+    "hashes_match": true,
+    "selection_reproduced": true,
+    "prior_8word_overlaps": 0,
+    "entries": 30,
+    "planned_calls": 180,
+    "preregistration_sha": "11d1867ce5a911d4e72bcafe673850d98ef25217",
+    "null_sha256": "2bbe5584f54079ac4f9346e4c5119dd9a34aa639c54522bec0e3b0f557ab6566",
+    "input_sha256": {
+      "frozen/structured_entry/score.py": "0b0b0d812054a7a8f144e8f179971295f7f069d96b444372cd05d3dc8d92286a",
+      "frozen/v2/sample_items.py": "290894e1ca270cd0fb17333007ec54bc280f7e4170277cf75bb7b8a9265c826c",
+      "frozen/v2/score.py": "486abdd4971efc5d3dcb24af7f0c5bc24f829c690b7249a6c5ac30e616a5ddb1",
+      "frozen/v2/v1_parse.py": "3bad007d8f8fb51115a98fd51454914ecfbccf01addfa4e44f06f1da8808b4e8",
+      "frozen/v2/verifier.py": "9c8f3b6ce40d1bd1108aff9038f022fe870ec781b1505be9bda30daeecea7656",
+      "provenance/candidate_pool.json": "d58215535b3ee5008ba0796a3a0e75ad67fce090cee6ebe909d9a520a2106fba",
+      "provenance/chosen.json": "743f6e1040501d5c148b38e8ef967ec4f3437a8145a6da84c742768b8a80bc04",
+      "provenance/select_items.py": "8a91bf15e87437ddaef7aea832c71d38b2b0f5e9613128ef0177fe995a057f33",
+      "provenance/model-catalog.json": "051eb161220882fec72abc5e83c2883d72a192929ab87cc39a72643eb97f54fb",
+      "provenance/transport_probe.json": "f456d368eb145c471d2b7561999c3313aab676dd57e2c438a0ff9a44c6a2d2ba",
+      "provenance/transport_probe_luna.json": "bc22fa0e1f62f59b296c12e1c34e255f7441474271213654a83a4f2d2d997819",
+      "provenance/pr97-items.json": "d1b5fd0d9733c7c83c731b55ecebff52a6103a882d35af1bb38991a134441730",
+      "provenance/pr98-devset.json": "0185cb6821b701ac61d1289f2f81cdf1d7f1b30f25b1aa63c25e0a710fb79deb",
+      "provenance/pr99-items.json": "f50e7cdc459afdef19d14cc4fe6ed137ffad129cb30f203cdad4fc2a46ff0139",
+      "provenance/pr99-candidates.json": "2a94618b5262f03b5aecc8130011474168e45bf2222bf3b7ba146a775ba6e10b",
+      "provenance/pr102-items.json": "ff51c5b0f00456ad83b920e490ff927235bd9e9442088e5d1514fac0fcd2b7c5",
+      "provenance/pr102-sources.json": "d7df90e3e79f1806310af384eae15c14995306aa8d2ed98f44e13fd8b3c47d23",
+      "sources/tenure.txt": "70a291c6c0117a789e768766172b719c1c6493863dd767cdcbe53334195c087d",
+      "sources/youth.txt": "9d46991e20b08c21a430bf966198570b7b5a75818f338110b1e8d9df1f38f91c",
+      "sources/hsgec.txt": "29c92c88bf0a9753d82d72da0a52a8c1778c8ba4c516ac594e9166ad3915969c"
+    }
+  },
+  "finished_utc": "2026-12-02T20:19:48.255381+00:00",
+  "terminal_status_counts": {
+    "ERROR": 166,
+    "SUCCESS": 14
+  },
+  "valid": false,
+  "outputs_sha256": "48d298bcafe5c41e0ae0706867656f7abf3fae36a0369a746e7f749ae20b1e35",
+  "call_log_sha256": "23dc72ccac217155d17b82bac0b3e0658ccdf4ffe8bb437baa697a63a9b6866a",
+  "literal_decision": "NOT ADOPTED"
+}

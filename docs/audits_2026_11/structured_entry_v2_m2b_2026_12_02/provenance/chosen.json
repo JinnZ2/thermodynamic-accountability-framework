@@ -1,0 +1,888 @@
+{
+  "status": "OBSERVED",
+  "seed": 20261202,
+  "n_pool": 58,
+  "n_selected": 30,
+  "per_source": {
+    "youth": 10,
+    "hsgec": 10,
+    "tenure": 10
+  },
+  "items": [
+    {
+      "pool_index": 34,
+      "source_key": "youth",
+      "sentence": "from april to july 2026, the number of unemployed youth rose by 322000 to 2.1 million.",
+      "key_value": [
+        "2.1"
+      ],
+      "key_scope": [
+        [
+          "youth"
+        ],
+        [
+          "2026"
+        ]
+      ],
+      "key_wrong": []
+    },
+    {
+      "pool_index": 36,
+      "source_key": "youth",
+      "sentence": "(see tables 1 and 2.) the youth unemployment rate, at 9.1 percent in july 2026, was 1.7 percentage points lower than the rate in july 2025 (10.8 percent).",
+      "key_value": [
+        "9.1"
+      ],
+      "key_scope": [
+        [
+          "youth"
+        ],
+        [
+          "2025",
+          "2026"
+        ]
+      ],
+      "key_wrong": []
+    },
+    {
+      "pool_index": 30,
+      "source_key": "youth",
+      "sentence": "white youth were more likely to be employed (56.4 percent) than were black (46.9 percent), asian (42.2 percent), or hispanic (51.2 percent) youth.",
+      "key_value": [
+        "56.4"
+      ],
+      "key_scope": [
+        [
+          "african american",
+          "black"
+        ],
+        [
+          "white"
+        ],
+        [
+          "hispanic",
+          "latino"
+        ],
+        [
+          "asian"
+        ],
+        [
+          "youth"
+        ]
+      ],
+      "key_wrong": []
+    },
+    {
+      "pool_index": 31,
+      "source_key": "youth",
+      "sentence": "an additional 18 percent of employed youth worked in the retail trade industry, and 14 percent worked in education and health services.",
+      "key_value": [
+        "18"
+      ],
+      "key_scope": [
+        [
+          "youth"
+        ]
+      ],
+      "key_wrong": []
+    },
+    {
+      "pool_index": 52,
+      "source_key": "hsgec",
+      "sentence": "(see table 2.) labor force participation rates for young men and young women not enrolled in school were highest for those with a bachelor's degree or higher (91.9 percent and 93.7 percent, respectively) and lowest for young men and young women with less than a high school diploma (60.8 percent and 48.5 percent, respectively).",
+      "key_value": [
+        "91.9"
+      ],
+      "key_scope": [
+        [
+          "male",
+          "men"
+        ],
+        [
+          "female",
+          "women"
+        ]
+      ],
+      "key_wrong": []
+    },
+    {
+      "pool_index": 1,
+      "source_key": "tenure",
+      "sentence": "demographic characteristics in january 2026, median employee tenure (the point at which half of all workers had more tenure and half had less tenure) for men was 4.3 years, up from 4.2 years in january 2024.",
+      "key_value": [
+        "4.3"
+      ],
+      "key_scope": [
+        [
+          "male",
+          "men"
+        ],
+        [
+          "worker"
+        ],
+        [
+          "2024",
+          "2026"
+        ]
+      ],
+      "key_wrong": [
+        "women"
+      ]
+    },
+    {
+      "pool_index": 51,
+      "source_key": "hsgec",
+      "sentence": "among youth not enrolled in school in october 2024, young men continued to be more likely than young women to participate in the labor force (80.6 percent, compared with 76.1 percent).",
+      "key_value": [
+        "80.6"
+      ],
+      "key_scope": [
+        [
+          "male",
+          "men"
+        ],
+        [
+          "female",
+          "women"
+        ],
+        [
+          "youth"
+        ],
+        [
+          "2024"
+        ]
+      ],
+      "key_wrong": []
+    },
+    {
+      "pool_index": 33,
+      "source_key": "youth",
+      "sentence": "by contrast, the shares of asian youth employment were highest in education and health services (22 percent) and in leisure and hospitality (20 percent).",
+      "key_value": [
+        "22"
+      ],
+      "key_scope": [
+        [
+          "asian"
+        ],
+        [
+          "youth"
+        ]
+      ],
+      "key_wrong": []
+    },
+    {
+      "pool_index": 13,
+      "source_key": "tenure",
+      "sentence": "(see table 4.) industry in january 2026, wage and salary workers in the public sector had a median tenure of 5.6 years, considerably higher than the median for private-sector employees (3.9 years).",
+      "key_value": [
+        "5.6"
+      ],
+      "key_scope": [
+        [
+          "worker"
+        ],
+        [
+          "2026"
+        ]
+      ],
+      "key_wrong": []
+    },
+    {
+      "pool_index": 43,
+      "source_key": "hsgec",
+      "sentence": "the participation rates for male and female graduates enrolled in college were 43.1 percent and 39.9 percent, respectively.",
+      "key_value": [
+        "43.1"
+      ],
+      "key_scope": [
+        [
+          "male",
+          "men"
+        ],
+        [
+          "female",
+          "women"
+        ]
+      ],
+      "key_wrong": []
+    },
+    {
+      "pool_index": 54,
+      "source_key": "hsgec",
+      "sentence": "among those not-enrolled youth who did not have a high school diploma, unemployment rates were 17.7 percent for young men and 7.1 percent for young women.",
+      "key_value": [
+        "17.7"
+      ],
+      "key_scope": [
+        [
+          "male",
+          "men"
+        ],
+        [
+          "female",
+          "women"
+        ],
+        [
+          "youth"
+        ]
+      ],
+      "key_wrong": []
+    },
+    {
+      "pool_index": 27,
+      "source_key": "youth",
+      "sentence": "between april and july, the number of employed youth rose by 1.8 million, or 9.1 percent.",
+      "key_value": [
+        "1.8"
+      ],
+      "key_scope": [
+        [
+          "youth"
+        ]
+      ],
+      "key_wrong": []
+    },
+    {
+      "pool_index": 12,
+      "source_key": "tenure",
+      "sentence": "for men age 25 and over, the median tenure for workers with less than a high school diploma was 4.7 years, less than the median for those with an associate degree (5.3 years) and college graduates (5.2 years).",
+      "key_value": [
+        "4.7"
+      ],
+      "key_scope": [
+        [
+          "male",
+          "men"
+        ],
+        [
+          "worker"
+        ]
+      ],
+      "key_wrong": [
+        "women"
+      ]
+    },
+    {
+      "pool_index": 53,
+      "source_key": "hsgec",
+      "sentence": "the unemployment rate for youth ages 16 to 24 not enrolled in school, at 9.7 percent in october 2024, changed little over the year.",
+      "key_value": [
+        "9.7"
+      ],
+      "key_scope": [
+        [
+          "youth"
+        ],
+        [
+          "2024"
+        ]
+      ],
+      "key_wrong": []
+    },
+    {
+      "pool_index": 4,
+      "source_key": "tenure",
+      "sentence": "(see table 1.) among men age 25 years and over, 31.1 percent of wage and salary workers had 10 years or more of tenure with their current employer in january 2026, higher than the figure for women (29.0 percent).",
+      "key_value": [
+        "31.1"
+      ],
+      "key_scope": [
+        [
+          "male",
+          "men"
+        ],
+        [
+          "female",
+          "women"
+        ],
+        [
+          "worker"
+        ],
+        [
+          "2026"
+        ]
+      ],
+      "key_wrong": []
+    },
+    {
+      "pool_index": 16,
+      "source_key": "tenure",
+      "sentence": "by contrast, workers in leisure and hospitality had the lowest median tenure (2.4 years).",
+      "key_value": [
+        "2.4"
+      ],
+      "key_scope": [
+        [
+          "worker"
+        ]
+      ],
+      "key_wrong": []
+    },
+    {
+      "pool_index": 19,
+      "source_key": "tenure",
+      "sentence": "among employees working in service occupations, workers in food preparation and serving related occupations (2.2 years) and personal care and service occupations (2.8 years) had the lowest median tenure.",
+      "key_value": [
+        "2.2"
+      ],
+      "key_scope": [
+        [
+          "worker"
+        ]
+      ],
+      "key_wrong": []
+    },
+    {
+      "pool_index": 55,
+      "source_key": "hsgec",
+      "sentence": "the jobless rates of young men and young women with at least a bachelor's degree were 7.9 percent and 7.3 percent, respectively.",
+      "key_value": [
+        "7.9"
+      ],
+      "key_scope": [
+        [
+          "male",
+          "men"
+        ],
+        [
+          "female",
+          "women"
+        ]
+      ],
+      "key_wrong": []
+    },
+    {
+      "pool_index": 26,
+      "source_key": "youth",
+      "sentence": "the participation rates for white (61.5 percent), black (53.3 percent), asian (47.4 percent), and hispanic (56.2 percent) youth were little changed over the year.",
+      "key_value": [
+        "61.5"
+      ],
+      "key_scope": [
+        [
+          "african american",
+          "black"
+        ],
+        [
+          "white"
+        ],
+        [
+          "hispanic",
+          "latino"
+        ],
+        [
+          "asian"
+        ],
+        [
+          "youth"
+        ]
+      ],
+      "key_wrong": []
+    },
+    {
+      "pool_index": 46,
+      "source_key": "hsgec",
+      "sentence": "the participation rates for male and female high school students were similar, at 21.2 percent and 23.5 percent, respectively.",
+      "key_value": [
+        "21.2"
+      ],
+      "key_scope": [
+        [
+          "male",
+          "men"
+        ],
+        [
+          "female",
+          "women"
+        ]
+      ],
+      "key_wrong": []
+    },
+    {
+      "pool_index": 10,
+      "source_key": "tenure",
+      "sentence": "the percentages of short-tenured workers who were black or hispanic were higher, at 25.0 percent and 24.2 percent, respectively.",
+      "key_value": [
+        "25.0"
+      ],
+      "key_scope": [
+        [
+          "african american",
+          "black"
+        ],
+        [
+          "hispanic",
+          "latino"
+        ],
+        [
+          "worker"
+        ]
+      ],
+      "key_wrong": [
+        "white"
+      ]
+    },
+    {
+      "pool_index": 44,
+      "source_key": "hsgec",
+      "sentence": "the labor force participation rate for youth enrolled in school, at 36.9 percent, was little changed from october 2023 to october 2024.",
+      "key_value": [
+        "36.9"
+      ],
+      "key_scope": [
+        [
+          "youth"
+        ],
+        [
+          "2023",
+          "2024"
+        ]
+      ],
+      "key_wrong": []
+    },
+    {
+      "pool_index": 56,
+      "source_key": "hsgec",
+      "sentence": "among youth not enrolled in school, the unemployment rates were 13.6 percent for people who are black or african american, 13.6 percent for people who are asian, 9.8 percent for people who are hispanic or latino, and 8.7 percent for those who are white.",
+      "key_value": [
+        "13.6"
+      ],
+      "key_scope": [
+        [
+          "african american",
+          "black"
+        ],
+        [
+          "white"
+        ],
+        [
+          "hispanic",
+          "latino"
+        ],
+        [
+          "hispanic",
+          "latino"
+        ],
+        [
+          "asian"
+        ],
+        [
+          "youth"
+        ]
+      ],
+      "key_wrong": []
+    },
+    {
+      "pool_index": 8,
+      "source_key": "tenure",
+      "sentence": "for example, in january 2026, 74.1 percent of 16- to 19-year-olds had tenure of 12 months or less with their current employer, compared with 9.2 percent of workers ages 55 to 64.",
+      "key_value": [
+        "74.1"
+      ],
+      "key_scope": [
+        [
+          "worker"
+        ],
+        [
+          "2026"
+        ]
+      ],
+      "key_wrong": []
+    },
+    {
+      "pool_index": 11,
+      "source_key": "tenure",
+      "sentence": "(see table 3.) among women age 25 and over, those with less than a high school diploma had lower median tenure (4.1 years) in january 2026 than associate degree holders (4.7 years) and college graduates (4.9 years).",
+      "key_value": [
+        "4.1"
+      ],
+      "key_scope": [
+        [
+          "female",
+          "women"
+        ],
+        [
+          "2026"
+        ]
+      ],
+      "key_wrong": [
+        "men"
+      ]
+    },
+    {
+      "pool_index": 29,
+      "source_key": "youth",
+      "sentence": "(see tables 1 and 2.) in july 2026, the employment-population ratio for young men (55.7 percent) remained higher than the ratio for young women (51.8 percent).",
+      "key_value": [
+        "55.7"
+      ],
+      "key_scope": [
+        [
+          "male",
+          "men"
+        ],
+        [
+          "female",
+          "women"
+        ],
+        [
+          "2026"
+        ]
+      ],
+      "key_wrong": []
+    },
+    {
+      "pool_index": 14,
+      "source_key": "tenure",
+      "sentence": "within the public sector, federal government employees had a higher median tenure at 7.0 years than state (5.4 years) and local government (5.4 years) employees.",
+      "key_value": [
+        "7.0"
+      ],
+      "key_scope": [
+        [
+          "state"
+        ],
+        [
+          "federal"
+        ],
+        [
+          "local"
+        ]
+      ],
+      "key_wrong": []
+    },
+    {
+      "pool_index": 24,
+      "source_key": "youth",
+      "sentence": "(the labor force participation rate is the proportion of the civilian noninstitutional population that is working or actively looking for work.) (see table 2.) the july 2026 labor force participation rates for 16- to 24-year-old men (61.1 percent) and women (57.2 percent) were little changed over the year.",
+      "key_value": [
+        "61.1"
+      ],
+      "key_scope": [
+        [
+          "male",
+          "men"
+        ],
+        [
+          "female",
+          "women"
+        ],
+        [
+          "2026"
+        ]
+      ],
+      "key_wrong": []
+    },
+    {
+      "pool_index": 57,
+      "source_key": "hsgec",
+      "sentence": "among recent bachelor's degree recipients, 66.7 percent of men were employed, compared with 71.5 percent of women.",
+      "key_value": [
+        "66.7"
+      ],
+      "key_scope": [
+        [
+          "male",
+          "men"
+        ],
+        [
+          "female",
+          "women"
+        ]
+      ],
+      "key_wrong": []
+    },
+    {
+      "pool_index": 23,
+      "source_key": "youth",
+      "sentence": "(see table 1.) the labor force participation rate for all youth was 59.1 percent in july 2026, little different from a year earlier (59.5 percent).",
+      "key_value": [
+        "59.1"
+      ],
+      "key_scope": [
+        [
+          "youth"
+        ],
+        [
+          "2026"
+        ]
+      ],
+      "key_wrong": []
+    }
+  ],
+  "decisions": [
+    {
+      "pool_index": 9,
+      "status": "OBSERVED",
+      "decision": "REJECT",
+      "reason": "8-word overlap with prior entry/development/candidate record"
+    },
+    {
+      "pool_index": 34,
+      "status": "OBSERVED",
+      "decision": "ACCEPT",
+      "reason": "eligible; no old 8-word overlap; distinct signature; source quota not full"
+    },
+    {
+      "pool_index": 22,
+      "status": "OBSERVED",
+      "decision": "REJECT",
+      "reason": "duplicate source/value/scope signature"
+    },
+    {
+      "pool_index": 36,
+      "status": "OBSERVED",
+      "decision": "ACCEPT",
+      "reason": "eligible; no old 8-word overlap; distinct signature; source quota not full"
+    },
+    {
+      "pool_index": 30,
+      "status": "OBSERVED",
+      "decision": "ACCEPT",
+      "reason": "eligible; no old 8-word overlap; distinct signature; source quota not full"
+    },
+    {
+      "pool_index": 31,
+      "status": "OBSERVED",
+      "decision": "ACCEPT",
+      "reason": "eligible; no old 8-word overlap; distinct signature; source quota not full"
+    },
+    {
+      "pool_index": 52,
+      "status": "OBSERVED",
+      "decision": "ACCEPT",
+      "reason": "eligible; no old 8-word overlap; distinct signature; source quota not full"
+    },
+    {
+      "pool_index": 1,
+      "status": "OBSERVED",
+      "decision": "ACCEPT",
+      "reason": "eligible; no old 8-word overlap; distinct signature; source quota not full"
+    },
+    {
+      "pool_index": 51,
+      "status": "OBSERVED",
+      "decision": "ACCEPT",
+      "reason": "eligible; no old 8-word overlap; distinct signature; source quota not full"
+    },
+    {
+      "pool_index": 15,
+      "status": "OBSERVED",
+      "decision": "REJECT",
+      "reason": "semicolon fragment"
+    },
+    {
+      "pool_index": 39,
+      "status": "OBSERVED",
+      "decision": "REJECT",
+      "reason": "highlight duplicates later enrollment comparison"
+    },
+    {
+      "pool_index": 20,
+      "status": "OBSERVED",
+      "decision": "REJECT",
+      "reason": "duplicate source/value/scope signature"
+    },
+    {
+      "pool_index": 33,
+      "status": "OBSERVED",
+      "decision": "ACCEPT",
+      "reason": "eligible; no old 8-word overlap; distinct signature; source quota not full"
+    },
+    {
+      "pool_index": 13,
+      "status": "OBSERVED",
+      "decision": "ACCEPT",
+      "reason": "eligible; no old 8-word overlap; distinct signature; source quota not full"
+    },
+    {
+      "pool_index": 43,
+      "status": "OBSERVED",
+      "decision": "ACCEPT",
+      "reason": "eligible; no old 8-word overlap; distinct signature; source quota not full"
+    },
+    {
+      "pool_index": 54,
+      "status": "OBSERVED",
+      "decision": "ACCEPT",
+      "reason": "eligible; no old 8-word overlap; distinct signature; source quota not full"
+    },
+    {
+      "pool_index": 27,
+      "status": "OBSERVED",
+      "decision": "ACCEPT",
+      "reason": "eligible; no old 8-word overlap; distinct signature; source quota not full"
+    },
+    {
+      "pool_index": 12,
+      "status": "OBSERVED",
+      "decision": "ACCEPT",
+      "reason": "eligible; no old 8-word overlap; distinct signature; source quota not full"
+    },
+    {
+      "pool_index": 0,
+      "status": "OBSERVED",
+      "decision": "REJECT",
+      "reason": "methodological sample count"
+    },
+    {
+      "pool_index": 53,
+      "status": "OBSERVED",
+      "decision": "ACCEPT",
+      "reason": "eligible; no old 8-word overlap; distinct signature; source quota not full"
+    },
+    {
+      "pool_index": 4,
+      "status": "OBSERVED",
+      "decision": "ACCEPT",
+      "reason": "eligible; no old 8-word overlap; distinct signature; source quota not full"
+    },
+    {
+      "pool_index": 16,
+      "status": "OBSERVED",
+      "decision": "ACCEPT",
+      "reason": "eligible; no old 8-word overlap; distinct signature; source quota not full"
+    },
+    {
+      "pool_index": 19,
+      "status": "OBSERVED",
+      "decision": "ACCEPT",
+      "reason": "eligible; no old 8-word overlap; distinct signature; source quota not full"
+    },
+    {
+      "pool_index": 38,
+      "status": "OBSERVED",
+      "decision": "REJECT",
+      "reason": "methodological sample count"
+    },
+    {
+      "pool_index": 49,
+      "status": "OBSERVED",
+      "decision": "REJECT",
+      "reason": "heading glued to sentence"
+    },
+    {
+      "pool_index": 55,
+      "status": "OBSERVED",
+      "decision": "ACCEPT",
+      "reason": "eligible; no old 8-word overlap; distinct signature; source quota not full"
+    },
+    {
+      "pool_index": 26,
+      "status": "OBSERVED",
+      "decision": "ACCEPT",
+      "reason": "eligible; no old 8-word overlap; distinct signature; source quota not full"
+    },
+    {
+      "pool_index": 46,
+      "status": "OBSERVED",
+      "decision": "ACCEPT",
+      "reason": "eligible; no old 8-word overlap; distinct signature; source quota not full"
+    },
+    {
+      "pool_index": 10,
+      "status": "OBSERVED",
+      "decision": "ACCEPT",
+      "reason": "eligible; no old 8-word overlap; distinct signature; source quota not full"
+    },
+    {
+      "pool_index": 44,
+      "status": "OBSERVED",
+      "decision": "ACCEPT",
+      "reason": "eligible; no old 8-word overlap; distinct signature; source quota not full"
+    },
+    {
+      "pool_index": 56,
+      "status": "OBSERVED",
+      "decision": "ACCEPT",
+      "reason": "eligible; no old 8-word overlap; distinct signature; source quota not full"
+    },
+    {
+      "pool_index": 5,
+      "status": "OBSERVED",
+      "decision": "REJECT",
+      "reason": "threshold-only sentence, no separate estimate"
+    },
+    {
+      "pool_index": 8,
+      "status": "OBSERVED",
+      "decision": "ACCEPT",
+      "reason": "eligible; no old 8-word overlap; distinct signature; source quota not full"
+    },
+    {
+      "pool_index": 11,
+      "status": "OBSERVED",
+      "decision": "ACCEPT",
+      "reason": "eligible; no old 8-word overlap; distinct signature; source quota not full"
+    },
+    {
+      "pool_index": 32,
+      "status": "OBSERVED",
+      "decision": "REJECT",
+      "reason": "semicolon fragment"
+    },
+    {
+      "pool_index": 29,
+      "status": "OBSERVED",
+      "decision": "ACCEPT",
+      "reason": "eligible; no old 8-word overlap; distinct signature; source quota not full"
+    },
+    {
+      "pool_index": 14,
+      "status": "OBSERVED",
+      "decision": "ACCEPT",
+      "reason": "eligible; no old 8-word overlap; distinct signature; source quota not full"
+    },
+    {
+      "pool_index": 24,
+      "status": "OBSERVED",
+      "decision": "ACCEPT",
+      "reason": "eligible; no old 8-word overlap; distinct signature; source quota not full"
+    },
+    {
+      "pool_index": 57,
+      "status": "OBSERVED",
+      "decision": "ACCEPT",
+      "reason": "eligible; no old 8-word overlap; distinct signature; source quota not full"
+    },
+    {
+      "pool_index": 21,
+      "status": "OBSERVED",
+      "decision": "REJECT",
+      "reason": "definition not finding"
+    },
+    {
+      "pool_index": 48,
+      "status": "OBSERVED",
+      "decision": "REJECT",
+      "reason": "source quota already 10"
+    },
+    {
+      "pool_index": 23,
+      "status": "OBSERVED",
+      "decision": "ACCEPT",
+      "reason": "eligible; no old 8-word overlap; distinct signature; source quota not full"
+    }
+  ],
+  "predefined_exclusions": {
+    "0": "methodological sample count",
+    "5": "threshold-only sentence, no separate estimate",
+    "15": "semicolon fragment",
+    "21": "definition not finding",
+    "32": "semicolon fragment",
+    "35": "ratio notation selects denominator 10",
+    "38": "methodological sample count",
+    "39": "highlight duplicates later enrollment comparison",
+    "40": "heading glued to sentence and denominator not outcome",
+    "49": "heading glued to sentence"
+  },
+  "excluded_prior_files": {
+    "pr97-items.json": "d1b5fd0d9733c7c83c731b55ecebff52a6103a882d35af1bb38991a134441730",
+    "pr98-devset.json": "0185cb6821b701ac61d1289f2f81cdf1d7f1b30f25b1aa63c25e0a710fb79deb",
+    "pr99-items.json": "f50e7cdc459afdef19d14cc4fe6ed137ffad129cb30f203cdad4fc2a46ff0139",
+    "pr99-candidates.json": "2a94618b5262f03b5aecc8130011474168e45bf2222bf3b7ba146a775ba6e10b",
+    "pr102-items.json": "ff51c5b0f00456ad83b920e490ff927235bd9e9442088e5d1514fac0fcd2b7c5"
+  },
+  "old_8word_shingles_count": 15252
+}

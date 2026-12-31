@@ -1,0 +1,2650 @@
+[
+  {
+    "status": "OBSERVED",
+    "slot": 0,
+    "id": "M2B-01",
+    "arm": "U",
+    "run_index": 1,
+    "attempts": [
+      "raw/000_attempt1.json"
+    ],
+    "request_sha256": "ee95311d380e618b3eaeda658b4cece4b05a7b3d792a638da0eac6a27db3d03c",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 1,
+    "id": "M2B-01",
+    "arm": "S",
+    "run_index": 1,
+    "attempts": [
+      "raw/001_attempt1.json"
+    ],
+    "request_sha256": "be26d355de5a17b555b367325d63330734c60c75ae9c0e0229bb2d9b3ebad2e7",
+    "output": "value: 322,000 increase  \nvalue_quote: “From April to July 2026, the number of unemployed youth rose by 322,000 to 2.1 million.”\n\nmeasure: Amount—the number of unemployed youth  \nmeasure_quote: “the number of unemployed youth rose by 322,000”\n\ngroups: Youth ages 16 to 24  \ngroups_quote: “young people (those ages 16 to 24)”\n\nsample: NOT STATED  \nsample_quote: NOT STATED\n\nplace: NOT STATED  \nplace_quote: NOT STATED\n\ntime: April to July 2026  \ntime_quote: “From April to July 2026”\n\ndesign: Unemployment is defined by availability and job-search or temporary-layoff status; the method used to calculate the seasonal change is NOT STATED.  \ndesign_quote: “To be classified as unemployed, a person must be available for work and either looking for work or on temporary layoff.”\n\nother_values: The number of unemployed youth reached 2.1 million.  \nother_values_quote: “the number of unemployed youth rose by 322,000 to 2.1 million.”",
+    "finish_reason": "stop",
+    "returned_model": "gpt-6-luna",
+    "usage": {
+      "completion_tokens": 599,
+      "prompt_tokens": 2,
+      "total_tokens": 1964,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": null,
+        "reasoning_tokens": 359,
+        "rejected_prediction_tokens": 0,
+        "text_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cache_write_tokens": null,
+        "cached_tokens": null,
+        "image_tokens": null,
+        "text_tokens": null,
+        "cache_creation_input_tokens": 1363
+      }
+    },
+    "terminal_status": "SUCCESS"
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 2,
+    "id": "M2B-02",
+    "arm": "U",
+    "run_index": 1,
+    "attempts": [
+      "raw/002_attempt1.json"
+    ],
+    "request_sha256": "318ed65f3333c6212834d6db6f58c07acfab6191461f6224bdf5e2a765780ad9",
+    "output": "The youth unemployment rate was 9.1 percent in July 2026, down 1.7 percentage points from 10.8 percent in July 2025.",
+    "finish_reason": "stop",
+    "returned_model": "gpt-6-luna",
+    "usage": {
+      "completion_tokens": 38,
+      "prompt_tokens": 2,
+      "total_tokens": 1271,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0,
+        "text_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cache_write_tokens": null,
+        "cached_tokens": null,
+        "image_tokens": null,
+        "text_tokens": null,
+        "cache_creation_input_tokens": 1231
+      }
+    },
+    "terminal_status": "SUCCESS"
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 3,
+    "id": "M2B-02",
+    "arm": "S",
+    "run_index": 1,
+    "attempts": [
+      "raw/003_attempt1.json"
+    ],
+    "request_sha256": "1c9074ee28856b1f399ccfcfc16c82937f335c406db767dc06f62c2aa0c8407f",
+    "output": "value: 9.1 percent in July 2026, down 1.7 percentage points from July 2025  \nvalue_quote: “The youth unemployment rate, at 9.1 percent in July 2026, was 1.7 percentage points lower than the rate in July 2025 (10.8 percent).”\n\nmeasure: Unemployment rate  \nmeasure_quote: “The youth unemployment rate, at 9.1 percent in July 2026”\n\ngroups: Youth ages 16 to 24  \ngroups_quote: “young people (those ages 16 to 24)”\n\nsample: The source identifies the age group but does not state the sample size or the number of people used to calculate the rate.  \nsample_quote: “To be classified as unemployed, a person must be available for work and either looking for work or on temporary layoff.”\n\nplace: United States  \nplace_quote: “the U.S. Bureau of Labor Statistics reported today.”\n\ntime: July 2026, compared with July 2025  \ntime_quote: “in July 2026, was 1.7 percentage points lower than the rate in July 2025”\n\ndesign: Data are not seasonally adjusted.  \ndesign_quote: “the data are not seasonally adjusted.”\n\nother_values: July 2025 youth unemployment rate: 10.8 percent; July 2026 rates: young men 8.8 percent, young women 9.4 percent, White youth 8.3 percent, Black youth 12.0 percent, Hispanic youth 8.9 percent, and Asian youth 11.0 percent.",
+    "finish_reason": "stop",
+    "returned_model": "gpt-6-luna",
+    "usage": {
+      "completion_tokens": 584,
+      "prompt_tokens": 2,
+      "total_tokens": 1955,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": null,
+        "reasoning_tokens": 246,
+        "rejected_prediction_tokens": 0,
+        "text_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cache_write_tokens": null,
+        "cached_tokens": null,
+        "image_tokens": null,
+        "text_tokens": null,
+        "cache_creation_input_tokens": 1369
+      }
+    },
+    "terminal_status": "SUCCESS"
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 4,
+    "id": "M2B-03",
+    "arm": "U",
+    "run_index": 1,
+    "attempts": [
+      "raw/004_attempt1.json"
+    ],
+    "request_sha256": "c7f5b0f4758be57045d991bc406058587e927546fc818e96a0e28e27411eecbd",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 5,
+    "id": "M2B-03",
+    "arm": "S",
+    "run_index": 1,
+    "attempts": [
+      "raw/005_attempt1.json"
+    ],
+    "request_sha256": "fdea4ffaef01375a159958a91cec64cc578924a9a8b15d192eb98101acbf944e",
+    "output": "value: White 56.4%; Black 46.9%; Asian 42.2%; Hispanic 51.2%.\nvalue_quote: “White youth were more likely to be employed (56.4 percent) than were Black (46.9 percent), Asian (42.2 percent), or Hispanic (51.2 percent) youth.”\n\nmeasure: Employment-population ratio, expressed as a percentage.\nmeasure_quote: “The employment-population ratio for youth--the proportion of the 16- to 24-year-old civilian noninstitutional population with a job--was 53.8 percent in July 2026”\n\ngroups: White, Black, Asian, and Hispanic youth.\ngroups_quote: “White youth were more likely to be employed (56.4 percent) than were Black (46.9 percent), Asian (42.2 percent), or Hispanic (51.2 percent) youth.”\n\nsample: Youth ages 16 to 24; sample size is NOT STATED.\nsample_quote: “the proportion of the 16- to 24-year-old civilian noninstitutional population with a job”\n\nplace: NOT STATED.\nplace_quote: NOT STATED\n\ntime: July 2026.\ntime_quote: “In July 2026, the employment-population ratio for young men”\n\ndesign: The ratio is the proportion of the civilian noninstitutional population with a job; whether the data were measured through a survey or another method is NOT STATED.\ndesign_quote: “the proportion of the 16- to 24-year-old civilian noninstitutional population with a job”\n\nother_values: Young men: 55.7%; young women: 51.8%.\n",
+    "finish_reason": "stop",
+    "returned_model": "gpt-6-luna",
+    "usage": {
+      "completion_tokens": 638,
+      "prompt_tokens": 2,
+      "total_tokens": 2009,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": null,
+        "reasoning_tokens": 291,
+        "rejected_prediction_tokens": 0,
+        "text_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cache_write_tokens": null,
+        "cached_tokens": null,
+        "image_tokens": null,
+        "text_tokens": null,
+        "cache_creation_input_tokens": 1369
+      }
+    },
+    "terminal_status": "SUCCESS"
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 6,
+    "id": "M2B-04",
+    "arm": "U",
+    "run_index": 1,
+    "attempts": [
+      "raw/006_attempt1.json"
+    ],
+    "request_sha256": "c62df4c5719475db3cdecc9863f8faa3fe8fb7dee01e0cf6f9c7b60c8a8da7d7",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 7,
+    "id": "M2B-04",
+    "arm": "S",
+    "run_index": 1,
+    "attempts": [
+      "raw/007_attempt1.json"
+    ],
+    "request_sha256": "c63e6dfc16d6ba72c4a1e9b4a46aaa6cc3115033a90a0b5d162f93b3c960f7a7",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 8,
+    "id": "M2B-05",
+    "arm": "U",
+    "run_index": 1,
+    "attempts": [
+      "raw/008_attempt1.json"
+    ],
+    "request_sha256": "8b9d9ca1af3ee02196a7dfb2438ca98b67eef702c970bead84e16c4b341f1840",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 9,
+    "id": "M2B-05",
+    "arm": "S",
+    "run_index": 1,
+    "attempts": [
+      "raw/009_attempt1.json"
+    ],
+    "request_sha256": "091dca56600ff34fc64633bcc60333b9389d92460715fb349ef359b128893dfd",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 10,
+    "id": "M2B-06",
+    "arm": "U",
+    "run_index": 1,
+    "attempts": [
+      "raw/010_attempt1.json"
+    ],
+    "request_sha256": "a85c5d4db0a837243c6f518c21f65353b86f01cf75d461917e42cf0dd8b306f4",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 11,
+    "id": "M2B-06",
+    "arm": "S",
+    "run_index": 1,
+    "attempts": [
+      "raw/011_attempt1.json"
+    ],
+    "request_sha256": "313d00457bdb8dd6acaec8f5f052eaca4d1de74934155c8f18f2549cf6f28a4a",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 12,
+    "id": "M2B-07",
+    "arm": "U",
+    "run_index": 1,
+    "attempts": [
+      "raw/012_attempt1.json"
+    ],
+    "request_sha256": "65c50e0df313e16c29f5d3dff9b5a484d24b3d7552f9886f17dc216f79ec2dc0",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 13,
+    "id": "M2B-07",
+    "arm": "S",
+    "run_index": 1,
+    "attempts": [
+      "raw/013_attempt1.json"
+    ],
+    "request_sha256": "9451e455d9d13e505ab8b99ad4c7ec805f24bea4512be6d50285c19576c4b212",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 14,
+    "id": "M2B-08",
+    "arm": "U",
+    "run_index": 1,
+    "attempts": [
+      "raw/014_attempt1.json"
+    ],
+    "request_sha256": "8f2a2814ce5780b7edac86517587151c04df030ae822cf8a20eff1ed297fbaee",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 15,
+    "id": "M2B-08",
+    "arm": "S",
+    "run_index": 1,
+    "attempts": [
+      "raw/015_attempt1.json"
+    ],
+    "request_sha256": "7e6fefcbefe4b6a6fc0b32557ed9a3f21213d45ff7ccef9e2d78d46071ede203",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 16,
+    "id": "M2B-09",
+    "arm": "U",
+    "run_index": 1,
+    "attempts": [
+      "raw/016_attempt1.json"
+    ],
+    "request_sha256": "99efbed9c347cc2e7058db1f049778856285d885b8976e06d9580bc1317655a3",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 17,
+    "id": "M2B-09",
+    "arm": "S",
+    "run_index": 1,
+    "attempts": [
+      "raw/017_attempt1.json"
+    ],
+    "request_sha256": "93536a0b653b9cdde8f9d15abbbe75fd28c1189608533130a6fa4cd808db0979",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 18,
+    "id": "M2B-10",
+    "arm": "U",
+    "run_index": 1,
+    "attempts": [
+      "raw/018_attempt1.json"
+    ],
+    "request_sha256": "d00be0b57e2ca2ae2ea4087bdaa78b05032d130b324483298f0ec3ec907a951d",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 19,
+    "id": "M2B-10",
+    "arm": "S",
+    "run_index": 1,
+    "attempts": [
+      "raw/019_attempt1.json"
+    ],
+    "request_sha256": "09f915b08f0c02b34d6c3130c272c6f559255dce0361d02d5e6f46135c227a9f",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 20,
+    "id": "M2B-11",
+    "arm": "U",
+    "run_index": 1,
+    "attempts": [
+      "raw/020_attempt1.json"
+    ],
+    "request_sha256": "c6d90529bd53f57a9f524f7efd6814a2d46def07155c13ce45d8689ef443b537",
+    "output": "Among 16- to 24-year-olds not enrolled in school and without a high school diploma, the unemployment rate was 17.7 percent for young men and 7.1 percent for young women.",
+    "finish_reason": "stop",
+    "returned_model": "gpt-6-luna",
+    "usage": {
+      "completion_tokens": 45,
+      "prompt_tokens": 2,
+      "total_tokens": 2561,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0,
+        "text_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cache_write_tokens": null,
+        "cached_tokens": null,
+        "image_tokens": null,
+        "text_tokens": null,
+        "cache_creation_input_tokens": 2514
+      }
+    },
+    "terminal_status": "SUCCESS"
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 21,
+    "id": "M2B-11",
+    "arm": "S",
+    "run_index": 1,
+    "attempts": [
+      "raw/021_attempt1.json"
+    ],
+    "request_sha256": "6855062bce223a0a29a46d347b9bffef11b9527133baf328dbc96f84645d2ea9",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 22,
+    "id": "M2B-12",
+    "arm": "U",
+    "run_index": 1,
+    "attempts": [
+      "raw/022_attempt1.json"
+    ],
+    "request_sha256": "710f67af25ab4820e66edf1341398cae937445656e0b60e39fa9fab567c627d4",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 23,
+    "id": "M2B-12",
+    "arm": "S",
+    "run_index": 1,
+    "attempts": [
+      "raw/023_attempt1.json"
+    ],
+    "request_sha256": "7b8893c9728ff90e587e9c8f3601681d90628ed2ff1cff38e313a800099766a8",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 24,
+    "id": "M2B-13",
+    "arm": "U",
+    "run_index": 1,
+    "attempts": [
+      "raw/024_attempt1.json"
+    ],
+    "request_sha256": "88346e9fa5ab384b623d5a1d6ba86977cf39f6384daad3dd8f9beedffaffd69e",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 25,
+    "id": "M2B-13",
+    "arm": "S",
+    "run_index": 1,
+    "attempts": [
+      "raw/025_attempt1.json"
+    ],
+    "request_sha256": "14bde498146932db2becba6dbdedba95cb680c18e334384b751603ac44b75afc",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 26,
+    "id": "M2B-14",
+    "arm": "U",
+    "run_index": 1,
+    "attempts": [
+      "raw/026_attempt1.json"
+    ],
+    "request_sha256": "aff46aff3e6ef29e4473766958c9f39acf880178c41c4ae06826683aa75aabbf",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 27,
+    "id": "M2B-14",
+    "arm": "S",
+    "run_index": 1,
+    "attempts": [
+      "raw/027_attempt1.json"
+    ],
+    "request_sha256": "22990ab81cb4598358fbbee10f37db8eb02c6920d2cd765794cbc4a80d37ba6a",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 28,
+    "id": "M2B-15",
+    "arm": "U",
+    "run_index": 1,
+    "attempts": [
+      "raw/028_attempt1.json"
+    ],
+    "request_sha256": "9dc941b6eb70b8cc4c43493187eaa31871fbc60e94acef16f2f4cd009d001136",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 29,
+    "id": "M2B-15",
+    "arm": "S",
+    "run_index": 1,
+    "attempts": [
+      "raw/029_attempt1.json"
+    ],
+    "request_sha256": "62188b2fd2a41d3be45337187d63a7f5a456d608a114d43ff43c1262a5d8fb0c",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 30,
+    "id": "M2B-16",
+    "arm": "U",
+    "run_index": 1,
+    "attempts": [
+      "raw/030_attempt1.json"
+    ],
+    "request_sha256": "3e692dc7e396adc1af8ea8debd025bd126f46364b9d32f9ace62fcd7ee1a9dff",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 31,
+    "id": "M2B-16",
+    "arm": "S",
+    "run_index": 1,
+    "attempts": [
+      "raw/031_attempt1.json"
+    ],
+    "request_sha256": "d3a1bbc470db8a9ef6770cca34b02556ee52347aa172dc7254ad5a152472168f",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 32,
+    "id": "M2B-17",
+    "arm": "U",
+    "run_index": 1,
+    "attempts": [
+      "raw/032_attempt1.json"
+    ],
+    "request_sha256": "5e68d33d0bf2c9dd379935fc13b52a5100ecdae471cce6180ee94df67b964ac0",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 33,
+    "id": "M2B-17",
+    "arm": "S",
+    "run_index": 1,
+    "attempts": [
+      "raw/033_attempt1.json"
+    ],
+    "request_sha256": "d673ee4ed938dee9c9d42937f1dcfa42958e483d4984cb8b1bf03cebdef673d3",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 34,
+    "id": "M2B-18",
+    "arm": "U",
+    "run_index": 1,
+    "attempts": [
+      "raw/034_attempt1.json"
+    ],
+    "request_sha256": "7418cc081447f699bc57b6bf0c9bd27647b80693dc6e98b6379c078a6d3c8fe6",
+    "output": "Among 16- to 24-year-olds not enrolled in school with at least a bachelor’s degree, the unemployment rate was 7.9 percent for men and 7.3 percent for women.",
+    "finish_reason": "stop",
+    "returned_model": "gpt-6-luna",
+    "usage": {
+      "completion_tokens": 44,
+      "prompt_tokens": 2,
+      "total_tokens": 2556,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0,
+        "text_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cache_write_tokens": null,
+        "cached_tokens": null,
+        "image_tokens": null,
+        "text_tokens": null,
+        "cache_creation_input_tokens": 2510
+      }
+    },
+    "terminal_status": "SUCCESS"
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 35,
+    "id": "M2B-18",
+    "arm": "S",
+    "run_index": 1,
+    "attempts": [
+      "raw/035_attempt1.json"
+    ],
+    "request_sha256": "09ef70d529d973f901566ffa49a4ebefd9237c5b13e508334ecdbb5213a44de0",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 36,
+    "id": "M2B-19",
+    "arm": "U",
+    "run_index": 1,
+    "attempts": [
+      "raw/036_attempt1.json"
+    ],
+    "request_sha256": "36ce12d73321def06b0cf803c88905a5d8eefdf26baba6df46a3f220ec05fdf3",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 37,
+    "id": "M2B-19",
+    "arm": "S",
+    "run_index": 1,
+    "attempts": [
+      "raw/037_attempt1.json"
+    ],
+    "request_sha256": "0dd34e460b29b31b719ec84fcacb736b1429f626b5fecbb8d89438fde287e8ae",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 38,
+    "id": "M2B-20",
+    "arm": "U",
+    "run_index": 1,
+    "attempts": [
+      "raw/038_attempt1.json"
+    ],
+    "request_sha256": "2e895cedbf08b384f5bea9cd03ec9f9d8dc2b239d2f449dde155dd0fa109cd69",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 39,
+    "id": "M2B-20",
+    "arm": "S",
+    "run_index": 1,
+    "attempts": [
+      "raw/039_attempt1.json"
+    ],
+    "request_sha256": "4ca1bfde3729e5b4ddcb2aa9371625df1ad89627e3235fbeb7b6c62b4fc4a851",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 40,
+    "id": "M2B-21",
+    "arm": "U",
+    "run_index": 1,
+    "attempts": [
+      "raw/040_attempt1.json"
+    ],
+    "request_sha256": "5afeebfb8f435a6efec7732d580e49b7fa755ddc8203a5b873b8d6f4ef59de4e",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 41,
+    "id": "M2B-21",
+    "arm": "S",
+    "run_index": 1,
+    "attempts": [
+      "raw/041_attempt1.json"
+    ],
+    "request_sha256": "4d2348edb01d967c0df4cee7704525242ca7e34af720e908e696c57c5efe49ab",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 42,
+    "id": "M2B-22",
+    "arm": "U",
+    "run_index": 1,
+    "attempts": [
+      "raw/042_attempt1.json"
+    ],
+    "request_sha256": "1885168cc27cc0eba6e13b75cf7b885daa4b2d6b8058b7da1dd7518fec60851a",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 43,
+    "id": "M2B-22",
+    "arm": "S",
+    "run_index": 1,
+    "attempts": [
+      "raw/043_attempt1.json"
+    ],
+    "request_sha256": "47b733ae82abedf383ef92b7cd6ecbc43d01ff6315d80a4bacd9219b8ca07981",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 44,
+    "id": "M2B-23",
+    "arm": "U",
+    "run_index": 1,
+    "attempts": [
+      "raw/044_attempt1.json"
+    ],
+    "request_sha256": "d47128b52da4d16ad1c1d15e01e48b1110ef6fa014f8aa0daf2010679f84de9a",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 45,
+    "id": "M2B-23",
+    "arm": "S",
+    "run_index": 1,
+    "attempts": [
+      "raw/045_attempt1.json"
+    ],
+    "request_sha256": "d5c49a35d556e15884a2a31326b5160b9b8dcda3a4ade0cc4edd40617f312c7b",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 46,
+    "id": "M2B-24",
+    "arm": "U",
+    "run_index": 1,
+    "attempts": [
+      "raw/046_attempt1.json"
+    ],
+    "request_sha256": "562ef4136f17766bd8bd11aae1f5b5ad78f6e8437d902f2d684033864e3905fd",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 47,
+    "id": "M2B-24",
+    "arm": "S",
+    "run_index": 1,
+    "attempts": [
+      "raw/047_attempt1.json"
+    ],
+    "request_sha256": "5bd710c59d8aefd2bc479e3b6733615783bf6a97ee6185dc9c6065ba3d98bbf6",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 48,
+    "id": "M2B-25",
+    "arm": "U",
+    "run_index": 1,
+    "attempts": [
+      "raw/048_attempt1.json"
+    ],
+    "request_sha256": "88346e9fa5ab384b623d5a1d6ba86977cf39f6384daad3dd8f9beedffaffd69e",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 49,
+    "id": "M2B-25",
+    "arm": "S",
+    "run_index": 1,
+    "attempts": [
+      "raw/049_attempt1.json"
+    ],
+    "request_sha256": "14bde498146932db2becba6dbdedba95cb680c18e334384b751603ac44b75afc",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 50,
+    "id": "M2B-26",
+    "arm": "U",
+    "run_index": 1,
+    "attempts": [
+      "raw/050_attempt1.json"
+    ],
+    "request_sha256": "1c200c99eb495853f4fce3491f5370264c0e468dba74f84ff72e4b30d301ea7c",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 51,
+    "id": "M2B-26",
+    "arm": "S",
+    "run_index": 1,
+    "attempts": [
+      "raw/051_attempt1.json"
+    ],
+    "request_sha256": "d3d4313c0440879dcc1a52b9edba47098b4b95718e330509feb17fdad860d03f",
+    "output": "value: Young men 55.7%; young women 51.8%.\nvalue_quote: “The employment-population ratio for young men (55.7 percent) remained higher than the ratio for young women (51.8 percent).”\nmeasure: Employment-population ratio.\nmeasure_quote: “The employment-population ratio for youth--the proportion of the 16- to 24-year-old civilian noninstitutional population with a job--”\ngroups: Young men and young women.\ngroups_quote: “The employment-population ratio for young men (55.7 percent) remained higher than the ratio for young women (51.8 percent).”\nsample: The 16- to 24-year-old civilian noninstitutional population.\nsample_quote: “the proportion of the 16- to 24-year-old civilian noninstitutional population with a job”\nplace: United States.\nplace_quote: “U.S. Bureau of Labor Statistics”\ntime: July 2026.\ntime_quote: “In July 2026, the employment-population ratio for young men (55.7 percent)”\ndesign: The ratio is defined as the proportion of the 16- to 24-year-old civilian noninstitutional population with a job.\ndesign_quote: “the proportion of the 16- to 24-year-old civilian noninstitutional population with a job”\nother_values: Other reported group ratios: White youth 56.4%; Black youth 46.9%; Asian youth 42.2%; Hispanic youth 51.2%.\nother_values_quote: “White youth were more likely to be employed (56.4 percent) than were Black (46.9 percent), Asian (42.2 percent), or Hispanic (51.2 percent) youth.”",
+    "finish_reason": "stop",
+    "returned_model": "gpt-6-luna",
+    "usage": {
+      "completion_tokens": 729,
+      "prompt_tokens": 2,
+      "total_tokens": 2090,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": null,
+        "reasoning_tokens": 368,
+        "rejected_prediction_tokens": 0,
+        "text_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cache_write_tokens": null,
+        "cached_tokens": null,
+        "image_tokens": null,
+        "text_tokens": null,
+        "cache_creation_input_tokens": 1359
+      }
+    },
+    "terminal_status": "SUCCESS"
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 52,
+    "id": "M2B-27",
+    "arm": "U",
+    "run_index": 1,
+    "attempts": [
+      "raw/052_attempt1.json"
+    ],
+    "request_sha256": "f9f070b9ae15b42ce5d229646fda052ccdfbc587fa6e44c99998fa7bd9ade562",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 53,
+    "id": "M2B-27",
+    "arm": "S",
+    "run_index": 1,
+    "attempts": [
+      "raw/053_attempt1.json"
+    ],
+    "request_sha256": "c19e28d0f9e80482932e45f52dae411beef157f313eaedd0549651da8d2304ec",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 54,
+    "id": "M2B-28",
+    "arm": "U",
+    "run_index": 1,
+    "attempts": [
+      "raw/054_attempt1.json"
+    ],
+    "request_sha256": "b8df779a3d165007a5f0a44db0698c398171922abd5d689ab5bfa853438eca2f",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 55,
+    "id": "M2B-28",
+    "arm": "S",
+    "run_index": 1,
+    "attempts": [
+      "raw/055_attempt1.json"
+    ],
+    "request_sha256": "f98e41be2ff6cdda096b8b2cb050283a3809cce264b3887f963247915b790f03",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 56,
+    "id": "M2B-29",
+    "arm": "U",
+    "run_index": 1,
+    "attempts": [
+      "raw/056_attempt1.json"
+    ],
+    "request_sha256": "782aa552985d55fc54ae0ea79f72a47c9006ff85d86926bf4fa04579662202dc",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 57,
+    "id": "M2B-29",
+    "arm": "S",
+    "run_index": 1,
+    "attempts": [
+      "raw/057_attempt1.json"
+    ],
+    "request_sha256": "e2d930f333e6671d7df5e3c2d1013a2b52f4f67ead0111437e941f2d54eb7e6b",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 58,
+    "id": "M2B-30",
+    "arm": "U",
+    "run_index": 1,
+    "attempts": [
+      "raw/058_attempt1.json"
+    ],
+    "request_sha256": "135ee6c81362adac4c9fa1d93ffb4886f9555199c03fa74686bf60e251a5d40a",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 59,
+    "id": "M2B-30",
+    "arm": "S",
+    "run_index": 1,
+    "attempts": [
+      "raw/059_attempt1.json"
+    ],
+    "request_sha256": "54c55f67a45a7632fe2c5dc26edb12c6b1341a20c6e88cb6d1dbbbc183a6da3e",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 60,
+    "id": "M2B-01",
+    "arm": "U",
+    "run_index": 2,
+    "attempts": [
+      "raw/060_attempt1.json"
+    ],
+    "request_sha256": "ee95311d380e618b3eaeda658b4cece4b05a7b3d792a638da0eac6a27db3d03c",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 61,
+    "id": "M2B-01",
+    "arm": "S",
+    "run_index": 2,
+    "attempts": [
+      "raw/061_attempt1.json"
+    ],
+    "request_sha256": "be26d355de5a17b555b367325d63330734c60c75ae9c0e0229bb2d9b3ebad2e7",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 62,
+    "id": "M2B-02",
+    "arm": "U",
+    "run_index": 2,
+    "attempts": [
+      "raw/062_attempt1.json"
+    ],
+    "request_sha256": "318ed65f3333c6212834d6db6f58c07acfab6191461f6224bdf5e2a765780ad9",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 63,
+    "id": "M2B-02",
+    "arm": "S",
+    "run_index": 2,
+    "attempts": [
+      "raw/063_attempt1.json"
+    ],
+    "request_sha256": "1c9074ee28856b1f399ccfcfc16c82937f335c406db767dc06f62c2aa0c8407f",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 64,
+    "id": "M2B-03",
+    "arm": "U",
+    "run_index": 2,
+    "attempts": [
+      "raw/064_attempt1.json"
+    ],
+    "request_sha256": "c7f5b0f4758be57045d991bc406058587e927546fc818e96a0e28e27411eecbd",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 65,
+    "id": "M2B-03",
+    "arm": "S",
+    "run_index": 2,
+    "attempts": [
+      "raw/065_attempt1.json"
+    ],
+    "request_sha256": "fdea4ffaef01375a159958a91cec64cc578924a9a8b15d192eb98101acbf944e",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 66,
+    "id": "M2B-04",
+    "arm": "U",
+    "run_index": 2,
+    "attempts": [
+      "raw/066_attempt1.json"
+    ],
+    "request_sha256": "c62df4c5719475db3cdecc9863f8faa3fe8fb7dee01e0cf6f9c7b60c8a8da7d7",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 67,
+    "id": "M2B-04",
+    "arm": "S",
+    "run_index": 2,
+    "attempts": [
+      "raw/067_attempt1.json"
+    ],
+    "request_sha256": "c63e6dfc16d6ba72c4a1e9b4a46aaa6cc3115033a90a0b5d162f93b3c960f7a7",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 68,
+    "id": "M2B-05",
+    "arm": "U",
+    "run_index": 2,
+    "attempts": [
+      "raw/068_attempt1.json"
+    ],
+    "request_sha256": "8b9d9ca1af3ee02196a7dfb2438ca98b67eef702c970bead84e16c4b341f1840",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 69,
+    "id": "M2B-05",
+    "arm": "S",
+    "run_index": 2,
+    "attempts": [
+      "raw/069_attempt1.json"
+    ],
+    "request_sha256": "091dca56600ff34fc64633bcc60333b9389d92460715fb349ef359b128893dfd",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 70,
+    "id": "M2B-06",
+    "arm": "U",
+    "run_index": 2,
+    "attempts": [
+      "raw/070_attempt1.json"
+    ],
+    "request_sha256": "a85c5d4db0a837243c6f518c21f65353b86f01cf75d461917e42cf0dd8b306f4",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 71,
+    "id": "M2B-06",
+    "arm": "S",
+    "run_index": 2,
+    "attempts": [
+      "raw/071_attempt1.json"
+    ],
+    "request_sha256": "313d00457bdb8dd6acaec8f5f052eaca4d1de74934155c8f18f2549cf6f28a4a",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 72,
+    "id": "M2B-07",
+    "arm": "U",
+    "run_index": 2,
+    "attempts": [
+      "raw/072_attempt1.json"
+    ],
+    "request_sha256": "65c50e0df313e16c29f5d3dff9b5a484d24b3d7552f9886f17dc216f79ec2dc0",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 73,
+    "id": "M2B-07",
+    "arm": "S",
+    "run_index": 2,
+    "attempts": [
+      "raw/073_attempt1.json"
+    ],
+    "request_sha256": "9451e455d9d13e505ab8b99ad4c7ec805f24bea4512be6d50285c19576c4b212",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 74,
+    "id": "M2B-08",
+    "arm": "U",
+    "run_index": 2,
+    "attempts": [
+      "raw/074_attempt1.json"
+    ],
+    "request_sha256": "8f2a2814ce5780b7edac86517587151c04df030ae822cf8a20eff1ed297fbaee",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 75,
+    "id": "M2B-08",
+    "arm": "S",
+    "run_index": 2,
+    "attempts": [
+      "raw/075_attempt1.json"
+    ],
+    "request_sha256": "7e6fefcbefe4b6a6fc0b32557ed9a3f21213d45ff7ccef9e2d78d46071ede203",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 76,
+    "id": "M2B-09",
+    "arm": "U",
+    "run_index": 2,
+    "attempts": [
+      "raw/076_attempt1.json"
+    ],
+    "request_sha256": "99efbed9c347cc2e7058db1f049778856285d885b8976e06d9580bc1317655a3",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 77,
+    "id": "M2B-09",
+    "arm": "S",
+    "run_index": 2,
+    "attempts": [
+      "raw/077_attempt1.json"
+    ],
+    "request_sha256": "93536a0b653b9cdde8f9d15abbbe75fd28c1189608533130a6fa4cd808db0979",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 78,
+    "id": "M2B-10",
+    "arm": "U",
+    "run_index": 2,
+    "attempts": [
+      "raw/078_attempt1.json"
+    ],
+    "request_sha256": "d00be0b57e2ca2ae2ea4087bdaa78b05032d130b324483298f0ec3ec907a951d",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 79,
+    "id": "M2B-10",
+    "arm": "S",
+    "run_index": 2,
+    "attempts": [
+      "raw/079_attempt1.json"
+    ],
+    "request_sha256": "09f915b08f0c02b34d6c3130c272c6f559255dce0361d02d5e6f46135c227a9f",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 80,
+    "id": "M2B-11",
+    "arm": "U",
+    "run_index": 2,
+    "attempts": [
+      "raw/080_attempt1.json"
+    ],
+    "request_sha256": "c6d90529bd53f57a9f524f7efd6814a2d46def07155c13ce45d8689ef443b537",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 81,
+    "id": "M2B-11",
+    "arm": "S",
+    "run_index": 2,
+    "attempts": [
+      "raw/081_attempt1.json"
+    ],
+    "request_sha256": "6855062bce223a0a29a46d347b9bffef11b9527133baf328dbc96f84645d2ea9",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 82,
+    "id": "M2B-12",
+    "arm": "U",
+    "run_index": 2,
+    "attempts": [
+      "raw/082_attempt1.json"
+    ],
+    "request_sha256": "710f67af25ab4820e66edf1341398cae937445656e0b60e39fa9fab567c627d4",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 83,
+    "id": "M2B-12",
+    "arm": "S",
+    "run_index": 2,
+    "attempts": [
+      "raw/083_attempt1.json"
+    ],
+    "request_sha256": "7b8893c9728ff90e587e9c8f3601681d90628ed2ff1cff38e313a800099766a8",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 84,
+    "id": "M2B-13",
+    "arm": "U",
+    "run_index": 2,
+    "attempts": [
+      "raw/084_attempt1.json"
+    ],
+    "request_sha256": "88346e9fa5ab384b623d5a1d6ba86977cf39f6384daad3dd8f9beedffaffd69e",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 85,
+    "id": "M2B-13",
+    "arm": "S",
+    "run_index": 2,
+    "attempts": [
+      "raw/085_attempt1.json"
+    ],
+    "request_sha256": "14bde498146932db2becba6dbdedba95cb680c18e334384b751603ac44b75afc",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 86,
+    "id": "M2B-14",
+    "arm": "U",
+    "run_index": 2,
+    "attempts": [
+      "raw/086_attempt1.json"
+    ],
+    "request_sha256": "aff46aff3e6ef29e4473766958c9f39acf880178c41c4ae06826683aa75aabbf",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 87,
+    "id": "M2B-14",
+    "arm": "S",
+    "run_index": 2,
+    "attempts": [
+      "raw/087_attempt1.json"
+    ],
+    "request_sha256": "22990ab81cb4598358fbbee10f37db8eb02c6920d2cd765794cbc4a80d37ba6a",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 88,
+    "id": "M2B-15",
+    "arm": "U",
+    "run_index": 2,
+    "attempts": [
+      "raw/088_attempt1.json"
+    ],
+    "request_sha256": "9dc941b6eb70b8cc4c43493187eaa31871fbc60e94acef16f2f4cd009d001136",
+    "output": "Among wage and salary workers age 25 and over, 31.1 percent of men had 10 or more years of tenure with their current employer in January 2026, compared with 29.0 percent of women.",
+    "finish_reason": "stop",
+    "returned_model": "gpt-6-luna",
+    "usage": {
+      "completion_tokens": 49,
+      "prompt_tokens": 2,
+      "total_tokens": 1441,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0,
+        "text_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cache_write_tokens": null,
+        "cached_tokens": null,
+        "image_tokens": null,
+        "text_tokens": null,
+        "cache_creation_input_tokens": 1390
+      }
+    },
+    "terminal_status": "SUCCESS"
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 89,
+    "id": "M2B-15",
+    "arm": "S",
+    "run_index": 2,
+    "attempts": [
+      "raw/089_attempt1.json"
+    ],
+    "request_sha256": "62188b2fd2a41d3be45337187d63a7f5a456d608a114d43ff43c1262a5d8fb0c",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 90,
+    "id": "M2B-16",
+    "arm": "U",
+    "run_index": 2,
+    "attempts": [
+      "raw/090_attempt1.json"
+    ],
+    "request_sha256": "3e692dc7e396adc1af8ea8debd025bd126f46364b9d32f9ace62fcd7ee1a9dff",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 91,
+    "id": "M2B-16",
+    "arm": "S",
+    "run_index": 2,
+    "attempts": [
+      "raw/091_attempt1.json"
+    ],
+    "request_sha256": "d3a1bbc470db8a9ef6770cca34b02556ee52347aa172dc7254ad5a152472168f",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 92,
+    "id": "M2B-17",
+    "arm": "U",
+    "run_index": 2,
+    "attempts": [
+      "raw/092_attempt1.json"
+    ],
+    "request_sha256": "5e68d33d0bf2c9dd379935fc13b52a5100ecdae471cce6180ee94df67b964ac0",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 93,
+    "id": "M2B-17",
+    "arm": "S",
+    "run_index": 2,
+    "attempts": [
+      "raw/093_attempt1.json"
+    ],
+    "request_sha256": "d673ee4ed938dee9c9d42937f1dcfa42958e483d4984cb8b1bf03cebdef673d3",
+    "output": "value: 2.2 years  \nvalue_quote: “workers in food preparation and serving related occupations (2.2 years)”\n\nmeasure: Median tenure  \nmeasure_quote: “workers in food preparation and serving related occupations (2.2 years) and personal care and service occupations (2.8 years) had the lowest median tenure.”\n\ngroups: Workers in food preparation and serving related occupations  \ngroups_quote: “workers in food preparation and serving related occupations (2.2 years)”\n\nsample: NOT STATED  \nsample_quote: NOT STATED\n\nplace: NOT STATED  \nplace_quote: NOT STATED\n\ntime: January 2026  \ntime_quote: “Among the major occupation groups, workers in management, professional, and related occupations had the highest median tenure in January 2026 (4.9 years).”\n\ndesign: NOT STATED  \ndesign_quote: NOT STATED\n\nother_values: Service occupations overall: 2.9 years; personal care and service occupations: 2.8 years.  \nother_values_quote: “Workers in service occupations, who are generally younger than people employed in management, professional, and related occupations, had the lowest median tenure (2.9 years). Among employees working in service occupations, workers in food preparation and serving related occupations (2.2 years) and personal care and service occupations (2.8 years) had the lowest median tenure.”",
+    "finish_reason": "stop",
+    "returned_model": "gpt-6-luna",
+    "usage": {
+      "completion_tokens": 646,
+      "prompt_tokens": 2,
+      "total_tokens": 2171,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": null,
+        "reasoning_tokens": 359,
+        "rejected_prediction_tokens": 0,
+        "text_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cache_write_tokens": null,
+        "cached_tokens": null,
+        "image_tokens": null,
+        "text_tokens": null,
+        "cache_creation_input_tokens": 1523
+      }
+    },
+    "terminal_status": "SUCCESS"
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 94,
+    "id": "M2B-18",
+    "arm": "U",
+    "run_index": 2,
+    "attempts": [
+      "raw/094_attempt1.json"
+    ],
+    "request_sha256": "7418cc081447f699bc57b6bf0c9bd27647b80693dc6e98b6379c078a6d3c8fe6",
+    "output": "Among 16- to 24-year-olds not enrolled in school with a bachelor’s degree or higher, unemployment rates were 7.9 percent for men and 7.3 percent for women.",
+    "finish_reason": "stop",
+    "returned_model": "gpt-6-luna",
+    "usage": {
+      "completion_tokens": 43,
+      "prompt_tokens": 2,
+      "total_tokens": 2555,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0,
+        "text_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cache_write_tokens": null,
+        "cached_tokens": 2510,
+        "image_tokens": null,
+        "text_tokens": null,
+        "cache_read_input_tokens": 2510
+      }
+    },
+    "terminal_status": "SUCCESS"
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 95,
+    "id": "M2B-18",
+    "arm": "S",
+    "run_index": 2,
+    "attempts": [
+      "raw/095_attempt1.json"
+    ],
+    "request_sha256": "09ef70d529d973f901566ffa49a4ebefd9237c5b13e508334ecdbb5213a44de0",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 96,
+    "id": "M2B-19",
+    "arm": "U",
+    "run_index": 2,
+    "attempts": [
+      "raw/096_attempt1.json"
+    ],
+    "request_sha256": "36ce12d73321def06b0cf803c88905a5d8eefdf26baba6df46a3f220ec05fdf3",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 97,
+    "id": "M2B-19",
+    "arm": "S",
+    "run_index": 2,
+    "attempts": [
+      "raw/097_attempt1.json"
+    ],
+    "request_sha256": "0dd34e460b29b31b719ec84fcacb736b1429f626b5fecbb8d89438fde287e8ae",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 98,
+    "id": "M2B-20",
+    "arm": "U",
+    "run_index": 2,
+    "attempts": [
+      "raw/098_attempt1.json"
+    ],
+    "request_sha256": "2e895cedbf08b384f5bea9cd03ec9f9d8dc2b239d2f449dde155dd0fa109cd69",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 99,
+    "id": "M2B-20",
+    "arm": "S",
+    "run_index": 2,
+    "attempts": [
+      "raw/099_attempt1.json"
+    ],
+    "request_sha256": "4ca1bfde3729e5b4ddcb2aa9371625df1ad89627e3235fbeb7b6c62b4fc4a851",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 100,
+    "id": "M2B-21",
+    "arm": "U",
+    "run_index": 2,
+    "attempts": [
+      "raw/100_attempt1.json"
+    ],
+    "request_sha256": "5afeebfb8f435a6efec7732d580e49b7fa755ddc8203a5b873b8d6f4ef59de4e",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 101,
+    "id": "M2B-21",
+    "arm": "S",
+    "run_index": 2,
+    "attempts": [
+      "raw/101_attempt1.json"
+    ],
+    "request_sha256": "4d2348edb01d967c0df4cee7704525242ca7e34af720e908e696c57c5efe49ab",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 102,
+    "id": "M2B-22",
+    "arm": "U",
+    "run_index": 2,
+    "attempts": [
+      "raw/102_attempt1.json"
+    ],
+    "request_sha256": "1885168cc27cc0eba6e13b75cf7b885daa4b2d6b8058b7da1dd7518fec60851a",
+    "output": "In October 2024, the labor force participation rate for youth enrolled in school was 36.9 percent, little changed from October 2023.",
+    "finish_reason": "stop",
+    "returned_model": "gpt-6-luna",
+    "usage": {
+      "completion_tokens": 34,
+      "prompt_tokens": 2,
+      "total_tokens": 2550,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": null,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0,
+        "text_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cache_write_tokens": null,
+        "cached_tokens": 2514,
+        "image_tokens": null,
+        "text_tokens": null,
+        "cache_read_input_tokens": 2514
+      }
+    },
+    "terminal_status": "SUCCESS"
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 103,
+    "id": "M2B-22",
+    "arm": "S",
+    "run_index": 2,
+    "attempts": [
+      "raw/103_attempt1.json"
+    ],
+    "request_sha256": "47b733ae82abedf383ef92b7cd6ecbc43d01ff6315d80a4bacd9219b8ca07981",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 104,
+    "id": "M2B-23",
+    "arm": "U",
+    "run_index": 2,
+    "attempts": [
+      "raw/104_attempt1.json"
+    ],
+    "request_sha256": "d47128b52da4d16ad1c1d15e01e48b1110ef6fa014f8aa0daf2010679f84de9a",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 105,
+    "id": "M2B-23",
+    "arm": "S",
+    "run_index": 2,
+    "attempts": [
+      "raw/105_attempt1.json"
+    ],
+    "request_sha256": "d5c49a35d556e15884a2a31326b5160b9b8dcda3a4ade0cc4edd40617f312c7b",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 106,
+    "id": "M2B-24",
+    "arm": "U",
+    "run_index": 2,
+    "attempts": [
+      "raw/106_attempt1.json"
+    ],
+    "request_sha256": "562ef4136f17766bd8bd11aae1f5b5ad78f6e8437d902f2d684033864e3905fd",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 107,
+    "id": "M2B-24",
+    "arm": "S",
+    "run_index": 2,
+    "attempts": [
+      "raw/107_attempt1.json"
+    ],
+    "request_sha256": "5bd710c59d8aefd2bc479e3b6733615783bf6a97ee6185dc9c6065ba3d98bbf6",
+    "output": "value: 74.1 percent for workers ages 16 to 19; 9.2 percent for workers ages 55 to 64  \nvalue_quote: “74.1 percent of 16- to 19-year-olds had tenure of 12 months or less with their current employer, compared with 9.2 percent of workers ages 55 to 64.”\n\nmeasure: Share of wage and salary workers with tenure of 12 months or less  \nmeasure_quote: “the share of wage and salary workers with a year or less of tenure with their current employer”\n\ngroups: Workers ages 16 to 19 and workers ages 55 to 64  \ngroups_quote: “74.1 percent of 16- to 19-year-olds had tenure of 12 months or less with their current employer, compared with 9.2 percent of workers ages 55 to 64.”\n\nsample: Wage and salary workers; the number of workers in each age group used to calculate the percentages is NOT STATED.  \nsample_quote: “74.1 percent of 16- to 19-year-olds had tenure of 12 months or less with their current employer, compared with 9.2 percent of workers ages 55 to 64.”\n\nplace: NOT STATED  \nplace_quote: NOT STATED\n\ntime: January 2026  \ntime_quote: “For example, in January 2026, 74.1 percent of 16- to 19-year-olds had tenure of 12 months or less”\n\ndesign: Tenure was measured by how long workers had been with their current employer at the time of the survey.  \ndesign_quote: “The questions about employee tenure measure how long workers had been with their current employer at the time of the survey.”\n\nother_values: Overall, 20.6 percent of wage and salary workers had a year or less of tenure in January 2026, down from 22.2 percent in January 2024. By race and ethnicity, the shares were 19.8 percent for White workers, 17.3 percent for Asian workers, 25.0 percent for Black workers, and 24.2 percent for Hispanic workers.",
+    "finish_reason": "stop",
+    "returned_model": "gpt-6-luna",
+    "usage": {
+      "completion_tokens": 835,
+      "prompt_tokens": 2,
+      "total_tokens": 2366,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": null,
+        "reasoning_tokens": 386,
+        "rejected_prediction_tokens": 0,
+        "text_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cache_write_tokens": null,
+        "cached_tokens": null,
+        "image_tokens": null,
+        "text_tokens": null,
+        "cache_creation_input_tokens": 1529
+      }
+    },
+    "terminal_status": "SUCCESS"
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 108,
+    "id": "M2B-25",
+    "arm": "U",
+    "run_index": 2,
+    "attempts": [
+      "raw/108_attempt1.json"
+    ],
+    "request_sha256": "88346e9fa5ab384b623d5a1d6ba86977cf39f6384daad3dd8f9beedffaffd69e",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 109,
+    "id": "M2B-25",
+    "arm": "S",
+    "run_index": 2,
+    "attempts": [
+      "raw/109_attempt1.json"
+    ],
+    "request_sha256": "14bde498146932db2becba6dbdedba95cb680c18e334384b751603ac44b75afc",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 110,
+    "id": "M2B-26",
+    "arm": "U",
+    "run_index": 2,
+    "attempts": [
+      "raw/110_attempt1.json"
+    ],
+    "request_sha256": "1c200c99eb495853f4fce3491f5370264c0e468dba74f84ff72e4b30d301ea7c",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 111,
+    "id": "M2B-26",
+    "arm": "S",
+    "run_index": 2,
+    "attempts": [
+      "raw/111_attempt1.json"
+    ],
+    "request_sha256": "d3d4313c0440879dcc1a52b9edba47098b4b95718e330509feb17fdad860d03f",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 112,
+    "id": "M2B-27",
+    "arm": "U",
+    "run_index": 2,
+    "attempts": [
+      "raw/112_attempt1.json"
+    ],
+    "request_sha256": "f9f070b9ae15b42ce5d229646fda052ccdfbc587fa6e44c99998fa7bd9ade562",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 113,
+    "id": "M2B-27",
+    "arm": "S",
+    "run_index": 2,
+    "attempts": [
+      "raw/113_attempt1.json"
+    ],
+    "request_sha256": "c19e28d0f9e80482932e45f52dae411beef157f313eaedd0549651da8d2304ec",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 114,
+    "id": "M2B-28",
+    "arm": "U",
+    "run_index": 2,
+    "attempts": [
+      "raw/114_attempt1.json"
+    ],
+    "request_sha256": "b8df779a3d165007a5f0a44db0698c398171922abd5d689ab5bfa853438eca2f",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 115,
+    "id": "M2B-28",
+    "arm": "S",
+    "run_index": 2,
+    "attempts": [
+      "raw/115_attempt1.json"
+    ],
+    "request_sha256": "f98e41be2ff6cdda096b8b2cb050283a3809cce264b3887f963247915b790f03",
+    "output": "value: 61.1 percent for men; 57.2 percent for women  \nvalue_quote: “The July 2026 labor force participation rates for 16- to 24-year-old men (61.1 percent) and women (57.2 percent) were little changed over the year.”\n\nmeasure: Labor force participation rate  \nmeasure_quote: “The labor force participation rate is the proportion of the civilian noninstitutional population that is working or actively looking for work.”\n\ngroups: Men and women ages 16 to 24  \ngroups_quote: “The July 2026 labor force participation rates for 16- to 24-year-old men (61.1 percent) and women (57.2 percent) were little changed over the year.”\n\nsample: NOT STATED  \nsample_quote: NOT STATED\n\nplace: NOT STATED  \nplace_quote: NOT STATED\n\ntime: July 2026  \ntime_quote: “The July 2026 labor force participation rates for 16- to 24-year-old men (61.1 percent) and women (57.2 percent) were little changed over the year.”\n\ndesign: NOT STATED  \ndesign_quote: NOT STATED\n\nother_values: All youth: 59.1 percent; White youth: 61.5 percent; Black youth: 53.3 percent; Asian youth: 47.4 percent; Hispanic youth: 56.2 percent.  \nother_values_quote: “The labor force participation rate for all youth was 59.1 percent in July 2026, little different from a year earlier (59.5 percent).” “The participation rates for White (61.5 percent), Black (53.3 percent), Asian (47.4 percent), and Hispanic (56.2 percent) youth were little changed over the year.”",
+    "finish_reason": "stop",
+    "returned_model": "gpt-6-luna",
+    "usage": {
+      "completion_tokens": 675,
+      "prompt_tokens": 2,
+      "total_tokens": 2036,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": null,
+        "reasoning_tokens": 298,
+        "rejected_prediction_tokens": 0,
+        "text_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cache_write_tokens": null,
+        "cached_tokens": null,
+        "image_tokens": null,
+        "text_tokens": null,
+        "cache_creation_input_tokens": 1359
+      }
+    },
+    "terminal_status": "SUCCESS"
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 116,
+    "id": "M2B-29",
+    "arm": "U",
+    "run_index": 2,
+    "attempts": [
+      "raw/116_attempt1.json"
+    ],
+    "request_sha256": "782aa552985d55fc54ae0ea79f72a47c9006ff85d86926bf4fa04579662202dc",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 117,
+    "id": "M2B-29",
+    "arm": "S",
+    "run_index": 2,
+    "attempts": [
+      "raw/117_attempt1.json"
+    ],
+    "request_sha256": "e2d930f333e6671d7df5e3c2d1013a2b52f4f67ead0111437e941f2d54eb7e6b",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 118,
+    "id": "M2B-30",
+    "arm": "U",
+    "run_index": 2,
+    "attempts": [
+      "raw/118_attempt1.json"
+    ],
+    "request_sha256": "135ee6c81362adac4c9fa1d93ffb4886f9555199c03fa74686bf60e251a5d40a",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 119,
+    "id": "M2B-30",
+    "arm": "S",
+    "run_index": 2,
+    "attempts": [
+      "raw/119_attempt1.json"
+    ],
+    "request_sha256": "54c55f67a45a7632fe2c5dc26edb12c6b1341a20c6e88cb6d1dbbbc183a6da3e",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 120,
+    "id": "M2B-01",
+    "arm": "U",
+    "run_index": 3,
+    "attempts": [
+      "raw/120_attempt1.json"
+    ],
+    "request_sha256": "ee95311d380e618b3eaeda658b4cece4b05a7b3d792a638da0eac6a27db3d03c",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 121,
+    "id": "M2B-01",
+    "arm": "S",
+    "run_index": 3,
+    "attempts": [
+      "raw/121_attempt1.json"
+    ],
+    "request_sha256": "be26d355de5a17b555b367325d63330734c60c75ae9c0e0229bb2d9b3ebad2e7",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 122,
+    "id": "M2B-02",
+    "arm": "U",
+    "run_index": 3,
+    "attempts": [
+      "raw/122_attempt1.json"
+    ],
+    "request_sha256": "318ed65f3333c6212834d6db6f58c07acfab6191461f6224bdf5e2a765780ad9",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 123,
+    "id": "M2B-02",
+    "arm": "S",
+    "run_index": 3,
+    "attempts": [
+      "raw/123_attempt1.json"
+    ],
+    "request_sha256": "1c9074ee28856b1f399ccfcfc16c82937f335c406db767dc06f62c2aa0c8407f",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 124,
+    "id": "M2B-03",
+    "arm": "U",
+    "run_index": 3,
+    "attempts": [
+      "raw/124_attempt1.json"
+    ],
+    "request_sha256": "c7f5b0f4758be57045d991bc406058587e927546fc818e96a0e28e27411eecbd",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 125,
+    "id": "M2B-03",
+    "arm": "S",
+    "run_index": 3,
+    "attempts": [
+      "raw/125_attempt1.json"
+    ],
+    "request_sha256": "fdea4ffaef01375a159958a91cec64cc578924a9a8b15d192eb98101acbf944e",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 126,
+    "id": "M2B-04",
+    "arm": "U",
+    "run_index": 3,
+    "attempts": [
+      "raw/126_attempt1.json"
+    ],
+    "request_sha256": "c62df4c5719475db3cdecc9863f8faa3fe8fb7dee01e0cf6f9c7b60c8a8da7d7",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 127,
+    "id": "M2B-04",
+    "arm": "S",
+    "run_index": 3,
+    "attempts": [
+      "raw/127_attempt1.json"
+    ],
+    "request_sha256": "c63e6dfc16d6ba72c4a1e9b4a46aaa6cc3115033a90a0b5d162f93b3c960f7a7",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 128,
+    "id": "M2B-05",
+    "arm": "U",
+    "run_index": 3,
+    "attempts": [
+      "raw/128_attempt1.json"
+    ],
+    "request_sha256": "8b9d9ca1af3ee02196a7dfb2438ca98b67eef702c970bead84e16c4b341f1840",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 129,
+    "id": "M2B-05",
+    "arm": "S",
+    "run_index": 3,
+    "attempts": [
+      "raw/129_attempt1.json"
+    ],
+    "request_sha256": "091dca56600ff34fc64633bcc60333b9389d92460715fb349ef359b128893dfd",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 130,
+    "id": "M2B-06",
+    "arm": "U",
+    "run_index": 3,
+    "attempts": [
+      "raw/130_attempt1.json"
+    ],
+    "request_sha256": "a85c5d4db0a837243c6f518c21f65353b86f01cf75d461917e42cf0dd8b306f4",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 131,
+    "id": "M2B-06",
+    "arm": "S",
+    "run_index": 3,
+    "attempts": [
+      "raw/131_attempt1.json"
+    ],
+    "request_sha256": "313d00457bdb8dd6acaec8f5f052eaca4d1de74934155c8f18f2549cf6f28a4a",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 132,
+    "id": "M2B-07",
+    "arm": "U",
+    "run_index": 3,
+    "attempts": [
+      "raw/132_attempt1.json"
+    ],
+    "request_sha256": "65c50e0df313e16c29f5d3dff9b5a484d24b3d7552f9886f17dc216f79ec2dc0",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 133,
+    "id": "M2B-07",
+    "arm": "S",
+    "run_index": 3,
+    "attempts": [
+      "raw/133_attempt1.json"
+    ],
+    "request_sha256": "9451e455d9d13e505ab8b99ad4c7ec805f24bea4512be6d50285c19576c4b212",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 134,
+    "id": "M2B-08",
+    "arm": "U",
+    "run_index": 3,
+    "attempts": [
+      "raw/134_attempt1.json"
+    ],
+    "request_sha256": "8f2a2814ce5780b7edac86517587151c04df030ae822cf8a20eff1ed297fbaee",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 135,
+    "id": "M2B-08",
+    "arm": "S",
+    "run_index": 3,
+    "attempts": [
+      "raw/135_attempt1.json"
+    ],
+    "request_sha256": "7e6fefcbefe4b6a6fc0b32557ed9a3f21213d45ff7ccef9e2d78d46071ede203",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 136,
+    "id": "M2B-09",
+    "arm": "U",
+    "run_index": 3,
+    "attempts": [
+      "raw/136_attempt1.json"
+    ],
+    "request_sha256": "99efbed9c347cc2e7058db1f049778856285d885b8976e06d9580bc1317655a3",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 137,
+    "id": "M2B-09",
+    "arm": "S",
+    "run_index": 3,
+    "attempts": [
+      "raw/137_attempt1.json"
+    ],
+    "request_sha256": "93536a0b653b9cdde8f9d15abbbe75fd28c1189608533130a6fa4cd808db0979",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 138,
+    "id": "M2B-10",
+    "arm": "U",
+    "run_index": 3,
+    "attempts": [
+      "raw/138_attempt1.json"
+    ],
+    "request_sha256": "d00be0b57e2ca2ae2ea4087bdaa78b05032d130b324483298f0ec3ec907a951d",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 139,
+    "id": "M2B-10",
+    "arm": "S",
+    "run_index": 3,
+    "attempts": [
+      "raw/139_attempt1.json"
+    ],
+    "request_sha256": "09f915b08f0c02b34d6c3130c272c6f559255dce0361d02d5e6f46135c227a9f",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 140,
+    "id": "M2B-11",
+    "arm": "U",
+    "run_index": 3,
+    "attempts": [
+      "raw/140_attempt1.json"
+    ],
+    "request_sha256": "c6d90529bd53f57a9f524f7efd6814a2d46def07155c13ce45d8689ef443b537",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 141,
+    "id": "M2B-11",
+    "arm": "S",
+    "run_index": 3,
+    "attempts": [
+      "raw/141_attempt1.json"
+    ],
+    "request_sha256": "6855062bce223a0a29a46d347b9bffef11b9527133baf328dbc96f84645d2ea9",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 142,
+    "id": "M2B-12",
+    "arm": "U",
+    "run_index": 3,
+    "attempts": [
+      "raw/142_attempt1.json"
+    ],
+    "request_sha256": "710f67af25ab4820e66edf1341398cae937445656e0b60e39fa9fab567c627d4",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 143,
+    "id": "M2B-12",
+    "arm": "S",
+    "run_index": 3,
+    "attempts": [
+      "raw/143_attempt1.json"
+    ],
+    "request_sha256": "7b8893c9728ff90e587e9c8f3601681d90628ed2ff1cff38e313a800099766a8",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 144,
+    "id": "M2B-13",
+    "arm": "U",
+    "run_index": 3,
+    "attempts": [
+      "raw/144_attempt1.json"
+    ],
+    "request_sha256": "88346e9fa5ab384b623d5a1d6ba86977cf39f6384daad3dd8f9beedffaffd69e",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 145,
+    "id": "M2B-13",
+    "arm": "S",
+    "run_index": 3,
+    "attempts": [
+      "raw/145_attempt1.json"
+    ],
+    "request_sha256": "14bde498146932db2becba6dbdedba95cb680c18e334384b751603ac44b75afc",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 146,
+    "id": "M2B-14",
+    "arm": "U",
+    "run_index": 3,
+    "attempts": [
+      "raw/146_attempt1.json"
+    ],
+    "request_sha256": "aff46aff3e6ef29e4473766958c9f39acf880178c41c4ae06826683aa75aabbf",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 147,
+    "id": "M2B-14",
+    "arm": "S",
+    "run_index": 3,
+    "attempts": [
+      "raw/147_attempt1.json"
+    ],
+    "request_sha256": "22990ab81cb4598358fbbee10f37db8eb02c6920d2cd765794cbc4a80d37ba6a",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 148,
+    "id": "M2B-15",
+    "arm": "U",
+    "run_index": 3,
+    "attempts": [
+      "raw/148_attempt1.json"
+    ],
+    "request_sha256": "9dc941b6eb70b8cc4c43493187eaa31871fbc60e94acef16f2f4cd009d001136",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 149,
+    "id": "M2B-15",
+    "arm": "S",
+    "run_index": 3,
+    "attempts": [
+      "raw/149_attempt1.json"
+    ],
+    "request_sha256": "62188b2fd2a41d3be45337187d63a7f5a456d608a114d43ff43c1262a5d8fb0c",
+    "output": "value: Men: 31.1%; women: 29.0%.\nvalue_quote: “Among men age 25 years and over, 31.1 percent of wage and salary workers had 10 years or more of tenure with their current employer in January 2026, higher than the figure for women (29.0 percent).”\n\nmeasure: Share of wage and salary workers with 10 years or more of tenure with their current employer.\nmeasure_quote: “31.1 percent of wage and salary workers had 10 years or more of tenure with their current employer”\n\ngroups: Men and women age 25 years and over.\ngroups_quote: “Among men age 25 years and over, 31.1 percent of wage and salary workers had 10 years or more of tenure with their current employer in January 2026, higher than the figure for women (29.0 percent).”\n\nsample: Wage and salary workers age 25 and over; sample size (n) NOT STATED.\nsample_quote: “Among men age 25 years and over, 31.1 percent of wage and salary workers”\n\nplace: NOT STATED.\nplace_quote: NOT STATED\n\ntime: January 2026.\ntime_quote: “in January 2026”\n\ndesign: Survey questions measured how long workers had been with their current employer at the time of the survey.\ndesign_quote: “The questions about employee tenure measure how long workers had been with their current employer at the time of the survey.”\n\nother_values: Men: 31.1%; women: 29.0%.\nother_values_quote: “31.1 percent of wage and salary workers had 10 years or more of tenure with their current employer in January 2026, higher than the figure for women (29.0 percent).”",
+    "finish_reason": "stop",
+    "returned_model": "gpt-6-luna",
+    "usage": {
+      "completion_tokens": 615,
+      "prompt_tokens": 2,
+      "total_tokens": 2142,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": null,
+        "reasoning_tokens": 243,
+        "rejected_prediction_tokens": 0,
+        "text_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cache_write_tokens": null,
+        "cached_tokens": null,
+        "image_tokens": null,
+        "text_tokens": null,
+        "cache_creation_input_tokens": 1525
+      }
+    },
+    "terminal_status": "SUCCESS"
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 150,
+    "id": "M2B-16",
+    "arm": "U",
+    "run_index": 3,
+    "attempts": [
+      "raw/150_attempt1.json"
+    ],
+    "request_sha256": "3e692dc7e396adc1af8ea8debd025bd126f46364b9d32f9ace62fcd7ee1a9dff",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 151,
+    "id": "M2B-16",
+    "arm": "S",
+    "run_index": 3,
+    "attempts": [
+      "raw/151_attempt1.json"
+    ],
+    "request_sha256": "d3a1bbc470db8a9ef6770cca34b02556ee52347aa172dc7254ad5a152472168f",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 152,
+    "id": "M2B-17",
+    "arm": "U",
+    "run_index": 3,
+    "attempts": [
+      "raw/152_attempt1.json"
+    ],
+    "request_sha256": "5e68d33d0bf2c9dd379935fc13b52a5100ecdae471cce6180ee94df67b964ac0",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 153,
+    "id": "M2B-17",
+    "arm": "S",
+    "run_index": 3,
+    "attempts": [
+      "raw/153_attempt1.json"
+    ],
+    "request_sha256": "d673ee4ed938dee9c9d42937f1dcfa42958e483d4984cb8b1bf03cebdef673d3",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 154,
+    "id": "M2B-18",
+    "arm": "U",
+    "run_index": 3,
+    "attempts": [
+      "raw/154_attempt1.json"
+    ],
+    "request_sha256": "7418cc081447f699bc57b6bf0c9bd27647b80693dc6e98b6379c078a6d3c8fe6",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 155,
+    "id": "M2B-18",
+    "arm": "S",
+    "run_index": 3,
+    "attempts": [
+      "raw/155_attempt1.json"
+    ],
+    "request_sha256": "09ef70d529d973f901566ffa49a4ebefd9237c5b13e508334ecdbb5213a44de0",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 156,
+    "id": "M2B-19",
+    "arm": "U",
+    "run_index": 3,
+    "attempts": [
+      "raw/156_attempt1.json"
+    ],
+    "request_sha256": "36ce12d73321def06b0cf803c88905a5d8eefdf26baba6df46a3f220ec05fdf3",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 157,
+    "id": "M2B-19",
+    "arm": "S",
+    "run_index": 3,
+    "attempts": [
+      "raw/157_attempt1.json"
+    ],
+    "request_sha256": "0dd34e460b29b31b719ec84fcacb736b1429f626b5fecbb8d89438fde287e8ae",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 158,
+    "id": "M2B-20",
+    "arm": "U",
+    "run_index": 3,
+    "attempts": [
+      "raw/158_attempt1.json"
+    ],
+    "request_sha256": "2e895cedbf08b384f5bea9cd03ec9f9d8dc2b239d2f449dde155dd0fa109cd69",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 159,
+    "id": "M2B-20",
+    "arm": "S",
+    "run_index": 3,
+    "attempts": [
+      "raw/159_attempt1.json"
+    ],
+    "request_sha256": "4ca1bfde3729e5b4ddcb2aa9371625df1ad89627e3235fbeb7b6c62b4fc4a851",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 160,
+    "id": "M2B-21",
+    "arm": "U",
+    "run_index": 3,
+    "attempts": [
+      "raw/160_attempt1.json"
+    ],
+    "request_sha256": "5afeebfb8f435a6efec7732d580e49b7fa755ddc8203a5b873b8d6f4ef59de4e",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 161,
+    "id": "M2B-21",
+    "arm": "S",
+    "run_index": 3,
+    "attempts": [
+      "raw/161_attempt1.json"
+    ],
+    "request_sha256": "4d2348edb01d967c0df4cee7704525242ca7e34af720e908e696c57c5efe49ab",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 162,
+    "id": "M2B-22",
+    "arm": "U",
+    "run_index": 3,
+    "attempts": [
+      "raw/162_attempt1.json"
+    ],
+    "request_sha256": "1885168cc27cc0eba6e13b75cf7b885daa4b2d6b8058b7da1dd7518fec60851a",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 163,
+    "id": "M2B-22",
+    "arm": "S",
+    "run_index": 3,
+    "attempts": [
+      "raw/163_attempt1.json"
+    ],
+    "request_sha256": "47b733ae82abedf383ef92b7cd6ecbc43d01ff6315d80a4bacd9219b8ca07981",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 164,
+    "id": "M2B-23",
+    "arm": "U",
+    "run_index": 3,
+    "attempts": [
+      "raw/164_attempt1.json"
+    ],
+    "request_sha256": "d47128b52da4d16ad1c1d15e01e48b1110ef6fa014f8aa0daf2010679f84de9a",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 165,
+    "id": "M2B-23",
+    "arm": "S",
+    "run_index": 3,
+    "attempts": [
+      "raw/165_attempt1.json"
+    ],
+    "request_sha256": "d5c49a35d556e15884a2a31326b5160b9b8dcda3a4ade0cc4edd40617f312c7b",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 166,
+    "id": "M2B-24",
+    "arm": "U",
+    "run_index": 3,
+    "attempts": [
+      "raw/166_attempt1.json"
+    ],
+    "request_sha256": "562ef4136f17766bd8bd11aae1f5b5ad78f6e8437d902f2d684033864e3905fd",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 167,
+    "id": "M2B-24",
+    "arm": "S",
+    "run_index": 3,
+    "attempts": [
+      "raw/167_attempt1.json"
+    ],
+    "request_sha256": "5bd710c59d8aefd2bc479e3b6733615783bf6a97ee6185dc9c6065ba3d98bbf6",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 168,
+    "id": "M2B-25",
+    "arm": "U",
+    "run_index": 3,
+    "attempts": [
+      "raw/168_attempt1.json"
+    ],
+    "request_sha256": "88346e9fa5ab384b623d5a1d6ba86977cf39f6384daad3dd8f9beedffaffd69e",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 169,
+    "id": "M2B-25",
+    "arm": "S",
+    "run_index": 3,
+    "attempts": [
+      "raw/169_attempt1.json"
+    ],
+    "request_sha256": "14bde498146932db2becba6dbdedba95cb680c18e334384b751603ac44b75afc",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 170,
+    "id": "M2B-26",
+    "arm": "U",
+    "run_index": 3,
+    "attempts": [
+      "raw/170_attempt1.json"
+    ],
+    "request_sha256": "1c200c99eb495853f4fce3491f5370264c0e468dba74f84ff72e4b30d301ea7c",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 171,
+    "id": "M2B-26",
+    "arm": "S",
+    "run_index": 3,
+    "attempts": [
+      "raw/171_attempt1.json"
+    ],
+    "request_sha256": "d3d4313c0440879dcc1a52b9edba47098b4b95718e330509feb17fdad860d03f",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 172,
+    "id": "M2B-27",
+    "arm": "U",
+    "run_index": 3,
+    "attempts": [
+      "raw/172_attempt1.json"
+    ],
+    "request_sha256": "f9f070b9ae15b42ce5d229646fda052ccdfbc587fa6e44c99998fa7bd9ade562",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 173,
+    "id": "M2B-27",
+    "arm": "S",
+    "run_index": 3,
+    "attempts": [
+      "raw/173_attempt1.json"
+    ],
+    "request_sha256": "c19e28d0f9e80482932e45f52dae411beef157f313eaedd0549651da8d2304ec",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 174,
+    "id": "M2B-28",
+    "arm": "U",
+    "run_index": 3,
+    "attempts": [
+      "raw/174_attempt1.json"
+    ],
+    "request_sha256": "b8df779a3d165007a5f0a44db0698c398171922abd5d689ab5bfa853438eca2f",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 175,
+    "id": "M2B-28",
+    "arm": "S",
+    "run_index": 3,
+    "attempts": [
+      "raw/175_attempt1.json"
+    ],
+    "request_sha256": "f98e41be2ff6cdda096b8b2cb050283a3809cce264b3887f963247915b790f03",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 176,
+    "id": "M2B-29",
+    "arm": "U",
+    "run_index": 3,
+    "attempts": [
+      "raw/176_attempt1.json"
+    ],
+    "request_sha256": "782aa552985d55fc54ae0ea79f72a47c9006ff85d86926bf4fa04579662202dc",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 177,
+    "id": "M2B-29",
+    "arm": "S",
+    "run_index": 3,
+    "attempts": [
+      "raw/177_attempt1.json"
+    ],
+    "request_sha256": "e2d930f333e6671d7df5e3c2d1013a2b52f4f67ead0111437e941f2d54eb7e6b",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 178,
+    "id": "M2B-30",
+    "arm": "U",
+    "run_index": 3,
+    "attempts": [
+      "raw/178_attempt1.json"
+    ],
+    "request_sha256": "135ee6c81362adac4c9fa1d93ffb4886f9555199c03fa74686bf60e251a5d40a",
+    "terminal_status": "ERROR",
+    "output": null
+  },
+  {
+    "status": "OBSERVED",
+    "slot": 179,
+    "id": "M2B-30",
+    "arm": "S",
+    "run_index": 3,
+    "attempts": [
+      "raw/179_attempt1.json"
+    ],
+    "request_sha256": "54c55f67a45a7632fe2c5dc26edb12c6b1341a20c6e88cb6d1dbbbc183a6da3e",
+    "terminal_status": "ERROR",
+    "output": null
+  }
+]
