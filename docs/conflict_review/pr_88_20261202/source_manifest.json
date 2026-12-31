@@ -1,0 +1,60 @@
+{
+  "work_order": "WO-C1",
+  "repo": "JinnZ2/thermodynamic-accountability-framework",
+  "original_pr": 88,
+  "original_pr_url": "https://github.com/JinnZ2/thermodynamic-accountability-framework/pull/88",
+  "pr_reported_base_sha": "953f1a820c51253bbbb1b30a6215fce26fbc404b",
+  "actual_current_default_branch": "main",
+  "sources": [
+    {
+      "role": "merge-base",
+      "commit_sha": "30038f3bbd049558c2e10558776b2f4f7806fb7c",
+      "path": "CLAUDE.md",
+      "git_blob_sha": "21e7ade4869696b20db5b0835d28babe4b6760f0",
+      "sha256": "f9106a80924f95647ba454bfa79e5cb22f3252f2eddeb0a1a558a551d6112f6b",
+      "source_url": "https://github.com/JinnZ2/thermodynamic-accountability-framework/blob/30038f3bbd049558c2e10558776b2f4f7806fb7c/CLAUDE.md",
+      "restore_command": "git show 30038f3bbd049558c2e10558776b2f4f7806fb7c:CLAUDE.md",
+      "local_preservation_file": "evidence/CLAUDE.merge-base.md"
+    },
+    {
+      "role": "main",
+      "commit_sha": "b7132c3b0b23f70830f7cf09cf81c08fb6003949",
+      "path": "CLAUDE.md",
+      "git_blob_sha": "b58baca992c9de76abccbff1a7f2e8a3c9244369",
+      "sha256": "8a5e969fdf42a526dda14ad66f5bb2c37aed8e2b866626a1ca55ef515ae5e4ee",
+      "source_url": "https://github.com/JinnZ2/thermodynamic-accountability-framework/blob/b7132c3b0b23f70830f7cf09cf81c08fb6003949/CLAUDE.md",
+      "restore_command": "git show b7132c3b0b23f70830f7cf09cf81c08fb6003949:CLAUDE.md",
+      "local_preservation_file": "evidence/CLAUDE.main.md"
+    },
+    {
+      "role": "original-head",
+      "commit_sha": "c9dd2329513ac5b36b227a7b328cbf25d9ac6949",
+      "path": "CLAUDE.md",
+      "git_blob_sha": "de1debcaf9851b56e9b9923f30738efdd88a9838",
+      "sha256": "636555f4a75426054c288f18ca60748785f63cb82d0c2def44a05f6b65d48a58",
+      "source_url": "https://github.com/JinnZ2/thermodynamic-accountability-framework/blob/c9dd2329513ac5b36b227a7b328cbf25d9ac6949/CLAUDE.md",
+      "restore_command": "git show c9dd2329513ac5b36b227a7b328cbf25d9ac6949:CLAUDE.md",
+      "local_preservation_file": "evidence/CLAUDE.original-head.md"
+    }
+  ],
+  "original_added_suffix": {
+    "path": "clone_refspec_note_original.md",
+    "sha256": "de1326bfa2ceb0f1d3fdb93084b0c63f1953bd35d8bedb7d2a6b5ed2ef2599b3",
+    "bytes": 460,
+    "lines": 15,
+    "extraction": "original-head CLAUDE.md bytes after the complete merge-base CLAUDE.md prefix"
+  },
+  "conflicting_paths": [
+    "CLAUDE.md"
+  ],
+  "merge_evidence": {
+    "command": "git merge-tree --write-tree b7132c3b0b23f70830f7cf09cf81c08fb6003949 c9dd2329513ac5b36b227a7b328cbf25d9ac6949",
+    "exit_code": 1,
+    "tree_with_conflict_markers": "e5321f2d65c7f1722edb3274c6fc2a53c34b77e1",
+    "note": "Evidence only; not checked out, committed, or claimed resolved."
+  },
+  "carrying_commit_sha": "VOID",
+  "agent": "Manus",
+  "model": "unknown",
+  "session": "https://manus.im/app/7CHpscabHrc1asY69WMNwg"
+}
