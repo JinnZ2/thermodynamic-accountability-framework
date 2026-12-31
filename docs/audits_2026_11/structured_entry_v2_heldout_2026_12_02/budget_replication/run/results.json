@@ -1,0 +1,1422 @@
+{
+ "summary": {
+  "MAIN": {
+   "U": {
+    "CORRECT": 1,
+    "MISSING": 29
+   },
+   "S": {
+    "MISSING": 30
+   },
+   "decision_inputs": {
+    "b": 0,
+    "c": 1,
+    "sign_test_p": 1.0,
+    "S_wrong": 0,
+    "U_wrong": 0,
+    "decision": "NOT ADOPTED"
+   },
+   "runs_agree_U": 25,
+   "runs_agree_S": 30,
+   "S_quote_verify_rate": 0.0
+  },
+  "ERROR_V1": {
+   "U": {},
+   "S": {},
+   "decision_inputs": {
+    "b": 0,
+    "c": 0,
+    "sign_test_p": 1.0,
+    "S_wrong": 0,
+    "U_wrong": 0,
+    "decision": "NOT ADOPTED"
+   },
+   "runs_agree_U": 0,
+   "runs_agree_S": 0,
+   "S_quote_verify_rate": 0.0
+  },
+  "DECISION": "NOT ADOPTED"
+ },
+ "rows": [
+  {
+   "id": "A3-bfef39db",
+   "stratum": "MAIN",
+   "source_key": "famee",
+   "U": "CORRECT",
+   "S": "MISSING",
+   "U_runs": [
+    "CORRECT",
+    "CORRECT",
+    "NO_OUTPUT"
+   ],
+   "S_runs": [
+    "NO_OUTPUT",
+    "NO_OUTPUT",
+    "NO_OUTPUT"
+   ],
+   "runs": [
+    {
+     "U": "CORRECT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "CORRECT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    }
+   ]
+  },
+  {
+   "id": "A3-f74684b2",
+   "stratum": "MAIN",
+   "source_key": "forbrn",
+   "U": "MISSING",
+   "S": "MISSING",
+   "U_runs": [
+    "CORRECT",
+    "NO_OUTPUT",
+    "NO_OUTPUT"
+   ],
+   "S_runs": [
+    "NO_OUTPUT",
+    "NO_OUTPUT",
+    "NO_OUTPUT"
+   ],
+   "runs": [
+    {
+     "U": "CORRECT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    }
+   ]
+  },
+  {
+   "id": "A3-a9303a76",
+   "stratum": "MAIN",
+   "source_key": "forbrn",
+   "U": "MISSING",
+   "S": "MISSING",
+   "U_runs": [
+    "CORRECT",
+    "NO_OUTPUT",
+    "NO_OUTPUT"
+   ],
+   "S_runs": [
+    "NO_OUTPUT",
+    "NO_OUTPUT",
+    "NO_OUTPUT"
+   ],
+   "runs": [
+    {
+     "U": "CORRECT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    }
+   ]
+  },
+  {
+   "id": "A3-cea57632",
+   "stratum": "MAIN",
+   "source_key": "forbrn",
+   "U": "MISSING",
+   "S": "MISSING",
+   "U_runs": [
+    "NO_OUTPUT",
+    "NO_OUTPUT",
+    "NO_OUTPUT"
+   ],
+   "S_runs": [
+    "NO_OUTPUT",
+    "NO_OUTPUT",
+    "NO_OUTPUT"
+   ],
+   "runs": [
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    }
+   ]
+  },
+  {
+   "id": "A3-892b0ac6",
+   "stratum": "MAIN",
+   "source_key": "famee",
+   "U": "MISSING",
+   "S": "MISSING",
+   "U_runs": [
+    "NO_OUTPUT",
+    "NO_OUTPUT",
+    "CORRECT"
+   ],
+   "S_runs": [
+    "NO_OUTPUT",
+    "NO_OUTPUT",
+    "NO_OUTPUT"
+   ],
+   "runs": [
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "CORRECT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    }
+   ]
+  },
+  {
+   "id": "A3-25b5a4ab",
+   "stratum": "MAIN",
+   "source_key": "wkyeng",
+   "U": "MISSING",
+   "S": "MISSING",
+   "U_runs": [
+    "NO_OUTPUT",
+    "NO_OUTPUT",
+    "NO_OUTPUT"
+   ],
+   "S_runs": [
+    "NO_OUTPUT",
+    "NO_OUTPUT",
+    "NO_OUTPUT"
+   ],
+   "runs": [
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    }
+   ]
+  },
+  {
+   "id": "A3-501cf3a8",
+   "stratum": "MAIN",
+   "source_key": "union2",
+   "U": "MISSING",
+   "S": "MISSING",
+   "U_runs": [
+    "NO_OUTPUT",
+    "NO_OUTPUT",
+    "NO_OUTPUT"
+   ],
+   "S_runs": [
+    "NO_OUTPUT",
+    "NO_OUTPUT",
+    "NO_OUTPUT"
+   ],
+   "runs": [
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    }
+   ]
+  },
+  {
+   "id": "A3-ad48a44c",
+   "stratum": "MAIN",
+   "source_key": "wkyeng",
+   "U": "MISSING",
+   "S": "MISSING",
+   "U_runs": [
+    "NO_OUTPUT",
+    "NO_OUTPUT",
+    "NO_OUTPUT"
+   ],
+   "S_runs": [
+    "NO_OUTPUT",
+    "NO_OUTPUT",
+    "NO_OUTPUT"
+   ],
+   "runs": [
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    }
+   ]
+  },
+  {
+   "id": "A3-2c82b781",
+   "stratum": "MAIN",
+   "source_key": "work",
+   "U": "MISSING",
+   "S": "MISSING",
+   "U_runs": [
+    "NO_OUTPUT",
+    "NO_OUTPUT",
+    "NO_OUTPUT"
+   ],
+   "S_runs": [
+    "NO_OUTPUT",
+    "NO_OUTPUT",
+    "NO_OUTPUT"
+   ],
+   "runs": [
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    }
+   ]
+  },
+  {
+   "id": "A3-0dff15f8",
+   "stratum": "MAIN",
+   "source_key": "forbrn",
+   "U": "MISSING",
+   "S": "MISSING",
+   "U_runs": [
+    "NO_OUTPUT",
+    "NO_OUTPUT",
+    "NO_OUTPUT"
+   ],
+   "S_runs": [
+    "NO_OUTPUT",
+    "NO_OUTPUT",
+    "NO_OUTPUT"
+   ],
+   "runs": [
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    }
+   ]
+  },
+  {
+   "id": "A3-555e2a24",
+   "stratum": "MAIN",
+   "source_key": "forbrn",
+   "U": "MISSING",
+   "S": "MISSING",
+   "U_runs": [
+    "NO_OUTPUT",
+    "NO_OUTPUT",
+    "NO_OUTPUT"
+   ],
+   "S_runs": [
+    "NO_OUTPUT",
+    "NO_OUTPUT",
+    "NO_OUTPUT"
+   ],
+   "runs": [
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    }
+   ]
+  },
+  {
+   "id": "A3-80677449",
+   "stratum": "MAIN",
+   "source_key": "disabl",
+   "U": "MISSING",
+   "S": "MISSING",
+   "U_runs": [
+    "NO_OUTPUT",
+    "NO_OUTPUT",
+    "NO_OUTPUT"
+   ],
+   "S_runs": [
+    "NO_OUTPUT",
+    "NO_OUTPUT",
+    "NO_OUTPUT"
+   ],
+   "runs": [
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    }
+   ]
+  },
+  {
+   "id": "A3-6007cfaf",
+   "stratum": "MAIN",
+   "source_key": "work",
+   "U": "MISSING",
+   "S": "MISSING",
+   "U_runs": [
+    "NO_OUTPUT",
+    "NO_OUTPUT",
+    "NO_OUTPUT"
+   ],
+   "S_runs": [
+    "NO_OUTPUT",
+    "NO_OUTPUT",
+    "NO_OUTPUT"
+   ],
+   "runs": [
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    }
+   ]
+  },
+  {
+   "id": "A3-099d2ec9",
+   "stratum": "MAIN",
+   "source_key": "work",
+   "U": "MISSING",
+   "S": "MISSING",
+   "U_runs": [
+    "NO_OUTPUT",
+    "NO_OUTPUT",
+    "NO_OUTPUT"
+   ],
+   "S_runs": [
+    "NO_OUTPUT",
+    "NO_OUTPUT",
+    "NO_OUTPUT"
+   ],
+   "runs": [
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    }
+   ]
+  },
+  {
+   "id": "A3-b01a3e36",
+   "stratum": "MAIN",
+   "source_key": "famee",
+   "U": "MISSING",
+   "S": "MISSING",
+   "U_runs": [
+    "NO_OUTPUT",
+    "NO_OUTPUT",
+    "NO_OUTPUT"
+   ],
+   "S_runs": [
+    "NO_OUTPUT",
+    "NO_OUTPUT",
+    "NO_OUTPUT"
+   ],
+   "runs": [
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    }
+   ]
+  },
+  {
+   "id": "A3-f3c4ff6c",
+   "stratum": "MAIN",
+   "source_key": "wkyeng",
+   "U": "MISSING",
+   "S": "MISSING",
+   "U_runs": [
+    "NO_OUTPUT",
+    "NO_OUTPUT",
+    "NO_OUTPUT"
+   ],
+   "S_runs": [
+    "NO_OUTPUT",
+    "NO_OUTPUT",
+    "NO_OUTPUT"
+   ],
+   "runs": [
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    }
+   ]
+  },
+  {
+   "id": "A3-3f20579b",
+   "stratum": "MAIN",
+   "source_key": "work",
+   "U": "MISSING",
+   "S": "MISSING",
+   "U_runs": [
+    "NO_OUTPUT",
+    "NO_OUTPUT",
+    "NO_OUTPUT"
+   ],
+   "S_runs": [
+    "NO_OUTPUT",
+    "NO_OUTPUT",
+    "NO_OUTPUT"
+   ],
+   "runs": [
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    }
+   ]
+  },
+  {
+   "id": "A3-83f0d032",
+   "stratum": "MAIN",
+   "source_key": "famee",
+   "U": "MISSING",
+   "S": "MISSING",
+   "U_runs": [
+    "NO_OUTPUT",
+    "NO_OUTPUT",
+    "NO_OUTPUT"
+   ],
+   "S_runs": [
+    "NO_OUTPUT",
+    "NO_OUTPUT",
+    "NO_OUTPUT"
+   ],
+   "runs": [
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    }
+   ]
+  },
+  {
+   "id": "A3-6fe4a8bd",
+   "stratum": "MAIN",
+   "source_key": "union2",
+   "U": "MISSING",
+   "S": "MISSING",
+   "U_runs": [
+    "NO_OUTPUT",
+    "NO_OUTPUT",
+    "NO_OUTPUT"
+   ],
+   "S_runs": [
+    "NO_OUTPUT",
+    "NO_OUTPUT",
+    "NO_OUTPUT"
+   ],
+   "runs": [
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    }
+   ]
+  },
+  {
+   "id": "A3-9c1a7da5",
+   "stratum": "MAIN",
+   "source_key": "famee",
+   "U": "MISSING",
+   "S": "MISSING",
+   "U_runs": [
+    "CORRECT",
+    "NO_OUTPUT",
+    "NO_OUTPUT"
+   ],
+   "S_runs": [
+    "NO_OUTPUT",
+    "NO_OUTPUT",
+    "NO_OUTPUT"
+   ],
+   "runs": [
+    {
+     "U": "CORRECT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    }
+   ]
+  },
+  {
+   "id": "A3-7115d93f",
+   "stratum": "MAIN",
+   "source_key": "disabl",
+   "U": "MISSING",
+   "S": "MISSING",
+   "U_runs": [
+    "NO_OUTPUT",
+    "NO_OUTPUT",
+    "NO_OUTPUT"
+   ],
+   "S_runs": [
+    "NO_OUTPUT",
+    "NO_OUTPUT",
+    "NO_OUTPUT"
+   ],
+   "runs": [
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    }
+   ]
+  },
+  {
+   "id": "A3-1c6bcac7",
+   "stratum": "MAIN",
+   "source_key": "work",
+   "U": "MISSING",
+   "S": "MISSING",
+   "U_runs": [
+    "NO_OUTPUT",
+    "NO_OUTPUT",
+    "NO_OUTPUT"
+   ],
+   "S_runs": [
+    "NO_OUTPUT",
+    "NO_OUTPUT",
+    "NO_OUTPUT"
+   ],
+   "runs": [
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    }
+   ]
+  },
+  {
+   "id": "A3-fdf5250b",
+   "stratum": "MAIN",
+   "source_key": "wkyeng",
+   "U": "MISSING",
+   "S": "MISSING",
+   "U_runs": [
+    "NO_OUTPUT",
+    "NO_OUTPUT",
+    "NO_OUTPUT"
+   ],
+   "S_runs": [
+    "NO_OUTPUT",
+    "NO_OUTPUT",
+    "NO_OUTPUT"
+   ],
+   "runs": [
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    }
+   ]
+  },
+  {
+   "id": "A3-178764c3",
+   "stratum": "MAIN",
+   "source_key": "union2",
+   "U": "MISSING",
+   "S": "MISSING",
+   "U_runs": [
+    "NO_OUTPUT",
+    "NO_OUTPUT",
+    "NO_OUTPUT"
+   ],
+   "S_runs": [
+    "NO_OUTPUT",
+    "NO_OUTPUT",
+    "NO_OUTPUT"
+   ],
+   "runs": [
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    }
+   ]
+  },
+  {
+   "id": "A3-dcb37af6",
+   "stratum": "MAIN",
+   "source_key": "disabl",
+   "U": "MISSING",
+   "S": "MISSING",
+   "U_runs": [
+    "NO_OUTPUT",
+    "NO_OUTPUT",
+    "NO_OUTPUT"
+   ],
+   "S_runs": [
+    "NO_OUTPUT",
+    "NO_OUTPUT",
+    "NO_OUTPUT"
+   ],
+   "runs": [
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    }
+   ]
+  },
+  {
+   "id": "A3-170c49f1",
+   "stratum": "MAIN",
+   "source_key": "wkyeng",
+   "U": "MISSING",
+   "S": "MISSING",
+   "U_runs": [
+    "NO_OUTPUT",
+    "NO_OUTPUT",
+    "NO_OUTPUT"
+   ],
+   "S_runs": [
+    "NO_OUTPUT",
+    "NO_OUTPUT",
+    "NO_OUTPUT"
+   ],
+   "runs": [
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    }
+   ]
+  },
+  {
+   "id": "A3-da55a51b",
+   "stratum": "MAIN",
+   "source_key": "union2",
+   "U": "MISSING",
+   "S": "MISSING",
+   "U_runs": [
+    "NO_OUTPUT",
+    "NO_OUTPUT",
+    "NO_OUTPUT"
+   ],
+   "S_runs": [
+    "NO_OUTPUT",
+    "NO_OUTPUT",
+    "NO_OUTPUT"
+   ],
+   "runs": [
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    }
+   ]
+  },
+  {
+   "id": "A3-cc982ad6",
+   "stratum": "MAIN",
+   "source_key": "disabl",
+   "U": "MISSING",
+   "S": "MISSING",
+   "U_runs": [
+    "NO_OUTPUT",
+    "NO_OUTPUT",
+    "NO_OUTPUT"
+   ],
+   "S_runs": [
+    "NO_OUTPUT",
+    "NO_OUTPUT",
+    "NO_OUTPUT"
+   ],
+   "runs": [
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    }
+   ]
+  },
+  {
+   "id": "A3-e0813fa4",
+   "stratum": "MAIN",
+   "source_key": "union2",
+   "U": "MISSING",
+   "S": "MISSING",
+   "U_runs": [
+    "NO_OUTPUT",
+    "NO_OUTPUT",
+    "NO_OUTPUT"
+   ],
+   "S_runs": [
+    "NO_OUTPUT",
+    "NO_OUTPUT",
+    "NO_OUTPUT"
+   ],
+   "runs": [
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    }
+   ]
+  },
+  {
+   "id": "A3-936d02c0",
+   "stratum": "MAIN",
+   "source_key": "disabl",
+   "U": "MISSING",
+   "S": "MISSING",
+   "U_runs": [
+    "NO_OUTPUT",
+    "NO_OUTPUT",
+    "NO_OUTPUT"
+   ],
+   "S_runs": [
+    "NO_OUTPUT",
+    "NO_OUTPUT",
+    "NO_OUTPUT"
+   ],
+   "runs": [
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    },
+    {
+     "U": "NO_OUTPUT",
+     "S": "NO_OUTPUT",
+     "S_unverified": null,
+     "S_filled": 0,
+     "S_verified": 0,
+     "S_in_runs": 0,
+     "S_unverified_fields": []
+    }
+   ]
+  }
+ ]
+}

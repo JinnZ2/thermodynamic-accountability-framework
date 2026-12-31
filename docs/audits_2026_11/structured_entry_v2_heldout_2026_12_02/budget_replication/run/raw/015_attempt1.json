@@ -1,0 +1,14 @@
+{
+  "id": null,
+  "choices": null,
+  "created": null,
+  "model": null,
+  "object": null,
+  "metadata": null,
+  "moderation": null,
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": null,
+  "code": "llm_concurrency_limit",
+  "error": "LLM concurrent request limit exceeded"
+}

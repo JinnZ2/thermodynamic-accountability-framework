@@ -1,0 +1,19 @@
+{
+  "id": null,
+  "choices": null,
+  "created": null,
+  "model": null,
+  "object": null,
+  "metadata": null,
+  "moderation": null,
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": null,
+  "code": "llm_single_call_budget_exceeded",
+  "details": {
+    "max_credits": 50,
+    "message": "This request may cost more than the single-call limit. Reduce the input or max output tokens, split the request, or use a cheaper model.",
+    "required_credits": 229
+  },
+  "error": "LLM request exceeds single-call budget"
+}

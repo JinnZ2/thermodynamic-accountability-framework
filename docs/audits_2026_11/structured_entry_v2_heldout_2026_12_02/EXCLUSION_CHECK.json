@@ -1,0 +1,37 @@
+{
+  "original_pr99_sha": "49d9cc738892b692a7af14f3b8c88338fc545520",
+  "n": 30,
+  "per_source": {
+    "famee": 5,
+    "forbrn": 5,
+    "wkyeng": 5,
+    "union2": 5,
+    "work": 5,
+    "disabl": 5
+  },
+  "prior_sources": {
+    "ajca": "http://www.kropfpolisci.com/rates.of.return.for.corps.from.lobbying.pdf",
+    "bjs_j": "https://bjs.ojp.gov/document/ji23st.pdf",
+    "bjs_p": "https://bjs.ojp.gov/document/p23st.pdf",
+    "brennan": "https://www.brennancenter.org/our-work/research-reports/conviction-imprisonment-and-lost-earnings-how-involvement-criminal",
+    "chetty_aer": "https://eml.berkeley.edu/~saez/chettyetalAEAPPNBER14.pdf",
+    "chetty_qje": "https://www.nber.org/system/files/working_papers/w19843/w19843.pdf",
+    "pager": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3583356/",
+    "pes": "https://www.census.gov/newsroom/press-releases/2022/2020-census-estimates-of-undercount-and-overcount.html",
+    "pes_tx": "https://demographics.texas.gov/Resources/TDC/Conference/873b9156-f680-4fdf-bd5a-828252d98dde/20220525_2020CensusCoverageResultsFrom.pdf",
+    "pmc_iv": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12382332/",
+    "richmond": "https://www.richmondfed.org/-/media/RichmondFedOrg/publications/research/working_papers/2021/wp21-11.pdf",
+    "rsf": "https://www.rsfjournal.org/content/5/1/198"
+  },
+  "source_url_overlap": [],
+  "selected_8_token_overlap_with_prior_artifacts": [],
+  "prior_artifacts": [
+    "exclusion/read_depth__results.json",
+    "exclusion/structured_entry__items.json",
+    "exclusion/structured_entry_v2__devset.py",
+    "exclusion/structured_entry_v2__devset_results.json",
+    "exclusion/structured_entry_v2__items.json",
+    "exclusion/structured_entry_v2__sample_items.py"
+  ],
+  "limits": "Disjoint from saved #97/#98/#99 items/dev artifacts and source pool, not a guarantee against model pretraining exposure."
+}

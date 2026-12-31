@@ -1,0 +1,14 @@
+{
+  "started_utc": "2026-12-02T19:55:39.262095+00:00",
+  "prereg_commit": "d87b65749f7771e01b816f5f3bf0592c963f9348",
+  "remote_branch_verified": "manus/audit/corrected-scorer-heldout-20261202",
+  "frozen_manifest_sha256": "c7a30d7643ebc76c1d6d9d5d6d5988e3c24e05a6f2be0273aaca9b11655fb878",
+  "model_requested": "gpt-6.1-sol",
+  "reasoning_effort": "high",
+  "max_completion_tokens": 2400,
+  "workers": 6,
+  "sdk": "openai 3.42.1",
+  "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+  "cache": "No client cache; provider-side caching not exposed/controlled",
+  "calls_planned": 180
+}

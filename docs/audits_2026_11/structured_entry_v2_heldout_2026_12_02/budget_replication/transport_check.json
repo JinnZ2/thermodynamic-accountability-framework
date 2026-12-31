@@ -1,0 +1,53 @@
+{
+  "utc": "2026-12-02T19:56:40.238741+00:00",
+  "request": "Return exactly OK. This is a transport check, not a source-reading test.",
+  "model": "gpt-6-luna",
+  "effort": "high",
+  "max_completion_tokens": 32,
+  "response": {
+    "id": "resp_01e1ad26ca956ea6006b1077f6e7b48197abc2734e7c13f4c1",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "OK",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1796241398,
+    "model": "gpt-6-luna",
+    "object": "chat.completion",
+    "metadata": null,
+    "moderation": null,
+    "service_tier": null,
+    "system_fingerprint": "",
+    "usage": {
+      "completion_tokens": 18,
+      "prompt_tokens": 22,
+      "total_tokens": 40,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": null,
+        "reasoning_tokens": 11,
+        "rejected_prediction_tokens": 0,
+        "text_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cache_write_tokens": null,
+        "cached_tokens": null,
+        "image_tokens": null,
+        "text_tokens": null
+      },
+      "traffic_type": "on_demand"
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "resp_028acce4d4d5b404006b1078520a708196a76afe7da2446d0d",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "In 2025, native-born men’s labor force participation rate was 65.8 percent and little changed over the year, while native-born women’s rate declined to 57.5 percent.",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null
+      }
+    }
+  ],
+  "created": 1796241489,
+  "model": "gpt-6-luna",
+  "object": "chat.completion",
+  "metadata": null,
+  "moderation": null,
+  "service_tier": null,
+  "system_fingerprint": "",
+  "usage": {
+    "completion_tokens": 95,
+    "prompt_tokens": 3,
+    "total_tokens": 3245,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": null,
+      "reasoning_tokens": 49,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cache_write_tokens": null,
+      "cached_tokens": null,
+      "image_tokens": null,
+      "text_tokens": null,
+      "cache_creation_input_tokens": 3147
+    },
+    "traffic_type": "on_demand"
+  }
+}

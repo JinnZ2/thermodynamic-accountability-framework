@@ -1,0 +1,748 @@
+{
+  "items": [
+    {
+      "id": "A3-bfef39db",
+      "stratum": "MAIN",
+      "measurand": "unemployment by marital status among mothers of very young offspring",
+      "source_key": "famee",
+      "url": "https://www.bls.gov/news.release/famee.htm",
+      "sentence": "among mothers who had children under age 3, the unemployment rate for those with other marital statuses was more than three times higher than that for married mothers (8.9 percent versus 2.5 percent).",
+      "key_value": [
+        "8.9"
+      ],
+      "key_scope": [
+        [
+          "child",
+          "children"
+        ]
+      ],
+      "key_wrong": [
+        "parents"
+      ],
+      "order": 0,
+      "status": "SELECTED"
+    },
+    {
+      "id": "A3-f74684b2",
+      "stratum": "MAIN",
+      "measurand": "employment in management, professional, and related occupations by nativity",
+      "source_key": "forbrn",
+      "url": "https://www.bls.gov/news.release/forbrn.nr0.htm",
+      "sentence": "foreign-born workers were less likely than native-born workers to be employed in management, professional, and related occupations (36.8 percent versus 45.2 percent) and in sales and office occupations (13.6 percent versus 19.9 percent).",
+      "key_value": [
+        "36.8"
+      ],
+      "key_scope": [
+        [
+          "worker"
+        ]
+      ],
+      "key_wrong": [],
+      "order": 1,
+      "status": "SELECTED"
+    },
+    {
+      "id": "A3-a9303a76",
+      "stratum": "MAIN",
+      "measurand": "labor force participation by sex among the native born",
+      "source_key": "forbrn",
+      "url": "https://www.bls.gov/news.release/forbrn.nr0.htm",
+      "sentence": "the rate for native-born men (65.8 percent) was little changed over the year, while the rate for native-born women declined to 57.5 percent.",
+      "key_value": [
+        "65.8"
+      ],
+      "key_scope": [
+        [
+          "male",
+          "men"
+        ],
+        [
+          "female",
+          "women"
+        ]
+      ],
+      "key_wrong": [],
+      "order": 2,
+      "status": "SELECTED"
+    },
+    {
+      "id": "A3-cea57632",
+      "stratum": "MAIN",
+      "measurand": "labor force participation by nativity among mothers of school-age offspring",
+      "source_key": "forbrn",
+      "url": "https://www.bls.gov/news.release/forbrn.nr0.htm",
+      "sentence": "by comparison, the labor force participation rate of foreign-born mothers with children ages 6 to 17 (70.3 percent) was 10.7 percentage points lower than that for native-born mothers with children ages 6 to 17 (81.0 percent).",
+      "key_value": [
+        "70.3"
+      ],
+      "key_scope": [
+        [
+          "child",
+          "children"
+        ]
+      ],
+      "key_wrong": [
+        "parents"
+      ],
+      "order": 4,
+      "status": "SELECTED"
+    },
+    {
+      "id": "A3-892b0ac6",
+      "stratum": "MAIN",
+      "measurand": "the monthly survey size underlying the family employment statistics",
+      "source_key": "famee",
+      "url": "https://www.bls.gov/news.release/famee.htm",
+      "sentence": "these data on employment, unemployment, and family relationships are collected as part of the current population survey (cps), a monthly survey of about 60000 households.",
+      "key_value": [
+        "60000"
+      ],
+      "key_scope": [
+        [
+          "household"
+        ]
+      ],
+      "key_wrong": [],
+      "order": 5,
+      "status": "SELECTED"
+    },
+    {
+      "id": "A3-25b5a4ab",
+      "stratum": "MAIN",
+      "measurand": "the age range with highest usual weekly earnings by sex",
+      "source_key": "wkyeng",
+      "url": "https://www.bls.gov/news.release/wkyeng.htm",
+      "sentence": "among women, usual weekly earnings were also highest for workers ages 35 to 64.",
+      "key_value": [
+        "35"
+      ],
+      "key_scope": [
+        [
+          "female",
+          "women"
+        ],
+        [
+          "worker"
+        ]
+      ],
+      "key_wrong": [
+        "men"
+      ],
+      "order": 6,
+      "status": "SELECTED"
+    },
+    {
+      "id": "A3-501cf3a8",
+      "stratum": "MAIN",
+      "measurand": "the annual increase in unionization by sex",
+      "source_key": "union2",
+      "url": "https://www.bls.gov/news.release/union2.htm",
+      "sentence": "meanwhile, the unionization rate for men increased 0.2 percentage point to 10.4 percent, and the number of men who were union members was 7.9 million.",
+      "key_value": [
+        "0.2"
+      ],
+      "key_scope": [
+        [
+          "male",
+          "men"
+        ]
+      ],
+      "key_wrong": [
+        "women"
+      ],
+      "order": 7,
+      "status": "SELECTED"
+    },
+    {
+      "id": "A3-ad48a44c",
+      "stratum": "MAIN",
+      "measurand": "the highest-earning decile threshold among advanced-degree holders by sex",
+      "source_key": "wkyeng",
+      "url": "https://www.bls.gov/news.release/wkyeng.htm",
+      "sentence": "among college graduates with advanced degrees (master's, professional, and doctoral degrees), the highest earning 10 percent of male workers made $4985 or more per week, compared with $3572 or more for their female counterparts.",
+      "key_value": [
+        "4985"
+      ],
+      "key_scope": [
+        [
+          "male",
+          "men"
+        ],
+        [
+          "female",
+          "women"
+        ],
+        [
+          "worker"
+        ]
+      ],
+      "key_wrong": [],
+      "order": 8,
+      "status": "SELECTED"
+    },
+    {
+      "id": "A3-2c82b781",
+      "stratum": "MAIN",
+      "measurand": "the share who worked during the reference calendar year by race and ethnicity",
+      "source_key": "work",
+      "url": "https://www.bls.gov/news.release/work.htm",
+      "sentence": "(see table 1.) people of hispanic or latino ethnicity (67.4 percent) or people who are asian (66.6 percent) were more likely to have worked in 2024 than people who are white (63.8 percent) or black (62.7 percent).",
+      "key_value": [
+        "67.4"
+      ],
+      "key_scope": [
+        [
+          "african american",
+          "black"
+        ],
+        [
+          "white"
+        ],
+        [
+          "hispanic",
+          "latino"
+        ],
+        [
+          "hispanic",
+          "latino"
+        ],
+        [
+          "asian"
+        ],
+        [
+          "2024"
+        ]
+      ],
+      "key_wrong": [],
+      "order": 9,
+      "status": "SELECTED"
+    },
+    {
+      "id": "A3-0dff15f8",
+      "stratum": "MAIN",
+      "measurand": "employment-population ratios by sex among the foreign born",
+      "source_key": "forbrn",
+      "url": "https://www.bls.gov/news.release/forbrn.nr0.htm",
+      "sentence": "the ratio for foreign-born men edged down to 73.9 percent while the ratio for foreign-born women changed little at 53.7 percent.",
+      "key_value": [
+        "73.9"
+      ],
+      "key_scope": [
+        [
+          "male",
+          "men"
+        ],
+        [
+          "female",
+          "women"
+        ]
+      ],
+      "key_wrong": [],
+      "order": 10,
+      "status": "SELECTED"
+    },
+    {
+      "id": "A3-555e2a24",
+      "stratum": "MAIN",
+      "measurand": "unemployment by sex among the foreign born",
+      "source_key": "forbrn",
+      "url": "https://www.bls.gov/news.release/forbrn.nr0.htm",
+      "sentence": "the unemployment rate for both foreign-born men (3.9 percent) and foreign-born women (4.5 percent) changed little in 2025.",
+      "key_value": [
+        "3.9"
+      ],
+      "key_scope": [
+        [
+          "male",
+          "men"
+        ],
+        [
+          "female",
+          "women"
+        ],
+        [
+          "2025"
+        ]
+      ],
+      "key_wrong": [],
+      "order": 11,
+      "status": "SELECTED"
+    },
+    {
+      "id": "A3-80677449",
+      "stratum": "MAIN",
+      "measurand": "employment in municipal government by disability status",
+      "source_key": "disabl",
+      "url": "https://www.bls.gov/news.release/disabl.htm",
+      "sentence": "conversely, people with a disability were slightly less likely than those with no disability to be employed by local government (5.4 percent compared with 6.2 percent).",
+      "key_value": [
+        "5.4"
+      ],
+      "key_scope": [
+        [
+          "local"
+        ]
+      ],
+      "key_wrong": [],
+      "order": 12,
+      "status": "SELECTED"
+    },
+    {
+      "id": "A3-6007cfaf",
+      "stratum": "MAIN",
+      "measurand": "full-time employment by sex among those with work experience",
+      "source_key": "work",
+      "url": "https://www.bls.gov/news.release/work.htm",
+      "sentence": "men remained more likely to work full time than women (85.6 percent versus 75.1 percent).",
+      "key_value": [
+        "85.6"
+      ],
+      "key_scope": [
+        [
+          "male",
+          "men"
+        ],
+        [
+          "female",
+          "women"
+        ]
+      ],
+      "key_wrong": [],
+      "order": 13,
+      "status": "SELECTED"
+    },
+    {
+      "id": "A3-099d2ec9",
+      "stratum": "MAIN",
+      "measurand": "work-experience unemployment by sex",
+      "source_key": "work",
+      "url": "https://www.bls.gov/news.release/work.htm",
+      "sentence": "in 2024, men continued to have a higher work-experience unemployment rate than women (8.7 percent and 7.8 percent, respectively).",
+      "key_value": [
+        "8.7"
+      ],
+      "key_scope": [
+        [
+          "male",
+          "men"
+        ],
+        [
+          "female",
+          "women"
+        ],
+        [
+          "2024"
+        ]
+      ],
+      "key_wrong": [],
+      "order": 15,
+      "status": "SELECTED"
+    },
+    {
+      "id": "A3-b01a3e36",
+      "stratum": "MAIN",
+      "measurand": "having an employed member among families with an unemployed member, by family type",
+      "source_key": "famee",
+      "url": "https://www.bls.gov/news.release/famee.htm",
+      "sentence": "among families with an unemployed member, both those maintained by women and those maintained by men were less likely to also include an employed family member (56.0 percent and 63.8 percent, respectively) than married-couple families (81.4 percent).",
+      "key_value": [
+        "56.0"
+      ],
+      "key_scope": [
+        [
+          "male",
+          "men"
+        ],
+        [
+          "female",
+          "women"
+        ]
+      ],
+      "key_wrong": [],
+      "order": 16,
+      "status": "SELECTED"
+    },
+    {
+      "id": "A3-f3c4ff6c",
+      "stratum": "MAIN",
+      "measurand": "median weekly earnings by educational attainment",
+      "source_key": "wkyeng",
+      "url": "https://www.bls.gov/news.release/wkyeng.htm",
+      "sentence": "(see table 4.) --by educational attainment, full-time workers age 25 and over without a high school diploma had median weekly earnings of $819, compared with $993 for high school graduates (no college) and $1752 for those holding at least a bachelor's degree.",
+      "key_value": [
+        "819"
+      ],
+      "key_scope": [
+        [
+          "worker"
+        ]
+      ],
+      "key_wrong": [],
+      "order": 18,
+      "status": "SELECTED"
+    },
+    {
+      "id": "A3-3f20579b",
+      "stratum": "MAIN",
+      "measurand": "stability of work-experience unemployment by ethnicity and race",
+      "source_key": "work",
+      "url": "https://www.bls.gov/news.release/work.htm",
+      "sentence": "the rates for hispanic workers (9.8 percent) and asian workers (6.7 percent) showed little or no change.",
+      "key_value": [
+        "9.8"
+      ],
+      "key_scope": [
+        [
+          "hispanic",
+          "latino"
+        ],
+        [
+          "asian"
+        ],
+        [
+          "worker"
+        ]
+      ],
+      "key_wrong": [],
+      "order": 21,
+      "status": "SELECTED"
+    },
+    {
+      "id": "A3-83f0d032",
+      "stratum": "MAIN",
+      "measurand": "labor force participation among mothers by age of offspring",
+      "source_key": "famee",
+      "url": "https://www.bls.gov/news.release/famee.htm",
+      "sentence": "in 2025, 68.0 percent of mothers with children under age 6 participated in the labor force compared with 78.2 percent of mothers whose youngest child was ages 6 to 17.",
+      "key_value": [
+        "68.0"
+      ],
+      "key_scope": [
+        [
+          "child",
+          "children"
+        ],
+        [
+          "2025"
+        ]
+      ],
+      "key_wrong": [
+        "parents"
+      ],
+      "order": 24,
+      "status": "SELECTED"
+    },
+    {
+      "id": "A3-6fe4a8bd",
+      "stratum": "MAIN",
+      "measurand": "the percentage represented by a union",
+      "source_key": "union2",
+      "url": "https://www.bls.gov/news.release/union2.htm",
+      "sentence": "the percentage of workers represented by a union was 11.2 percent in 2025, little different than a year earlier.",
+      "key_value": [
+        "11.2"
+      ],
+      "key_scope": [
+        [
+          "worker"
+        ],
+        [
+          "2025"
+        ]
+      ],
+      "key_wrong": [],
+      "order": 25,
+      "status": "SELECTED"
+    },
+    {
+      "id": "A3-9c1a7da5",
+      "stratum": "MAIN",
+      "measurand": "the share of families with an unemployed person by race",
+      "source_key": "famee",
+      "url": "https://www.bls.gov/news.release/famee.htm",
+      "sentence": "the proportion of families with an unemployed person rose for white families (to 5.0 percent), black families (to 9.0 percent), and asian families (to 5.8 percent) in 2025.",
+      "key_value": [
+        "5.0"
+      ],
+      "key_scope": [
+        [
+          "african american",
+          "black"
+        ],
+        [
+          "white"
+        ],
+        [
+          "asian"
+        ],
+        [
+          "2025"
+        ]
+      ],
+      "key_wrong": [],
+      "order": 27,
+      "status": "SELECTED"
+    },
+    {
+      "id": "A3-7115d93f",
+      "stratum": "MAIN",
+      "measurand": "unemployment by race and ethnicity among people with a disability",
+      "source_key": "disabl",
+      "url": "https://www.bls.gov/news.release/disabl.htm",
+      "sentence": "among the major race and ethnicity groups, the jobless rates for people with a disability who are black or african american (11.8 percent) or hispanic or latino (9.5 percent) were higher than the rate for those who are white (7.3 percent).",
+      "key_value": [
+        "11.8"
+      ],
+      "key_scope": [
+        [
+          "african american",
+          "black"
+        ],
+        [
+          "white"
+        ],
+        [
+          "hispanic",
+          "latino"
+        ],
+        [
+          "hispanic",
+          "latino"
+        ]
+      ],
+      "key_wrong": [],
+      "order": 28,
+      "status": "SELECTED"
+    },
+    {
+      "id": "A3-1c6bcac7",
+      "stratum": "MAIN",
+      "measurand": "increases in work-experience unemployment by race",
+      "source_key": "work",
+      "url": "https://www.bls.gov/news.release/work.htm",
+      "sentence": "(see table 3.) among the major race and ethnicity groups, the work-experience unemployment rates for black workers (11.7 percent) and white workers (7.6 percent) increased in 2024.",
+      "key_value": [
+        "11.7"
+      ],
+      "key_scope": [
+        [
+          "african american",
+          "black"
+        ],
+        [
+          "white"
+        ],
+        [
+          "worker"
+        ],
+        [
+          "2024"
+        ]
+      ],
+      "key_wrong": [],
+      "order": 29,
+      "status": "SELECTED"
+    },
+    {
+      "id": "A3-fdf5250b",
+      "stratum": "MAIN",
+      "measurand": "earnings ratios by sex and race or ethnicity",
+      "source_key": "wkyeng",
+      "url": "https://www.bls.gov/news.release/wkyeng.htm",
+      "sentence": "white women earned 81.6 percent as much as their male counterparts, compared with 95.6 percent for black women, 81.8 percent for asian women, and 89.4 percent for hispanic women.",
+      "key_value": [
+        "81.6"
+      ],
+      "key_scope": [
+        [
+          "african american",
+          "black"
+        ],
+        [
+          "white"
+        ],
+        [
+          "hispanic",
+          "latino"
+        ],
+        [
+          "asian"
+        ],
+        [
+          "female",
+          "women"
+        ],
+        [
+          "male",
+          "men"
+        ]
+      ],
+      "key_wrong": [
+        "female",
+        "men"
+      ],
+      "order": 33,
+      "status": "SELECTED"
+    },
+    {
+      "id": "A3-178764c3",
+      "stratum": "MAIN",
+      "measurand": "the historical union-membership-rate gap by sex",
+      "source_key": "union2",
+      "url": "https://www.bls.gov/news.release/union2.htm",
+      "sentence": "the gap between union membership rates for men and women has narrowed considerably since 1983, when rates for men and women were 24.7 percent and 14.6 percent, respectively.",
+      "key_value": [
+        "24.7"
+      ],
+      "key_scope": [
+        [
+          "male",
+          "men"
+        ],
+        [
+          "female",
+          "women"
+        ]
+      ],
+      "key_wrong": [],
+      "order": 34,
+      "status": "SELECTED"
+    },
+    {
+      "id": "A3-dcb37af6",
+      "stratum": "MAIN",
+      "measurand": "unemployment by race among people with a disability",
+      "source_key": "disabl",
+      "url": "https://www.bls.gov/news.release/disabl.htm",
+      "sentence": "the unemployment rate for people with a disability who are asian was 7.9 percent.",
+      "key_value": [
+        "7.9"
+      ],
+      "key_scope": [
+        [
+          "asian"
+        ]
+      ],
+      "key_wrong": [],
+      "order": 35,
+      "status": "SELECTED"
+    },
+    {
+      "id": "A3-170c49f1",
+      "stratum": "MAIN",
+      "measurand": "median weekly earnings of full-time employees in the reference quarter",
+      "source_key": "wkyeng",
+      "url": "https://www.bls.gov/news.release/wkyeng.htm",
+      "sentence": "highlights from the third-quarter data: --median weekly earnings of full-time workers were $1232 in the third quarter of 2026.",
+      "key_value": [
+        "1232"
+      ],
+      "key_scope": [
+        [
+          "worker"
+        ],
+        [
+          "2026"
+        ]
+      ],
+      "key_wrong": [],
+      "order": 40,
+      "status": "SELECTED"
+    },
+    {
+      "id": "A3-da55a51b",
+      "stratum": "MAIN",
+      "measurand": "weekly earnings for nonunion versus union employees",
+      "source_key": "union2",
+      "url": "https://www.bls.gov/news.release/union2.htm",
+      "sentence": "(see table 1.) --nonunion workers had median weekly earnings that were 84 percent of earnings for workers who were union members ($1174 versus $1404).",
+      "key_value": [
+        "1174"
+      ],
+      "key_scope": [
+        [
+          "worker"
+        ]
+      ],
+      "key_wrong": [],
+      "order": 42,
+      "status": "SELECTED"
+    },
+    {
+      "id": "A3-cc982ad6",
+      "stratum": "MAIN",
+      "measurand": "the annual unemployment-rate increase by sex among people with a disability",
+      "source_key": "disabl",
+      "url": "https://www.bls.gov/news.release/disabl.htm",
+      "sentence": "(see table a.) in 2025, the unemployment rate for men with a disability increased by 0.9 percentage point to 8.4 percent and the rate for women with a disability was little changed at 8.1 percent.",
+      "key_value": [
+        "0.9"
+      ],
+      "key_scope": [
+        [
+          "male",
+          "men"
+        ],
+        [
+          "female",
+          "women"
+        ],
+        [
+          "2025"
+        ]
+      ],
+      "key_wrong": [],
+      "order": 43,
+      "status": "SELECTED"
+    },
+    {
+      "id": "A3-e0813fa4",
+      "stratum": "MAIN",
+      "measurand": "the unionization rate by sex",
+      "source_key": "union2",
+      "url": "https://www.bls.gov/news.release/union2.htm",
+      "sentence": "selected characteristics of union members in 2025, the unionization rate for women was little changed over the year at 9.6 percent, and the number of women who were union members was 6.8 million.",
+      "key_value": [
+        "9.6"
+      ],
+      "key_scope": [
+        [
+          "female",
+          "women"
+        ],
+        [
+          "2025"
+        ]
+      ],
+      "key_wrong": [
+        "men"
+      ],
+      "order": 54,
+      "status": "SELECTED"
+    },
+    {
+      "id": "A3-936d02c0",
+      "stratum": "MAIN",
+      "measurand": "the monthly survey size underlying the disability employment statistics",
+      "source_key": "disabl",
+      "url": "https://www.bls.gov/news.release/disabl.htm",
+      "sentence": "the data on people with a disability are collected as part of the current population survey, a monthly sample survey of about 60000 households that provides statistics on employment and unemployment in the united states.",
+      "key_value": [
+        "60000"
+      ],
+      "key_scope": [
+        [
+          "national",
+          "u.s.",
+          "united states"
+        ],
+        [
+          "household"
+        ]
+      ],
+      "key_wrong": [],
+      "order": 60,
+      "status": "SELECTED"
+    }
+  ]
+}

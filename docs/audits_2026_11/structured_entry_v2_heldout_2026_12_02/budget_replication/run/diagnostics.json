@@ -1,0 +1,1724 @@
+{
+  "prereg_sha": "ee687700cdf9e05e212e0176fc052503c9c75fcd",
+  "summary": {
+    "MAIN": {
+      "U": {
+        "CORRECT": 1,
+        "MISSING": 29
+      },
+      "S": {
+        "MISSING": 30
+      },
+      "decision_inputs": {
+        "b": 0,
+        "c": 1,
+        "sign_test_p": 1.0,
+        "S_wrong": 0,
+        "U_wrong": 0,
+        "decision": "NOT ADOPTED"
+      },
+      "runs_agree_U": 25,
+      "runs_agree_S": 30,
+      "S_quote_verify_rate": 0.0
+    },
+    "ERROR_V1": {
+      "U": {},
+      "S": {},
+      "decision_inputs": {
+        "b": 0,
+        "c": 0,
+        "sign_test_p": 1.0,
+        "S_wrong": 0,
+        "U_wrong": 0,
+        "decision": "NOT ADOPTED"
+      },
+      "runs_agree_U": 0,
+      "runs_agree_S": 0,
+      "S_quote_verify_rate": 0.0
+    },
+    "DECISION": "NOT ADOPTED"
+  },
+  "by_arm": {
+    "U": {
+      "planned": 90,
+      "llm_concurrency_limit": 84,
+      "admitted": 6,
+      "nonempty": 6,
+      "stop": 6
+    },
+    "S": {
+      "planned": 90,
+      "llm_concurrency_limit": 86,
+      "admitted": 4,
+      "nonempty": 0,
+      "length": 4
+    }
+  },
+  "per_source": {
+    "famee": {
+      "n": 5,
+      "U_correct": 1,
+      "S_correct": 0
+    },
+    "forbrn": {
+      "n": 5,
+      "U_correct": 0,
+      "S_correct": 0
+    },
+    "wkyeng": {
+      "n": 5,
+      "U_correct": 0,
+      "S_correct": 0
+    },
+    "union2": {
+      "n": 5,
+      "U_correct": 0,
+      "S_correct": 0
+    },
+    "work": {
+      "n": 5,
+      "U_correct": 0,
+      "S_correct": 0
+    },
+    "disabl": {
+      "n": 5,
+      "U_correct": 0,
+      "S_correct": 0
+    }
+  },
+  "returned_models": {
+    "gpt-6-luna": 10
+  },
+  "finish_reasons": {
+    "stop": 6,
+    "length": 4
+  },
+  "usage_for_admitted_calls": {
+    "prompt_tokens": 30,
+    "completion_tokens": 10064,
+    "total_tokens": 30907
+  },
+  "items_with_all_six_nonempty_outputs": 0,
+  "call_outcomes": [
+    {
+      "order": 3,
+      "id": "A3-f74684b2",
+      "arm": "S",
+      "run": 1,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 5,
+      "id": "A3-a9303a76",
+      "arm": "S",
+      "run": 1,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 7,
+      "id": "A3-cea57632",
+      "arm": "S",
+      "run": 1,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 6,
+      "id": "A3-cea57632",
+      "arm": "U",
+      "run": 1,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 9,
+      "id": "A3-892b0ac6",
+      "arm": "S",
+      "run": 1,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 8,
+      "id": "A3-892b0ac6",
+      "arm": "U",
+      "run": 1,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 10,
+      "id": "A3-25b5a4ab",
+      "arm": "U",
+      "run": 1,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 11,
+      "id": "A3-25b5a4ab",
+      "arm": "S",
+      "run": 1,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 13,
+      "id": "A3-501cf3a8",
+      "arm": "S",
+      "run": 1,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 12,
+      "id": "A3-501cf3a8",
+      "arm": "U",
+      "run": 1,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 14,
+      "id": "A3-ad48a44c",
+      "arm": "U",
+      "run": 1,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 15,
+      "id": "A3-ad48a44c",
+      "arm": "S",
+      "run": 1,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 16,
+      "id": "A3-2c82b781",
+      "arm": "U",
+      "run": 1,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 17,
+      "id": "A3-2c82b781",
+      "arm": "S",
+      "run": 1,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 19,
+      "id": "A3-0dff15f8",
+      "arm": "S",
+      "run": 1,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 18,
+      "id": "A3-0dff15f8",
+      "arm": "U",
+      "run": 1,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 20,
+      "id": "A3-555e2a24",
+      "arm": "U",
+      "run": 1,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 21,
+      "id": "A3-555e2a24",
+      "arm": "S",
+      "run": 1,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 22,
+      "id": "A3-80677449",
+      "arm": "U",
+      "run": 1,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 23,
+      "id": "A3-80677449",
+      "arm": "S",
+      "run": 1,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 24,
+      "id": "A3-6007cfaf",
+      "arm": "U",
+      "run": 1,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 25,
+      "id": "A3-6007cfaf",
+      "arm": "S",
+      "run": 1,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 26,
+      "id": "A3-099d2ec9",
+      "arm": "U",
+      "run": 1,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 27,
+      "id": "A3-099d2ec9",
+      "arm": "S",
+      "run": 1,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 28,
+      "id": "A3-b01a3e36",
+      "arm": "U",
+      "run": 1,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 29,
+      "id": "A3-b01a3e36",
+      "arm": "S",
+      "run": 1,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 30,
+      "id": "A3-f3c4ff6c",
+      "arm": "U",
+      "run": 1,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 31,
+      "id": "A3-f3c4ff6c",
+      "arm": "S",
+      "run": 1,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 32,
+      "id": "A3-3f20579b",
+      "arm": "U",
+      "run": 1,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 33,
+      "id": "A3-3f20579b",
+      "arm": "S",
+      "run": 1,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 34,
+      "id": "A3-83f0d032",
+      "arm": "U",
+      "run": 1,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 35,
+      "id": "A3-83f0d032",
+      "arm": "S",
+      "run": 1,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 37,
+      "id": "A3-6fe4a8bd",
+      "arm": "S",
+      "run": 1,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 36,
+      "id": "A3-6fe4a8bd",
+      "arm": "U",
+      "run": 1,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 2,
+      "id": "A3-f74684b2",
+      "arm": "U",
+      "run": 1,
+      "error_code": null,
+      "finish_reason": "stop",
+      "nonempty": true
+    },
+    {
+      "order": 39,
+      "id": "A3-9c1a7da5",
+      "arm": "S",
+      "run": 1,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 40,
+      "id": "A3-7115d93f",
+      "arm": "U",
+      "run": 1,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 41,
+      "id": "A3-7115d93f",
+      "arm": "S",
+      "run": 1,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 42,
+      "id": "A3-1c6bcac7",
+      "arm": "U",
+      "run": 1,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 43,
+      "id": "A3-1c6bcac7",
+      "arm": "S",
+      "run": 1,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 44,
+      "id": "A3-fdf5250b",
+      "arm": "U",
+      "run": 1,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 45,
+      "id": "A3-fdf5250b",
+      "arm": "S",
+      "run": 1,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 46,
+      "id": "A3-178764c3",
+      "arm": "U",
+      "run": 1,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 48,
+      "id": "A3-dcb37af6",
+      "arm": "U",
+      "run": 1,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 47,
+      "id": "A3-178764c3",
+      "arm": "S",
+      "run": 1,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 49,
+      "id": "A3-dcb37af6",
+      "arm": "S",
+      "run": 1,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 50,
+      "id": "A3-170c49f1",
+      "arm": "U",
+      "run": 1,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 52,
+      "id": "A3-da55a51b",
+      "arm": "U",
+      "run": 1,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 4,
+      "id": "A3-a9303a76",
+      "arm": "U",
+      "run": 1,
+      "error_code": null,
+      "finish_reason": "stop",
+      "nonempty": true
+    },
+    {
+      "order": 53,
+      "id": "A3-da55a51b",
+      "arm": "S",
+      "run": 1,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 54,
+      "id": "A3-cc982ad6",
+      "arm": "U",
+      "run": 1,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 55,
+      "id": "A3-cc982ad6",
+      "arm": "S",
+      "run": 1,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 56,
+      "id": "A3-e0813fa4",
+      "arm": "U",
+      "run": 1,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 57,
+      "id": "A3-e0813fa4",
+      "arm": "S",
+      "run": 1,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 58,
+      "id": "A3-936d02c0",
+      "arm": "U",
+      "run": 1,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 60,
+      "id": "A3-bfef39db",
+      "arm": "S",
+      "run": 2,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 59,
+      "id": "A3-936d02c0",
+      "arm": "S",
+      "run": 1,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 0,
+      "id": "A3-bfef39db",
+      "arm": "U",
+      "run": 1,
+      "error_code": null,
+      "finish_reason": "stop",
+      "nonempty": true
+    },
+    {
+      "order": 63,
+      "id": "A3-f74684b2",
+      "arm": "U",
+      "run": 2,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 62,
+      "id": "A3-f74684b2",
+      "arm": "S",
+      "run": 2,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 64,
+      "id": "A3-a9303a76",
+      "arm": "S",
+      "run": 2,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 65,
+      "id": "A3-a9303a76",
+      "arm": "U",
+      "run": 2,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 66,
+      "id": "A3-cea57632",
+      "arm": "S",
+      "run": 2,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 67,
+      "id": "A3-cea57632",
+      "arm": "U",
+      "run": 2,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 68,
+      "id": "A3-892b0ac6",
+      "arm": "S",
+      "run": 2,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 69,
+      "id": "A3-892b0ac6",
+      "arm": "U",
+      "run": 2,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 70,
+      "id": "A3-25b5a4ab",
+      "arm": "S",
+      "run": 2,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 71,
+      "id": "A3-25b5a4ab",
+      "arm": "U",
+      "run": 2,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 72,
+      "id": "A3-501cf3a8",
+      "arm": "S",
+      "run": 2,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 73,
+      "id": "A3-501cf3a8",
+      "arm": "U",
+      "run": 2,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 74,
+      "id": "A3-ad48a44c",
+      "arm": "S",
+      "run": 2,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 75,
+      "id": "A3-ad48a44c",
+      "arm": "U",
+      "run": 2,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 76,
+      "id": "A3-2c82b781",
+      "arm": "S",
+      "run": 2,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 77,
+      "id": "A3-2c82b781",
+      "arm": "U",
+      "run": 2,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 78,
+      "id": "A3-0dff15f8",
+      "arm": "S",
+      "run": 2,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 79,
+      "id": "A3-0dff15f8",
+      "arm": "U",
+      "run": 2,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 81,
+      "id": "A3-555e2a24",
+      "arm": "U",
+      "run": 2,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 80,
+      "id": "A3-555e2a24",
+      "arm": "S",
+      "run": 2,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 83,
+      "id": "A3-80677449",
+      "arm": "U",
+      "run": 2,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 82,
+      "id": "A3-80677449",
+      "arm": "S",
+      "run": 2,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 85,
+      "id": "A3-6007cfaf",
+      "arm": "U",
+      "run": 2,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 84,
+      "id": "A3-6007cfaf",
+      "arm": "S",
+      "run": 2,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 86,
+      "id": "A3-099d2ec9",
+      "arm": "S",
+      "run": 2,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 87,
+      "id": "A3-099d2ec9",
+      "arm": "U",
+      "run": 2,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 88,
+      "id": "A3-b01a3e36",
+      "arm": "S",
+      "run": 2,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 89,
+      "id": "A3-b01a3e36",
+      "arm": "U",
+      "run": 2,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 90,
+      "id": "A3-f3c4ff6c",
+      "arm": "S",
+      "run": 2,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 91,
+      "id": "A3-f3c4ff6c",
+      "arm": "U",
+      "run": 2,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 38,
+      "id": "A3-9c1a7da5",
+      "arm": "U",
+      "run": 1,
+      "error_code": null,
+      "finish_reason": "stop",
+      "nonempty": true
+    },
+    {
+      "order": 93,
+      "id": "A3-3f20579b",
+      "arm": "U",
+      "run": 2,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 94,
+      "id": "A3-83f0d032",
+      "arm": "S",
+      "run": 2,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 96,
+      "id": "A3-6fe4a8bd",
+      "arm": "S",
+      "run": 2,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 95,
+      "id": "A3-83f0d032",
+      "arm": "U",
+      "run": 2,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 97,
+      "id": "A3-6fe4a8bd",
+      "arm": "U",
+      "run": 2,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 98,
+      "id": "A3-9c1a7da5",
+      "arm": "S",
+      "run": 2,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 99,
+      "id": "A3-9c1a7da5",
+      "arm": "U",
+      "run": 2,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 100,
+      "id": "A3-7115d93f",
+      "arm": "S",
+      "run": 2,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 101,
+      "id": "A3-7115d93f",
+      "arm": "U",
+      "run": 2,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 102,
+      "id": "A3-1c6bcac7",
+      "arm": "S",
+      "run": 2,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 103,
+      "id": "A3-1c6bcac7",
+      "arm": "U",
+      "run": 2,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 104,
+      "id": "A3-fdf5250b",
+      "arm": "S",
+      "run": 2,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 105,
+      "id": "A3-fdf5250b",
+      "arm": "U",
+      "run": 2,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 106,
+      "id": "A3-178764c3",
+      "arm": "S",
+      "run": 2,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 107,
+      "id": "A3-178764c3",
+      "arm": "U",
+      "run": 2,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 108,
+      "id": "A3-dcb37af6",
+      "arm": "S",
+      "run": 2,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 110,
+      "id": "A3-170c49f1",
+      "arm": "S",
+      "run": 2,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 109,
+      "id": "A3-dcb37af6",
+      "arm": "U",
+      "run": 2,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 112,
+      "id": "A3-da55a51b",
+      "arm": "S",
+      "run": 2,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 111,
+      "id": "A3-170c49f1",
+      "arm": "U",
+      "run": 2,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 113,
+      "id": "A3-da55a51b",
+      "arm": "U",
+      "run": 2,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 114,
+      "id": "A3-cc982ad6",
+      "arm": "S",
+      "run": 2,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 115,
+      "id": "A3-cc982ad6",
+      "arm": "U",
+      "run": 2,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 116,
+      "id": "A3-e0813fa4",
+      "arm": "S",
+      "run": 2,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 117,
+      "id": "A3-e0813fa4",
+      "arm": "U",
+      "run": 2,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 118,
+      "id": "A3-936d02c0",
+      "arm": "S",
+      "run": 2,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 119,
+      "id": "A3-936d02c0",
+      "arm": "U",
+      "run": 2,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 120,
+      "id": "A3-bfef39db",
+      "arm": "U",
+      "run": 3,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 121,
+      "id": "A3-bfef39db",
+      "arm": "S",
+      "run": 3,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 122,
+      "id": "A3-f74684b2",
+      "arm": "U",
+      "run": 3,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 123,
+      "id": "A3-f74684b2",
+      "arm": "S",
+      "run": 3,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 124,
+      "id": "A3-a9303a76",
+      "arm": "U",
+      "run": 3,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 125,
+      "id": "A3-a9303a76",
+      "arm": "S",
+      "run": 3,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 126,
+      "id": "A3-cea57632",
+      "arm": "U",
+      "run": 3,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 61,
+      "id": "A3-bfef39db",
+      "arm": "U",
+      "run": 2,
+      "error_code": null,
+      "finish_reason": "stop",
+      "nonempty": true
+    },
+    {
+      "order": 127,
+      "id": "A3-cea57632",
+      "arm": "S",
+      "run": 3,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 129,
+      "id": "A3-892b0ac6",
+      "arm": "S",
+      "run": 3,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 130,
+      "id": "A3-25b5a4ab",
+      "arm": "U",
+      "run": 3,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 131,
+      "id": "A3-25b5a4ab",
+      "arm": "S",
+      "run": 3,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 132,
+      "id": "A3-501cf3a8",
+      "arm": "U",
+      "run": 3,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 133,
+      "id": "A3-501cf3a8",
+      "arm": "S",
+      "run": 3,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 134,
+      "id": "A3-ad48a44c",
+      "arm": "U",
+      "run": 3,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 135,
+      "id": "A3-ad48a44c",
+      "arm": "S",
+      "run": 3,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 136,
+      "id": "A3-2c82b781",
+      "arm": "U",
+      "run": 3,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 137,
+      "id": "A3-2c82b781",
+      "arm": "S",
+      "run": 3,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 138,
+      "id": "A3-0dff15f8",
+      "arm": "U",
+      "run": 3,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 139,
+      "id": "A3-0dff15f8",
+      "arm": "S",
+      "run": 3,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 140,
+      "id": "A3-555e2a24",
+      "arm": "U",
+      "run": 3,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 141,
+      "id": "A3-555e2a24",
+      "arm": "S",
+      "run": 3,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 143,
+      "id": "A3-80677449",
+      "arm": "S",
+      "run": 3,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 142,
+      "id": "A3-80677449",
+      "arm": "U",
+      "run": 3,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 144,
+      "id": "A3-6007cfaf",
+      "arm": "U",
+      "run": 3,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 145,
+      "id": "A3-6007cfaf",
+      "arm": "S",
+      "run": 3,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 147,
+      "id": "A3-099d2ec9",
+      "arm": "S",
+      "run": 3,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 146,
+      "id": "A3-099d2ec9",
+      "arm": "U",
+      "run": 3,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 149,
+      "id": "A3-b01a3e36",
+      "arm": "S",
+      "run": 3,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 148,
+      "id": "A3-b01a3e36",
+      "arm": "U",
+      "run": 3,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 150,
+      "id": "A3-f3c4ff6c",
+      "arm": "U",
+      "run": 3,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 151,
+      "id": "A3-f3c4ff6c",
+      "arm": "S",
+      "run": 3,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 152,
+      "id": "A3-3f20579b",
+      "arm": "U",
+      "run": 3,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 153,
+      "id": "A3-3f20579b",
+      "arm": "S",
+      "run": 3,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 154,
+      "id": "A3-83f0d032",
+      "arm": "U",
+      "run": 3,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 155,
+      "id": "A3-83f0d032",
+      "arm": "S",
+      "run": 3,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 156,
+      "id": "A3-6fe4a8bd",
+      "arm": "U",
+      "run": 3,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 157,
+      "id": "A3-6fe4a8bd",
+      "arm": "S",
+      "run": 3,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 158,
+      "id": "A3-9c1a7da5",
+      "arm": "U",
+      "run": 3,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 159,
+      "id": "A3-9c1a7da5",
+      "arm": "S",
+      "run": 3,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 160,
+      "id": "A3-7115d93f",
+      "arm": "U",
+      "run": 3,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 161,
+      "id": "A3-7115d93f",
+      "arm": "S",
+      "run": 3,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 163,
+      "id": "A3-1c6bcac7",
+      "arm": "S",
+      "run": 3,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 162,
+      "id": "A3-1c6bcac7",
+      "arm": "U",
+      "run": 3,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 164,
+      "id": "A3-fdf5250b",
+      "arm": "U",
+      "run": 3,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 165,
+      "id": "A3-fdf5250b",
+      "arm": "S",
+      "run": 3,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 166,
+      "id": "A3-178764c3",
+      "arm": "U",
+      "run": 3,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 167,
+      "id": "A3-178764c3",
+      "arm": "S",
+      "run": 3,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 168,
+      "id": "A3-dcb37af6",
+      "arm": "U",
+      "run": 3,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 169,
+      "id": "A3-dcb37af6",
+      "arm": "S",
+      "run": 3,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 170,
+      "id": "A3-170c49f1",
+      "arm": "U",
+      "run": 3,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 128,
+      "id": "A3-892b0ac6",
+      "arm": "U",
+      "run": 3,
+      "error_code": null,
+      "finish_reason": "stop",
+      "nonempty": true
+    },
+    {
+      "order": 172,
+      "id": "A3-da55a51b",
+      "arm": "U",
+      "run": 3,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 173,
+      "id": "A3-da55a51b",
+      "arm": "S",
+      "run": 3,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 174,
+      "id": "A3-cc982ad6",
+      "arm": "U",
+      "run": 3,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 175,
+      "id": "A3-cc982ad6",
+      "arm": "S",
+      "run": 3,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 176,
+      "id": "A3-e0813fa4",
+      "arm": "U",
+      "run": 3,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 177,
+      "id": "A3-e0813fa4",
+      "arm": "S",
+      "run": 3,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 178,
+      "id": "A3-936d02c0",
+      "arm": "U",
+      "run": 3,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 179,
+      "id": "A3-936d02c0",
+      "arm": "S",
+      "run": 3,
+      "error_code": "llm_concurrency_limit",
+      "finish_reason": null,
+      "nonempty": false
+    },
+    {
+      "order": 51,
+      "id": "A3-170c49f1",
+      "arm": "S",
+      "run": 1,
+      "error_code": null,
+      "finish_reason": "length",
+      "nonempty": false
+    },
+    {
+      "order": 1,
+      "id": "A3-bfef39db",
+      "arm": "S",
+      "run": 1,
+      "error_code": null,
+      "finish_reason": "length",
+      "nonempty": false
+    },
+    {
+      "order": 171,
+      "id": "A3-170c49f1",
+      "arm": "S",
+      "run": 3,
+      "error_code": null,
+      "finish_reason": "length",
+      "nonempty": false
+    },
+    {
+      "order": 92,
+      "id": "A3-3f20579b",
+      "arm": "S",
+      "run": 2,
+      "error_code": null,
+      "finish_reason": "length",
+      "nonempty": false
+    }
+  ]
+}
