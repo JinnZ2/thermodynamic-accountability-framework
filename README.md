@@ -56,6 +56,7 @@ buy · homeostasis scored by minimum need · transfers charged back.
 | seeam/ | "people are our greatest asset" as a physical claim |
 | signal_calibration/ | preregistered test battery for edge-signal handling in models |
 | simulations/ | coupled-system and resilience sims, figures |
+| supply_web/ | supply web: cells closed in joules or kg, seams between them, what to do when one fails (EXPERIMENTAL) |
 | tools/ | repo hygiene: chat-paste check, repo guard |
 | visualizations/ | React and HTML views |
 | weight_edit_ledger/ | record keeping for weight edits: hash chain, second-reader audit, deploy gate |
